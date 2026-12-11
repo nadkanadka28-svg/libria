@@ -1,5 +1,5 @@
 /* LIBRIA – Service Worker: macht die App offline nutzbar */
-const SHELL = 'lf-shell-v3';
+const SHELL = 'lf-shell-v4';
 const LIBS = 'lf-libs-v1';
 
 const SHELL_FILES = [
