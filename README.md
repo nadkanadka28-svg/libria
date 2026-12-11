@@ -77,6 +77,49 @@ Das App-Passwort ist nicht in der Sicherungsdatei enthalten und muss auf jedem G
 
 ---
 
+## Teil 4 (optional): Synchronisation über Dropbox
+
+Damit Bücher, Lesestand, Wörter und Glossar auf Handy und Boox gleich sind. Alles liegt in Ihrer eigenen Dropbox im Ordner **Apps/LIBRIA**. Kein anderer Server ist beteiligt.
+
+### A) Dropbox-App anlegen (einmalig, ca. 10 Minuten, am PC)
+
+1. Öffnen Sie **https://www.dropbox.com/developers/apps** und melden Sie sich mit Ihrem Dropbox-Konto an.
+2. Klicken Sie auf **Create app**.
+   - *Choose an API*: **Scoped access**
+   - *Choose the type of access*: **App folder**. LIBRIA sieht dann nur seinen eigenen Ordner, nicht Ihre übrigen Dateien.
+   - *Name your app*: z. B. `LIBRIA-IhrName`. Der Name muss bei Dropbox eindeutig sein.
+   - Klicken Sie auf **Create app**.
+3. Im Reiter **Permissions** setzen Sie Haken bei:
+   - `files.content.write`
+   - `files.content.read`
+
+   Klicken Sie danach unten auf **Submit**.
+4. Zurück im Reiter **Settings**:
+   - Tragen Sie unter **OAuth 2 → Redirect URIs** Ihre App-Adresse ein und klicken Sie auf **Add**, z. B. `https://IHR-NAME.github.io/libria/`. Fügen Sie zur Sicherheit auch `https://IHR-NAME.github.io/libria/index.html` hinzu.
+   - Unter **Allow public clients (Implicit Grant & PKCE)** muss **Allow** stehen.
+   - Kopieren Sie den **App key**. Das ist eine Zeichenkette wie `a1b2c3d4e5f6g7h`. Das *App secret* brauchen Sie **nicht**.
+
+### B) Auf jedem Gerät verbinden
+
+1. LIBRIA öffnen → **Einstellungen → Dropbox-Synchronisation**.
+2. Den **App key** eintragen und auf **Mit Dropbox verbinden** tippen.
+3. Bei Dropbox anmelden und **Zulassen** tippen. Sie landen wieder in LIBRIA, dort steht dann „Verbunden“.
+
+Oben in der Bibliothek zeigt **☁ ✓** an, dass alles abgeglichen ist. Ein Tippen darauf startet den Abgleich sofort.
+
+### So verhält sich die Synchronisation
+
+- **Neues Buch**: Es wird hochgeladen und erscheint auf den anderen Geräten mit „☁ in Dropbox – zum Laden antippen“. Erst beim ersten Öffnen wird es dort heruntergeladen.
+- **Lesestand**: Er wird beim Blättern gespeichert. Auf dem anderen Gerät geht es an derselben Stelle weiter.
+- **Löschen**: Bei „Nur hier“ verschwindet die Datei nur von diesem Gerät. Bei „Überall löschen“ verschwindet sie auch aus der Dropbox und von den anderen Geräten.
+- **Offline**: Lesen geht normal weiter. Der Abgleich holt alles nach, sobald wieder Internet da ist.
+- **Vertrauliche Dokumente**: Interne CENTOGENE-Unterlagen, unveröffentlichte Manuskripte oder Dokumente mit Patientendaten gehören nicht in eine private Dropbox. Sie haben zwei Möglichkeiten:
+  - In der Leseansicht auf **Sync: an** tippen. Dann bleibt das Dokument nur auf diesem Gerät.
+  - In den Einstellungen **„Neue Bücher automatisch abgleichen“** ausschalten.
+- **Platz**: Die kostenlose Dropbox hat 2 GB. PDFs werden zweimal gespeichert, als Original und als aufbereiteter Text, und belegen daher etwas mehr als die Datei selbst.
+
+---
+
 ## Bedienung in Kürze
 
 | Aktion | So geht's |

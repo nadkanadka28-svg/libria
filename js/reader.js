@@ -118,8 +118,9 @@ const Reader = (() => {
     book.lastRead = Date.now();
     const blk = content.sections[sec].blocks[b];
     if (blk && blk.pg) book.pdfPage = blk.pg;
+    book.posUpdated = Date.now();
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => DB.put('books', book), 400);
+    saveTimer = setTimeout(() => { if (book) { DB.putBook(book); Sync.touch(); } }, 400);
   }
 
   function gotoBlock(s, b) {

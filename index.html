@@ -18,6 +18,7 @@
   <section id="view-library" class="view active">
     <header class="topbar">
       <h1>LIBRIA</h1>
+      <button class="icon-btn sync-ind" id="sync-ind" hidden title="Dropbox-Abgleich"></button>
       <div class="goal" id="goal-lib" title="Tagesziel"></div>
     </header>
     <div class="content">
@@ -58,6 +59,7 @@
       <button id="btn-font-minus" class="chip" aria-label="Schrift kleiner">A−</button>
       <button id="btn-font-plus" class="chip" aria-label="Schrift größer">A+</button>
       <button id="btn-online" class="chip" title="Online-Übersetzung für dieses Dokument">Online: aus</button>
+      <button id="btn-sync" class="chip" title="Dieses Dokument über Dropbox abgleichen" hidden>Sync: an</button>
     </div>
     <div id="reader-stage">
       <div id="flow-viewport"><div id="flow"></div></div>
@@ -165,7 +167,19 @@
         <div id="deepl-status" class="muted small"></div>
       </div>
 
-      <h2>Sichern &amp; zwischen Geräten abgleichen</h2>
+      <h2>Dropbox-Synchronisation</h2>
+      <p class="muted small">Bücher, Lesestand, Wörter und Glossar automatisch zwischen Ihren Geräten abgleichen. Alles liegt in Ihrer eigenen Dropbox im Ordner „Apps/LIBRIA“. Die Einrichtung steht in der Anleitung (README).</p>
+      <label class="row col"><span>Dropbox-App-Key</span><input type="text" id="set-dbx-key" autocomplete="off" spellcheck="false" placeholder="z. B. a1b2c3d4e5f6g7h"></label>
+      <div class="actions-row wrap">
+        <button class="btn primary" id="btn-dbx-connect">Mit Dropbox verbinden</button>
+        <button class="btn" id="btn-dbx-sync" hidden>Jetzt abgleichen</button>
+        <button class="btn" id="btn-dbx-disconnect" hidden>Trennen</button>
+      </div>
+      <div id="dbx-status" class="muted small"></div>
+      <label class="row"><span>Neue Bücher automatisch abgleichen</span><input type="checkbox" id="set-sync-new"></label>
+      <p class="muted small">Ausschalten, wenn Sie oft interne Dokumente öffnen. Pro Buch lässt sich der Abgleich in der Leseansicht mit „Sync: an/aus“ ändern.</p>
+
+      <h2>Sichern &amp; zwischen Geräten abgleichen (ohne Dropbox)</h2>
       <p class="muted small">Wörter, Glossar und Einstellungen als Datei speichern und auf dem anderen Gerät importieren. Beim Import werden beide Stände zusammengeführt (der neuere Eintrag gewinnt). Bücher sind nicht enthalten.</p>
       <div class="actions-row wrap">
         <button class="btn" id="btn-backup">Sicherung speichern</button>
@@ -243,6 +257,7 @@
 <script src="js/importers.js"></script>
 <script src="js/dict.js"></script>
 <script src="js/translate.js"></script>
+<script src="js/sync.js"></script>
 <script src="js/sense.js"></script>
 <script src="js/tts.js"></script>
 <script src="js/reader.js"></script>

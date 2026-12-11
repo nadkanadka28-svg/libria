@@ -74,8 +74,9 @@ const PdfView = (() => {
     buildPageText(tl);
 
     book.pdfPage = pageNum;
-    book.lastRead = Date.now();
-    DB.put('books', book);
+    book.lastRead = book.posUpdated = Date.now();
+    DB.putBook(book);
+    Sync.touch();
     onChange();
   }
 

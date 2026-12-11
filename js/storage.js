@@ -3,7 +3,7 @@
 
 const DB = (() => {
   const NAME = 'libria';
-  const VERSION = 1;
+  const VERSION = 2;   // 2: Speicher "meta" für Synchronisation
   let dbp = null;
 
   function open() {
@@ -19,7 +19,9 @@ const DB = (() => {
         if (!db.objectStoreNames.contains('glossary')) db.createObjectStore('glossary', { keyPath: 't' });
         if (!db.objectStoreNames.contains('stats')) db.createObjectStore('stats', { keyPath: 'd' });
         if (!db.objectStoreNames.contains('tcache')) db.createObjectStore('tcache', { keyPath: 'k' });
+        if (!db.objectStoreNames.contains('meta')) db.createObjectStore('meta', { keyPath: 'k' });
       };
+      req.onblocked = () => { /* andere Tabs offen – wird nach deren Schließen fortgesetzt */ };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
     });
@@ -44,6 +46,15 @@ const DB = (() => {
     async put(name, val) { return wrap((await store(name, 'readwrite')).put(val)); },
     async del(name, key) { return wrap((await store(name, 'readwrite')).delete(key)); },
     async clear(name) { return wrap((await store(name, 'readwrite')).clear()); },
+    /** Buch speichern, ohne den Upload-Status zu überschreiben, den der Abgleich inzwischen gesetzt hat. */
+    async putBook(book) {
+      const cur = await wrap((await store('books')).get(book.id));
+      if (cur && cur.uploaded) book.uploaded = true;
+      return wrap((await store('books', 'readwrite')).put(book));
+    },
+    /** Kleine Werte (Sync-Zustand, gelöschte Einträge) */
+    async getMeta(k, def) { const r = await wrap((await store('meta')).get(k)); return r ? r.v : def; },
+    async setMeta(k, v) { return wrap((await store('meta', 'readwrite')).put({ k, v })); },
     async putMany(name, vals) {
       const db = await open();
       return new Promise((resolve, reject) => {
@@ -75,6 +86,8 @@ const Settings = (() => {
     mmEmail: '',
     deeplUrl: '',
     deeplSecret: '',
+    dbxKey: '',
+    syncNew: true,
     updated: 0
   };
   let s = { ...defaults };

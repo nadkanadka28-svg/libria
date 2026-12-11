@@ -11,6 +11,7 @@ const Words = (() => {
   let phrases = null;
 
   async function load() {
+    map.clear(); glossary.clear(); phrases = null;
     (await DB.all('words')).forEach(r => map.set(r.w, r));
     (await DB.all('glossary')).forEach(g => glossary.set(g.t, g));
   }
@@ -25,8 +26,9 @@ const Words = (() => {
       map.set(rec.w, rec);
       phrases = null;
       await DB.put('words', rec);
+      Sync.touch();
     },
-    async remove(k) { map.delete(k); phrases = null; await DB.del('words', k); },
+    async remove(k) { map.delete(k); phrases = null; await DB.del('words', k); await Sync.tombWord('words', k); },
     phraseIndex() {
       if (phrases) return phrases;
       phrases = new Map();
@@ -40,8 +42,8 @@ const Words = (() => {
     },
     gloss: t => glossary.get(t),
     glossAll: () => Array.from(glossary.values()).sort((a, b) => a.t.localeCompare(b.t)),
-    async glossSet(g) { g.updated = Date.now(); glossary.set(g.t, g); await DB.put('glossary', g); },
-    async glossDel(t) { glossary.delete(t); await DB.del('glossary', t); }
+    async glossSet(g) { g.updated = Date.now(); glossary.set(g.t, g); await DB.put('glossary', g); Sync.touch(); },
+    async glossDel(t) { glossary.delete(t); await DB.del('glossary', t); await Sync.tombWord('gloss', t); }
   };
 })();
 
@@ -111,12 +113,14 @@ const App = (() => {
   async function renderLibrary() {
     const books = (await DB.all('books')).sort((a, b) => (b.lastRead || b.added) - (a.lastRead || a.added));
     const ul = $('book-list');
+    const conn = await Sync.connected();
     ul.innerHTML = books.map(b => {
       const pct = Math.round((b.progress || 0) * 100);
       const kind = b.type.toUpperCase() + (b.pages ? ' · ' + b.pages + ' S.' : '');
-      return '<li class="book" data-id="' + esc(b.id) + '">' +
+      const cloud = !conn ? '' : b.remote ? ' · ☁ in Dropbox – zum Laden antippen' : b.noSync ? ' · nur auf diesem Gerät' : b.uploaded ? ' · ☁' : ' · ☁ wird hochgeladen';
+      return '<li class="book' + (b.remote ? ' remote' : '') + '" data-id="' + esc(b.id) + '">' +
         '<div class="book-main"><div class="book-title">' + esc(b.title) + '</div>' +
-        '<div class="muted small">' + esc(b.author ? b.author + ' · ' : '') + kind + ' · ' + pct + ' %</div>' +
+        '<div class="muted small">' + esc(b.author ? b.author + ' · ' : '') + kind + ' · ' + pct + ' %' + cloud + '</div>' +
         '<div class="bar"><span style="width:' + pct + '%"></span></div></div>' +
         '<button class="icon-btn del" data-del="' + esc(b.id) + '" aria-label="Entfernen">✕</button></li>';
     }).join('');
@@ -131,18 +135,25 @@ const App = (() => {
       st.hidden = false;
       st.textContent = file.name + ' wird eingelesen …';
       try {
+        // Gleiche Datei = gleiche Kennung auf allen Geräten (verhindert doppelte Bücher beim Abgleich)
+        let id;
+        try { id = 'h' + (await Sync.sha256Hex(await file.arrayBuffer())).slice(0, 20); } catch (e) { id = uid(); }
+        const existing = await DB.get('books', id);
+        if (existing && !existing.remote) { toast('„' + existing.title + '“ ist bereits vorhanden.'); continue; }
         const res = await Importers[ext](file, p => { st.textContent = file.name + ' wird eingelesen … ' + p + ' %'; });
-        const id = uid();
         const total = res.sections.reduce((a, s) => a + s.blocks.length, 0);
-        const book = {
+        const now = Date.now();
+        const book = existing ? Object.assign(existing, { remote: false, uploaded: true }) : {
           id, type: ext, title: res.meta.title, author: res.meta.author || '', pages: res.meta.pages || 0,
-          size: file.size, added: Date.now(), lastRead: Date.now(), pos: { s: 0, b: 0 }, progress: 0,
-          blocks: total, online: !!Settings.get('onlineDefault'), mode: 'flow'
+          size: file.size, added: now, lastRead: now, pos: { s: 0, b: 0 }, progress: 0,
+          blocks: total, online: !!Settings.get('onlineDefault'), mode: 'flow',
+          posUpdated: now, metaUpdated: now, noSync: !Settings.get('syncNew')
         };
         await DB.put('content', { id, sections: res.sections });
         if (ext === 'pdf') await DB.put('files', { id, blob: file });
         await DB.put('books', book);
         toast('„' + book.title + '“ hinzugefügt.');
+        Sync.touch(1500);
       } catch (e) {
         console.error(e);
         await dialog('Import nicht möglich', '<p>' + esc(file.name) + '</p><p>' + esc(e.message || String(e)) + '</p>', [{ label: 'OK', value: 1, primary: true }]);
@@ -154,23 +165,49 @@ const App = (() => {
 
   async function deleteBook(id) {
     const b = await DB.get('books', id);
-    const ok = await dialog('Buch entfernen?', '<p>„' + esc(b.title) + '“ wird von diesem Gerät entfernt. Ihre gesammelten Wörter bleiben erhalten.</p>',
-      [{ label: 'Abbrechen', value: false }, { label: 'Entfernen', value: true, primary: true }]);
-    if (!ok) return;
-    await DB.del('books', id); await DB.del('content', id); await DB.del('files', id);
+    const synced = (await Sync.connected()) && !b.noSync && (b.uploaded || b.remote);
+    const choice = await dialog('Buch entfernen?',
+      '<p>„' + esc(b.title) + '“</p><p class="muted small">Ihre gesammelten Wörter bleiben erhalten.' +
+      (synced ? ' „Nur hier“ entfernt die Datei von diesem Gerät; das Buch bleibt in der Dropbox und kann jederzeit wieder geladen werden.' : '') + '</p>',
+      synced
+        ? [{ label: 'Abbrechen', value: 0 }, ...(b.remote ? [] : [{ label: 'Nur hier', value: 1 }]), { label: 'Überall löschen', value: 2, primary: true }]
+        : [{ label: 'Abbrechen', value: 0 }, { label: 'Entfernen', value: 2, primary: true }]);
+    if (!choice) return;
+    await DB.del('content', id); await DB.del('files', id);
+    if (choice === 1) {
+      b.remote = true;
+      await DB.put('books', b);
+    } else {
+      await DB.del('books', id);
+      if (synced) await Sync.tombBook(id);
+    }
     renderLibrary();
   }
 
   /* ======================= Leser ======================= */
   async function openBook(id) {
     const book = await DB.get('books', id);
-    const content = await DB.get('content', id);
-    if (!book || !content) { toast('Buch nicht gefunden.'); return; }
+    if (!book) { toast('Buch nicht gefunden.'); return; }
+    let content = book.remote ? null : await DB.get('content', id);
+    if (!content) {
+      if (!navigator.onLine) { toast('Dieses Buch liegt in der Dropbox. Zum Laden wird Internet benötigt.', 4000); return; }
+      const st = $('import-status');
+      st.hidden = false;
+      try {
+        content = await Sync.fetchBook(book, t => { st.textContent = '„' + book.title + '“: ' + t; });
+      } catch (e) {
+        st.hidden = true;
+        toast(e.message || String(e), 5000);
+        return;
+      }
+      st.hidden = true;
+    }
     currentBook = book; currentContent = content;
     show('reader');
     $('reader-title').textContent = book.title;
     $('btn-mode').hidden = book.type !== 'pdf';
     updateOnlineBtn();
+    updateSyncBtn();
     mode = book.type === 'pdf' && book.mode === 'pdf' ? 'pdf' : 'flow';
     await setMode(mode, true);
     Goal.start();
@@ -207,7 +244,7 @@ const App = (() => {
       Reader.open(currentBook, currentContent);
       if (!initial && currentBook.type === 'pdf') Reader.gotoPdfPage(fromPage);
     }
-    DB.put('books', currentBook);
+    DB.putBook(currentBook);
     updateReaderInfo();
   }
 
@@ -228,6 +265,36 @@ const App = (() => {
     const on = currentBook && currentBook.online;
     $('btn-online').textContent = 'Online: ' + (on ? 'an' : 'aus');
     $('btn-online').classList.toggle('on', !!on);
+  }
+
+  async function updateSyncBtn() {
+    const b = $('btn-sync');
+    b.hidden = !(await Sync.connected()) || !currentBook;
+    if (b.hidden) return;
+    b.textContent = 'Sync: ' + (currentBook.noSync ? 'aus' : 'an');
+    b.classList.toggle('on', !currentBook.noSync);
+  }
+
+  async function toggleSync() {
+    if (!currentBook) return;
+    const b = currentBook;
+    if (!b.noSync) {
+      const ok = await dialog('Abgleich für dieses Dokument ausschalten?',
+        '<p>„' + esc(b.title) + '“ wird aus Ihrer Dropbox und von Ihren anderen Geräten entfernt. Auf diesem Gerät bleibt es erhalten.</p>',
+        [{ label: 'Abbrechen', value: false }, { label: 'Ausschalten', value: true, primary: true }]);
+      if (!ok) return;
+      b.noSync = true;
+      b.uploaded = false;
+      await DB.put('books', b);
+      if (await Sync.connected()) await Sync.tombBook(b.id);
+    } else {
+      b.noSync = false;
+      b.uploaded = false;
+      b.metaUpdated = b.posUpdated = Date.now();
+      await DB.put('books', b);
+      Sync.touch(1000);
+    }
+    updateSyncBtn();
   }
 
   async function showToc() {
@@ -256,7 +323,7 @@ const App = (() => {
       (Settings.get('provider') === 'deepl' ? 'DeepL' : 'MyMemory') + ' gesendet.</p>' +
       '<p class="muted small">Bitte nicht für interne oder vertrauliche Dokumente verwenden.</p>',
       [{ label: 'Abbrechen', value: false }, { label: 'Für dieses Dokument erlauben', value: true, primary: true }]);
-    if (ok) { currentBook.online = true; DB.put('books', currentBook); updateOnlineBtn(); }
+    if (ok) { currentBook.online = true; currentBook.metaUpdated = Date.now(); DB.putBook(currentBook).then(() => Sync.touch()); updateOnlineBtn(); }
     return ok;
   }
 
@@ -560,6 +627,9 @@ const App = (() => {
     $('set-deepl-secret').value = Settings.get('deeplSecret');
     providerBoxes();
     fillVoices();
+    $('set-dbx-key').value = Settings.get('dbxKey');
+    $('set-sync-new').checked = Settings.get('syncNew');
+    renderSyncState();
     Dict.status().then(s => { $('dict-status').textContent = s.stored + ' von ' + s.total + ' Teilen offline gespeichert.'; });
     Goal.statsText().then(t => { $('stats-box').innerHTML = t; });
     if (navigator.storage && navigator.storage.estimate) {
@@ -567,6 +637,34 @@ const App = (() => {
         $('storage-info').textContent = 'Belegt: ' + (e.usage / 1048576).toFixed(0) + ' MB von ca. ' + (e.quota / 1048576 / 1024).toFixed(1) + ' GB verfügbar.';
       });
     }
+  }
+
+  /* ---------- Dropbox-Anzeige ---------- */
+  function timeAgo(t) {
+    const s = Math.round((Date.now() - t) / 1000);
+    if (s < 60) return 'gerade eben';
+    if (s < 3600) return 'vor ' + Math.round(s / 60) + ' Min.';
+    return 'vor ' + Math.round(s / 3600) + ' Std.';
+  }
+
+  async function renderSyncState() {
+    const conn = await Sync.connected();
+    const st = Sync.status();
+    $('btn-dbx-connect').hidden = conn;
+    $('btn-dbx-sync').hidden = !conn;
+    $('btn-dbx-disconnect').hidden = !conn;
+    const last = await DB.getMeta('lastSync', 0);
+    let txt = '';
+    if (!conn) txt = st.state === 'error' ? st.text : 'Nicht verbunden.';
+    else if (st.state === 'busy') txt = st.text;
+    else if (st.state === 'error') txt = 'Fehler: ' + st.text;
+    else if (st.state === 'offline') txt = st.text;
+    else txt = 'Verbunden.' + (last ? ' Zuletzt abgeglichen ' + timeAgo(last) + '.' : '');
+    $('dbx-status').textContent = txt;
+    const ind = $('sync-ind');
+    ind.hidden = !conn;
+    ind.textContent = st.state === 'busy' ? '☁ …' : st.state === 'error' ? '☁ !' : st.state === 'offline' ? '☁ ✕' : '☁ ✓';
+    ind.title = txt;
   }
 
   function providerBoxes() {
@@ -619,6 +717,7 @@ const App = (() => {
         applyLook();
       }
       await Words.load();
+      Sync.touch(1000);
       $('backup-status').textContent = 'Import fertig: ' + nw + ' Wörter und ' + ng + ' Glossar-Einträge übernommen.';
       renderSettings();
     } catch (e) {
@@ -659,7 +758,8 @@ const App = (() => {
     $('btn-online').onclick = () => {
       if (!currentBook) return;
       currentBook.online = !currentBook.online;
-      DB.put('books', currentBook);
+      currentBook.metaUpdated = Date.now();
+      DB.putBook(currentBook).then(() => Sync.touch());
       updateOnlineBtn();
       toast(currentBook.online ? 'Online-Übersetzung für dieses Dokument erlaubt.' : 'Online-Übersetzung für dieses Dokument aus.');
     };
@@ -753,7 +853,32 @@ const App = (() => {
     $('backup-input').onchange = e => { if (e.target.files[0]) restore(e.target.files[0]); e.target.value = ''; };
     document.addEventListener('voices-ready', () => { if ($('view-settings').classList.contains('active')) fillVoices(); });
 
-    document.addEventListener('visibilitychange', () => { if (document.hidden) { Goal.flush(); } });
+    // Dropbox
+    $('btn-sync').onclick = toggleSync;
+    $('sync-ind').onclick = () => Sync.run();
+    bindSet('set-dbx-key', 'dbxKey', v => v.trim());
+    bindSet('set-sync-new', 'syncNew', Boolean, 'checked');
+    $('btn-dbx-connect').onclick = async () => {
+      Settings.set('dbxKey', $('set-dbx-key').value.trim());
+      try { await Sync.connect(); } catch (e) { $('dbx-status').textContent = e.message; }
+    };
+    $('btn-dbx-sync').onclick = () => Sync.run();
+    $('btn-dbx-disconnect').onclick = async () => {
+      const ok = await dialog('Dropbox trennen?', '<p>Dieses Gerät gleicht dann nicht mehr ab. Ihre Daten in der Dropbox und auf diesem Gerät bleiben erhalten.</p>',
+        [{ label: 'Abbrechen', value: false }, { label: 'Trennen', value: true, primary: true }]);
+      if (ok) { await Sync.disconnect(); renderSyncState(); renderLibrary(); }
+    };
+    Sync.onStatus(() => renderSyncState());
+    document.addEventListener('sync-done', async e => {
+      if (e.detail.words) { await Words.load(); refreshMarks(); if ($('view-words').classList.contains('active')) renderWords(); if ($('view-glossary').classList.contains('active')) renderGlossary(); }
+      if ($('view-library').classList.contains('active')) renderLibrary();
+    });
+    window.addEventListener('online', () => Sync.run());
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { Goal.flush(); Sync.touch(300); }      // Lesestand sofort sichern
+      else if (!currentBook) Sync.touch(500);                       // beim Zurückkehren abgleichen
+    });
   }
 
   async function init() {
@@ -762,8 +887,13 @@ const App = (() => {
     Reader.init({ onChange: () => { updateReaderInfo(); Goal.activity(); }, onWord: span => openWord(ctxFromSpan(span)) });
     PdfView.init({ onChange: () => { updateReaderInfo(); Goal.activity(); }, onWord: c => openWord(c) });
     bind();
+    try {
+      if (await Sync.handleRedirect()) show('settings');
+    } catch (e) { console.warn(e); }
     renderLibrary();
+    renderSyncState();
     Goal.render();
+    Sync.run();
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {
       navigator.serviceWorker.register('sw.js').catch(e => console.warn('Service Worker:', e));
