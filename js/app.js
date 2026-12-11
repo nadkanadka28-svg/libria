@@ -297,47 +297,40 @@ const App = (() => {
     $('sheet').hidden = false;
     markStatusButtons(key);
 
-    // automatisch als "neu" merken, wenn noch nicht vorhanden
-    let rec = Words.get(key);
-    const html = [];
-    const g = Words.gloss(key);
-    if (g) html.push('<div class="entry gloss"><div class="tag">Mein Glossar</div><div class="tr">' + esc(g.tr) + '</div>' + (g.note ? '<div class="muted small">' + esc(g.note) + '</div>' : '') + '</div>');
-
     const res = await Dict.lookup(key);
     if (ctx !== c) return;
-    let ipa = '';
-    let firstTr = g ? g.tr : '';
-    if (res.entries.length) {
-      if (res.key !== key) html.push('<div class="muted small">Grundform: <b>' + esc(res.key) + '</b></div>');
-      res.entries.forEach(e => {
-        if (!ipa && e.ipa) ipa = e.ipa;
-        if (!g && shortTrans(e.trans) && (firstTr.match(/ \/ /g) || []).length < 1) {
-          firstTr = firstTr ? firstTr + ' / ' + shortTrans(e.trans) : shortTrans(e.trans);
-        }
-        html.push('<div class="entry"><div class="head">' + esc(e.head) + (e.ipa ? ' <span class="ipa">' + esc(e.ipa) + '</span>' : '') + '</div>' +
-          '<div class="tr">' + formatTrans(e.trans) + '</div>' +
-          (e.note ? '<div class="muted small">' + esc(e.note) + '</div>' : '') +
-          (e.ex ? '<div class="ex">' + esc(e.ex.replace(/^"(.*?)"\s+-\s+/, '$1 → ')) + '</div>' : '') +
-          '</div>');
-      });
-    } else if (!g) {
-      html.push('<div class="muted">' + esc(res.error || 'Nicht im Offline-Wörterbuch gefunden.') + '</div>');
-    }
-    html.push('<div class="actions-row"><button class="chip" id="sh-online-word">Online übersetzen (im Satzzusammenhang)</button></div><div id="sh-online-out" class="sent-out"></div>');
-    $('sh-body').innerHTML = html.join('');
+    const sorted = Sense.rankOffline(res.entries, key, res.key, c.sentence, c.word);
+    const st = {
+      c, key, res,
+      g: Words.gloss(key),
+      ranked: sorted.map(e => ({ e, match: null })),
+      sentHtml: '', here: '', err: '', loading: false, offerOnline: false
+    };
+    const ipa = (sorted.find(e => e.ipa) || {}).ipa || '';
     $('sh-ipa').textContent = ipa;
-    $('sh-online-word').onclick = () => onlineWord(c, key);
 
+    // automatisch als "neu" merken, wenn noch nicht vorhanden
+    let rec = Words.get(key);
+    let createdNow = false;
     if (!rec) {
-      rec = { w: key, st: 1, tr: shortTrans(firstTr), ipa, ctx: c.sentence.slice(0, 400), book: currentBook ? currentBook.title : '' };
+      rec = {
+        w: key, st: 1, ipa, ctx: c.sentence.slice(0, 400), book: currentBook ? currentBook.title : '',
+        tr: st.g ? st.g.tr : (sorted[0] ? shortTrans(sorted[0].trans) : '')
+      };
+      createdNow = true;
       await Words.set(rec);
       refreshMarks();
-    } else if ((!rec.tr && firstTr) || (!rec.ipa && ipa)) {
-      rec.tr = rec.tr || shortTrans(firstTr);
-      rec.ipa = rec.ipa || ipa;
+    } else if (!rec.ipa && ipa) {
+      rec.ipa = ipa;
       await Words.set(rec);
     }
     markStatusButtons(key);
+    st.createdNow = createdNow;
+
+    const canAuto = c.sentence && navigator.onLine && currentBook && currentBook.online;
+    st.offerOnline = !!(c.sentence && navigator.onLine && !canAuto);
+    renderWordBody(st);
+    if (canAuto) findContext(st, rec, createdNow);
 
     // echte Aufnahme online (nur Einzelwörter)
     if (!key.includes(' ') && navigator.onLine) {
@@ -349,24 +342,125 @@ const App = (() => {
     }
   }
 
+  /** Satz online übersetzen und daraus die passende Wörterbuch-Bedeutung bestimmen. */
+  async function findContext(st, rec, createdNow) {
+    const c = st.c;
+    st.loading = true; st.err = ''; st.offerOnline = false;
+    renderWordBody(st);
+    try {
+      const sent = await Online.translate(c.sentence);
+      let here = '';
+      if (Settings.get('provider') === 'deepl') {
+        here = (await Online.translate(c.word, c.sentence)).text;
+      } else if (!st.res.entries.length && !st.g) {
+        here = (await Online.translate(c.word)).text;   // nicht im Wörterbuch: wenigstens das Wort
+      }
+      if (ctx !== c) return;
+      const r = Sense.rankWithTranslation(st.ranked.map(x => x.e), sent.text, here);
+      st.ranked = r.entries;
+      st.sentHtml = Sense.highlight(sent.text, r.words, r.idx);
+      st.here = here;
+      st.sentText = sent.text;
+      let best = r.entries.find(x => x.match);
+      // Kein Treffer? Vielleicht ist es Teil einer Wendung ("given up" → "aufgegeben")
+      if (!best && c.extend) {
+        let ext = c.extend();
+        for (let n = 0; ext && n < 2 && !st.phrase; n++, ext = ext.extend && ext.extend()) {
+          const pr = await Dict.lookup(ext.word);
+          if (!pr.entries.length || pr.key === st.res.key) continue;
+          const r2 = Sense.rankWithTranslation(pr.entries, sent.text, here);
+          const b2 = r2.entries.find(x => x.match);
+          if (b2) {
+            st.phrase = { word: pr.key, e: b2.e, match: b2.match };
+            st.sentHtml = Sense.highlight(sent.text, r2.words, r2.idx);
+          }
+        }
+      }
+      if (ctx !== c) return;
+      if (createdNow && !st.g && (here || best || st.phrase)) {
+        rec.tr = here || (best ? best.match.term : st.phrase.match.term + ' (in „' + st.phrase.word + '“)');
+        await Words.set(rec);
+      }
+    } catch (e) {
+      st.err = e.message || String(e);
+    }
+    st.loading = false;
+    if (ctx === c) renderWordBody(st);
+  }
+
+  function entryHtml(e, match, label) {
+    let tr = formatTrans(e.trans);
+    if (match) {
+      const t = esc(match.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      tr = tr.replace(new RegExp('(' + t + ')', 'i'), '<b>$1</b>');
+    }
+    return '<div class="entry' + (label ? ' best' : '') + '">' + (label ? '<div class="tag">' + label + '</div>' : '') +
+      '<div class="head">' + esc(e.head) + (e.ipa ? ' <span class="ipa">' + esc(e.ipa) + '</span>' : '') + '</div>' +
+      '<div class="tr">' + tr + '</div>' +
+      (e.note ? '<div class="muted small">' + esc(e.note) + '</div>' : '') +
+      (e.ex ? '<div class="ex">' + esc(e.ex.replace(/^"(.*?)"\s+-\s+/, '$1 → ')) + '</div>' : '') +
+      '</div>';
+  }
+
+  function renderWordBody(st) {
+    const html = [];
+    if (st.g) html.push('<div class="entry gloss best"><div class="tag">Mein Glossar</div><div class="tr"><b>' + esc(st.g.tr) + '</b></div>' +
+      (st.g.note ? '<div class="muted small">' + esc(st.g.note) + '</div>' : '') + '</div>');
+    if (st.here) {
+      const lbl = Settings.get('provider') === 'deepl' ? 'Bedeutung in diesem Satz' : 'Online-Übersetzung des Wortes';
+      html.push('<div class="entry best"><div class="tag">' + lbl + '</div><div class="tr"><b>' + esc(st.here) + '</b></div></div>');
+    }
+    const best = st.ranked.find(x => x.match);
+    if (best) html.push(entryHtml(best.e, best.match, st.here ? 'Passender Wörterbuch-Eintrag' : 'Passt in diesem Satz'));
+    else if (st.phrase) {
+      html.push(entryHtml(st.phrase.e, st.phrase.match, 'Hier Teil der Wendung „' + esc(st.phrase.word) + '“'));
+      html.push('<div class="actions-row"><button class="chip" id="sh-phrase">„' + esc(st.phrase.word) + '“ als Wendung merken</button></div>');
+    }
+
+    if (st.sentHtml) html.push('<div class="ctx-box"><div class="tag">Satz auf Deutsch</div><div>' + st.sentHtml + '</div>' +
+      (!best && !st.here && !st.phrase && st.ranked.length ? '<div class="muted small">Keine der Wörterbuch-Bedeutungen kommt in der Übersetzung vor – bitte am Satz orientieren.</div>' : '') + '</div>');
+    else if (st.loading) html.push('<div class="muted small">Passende Bedeutung wird gesucht …</div>');
+    else if (st.err) html.push('<div class="muted small">Online nicht möglich: ' + esc(st.err) + '</div>');
+    else if (st.offerOnline) html.push('<div class="actions-row"><button class="chip" id="sh-ctx">Passende Bedeutung online ermitteln</button></div>');
+
+    const rest = st.ranked.filter(x => x !== best);
+    if (rest.length || best) {
+      if (st.res.key !== st.key) html.push('<div class="muted small">Grundform: <b>' + esc(st.res.key) + '</b></div>');
+      if ((best || st.phrase) && rest.length) html.push('<div class="muted small sub">Weitere Bedeutungen</div>');
+      const LIMIT = 8;
+      rest.slice(0, st.showAll ? rest.length : LIMIT).forEach(x => html.push(entryHtml(x.e, null, '')));
+      if (!st.showAll && rest.length > LIMIT) html.push('<div class="actions-row"><button class="chip" id="sh-more">Alle ' + rest.length + ' Bedeutungen anzeigen</button></div>');
+    } else if (!st.g && !st.here) {
+      html.push('<div class="muted">' + esc(st.res.error || 'Nicht im Offline-Wörterbuch gefunden.') + '</div>');
+    }
+    $('sh-body').innerHTML = html.join('');
+    const more = $('sh-more');
+    if (more) more.onclick = () => { st.showAll = true; renderWordBody(st); };
+    const ph = $('sh-phrase');
+    if (ph) ph.onclick = async () => {
+      const p = st.phrase;
+      if (!Words.get(p.word)) {
+        await Words.set({ w: p.word, st: 1, tr: p.match.term, ipa: p.e.ipa || '', ctx: st.c.sentence.slice(0, 400), book: currentBook ? currentBook.title : '' });
+      }
+      // Einzelwort-Eintrag entfernen, wenn er nur durch dieses Antippen entstanden ist
+      if (st.createdNow) await Words.remove(st.key);
+      refreshMarks();
+      toast('„' + p.word + '“ gemerkt.');
+      ph.disabled = true;
+    };
+    const btn = $('sh-ctx');
+    if (btn) btn.onclick = async () => {
+      if (!(await ensureOnlineAllowed())) return;
+      const rec = Words.get(st.key);
+      if (rec) findContext(st, rec, st.createdNow);
+    };
+  }
+
   function formatTrans(t) {
     return esc(t).replace(/&lt;([^&]*)&gt;/g, '<span class="gram">$1</span>').replace(/\[([^\]]+)\]/g, '<span class="dom">$1</span>');
   }
   function shortTrans(t) {
     return (t || '').replace(/<[^>]*>/g, '').replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim().split(';')[0].slice(0, 120);
-  }
-
-  async function onlineWord(c, key) {
-    const out = $('sh-online-out');
-    if (!(await ensureOnlineAllowed())) return;
-    out.textContent = 'Übersetze …';
-    try {
-      const r = await Online.translate(c.word, c.sentence);
-      if (ctx !== c) return;
-      out.textContent = r.text + (r.cached ? ' (gespeichert)' : '');
-      const rec = Words.get(key);
-      if (rec && !rec.tr) { rec.tr = r.text; Words.set(rec); }
-    } catch (e) { out.textContent = e.message; }
   }
 
   function markStatusButtons(key) {

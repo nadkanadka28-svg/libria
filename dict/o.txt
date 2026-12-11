@@ -186,7 +186,7 @@ objectionable nature	objectionable nature /ɒbdʒˈɛkʃənəbəl nˈeɪtʃə/W
 objectionableness	objectionableness /ɒbdʒˈɛkʃənəbəlnəs/Verwerflichkeit <fem>einer Sache
 objectionably	objectionably /ɒbdʒˈɛkʃənəbli/anstößig <adv>objectionably /ɒbdʒˈɛkʃənəbli/unangenehm <adv>
 objections	objections /ɒbdʒˈɛkʃənz/Einsprüche <pl>, Einwände <pl>, Einwendungen <pl>, Einreden <pl>, Widersprüche <pl>, Einsprachen <pl>, Appellationen <pl>"objections by the tenant to the (notice of) termination of the tenancy/lease"  - Widerspruch des Mieters gegen die Kündigung
-objective	objective /ɒbdʒˈɛktɪv/Kampfziel <neut>objective /ɒbdʒˈɛktɪv/Objektiv <neut> [photo.]objective /ɒbdʒˈɛktɪv/Vorgabe <fem> [adm.]objective /ɒbdʒˈɛktɪv/Ziel <neut> [sachbezogenes, messbares] , Zielsetzung <fem>, Zielvorstellung <fem> [übtr.]goal"in establishing our objectives"  - bei unserer Zielsetzungobjective /ɒbdʒˈɛktɪv/Ziel <neut>, Zielstellung <fem>, Zielsetzung <fem>, Zielvorgabe <fem>, Vorgabe <fem>
+objective	objective /ɒbdʒˈɛktɪv/Kampfziel <neut>objective /ɒbdʒˈɛktɪv/Objektiv <neut> [photo.]objective /ɒbdʒˈɛktɪv/Vorgabe <fem> [adm.]objective /ɒbdʒˈɛktɪv/Ziel <neut> [sachbezogenes, messbares] , Zielsetzung <fem>, Zielvorstellung <fem> [übtr.]goal"in establishing our objectives"  - bei unserer Zielsetzungobjective /ɒbdʒˈɛktɪv/Ziel <neut>, Zielstellung <fem>, Zielsetzung <fem>, Zielvorgabe <fem>, Vorgabe <fem>objective /ɒbdʒˈɛktɪv/Zielgröße <fem>objective /ɒbdʒˈɛktɪv/gegenständlich, wirklich <adj>objective /ɒbdʒˈɛktɪv/objektiv, sachlich, wirklich <adj>
 objective area	objective area /ɒbdʒˈɛktɪv ˈeəɹiə/Zielgebiet <neut> [mil.]  [militärisches]
 objective areas	objective areas /ɒbdʒˈɛktɪv ˈeəɹiəz/Zielgebiete <pl>
 objective control	objective control /ɒbdʒˈɛktɪv kəntɹˈəʊl/Hilfsregelung <fem>
@@ -424,7 +424,7 @@ observe neutrality	observe neutrality /ɒbzˈɜːv njuːtɹˈalɪti/neutral ble
 observe sbsth	observe sb./sth. /ɒbzˈɜːv ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. beobachten, verfolgen [mit Blicken/mit den Augen] , in Augenschein nehmen <v, trans> [geh.]
 observe sth	observe sth. /ɒbzˈɜːv ˌɛstˌiːˈeɪtʃ/etw. begehen, etw. feiern <v, trans>observe sth. /ɒbzˈɜːv ˌɛstˌiːˈeɪtʃ/etw. beobachten <v, trans>bei einem Test/im Rahmen einer Studie feststellenobserve sth. /ɒbzˈɜːv ˌɛstˌiːˈeɪtʃ/etw. einhalten, befolgen <v, trans>Vorschrift, Regeln
 observe the sabbath	observe the Sabbath /ɒbzˈɜːv ðə sˈabəθ/den Sabbat einhalten
-observed	observed /ɒbzˈɜːvd/eine Bemerkung gemacht, bemerkt, angemerkt"He once observed to me that he knew her well."  - Er hat mir gegenüber einmal bemerkt, dass er sie gut kennt.observed /ɒbzˈɜːvd/begangen, gefeiertobserved /ɒbzˈɜːvd/beobachtet, verfolgt, in Augenschein genommen"We observed them entering the bank."  - Wir haben beobachtet, wie sie die Bank betreten haben.observed /ɒbzˈɜːvd/beobachtete, verfolgte, nahm in Augenschein"We observed them entering the bank."  - Wir haben beobachtet, wie sie die Bank betreten haben.observed /ɒbzˈɜːvd/beobachtet"the behaviour observed in chimpanzees"  - das Verhalten, das man bei Schimpansen beobachtet hat
+observed	observed /ɒbzˈɜːvd/eine Bemerkung gemacht, bemerkt, angemerkt"He once observed to me that he knew her well."  - Er hat mir gegenüber einmal bemerkt, dass er sie gut kennt.observed /ɒbzˈɜːvd/begangen, gefeiertobserved /ɒbzˈɜːvd/beobachtet, verfolgt, in Augenschein genommen"We observed them entering the bank."  - Wir haben beobachtet, wie sie die Bank betreten haben.observed /ɒbzˈɜːvd/beobachtete, verfolgte, nahm in Augenschein"We observed them entering the bank."  - Wir haben beobachtet, wie sie die Bank betreten haben.observed /ɒbzˈɜːvd/beobachtetobserved /ɒbzˈɜːvd/eingehalten, befolgt
 observer	observer /ɒbzˈɜːvə/Beobachter <masc>, Beobachterin <fem>, Zuschauer <masc>, Zuschauerin <fem>observer /ɒbzˈɜːvə/Betrachter <masc>, Betrachterin <fem>observer /ɒbzˈɜːvə/Gasthörer <masc>, Gasthörerin <fem> [stud.]
 observer plane	observer plane /ɒbzˈɜːvə plˈeɪn/Beobachtungsflugzeug <neut> [aviat.]
 observer planes	observer planes /ɒbzˈɜːvə plˈeɪnz/Beobachtungsflugzeuge <pl>
@@ -499,7 +499,7 @@ obstructer	obstructer /ɒbstɹˈʌktə/Behinderer <masc>
 obstructing	obstructing /ɒbstɹˈʌktɪŋ/versperrend, verlegend, verstellend, blockierend, unpassierbar machend"You are obstructing the entrance."  - Sie versperren die Einfahrt.obstructing /ɒbstɹˈʌktɪŋ/verstopfend, obstruierend
 obstructing clearing	obstructing clearing /ɒbstɹˈʌktɪŋ klˈiəɹɪŋ/Ausräumung / Räumung von Abflusshindernissen in einem Fließgewässer
 obstructing police	obstructing police /ɒbstɹˈʌktɪŋ pəlˈiːs/Widerstand gegen die Staatsgewalt [jur.]Straftatbestand
-obstruction	obstruction /ɒbstɹˈʌkʃən/obstruction /ɒbstɹˈʌkʃən/Blockierung <fem>, Behinderung <fem>obstruction /ɒbstɹˈʌkʃən/Hindernis <neut>, Hemmnis <neut>, Erschwerung <fem>"put obstructions in sb.'s way"  - jdm. Hindernisse in den Weg legenobstruction /ɒbstɹˈʌkʃən/Obstruktion <fem>, Widerstand <masc>, Behinderung <fem>, Verzögerung <fem>"obstruction of justice"  - Behinderung der Justizobstruction /ɒbstɹˈʌkʃən/Verlegung <fem>, Verschluss <masc>, Verstopfung <fem>, Obstruktion <fem> [med.]eines Körperteils"foreign-body obstruction"  - Fremdkörperobstruktion
+obstruction	obstruction /ɒbstɹˈʌkʃən/obstruction /ɒbstɹˈʌkʃən/Blockierung <fem>, Behinderung <fem>obstruction /ɒbstɹˈʌkʃən/Hindernis <neut>, Hemmnis <neut>, Erschwerung <fem>"put obstructions in sb.'s way"  - jdm. Hindernisse in den Weg legenobstruction /ɒbstɹˈʌkʃən/Obstruktion <fem>, Widerstand <masc>, Behinderung <fem>, Verzögerung <fem>"obstruction of justice"  - Behinderung der Justizobstruction /ɒbstɹˈʌkʃən/Verlegung <fem>, Verschluss <masc>, Verstopfung <fem>, Obstruktion <fem> [med.]eines Körperteils
 obstruction clearance	obstruction clearance /ɒbstɹˈʌkʃən klˈiəɹəns/Ausräumung / Räumung von Abflusshindernissen in einem Fließgewässer
 obstruction of justice	obstruction of justice /ɒbstɹˈʌkʃən ɒv dʒˈʌstɪs/Behinderung der Strafverfolgung, Behinderung strafrechtlicher Ermittlungen, Justizbehinderung <fem> [jur.]Straftatbestend
 obstructionism	obstructionism /ɒbstɹˈʌkʃənˌɪzəm/Obstruktionspolitik <fem>, Verschleppungstaktik <fem> [pol.]
@@ -620,7 +620,7 @@ occlusal plane	occlusal plane /əklˈuːzəl plˈeɪn/Bissebene <fem> [anat.]
 occlusal planes	occlusal planes /əklˈuːzəl plˈeɪnz/Bissebenen <pl>
 occlusal surface	occlusal surface /əklˈuːzəl sˈɜːfɪs/Bissfläche <fem> [anat.]occlusal surface /əklˈuːzəl sˈɜːfɪs/Kaufläche <fem> [anat.]eines Zahns
 occlusal surfaces	occlusal surfaces /əklˈuːzəl sˈɜːfɪsɪz/Bissflächen <pl>occlusal surfaces /əklˈuːzəl sˈɜːfɪsɪz/Kauflächen <pl>
-occlusion	occlusion /əklˈuːʒən/Einschluss <masc>, Einschließung <fem>, Okklusion <fem> [chem.]  [phys.]  [techn.]occlusion /əklˈuːʒən/Gebissstellung <fem>, Bissstellung <fem>, Biss <masc> [anat.]"open-bite malocclusion"  - offener Bissocclusion /əklˈuːʒən/Okklusion <fem>, Verschluss <masc> [med.]occlusion /əklˈuːʒən/Verdeckung <fem> [comp.]occlusion /əklˈuːʒən/Verstopfung <fem>
+occlusion	occlusion /əklˈuːʒən/Einschluss <masc>, Einschließung <fem>, Okklusion <fem> [chem.]  [phys.]  [techn.]occlusion /əklˈuːʒən/Gebissstellung <fem>, Bissstellung <fem>, Biss <masc> [anat.]"open-bite malocclusion"  - offener Bissocclusion /əklˈuːʒən/Okklusion <fem>, Verschluss <masc> [med.]occlusion /əklˈuːʒən/Verdeckung <fem> [comp.]occlusion /əklˈuːʒən/Verstopfung <fem>occlusion /əklˈuːʒən/Einschluss <masc>, Einschluß <masc> [min.]
 occlusion abnormality	occlusion abnormality /əklˈuːʒən ɐbnɔːmˈalɪti/Bissanomalie <fem> [med.]
 occlusion culling	occlusion culling /əklˈuːʒən kˈʌlɪŋ/Sichtbarkeitsprüfung <fem>, Entfernen verdeckter Objekte [comp.]
 occlusions	occlusions /əklˈuːʒənz/Einschlüsse <pl>, Einschließungen <pl>, Okklusionen <pl>
@@ -636,7 +636,7 @@ occultist	occultist /ˈɒkəltˌɪst/Okkultist <masc>, Okkultistin <fem>
 occultists	occultists /ˈɒkəltˌɪsts/Okkultisten <pl>, Okkultistinnen <pl>
 occultly	occultly /əkˈʌltli/geheim <adv>
 occupance	occupance /ˈɒkjʊpəns/Aneignung <fem>
-occupancy	occupancy /ˈɒkjʊpənsi/Belegung <fem>von Räumlichkeiten"single occupancy of a double room"  - Einfachbelegung eines Doppelzimmersoccupancy /ˈɒkjʊpənsi/Belegung <fem> [comp.]  [telco.]  [techn.]occupancy /ˈɒkjʊpənsi/Besetzungsdichte <fem>, Okkupanz <fem> [phys.]Quantenphysikoccupancy /ˈɒkjʊpənsi/Inbesitznahme <fem>, Aneignung <fem> [jur.]einer Sache"occupancy of a flat/house"  - Bezug einer Wohnung/eines Hausesoccupancy /ˈɒkjʊpənsi/Innehaben <neut> [adm.]einer Sache"during her occupancy of the post"  - solange sie die Stelle innehat
+occupancy	occupancy /ˈɒkjʊpənsi/Belegung <fem>von Räumlichkeiten"single occupancy of a double room"  - Einfachbelegung eines Doppelzimmersoccupancy /ˈɒkjʊpənsi/Belegung <fem> [comp.]  [telco.]  [techn.]occupancy /ˈɒkjʊpənsi/Besetzungsdichte <fem>, Okkupanz <fem> [phys.]Quantenphysikoccupancy /ˈɒkjʊpənsi/Inbesitznahme <fem>, Aneignung <fem> [jur.]einer Sache"occupancy of a flat/house"  - Bezug einer Wohnung/eines Hausesoccupancy /ˈɒkjʊpənsi/Innehaben <neut> [adm.]einer Sache
 occupancy cycle	occupancy cycle /ˈɒkjʊpənsi sˈaɪkəl/Belegungsrhythmus <masc>Unterbringung von Personen/Tieren
 occupancy permit	occupancy permit /ˈɒkjʊpənsi pˈɜːmɪt/
 occupancy rate	occupancy rate /ˈɒkjʊpənsi ɹˈeɪt/Belegrate <fem>, Vermietungsrate <fem>, Vermietungsstand <masc>occupancy rate /ˈɒkjʊpənsi ɹˈeɪt/Belegungsgrad <masc>, Auslastung <fem>occupancy rate /ˈɒkjʊpənsi ɹˈeɪt/Belegungsrate <fem> [telco.]occupancy rate /ˈɒkjʊpənsi ɹˈeɪt/Besetzungsgrad eines ZugesBahn
@@ -710,7 +710,7 @@ occupational toxicology	occupational toxicology /ˌɒkjʊpˈeɪʃənəl tˌɒks�
 occupational training	occupational training /ˌɒkjʊpˈeɪʃənəl tɹˈeɪnɪŋ/Berufsbildung <fem>
 occupationally	occupationally /ˌɒkjʊpˈeɪʃənəli/beruflich <adv>
 occupations	occupations /ˌɒkjʊpˈeɪʃənz/Beschäftigungen <pl>, Berufstätigkeiten <pl>, Tätigkeiten <pl>occupations /ˌɒkjʊpˈeɪʃənz/Besetzungen <pl>
-occupied	occupied /ˈɒkjʊpˌaɪd/belegt, besetzt <adj>"The toilet was occupied."  - Das WC war besetzt.occupied /ˈɒkjʊpˌaɪd/beschäftigt"Meanwhile, I occupied myself with routine tasks."  - In der Zwischenzeit beschäftigte ich mich mit Routineaufgaben.occupied /ˈɒkjʊpˌaɪd/besetzt, okkupiertoccupied /ˈɒkjʊpˌaɪd/besetzte, okkupierteoccupied /ˈɒkjʊpˌaɪd/belegt
+occupied	occupied /ˈɒkjʊpˌaɪd/belegt, besetzt <adj>"The toilet was occupied."  - Das WC war besetzt.occupied /ˈɒkjʊpˌaɪd/beschäftigt"Meanwhile, I occupied myself with routine tasks."  - In der Zwischenzeit beschäftigte ich mich mit Routineaufgaben.occupied /ˈɒkjʊpˌaɪd/besetzt, okkupiertoccupied /ˈɒkjʊpˌaɪd/besetzte, okkupierteoccupied /ˈɒkjʊpˌaɪd/belegtoccupied /ˈɒkjʊpˌaɪd/besetzt, eingenommen, innegehabt, bekleidet
 occupied building	occupied building /ˈɒkjʊpˌaɪd bˈɪldɪŋ/bewohntes Gebäude
 occupied space	occupied space /ˈɒkjʊpˌaɪd spˈeɪs/Raum eingenommen, Raum belegt
 occupied yourself with	occupied yourself with /ˈɒkjʊpˌaɪd jɔːsˈɛlf wɪð/sich beschäftigt, beschäftigt gewesen
@@ -732,7 +732,7 @@ occupying yourself with	occupying yourself with /ˈɒkjʊpˌaɪɪŋ jɔːsˈɛlf
 occur	occur /əkˈɜː/ <v>sich ereignen, geschehen, auftreten, eintreten, erfolgen <v, intr> [adm.] , sich vollziehen [geh.] , sich zutragen <v, refl> [poet.]"it has/had occurred"  - es hat/hatte sich ereignet, es ist/war aufgetreten, er/sie hat/hatte sich vollzogen, es ist/war erfolgtoccur /əkˈɜː/ <v>geschehen, passieren, vorkommen <v, intr>bei"it has/had occurred"  - es ist/war geschehen, es ist/war passiert, es ist/war vorgekommen
 occur to sb	occur to sb. /əkˈɜː tʊ ˌɛsbˈiː/jdm. in den Sinn kommen, jdm. einfallen <v, intr>
 occurred	occurred /əkˈɜːd/sich ereignet, geschehen, aufgetreten, eingetreten, erfolgt, sich vollzogen, sich zugetragen"it has/had occurred"  - es hat/hatte sich ereignet, es ist/war aufgetreten, er/sie hat/hatte sich vollzogen, es ist/war erfolgtoccurred /əkˈɜːd/geschehen, passiert, vorgekommen"it has/had occurred"  - es ist/war geschehen, es ist/war passiert, es ist/war vorgekommen
-occurrence	occurrence /əkˈɜːɹəns/Auftreten <neut>, Vorkommen <neut>, Erscheinen <neut>, Erscheinung <fem>"epidemic occurrence of a disease"  - epidemisches Vorkommen einer Krankheitoccurrence /əkˈɜːɹəns/Begebenheit <fem>occurrence /əkˈɜːɹəns/Eintritt <masc>, Eintreten <neut> [jur.]eines Ereignisses"occurrence of a loss"  - Eintritt eines Schadenfallsoccurrence /əkˈɜːɹəns/Ereignis <neut>, Vorkommnis <neut>, Vorfall <masc>"a tragic occurrence"  - ein tragischer Vorfalloccurrence /əkˈɜːɹəns/Vorkommen <neut> [min.]von etw."occurrence in strata"  - schichtförmiges Auftreten
+occurrence	occurrence /əkˈɜːɹəns/Auftreten <neut>, Vorkommen <neut>, Erscheinen <neut>, Erscheinung <fem>"epidemic occurrence of a disease"  - epidemisches Vorkommen einer Krankheitoccurrence /əkˈɜːɹəns/Begebenheit <fem>occurrence /əkˈɜːɹəns/Eintritt <masc>, Eintreten <neut> [jur.]eines Ereignisses"occurrence of a loss"  - Eintritt eines Schadenfallsoccurrence /əkˈɜːɹəns/Ereignis <neut>, Vorkommnis <neut>, Vorfall <masc>"a tragic occurrence"  - ein tragischer Vorfalloccurrence /əkˈɜːɹəns/Vorkommen <neut> [min.]von etw.
 occurrence in beds	occurrence in beds /əkˈɜːɹəns ɪn bˈɛdz/lagerförmiges Vorkommen
 occurrence in floor	occurrence in floor /əkˈɜːɹəns ɪn flˈɔː/stockförmiges Vorkommen
 occurrence in pockets	occurrence in pockets /əkˈɜːɹəns ɪn pˈɒkɪts/nesterförmiges Vorkommen
@@ -946,7 +946,7 @@ oculomotility	oculomotility /ˌɒkjʊlˌɒmətˈɪlɪti/Augenmotorik <fem>, Oku
 oculomotor apraxia	oculomotor apraxia /ˈɒkjʊlˌɒməʊtəɹ ɐpɹˈeɪksiə/okulomotorische Apraxie
 od	outside diameter /aʊtsˈaɪd daɪˈamɪtə/ (O.D. /ˈəʊ dˈiː/)Außendurchmesser <masc>o.d. /ˈəʊ dˈiː/ <v>
 odalisque	odalisque /ˈəʊdɐlˌɪsk/Odaliske <fem> [hist.]Haremsdienerin
-odd	odd /ˈɒd/eigentümlich <adj>odd /ˈɒd/einzeln <adj>Schuhodd /ˈɒd/gelegentlich, zeitweilig <adj>"at odd times"  - dann und wann, hin und wiederodd /ˈɒd/seltsam, merkwürdig, sonderbar, wunderlich <adj> [geh.]odd /ˈɒd/überschüssig, überzählig, übrig <adj>
+odd	odd /ˈɒd/eigentümlich <adj>odd /ˈɒd/einzeln <adj>Schuhodd /ˈɒd/gelegentlich, zeitweilig <adj>"at odd times"  - dann und wann, hin und wiederodd /ˈɒd/seltsam, merkwürdig, sonderbar, wunderlich <adj> [geh.]odd /ˈɒd/überschüssig, überzählig, übrig <adj>odd /ˈɒd/ungerade <adj> [math.]
 odd fellow	odd fellow /ˈɒd fˈɛləʊ/Sonderling <masc>, komischer Vogel <masc>, Exzentriker <masc>
 odd fellows	odd fellows /ˈɒd fˈɛləʊz/Sonderlinge <pl>, lomische Vögel <pl>, Exzentriker <pl>
 odd fish	odd fish /ˈɒd fˈɪʃ/
@@ -1233,7 +1233,7 @@ of yorn	of yorn /ɒv jˈɔːn/von früher her
 ofay	ofay /ˈɒfeɪ/hellhäutige Person
 ofays	ofays /ˈɒfeɪz/Weißhäute <pl>
 ofc	oxyfuel cutting /ˈɒksɪfjˌuːl kˈʌtɪŋ/ (OFC /ˈɒfk/)Gas-Brennschneiden <neut>, Brennschneiden <neut> [techn.]Schweißenone-flow cascade cycle /wˈɒn flˈəʊ kɐskˈeɪd sˈaɪkəl/ (OFC /ˈɒfk/)Kaskadenkreislauf mit KältemittelgemischErdgas
-off	official /əfˈɪʃəl/ (off. /ˈɒf/)amtlichamtl.,  /ˈamtəl/ , offiziell <adj>, Amts…off /ˈɒf/ <adv>ausgeschaltet, abgesagt <adv>off /ˈɒf/ausgeschaltet <adj>off /ˈɒf/entfernt, weg <adv>"A solution is still some way off."  - Eine Lösung ist noch in weiter Ferne.official /əfˈɪʃəl/ (off. /ˈɒf/)offiziell <adj>offiz.,  /ˈɒfɪz/
+off	official /əfˈɪʃəl/ (off. /ˈɒf/)amtlichamtl.,  /ˈamtəl/ , offiziell <adj>, Amts…off /ˈɒf/ <adv>ausgeschaltet, abgesagt <adv>off /ˈɒf/ausgeschaltet <adj>off /ˈɒf/entfernt, weg <adv>"A solution is still some way off."  - Eine Lösung ist noch in weiter Ferne.official /əfˈɪʃəl/ (off. /ˈɒf/)offiziell <adj>offiz.,  /ˈɒfɪz/off /ˈɒf/ <adv>schlecht, verdorben <adv>off /ˈɒf/ <prep>von ([+ dat]) <prep>
 off balance sheet	off balance sheet /ˈɒf bˈaləns ʃˈiːt/außerbilanziell <adv> [econ.]  [adm.]
 off by heart	off by heart /ˈɒf baɪ hˈɑːt/"learn sth. by heart/off by heart"  - etw. auswendig lernen
 off duty	off duty /ˈɒf djˈuːti/dienstfrei <adj>, außer Dienst"be off duty"  - dienstfrei haben, außer Dienst sein
@@ -1301,7 +1301,7 @@ offense area	offense area /əfˈɛns ˈeəɹiə/
 offense areas	offense areas /əfˈɛns ˈeəɹiəz/Deliktsbereiche <pl>, Deliktbereiche <pl>
 offense type	offense type /əfˈɛns tˈaɪp/
 offenses	offenses /əfˈɛnsɪz/Straftaten <pl>, Taten <pl>, Delikte <pl>offenses /əfˈɛnsɪz/Übertretungen <pl>
-offensive	offensive /əfˈɛnsɪv/Ärgernis erregend, beleidigend <adj>offensive /əfˈɛnsɪv/offensive Haltung <fem>"take the offensive"  - zur Offensive übergehenoffensive /əfˈɛnsɪv/Offensive <fem>, Angriff <masc> [mil.]offensive /əfˈɛnsɪv/Offensiven <pl>, Angriffe <pl>offensive /əfˈɛnsɪv/anzüglich, anstößig, ungehörig <adj>
+offensive	offensive /əfˈɛnsɪv/Ärgernis erregend, beleidigend <adj>offensive /əfˈɛnsɪv/offensive Haltung <fem>"take the offensive"  - zur Offensive übergehenoffensive /əfˈɛnsɪv/Offensive <fem>, Angriff <masc> [mil.]offensive /əfˈɛnsɪv/Offensiven <pl>, Angriffe <pl>offensive /əfˈɛnsɪv/anzüglich, anstößig, ungehörig <adj>offensive /əfˈɛnsɪv/offensiv, angreifend <adj>, Angriffs…offensive /əfˈɛnsɪv/widerlich, widerwärtig, eklig <adj>
 offensive armament	offensive armament /əfˈɛnsɪv ˈɑːməmənt/Offensivwaffen <pl>
 offensive foul	offensive foul /əfˈɛnsɪv fˈaʊl/Stürmerfoul <neut> [sport]
 offensive fouls	offensive fouls /əfˈɛnsɪv fˈaʊlz/Stürmerfouls <pl>
@@ -1352,7 +1352,7 @@ offeree	offeree /ˈɒfəɹˌiː/Angebotsempfänger <masc>, Angebotsempfängerin
 offerees	offerees /ˈɒfəɹˌiːz/Angebotsempfänger <pl>, Angebotsempfängerinnen <pl>, Empfänger des Angebotes
 offerer	offerer /ˈɒfəɹə/Anbieter <masc>
 offerers	offerers /ˈɒfəɹəz/Anbieter <pl>
-offering	offering /ˈɒfəɹɪŋ/Aktienkontingent <neut>, Tranche <fem> [fin.]offering /ˈɒfəɹɪŋ/Anbieten <neut>, Opfern <neut>offering /ˈɒfəɹɪŋ/Gabe <fem>, Angebot <neut>offering /ˈɒfəɹɪŋ/Opfer <neut>, Opfergabe <fem> [relig.]offering /ˈɒfəɹɪŋ/bietend, anbietend
+offering	offering /ˈɒfəɹɪŋ/Aktienkontingent <neut>, Tranche <fem> [fin.]offering /ˈɒfəɹɪŋ/Anbieten <neut>, Opfern <neut>offering /ˈɒfəɹɪŋ/Gabe <fem>, Angebot <neut>offering /ˈɒfəɹɪŋ/Opfer <neut>, Opfergabe <fem> [relig.]offering /ˈɒfəɹɪŋ/bietend, anbietendoffering /ˈɒfəɹɪŋ/sich erbietend, sich anheischig/anerbötig machendoffering /ˈɒfəɹɪŋ/offerierend
 offering candle	offering candle /ˈɒfəɹɪŋ kˈandəl/Opferkerze <fem>, Opferlicht <neut> [relig.]
 offering circular	offering circular /ˈɒfəɹɪŋ sˈɜːkjʊlə/Börse
 offering currency	offering currency /ˈɒfəɹɪŋ kˈʌɹənsi/Ausgabewährung <fem>, Begebungswährung <fem>, Emissionswährung <fem> [fin.]Börse
@@ -1392,7 +1392,7 @@ offhandedly	offhandedly /ɒfhˈandɪdli/lässig, spontan, unvorbereitet <adv>
 offhandedness	offhandedness /ɒfhˈandɪdnəs/Lässigkeit <fem>
 offhook	off-hook /ˈɒf hˈʊk/mit abgenommenem Hörer, Hörer abgehoben
 offhour	off-hour /ˈɒf ˈaʊə/außerhalb der Hauptgeschäftszeitoff-hour /ˈɒf ˈaʊə/außerhalb der Hauptverkehrszeit
-office	office /ˈɒfɪs/Amt <neut> [adm.]offizielle Stellung"come into office"  - sein Amt antretenoffice /ˈɒfɪs/Amt <neut> [adm.]Dienststelle"the relevant office"  - das zuständige Amtoffice /ˈɒfɪs/Büro <neut>, Dienstzimmer <neut>, Dienstraum <masc>, Geschäftszimmer <masc>, Amtszimmer <neut>, Amtsraum <masc>, Amtsstube <fem> [adm.]"at the office"  - im Bürooffice /ˈɒfɪs/Büroraum <masc>office /ˈɒfɪs/Dienstsitz <masc>
+office	office /ˈɒfɪs/Amt <neut> [adm.]offizielle Stellung"come into office"  - sein Amt antretenoffice /ˈɒfɪs/Amt <neut> [adm.]Dienststelle"the relevant office"  - das zuständige Amtoffice /ˈɒfɪs/Büro <neut>, Dienstzimmer <neut>, Dienstraum <masc>, Geschäftszimmer <masc>, Amtszimmer <neut>, Amtsraum <masc>, Amtsstube <fem> [adm.]"at the office"  - im Bürooffice /ˈɒfɪs/Büroraum <masc>office /ˈɒfɪs/Dienstsitz <masc>office /ˈɒfɪs/Geschäftsstelle <fem>, Büro <fem> [econ.]  [adm.]eines Unternehmensoffice /ˈɒfɪs/Kontor <neut> [obs.] , Handelskontor <neut>office /ˈɒfɪs/Sekretariat <neut>
 office accommodation	office accommodation /ˈɒfɪs ɐkˌɒmədˈeɪʃən/Büroraum <masc>office accommodation /ˈɒfɪs ɐkˌɒmədˈeɪʃən/Büroräume <pl>
 office address	office address /ˈɒfɪs ɐdɹˈɛs/Büroadresse <fem>, Büroanschrift <fem>, Dienstadresse <fem>, Dienstanschrift <fem> [adm.]
 office addresses	office addresses /ˈɒfɪs ɐdɹˈɛsɪz/Büroadressen <pl>, Büroanschriften <pl>, Dienstadressen <pl>, Dienstanschriften <pl>
@@ -1647,7 +1647,7 @@ offroaders	offroaders /ˈɒfɹəʊdəz/Geländefahrzeuge <pl>, Geländewagen <p
 offsales	off-sales /ˈɒf sˈeɪlz/
 offscreen	off-screen /ˈɒf skɹˈiːn/wirklich, nicht gestellt <adj>
 offseason	off-season /ˈɒf sˈiːzən/Nebensaison <fem>, Nachsaison <fem>"in the off-season"  - außerhalb der Saison, in der Nebensaison
-offset	offset /ˈɒfsɛt/Absatzstück <neut>offset /ˈɒfsɛt/Achsversatz <masc> [techn.]offset /ˈɒfsɛt/Adressabstand <masc> [comp.]offset /ˈɒfsɛt/Ausgleich <masc>"as an offset (to)"  - zum Ausgleich, als Ausgleich (für)offset /ˈɒfsɛt/Ausläufer <masc>, Seitenspross <masc> [bot.]
+offset	offset /ˈɒfsɛt/Absatzstück <neut>offset /ˈɒfsɛt/Achsversatz <masc> [techn.]offset /ˈɒfsɛt/Adressabstand <masc> [comp.]offset /ˈɒfsɛt/Ausgleich <masc>"as an offset (to)"  - zum Ausgleich, als Ausgleich (für)offset /ˈɒfsɛt/Ausläufer <masc>, Seitenspross <masc> [bot.]offset /ˈɒfsɛt/Einpresstiefe <fem>offset /ˈɒfsɛt/Rücksprung <masc>, Rücklage <fem> [constr.]in einer Frontoffset /ˈɒfsɛt/Schränkung <fem>Mechanikoffset /ˈɒfsɛt/Sprungrohr <neut>für den Abflussoffset /ˈɒfsɛt/S-Rohr <neut>, S-Stück <neut>, Sprungrohr <neut>offset /ˈɒfsɛt/zeitlicher Versatz <masc>offset /ˈɒfsɛt/Versatz <masc>, Fehljustierung <fem>, Fehlanpassung <fem> [techn.]offset /ˈɒfsɛt/seitliche Verschiebung <fem>, Versatz <masc>, Fluchtungsfehler <masc>offset /ˈɒfsɛt/ausgeglichen, aufgewogen, wettgemachtoffset /ˈɒfsɛt/glich aus, wog auf, machte wettoffset /ˈɒfsɛt/bleibende Regelabweichung <fem>offset /ˈɒfsɛt/gekröpft <adj> [techn.]offset sth. /ˈɒfsɛt ˌɛstˌiːˈeɪtʃ/ (offset /ˈɒfsɛt/ <>, offset /ˈɒfsɛt/ <>)etw. versetzen <v, trans>versetzt anordnenoffset /ˈɒfsɛt/versetztoffset /ˈɒfsɛt/Abstand <masc>seismicsoffset /ˈɒfsɛt/offset /ˈɒfsɛt/Abzweigung <fem>offset /ˈɒfsɛt/Ausläufer <masc> [geol.]of a bed
 offset account	offset account /ˈɒfsɛt ɐkˈaʊnt/Verrechnungskonto <neut> [fin.]
 offset accounts	offset accounts /ˈɒfsɛt ɐkˈaʊnts/Verrechnungskonten <pl>
 offset arrangement	offset arrangement /ˈɒfsɛt ɐɹˈeɪndʒmənt/Kompensationsgeschäft <neut>, Gegengeschäft <neut> [econ.]
@@ -2516,7 +2516,7 @@ omphacite	omphacite /ˈɒmfɐsˌaɪt/Omphacit <masc> [min.]
 omphalotaxis	omphalotaxis /ˌɒmfɐlətˈaksɪs/Nabelschnurrückverlagerung <fem>, Reposition eines Nabelschnurvorfalls, Omphalotaxis <fem> [med.]
 omsk	Omsk /ˈɒmsk/Omsk [geogr.]Stadt in Russland
 omuras whale	Omura's whale /ɒmjˈʊəɹəɹ ˈɛs wˈeɪl/Omurawal <masc>Balaenoptera omurai
-on	on /ˈɒn/ <prep>an ([wann?+ dat]) <prep>"on a given day"  - an einem bestimmten Tagon /ˈɒn/ <prep>an, auf, bei, in, nach, über <prep>on /ˈɒn/auf ([wo?+ dat]) <prep>on /ˈɒn/auf ([wohin?+ acc]) <prep>"sit down on a chair"  - sich auf einen Stuhl setzenon /ˈɒn/darauf <adv>sth."I won't answer that."  - Ich werde darauf nicht antworten.
+on	on /ˈɒn/ <prep>an ([wann?+ dat]) <prep>"on a given day"  - an einem bestimmten Tagon /ˈɒn/ <prep>an, auf, bei, in, nach, über <prep>on /ˈɒn/auf ([wo?+ dat]) <prep>on /ˈɒn/auf ([wohin?+ acc]) <prep>"sit down on a chair"  - sich auf einen Stuhl setzenon /ˈɒn/darauf <adv>sth.on /ˈɒn/ein <adv>eingeschalteton /ˈɒn/fort, weiter <adv>on /ˈɒn/zu ([+ dat]) <prep>Lage
 on a dime	on a dime /ˌɒn ɐ dˈaɪm/
 on a par	on a par /ˌɒn ɐ pˈɑː/ebenbürtig, gleichwertig <adj>mit"They are on a par."  - Sie sind gleichwertig., Sie sind ebenbürtig.
 on a shoestring	on a shoestring /ˌɒn ɐ ʃˈuːstɹɪŋ/"operate on a shoestring"  - mit minimalem Budget arbeiten
@@ -2981,7 +2981,7 @@ onions	onions /ˈʌniənz/Lauch <masc> [bot.]Alliumonions /ˈʌniənz/Zwieb
 onionskin	onionskin /ˈʌniənskˌɪn/Zwiebelschale <fem> [cook.]
 onionskin paper	onionskin paper /ˈʌniənskˌɪn pˈeɪpə/
 oniric	oniric /ɒnˈɪɹɪk/Traum…
-online	online /ˈɒnlaɪn/im Internet, über das Internet, im Netz [ugs.] , online <adv> [comp.]connected to or available through the Internet"do business online"  - über das Internet Geschäfte machenonline /ˈɒnlaɪn/im Netzwerk, im Netz <adv> [comp.]connected to a computer network"Laptops, tablets and smartphones all check in online."  - Laptops, Tablet-Computer und Smartphones melden sich alle im Netz an.online /ˈɒnlaɪn/online, Internet…, Netz… [ugs.] , Online…, im/über das Internet (nachgestellt), im Netz <adj> [ugs.]  [comp.]nachgestellt"the supermarkets' online sales"  - die Online-Verkäufe der Supermärkteon-line /ˌɒn lˈaɪn/abrufbereit <adj>online /ˈɒnlaɪn/angeschlossen <adj> [an ein Netz/Produktionssystem]Versorgungseinrichtung"When will the new plant come online?"  - Wann wird das neue Werk den Betrieb aufnehmen?
+online	online /ˈɒnlaɪn/im Internet, über das Internet, im Netz [ugs.] , online <adv> [comp.]connected to or available through the Internet"do business online"  - über das Internet Geschäfte machenonline /ˈɒnlaɪn/im Netzwerk, im Netz <adv> [comp.]connected to a computer network"Laptops, tablets and smartphones all check in online."  - Laptops, Tablet-Computer und Smartphones melden sich alle im Netz an.online /ˈɒnlaɪn/online, Internet…, Netz… [ugs.] , Online…, im/über das Internet (nachgestellt), im Netz <adj> [ugs.]  [comp.]nachgestellt"the supermarkets' online sales"  - die Online-Verkäufe der Supermärkteon-line /ˌɒn lˈaɪn/abrufbereit <adj>online /ˈɒnlaɪn/angeschlossen <adj> [an ein Netz/Produktionssystem]Versorgungseinrichtungonline /ˈɒnlaɪn/netzwerkfähig, Netzwerk… <adj> [comp.]connected to a computer networkon-line /ˌɒn lˈaɪn/prozessgekoppelt <adj> [techn.]on-line /ˌɒn lˈaɪn/rechnerabhängig, rechnergebunden, prozessabhängig, online <adj> [comp.]mit der Zentraleinheit direkt verbundenonline /ˈɒnlaɪn/rechnerabhängig, rechnergebunden, prozessabhängig, online <adj> [comp.]mit der Zentraleinheit direkt verbunden
 online auction	online auction /ˈɒnlaɪn ˈɔːkʃən/Internetauktion <fem>
 online banking	online banking /ˈɒnlaɪn bˈaŋkɪŋ/Bankgeschäfte über das Internet, Online-Banking
 online computer access	online computer access /ˈɒnlaɪn kəmpjˈuːtəɹ ˈaksɛs/Online-Zugang <masc> [comp.]zu einer Datenbank usw."online computer accesses"  - Online-Zugänge
@@ -3024,7 +3024,7 @@ onload tapchanger	on-load tap-changer /ˌɒn lˈəʊd tˈap tʃˈeɪndʒə/Abza
 onlooker	onlooker /ˈɒnlʊkə/Zuschauer <masc>, Zaungast <masc>
 onlookers	onlookers /ˈɒnlʊkəz/Zuschauer <pl>, Zaungäste <pl>
 onlooking	onlooking /ˈɒnlʊkɪŋ/schaulustig <adj> [soc.]"an onlooking crowd"  - eine schaulustige Menge
-only	only /ˈəʊnli/einzig, ein/e einzige/r/s <adj>"My only concern is …"  - Meine einzige Sorge ist, …only /ˈəʊnli/erst, gerade mal <adv> [ugs.]vor Zahlen und Zeitangaben"We had cycled only a few miles when …"  - Wir waren erst ein paar Kilometer geradelt, als …only /ˈəʊnli/erst, nicht vor"It was only when she started to cry that I understood …"  - Erst als sie zu weinen anfing, begriff ich …only /ˈəʊnli/gerade mal <adv> [ugs.]only /ˈəʊnli/nur, einzig <adv>"only too well"  - nur zu gut
+only	only /ˈəʊnli/einzig, ein/e einzige/r/s <adj>"My only concern is …"  - Meine einzige Sorge ist, …only /ˈəʊnli/erst, gerade mal <adv> [ugs.]vor Zahlen und Zeitangaben"We had cycled only a few miles when …"  - Wir waren erst ein paar Kilometer geradelt, als …only /ˈəʊnli/erst, nicht vor"It was only when she started to cry that I understood …"  - Erst als sie zu weinen anfing, begriff ich …only /ˈəʊnli/gerade mal <adv> [ugs.]only /ˈəʊnli/nur, einzig <adv>only /ˈəʊnli/nur, lediglich, nicht mehr als <adv>vor Zahlen und Zeitangabenonly /ˈəʊnli/nur, bloß <adv> [ugs.]only /ˈəʊnli/nur noch, nur mehr [Ös.]
 only child	only child /ˈəʊnli tʃˈaɪld/
 only just	only just /ˈəʊnli dʒˈʌst/erst, gerade mal <adv> [ugs.]vor Zahlen und Zeitangabenonly just /ˈəʊnli dʒˈʌst/gerade erst, eben erst <adv>"I have only just got up."  - Ich bin eben erst aufgestanden.
 only left	only … left /ˈəʊnli lˈɛft/nur noch, nur mehr [Ös.]
@@ -3193,7 +3193,7 @@ opalized wood	opalized wood /ˈəʊpəlˌaɪzd wˈʊd/silifiziertes Holz
 opallike	opal-like /ˈəʊpəl lˈaɪk/opalisierend, opaleszierend, opalartig schillernd <adj>
 opalrumped tanager	opal-rumped tanager /ˈəʊpəl ɹˈʌmpt tˈanɪdʒə/Rotbauchtangare <fem>
 opamp	op-amp /ˈɒp ˈamp/Operationsverstärker <masc>, OP-Verstärker <masc> [electr.]
-opaque	opaque /əʊpˈeɪk/blickdicht <adj> [textil.]opaque /əʊpˈeɪk/dunkel, undurchsichtig, lichtundurchlässig, opak <adj>opaque /əʊpˈeɪk/intransparent, undurchsichtig <adj> [übtr.]opaque /əʊpˈeɪk/strahlendicht, strahlenundurchlässig <adj> [techn.]  [med.]opaque /əʊpˈeɪk/trübe, trüb <adj>Flüssigkeit
+opaque	opaque /əʊpˈeɪk/blickdicht <adj> [textil.]opaque /əʊpˈeɪk/dunkel, undurchsichtig, lichtundurchlässig, opak <adj>opaque /əʊpˈeɪk/intransparent, undurchsichtig <adj> [übtr.]opaque /əʊpˈeɪk/strahlendicht, strahlenundurchlässig <adj> [techn.]  [med.]opaque /əʊpˈeɪk/trübe, trüb <adj>Flüssigkeitopaque /əʊpˈeɪk/undurchsichtig, unverständlich <adj>
 opaque glass	opaque glass /əʊpˈeɪk ɡlˈas/Milchglas <neut>
 opaque tights	opaque tights /əʊpˈeɪk tˈaɪts/blickdichte Strumpfhose
 opaque to light	opaque to light /əʊpˈeɪk tə lˈaɪt/dunkel, undurchsichtig, lichtundurchlässig, opak <adj>
@@ -3207,7 +3207,7 @@ oped article	op-ed article /ˈɒp ˈɛd ˈɑːtɪkəl/in einer Zeitung"op-ed 
 oped page	op-ed page /ˈɒp ˈɛd pˈeɪdʒ/in einer Zeitung
 oped piece	op-ed piece /ˈɒp ˈɛd pˈiːs/in einer Zeitung"op-ed pieces"  - Gastkommentare, Gastbeiträge
 oped writer	op-ed writer /ˈɒp ˈɛd ɹˈaɪtə/in einer Zeitung"op-ed writers"  - Gastkommentatoren
-open	open /ˈəʊpən/ <v>aufdrehen <v, trans>open /ˈəʊpən/ <v>aufklappen <v, trans>open /ˈəʊpən/durchsichtig gewebt [textil.]open /ˈəʊpən/ <v>eröffnen <v, trans>"open the game"  - das Spiel eröffnenopen /ˈəʊpən/ <v>erschließen <v, trans>Markt; Absatzgebiet"It opened up a whole new world to me."  - Es hat mir ganz neue Welten erschlossen.
+open	open /ˈəʊpən/ <v>aufdrehen <v, trans>open /ˈəʊpən/ <v>aufklappen <v, trans>open /ˈəʊpən/durchsichtig gewebt [textil.]open /ˈəʊpən/ <v>eröffnen <v, trans>"open the game"  - das Spiel eröffnenopen /ˈəʊpən/ <v>erschließen <v, trans>Markt; Absatzgebietopen /ˈəʊpən/geöffnet, offen <adj>open /ˈəʊpən/ <v>öffnen <v, trans>open /ˈəʊpən/ <v>sich öffnen, aufgehen <v, refl> [ugs.]Sacheopen /ˈəʊpən/offen <adj>open /ˈəʊpən/übersichtlich <adj>Geländeopen /ˈəʊpən/ <v>aufschließen <v, trans> [min.]up
 open a book	open a book /ˈəʊpən ɐ bˈʊk/ein Buch aufschlagen
 open abdominal wound	open abdominal wound /ˈəʊpən abdˈɒmɪnəl wˈuːnd/offene Bauchverletzung <fem> [med.]
 open access holdings	open access holdings /ˈəʊpən ˈaksɛs hˈəʊldɪŋz/Freihandbestand <masc>
@@ -3346,7 +3346,7 @@ opencast work	open-cast work /ˈəʊpən kˈast wˈɜːk/Tagebaugrube <fem>, An
 opencircuit breathing system	open-circuit breathing system /ˈəʊpən sˈɜːkɪt bɹˈiːðɪŋ sˈɪstəm/offenes Beatmungssystem <neut> [med.]
 opencut mining	open-cut mining /ˈəʊpən kˈʌt mˈaɪnɪŋ/Bergbau über Tage, Tagebau <masc>, Tagebetrieb <masc>, Abbau im Tagebetrieb, Tagebaugewinnung <fem> [min.]
 opencut operation	open-cut operation /ˈəʊpən kˈʌt ˌɒpəɹˈeɪʃən/Bergbau über Tage, Tagebau <masc>, Tagebetrieb <masc>, Abbau im Tagebetrieb, Tagebaugewinnung <fem> [min.]
-opened	opened /ˈəʊpənd/aufgedrehtopened /ˈəʊpənd/aufgeklapptopened /ˈəʊpənd/aufschlagtopened /ˈəʊpənd/eröffnetopened /ˈəʊpənd/eröffnete
+opened	opened /ˈəʊpənd/aufgedrehtopened /ˈəʊpənd/aufgeklapptopened /ˈəʊpənd/aufschlagtopened /ˈəʊpənd/eröffnetopened /ˈəʊpənd/eröffneteopened /ˈəʊpənd/erschlossenopened /ˈəʊpənd/geöffnet, offen <adj>opened /ˈəʊpənd/geöffnetopened /ˈəʊpənd/sich geöffnet, aufgegangenopened /ˈəʊpənd/aufgeschlossen
 opened by blasting	opened by blasting /ˈəʊpənd baɪ blˈastɪŋ/aufgeschossen
 opened up	opened up /ˈəʊpənd ˈʌp/mit genügend Durchschussopened up /ˈəʊpənd ˈʌp/aufgemachtopened up /ˈəʊpənd ˈʌp/sich aufgetanopened up /ˈəʊpənd ˈʌp/erschlossen"It opened up a whole new world to me."  - Es hat mir ganz neue Welten erschlossen.
 opened wide	opened wide /ˈəʊpənd wˈaɪd/aufgerissen
@@ -3370,7 +3370,7 @@ openhearth furnace	open-hearth furnace /ˈəʊpən hˈɑːθ fˈɜːnɪs/Siemen
 openhearth process	open-hearth process /ˈəʊpən hˈɑːθ pɹˈəʊsɛs/Siemens-Martin-Ofenverfahren <neut>, SM-Ofenverfahren <neut> [techn.]Metallurgie
 openhearth steel	open-hearth steel /ˈəʊpən hˈɑːθ stˈiːl/ (OHS /ˈəʊz/)Siemens-Martin-Stahl <masc>, SM-Stahl <masc> [techn.]Metallurgie
 openhearth steelmaking process	open-hearth steel-making process /ˈəʊpən hˈɑːθ stˈiːl mˌeɪkɪŋ pɹˈəʊsɛs/Siemens-Martin-Ofenverfahren <neut>, SM-Ofenverfahren <neut> [techn.]Metallurgie
-opening	opening /ˈəʊpənɪŋ/Durchlass <masc> [arch.]zu einem Ort"opening to the beach"  - Durchlass zum Strandopening /ˈəʊpənɪŋ/Einweihung <fem>, Einweihungsfeier <fem>opening /ˈəʊpənɪŋ/Eröffnung <fem>einer Veranstaltung"at the opening"  - zur Eröffnungopening /ˈəʊpənɪŋ/Marktlücke <fem>opening /ˈəʊpənɪŋ/Öffnen <neut>, Eröffnen <neut>
+opening	opening /ˈəʊpənɪŋ/Durchlass <masc> [arch.]zu einem Ort"opening to the beach"  - Durchlass zum Strandopening /ˈəʊpənɪŋ/Einweihung <fem>, Einweihungsfeier <fem>opening /ˈəʊpənɪŋ/Eröffnung <fem>einer Veranstaltung"at the opening"  - zur Eröffnungopening /ˈəʊpənɪŋ/Marktlücke <fem>opening /ˈəʊpənɪŋ/Öffnen <neut>, Eröffnen <neut>opening /ˈəʊpənɪŋ/Öffnung <fem>opening /ˈəʊpənɪŋ/aufdrehendopening /ˈəʊpənɪŋ/aufklappendopening /ˈəʊpənɪŋ/aufschlagendopening /ˈəʊpənɪŋ/eröffnendopening /ˈəʊpənɪŋ/erschließendopening /ˈəʊpənɪŋ/öffnendopening /ˈəʊpənɪŋ/sich öffnend, aufgehendopening /ˈəʊpənɪŋ/aufschließend
 opening address	opening address /ˈəʊpənɪŋ ɐdɹˈɛs/Eröffnungsansprache <fem>
 opening addresses	opening addresses /ˈəʊpənɪŋ ɐdɹˈɛsɪz/Eröffnungsansprachen <pl>
 opening balance	opening balance /ˈəʊpənɪŋ bˈaləns/Anfangssaldo <masc> [fin.]opening balance /ˈəʊpənɪŋ bˈaləns/Eröffnungsbilanz <fem>
@@ -3499,13 +3499,13 @@ operate leasing	operate leasing /ˈɒpəɹˌeɪt lˈiːsɪŋ/Leasing mit kurzfr
 operate on sb	operate on sb. /ˈɒpəɹˌeɪt ˌɒn ˌɛsbˈiː/jdn. operieren <v, trans> [med.]
 operate sth	operate sth. /ˈɒpəɹˌeɪt ˌɛstˌiːˈeɪtʃ/etw. bedienen, fahren <v, trans> [mach.]operate sth. /ˈɒpəɹˌeɪt ˌɛstˌiːˈeɪtʃ/etw. betreiben, führen, ausführen <v, trans> [econ.]
 operate time	operate time /ˈɒpəɹˌeɪt tˈaɪm/Ansprechzeit <fem> [electr.]operate time /ˈɒpəɹˌeɪt tˈaɪm/Ansprechzeit <fem> [electr.]eines Relais
-operated	operated /ˈɒpəɹˌeɪtɪd/gearbeitet, agiert, operiertoperated /ˈɒpəɹˌeɪtɪd/bedient, gefahrenoperated /ˈɒpəɹˌeɪtɪd/bediente, fuhroperated /ˈɒpəɹˌeɪtɪd/betätigtoperated /ˈɒpəɹˌeɪtɪd/betätigte
+operated	operated /ˈɒpəɹˌeɪtɪd/gearbeitet, agiert, operiertoperated /ˈɒpəɹˌeɪtɪd/bedient, gefahrenoperated /ˈɒpəɹˌeɪtɪd/bediente, fuhroperated /ˈɒpəɹˌeɪtɪd/betätigtoperated /ˈɒpəɹˌeɪtɪd/betätigteoperated /ˈɒpəɹˌeɪtɪd/betrieben, geführt, ausgeführtoperated /ˈɒpəɹˌeɪtɪd/dargestellt, gedient, fungiertoperated /ˈɒpəɹˌeɪtɪd/mitgelaufenoperated /ˈɒpəɹˌeɪtɪd/operiertoperated /ˈɒpəɹˌeɪtɪd/angetrieben
 operates	operates /ˈɒpəɹˌeɪts/bedient, fährtoperates /ˈɒpəɹˌeɪts/betätigt
 operatic	operatic /ˌɒpəɹˈatɪk/opernhaft <adj>, Opern… [mus.]"operatic gala concert"  - Operngalaoperatic /ˌɒpəɹˈatɪk/theatralisch, pathetisch, geschraubt <adj>
 operatic concert	operatic concert /ˌɒpəɹˈatɪk kˈɒnsət/Operngala <fem>
 operatic gala	operatic gala /ˌɒpəɹˈatɪk ɡˈɑːlə/Operngala <fem>
 operatically	operatically /ˌɒpəɹˈatɪkli/theatralisch, pathetisch, voller Pathos, wie auf der Theaterbühne <adv>
-operating	operating /ˈɒpəɹˌeɪtɪŋ/Bedienung <fem>, Handhabung <fem>einer Sacheoperating /ˈɒpəɹˌeɪtɪŋ/Betriebs…, in Betrieb befindlichoperating /ˈɒpəɹˌeɪtɪŋ/arbeitend, agierend, operierendoperating /ˈɒpəɹˌeɪtɪŋ/bedienend, fahrendoperating /ˈɒpəɹˌeɪtɪŋ/betätigend
+operating	operating /ˈɒpəɹˌeɪtɪŋ/Bedienung <fem>, Handhabung <fem>einer Sacheoperating /ˈɒpəɹˌeɪtɪŋ/Betriebs…, in Betrieb befindlichoperating /ˈɒpəɹˌeɪtɪŋ/arbeitend, agierend, operierendoperating /ˈɒpəɹˌeɪtɪŋ/bedienend, fahrendoperating /ˈɒpəɹˌeɪtɪŋ/betätigendoperating /ˈɒpəɹˌeɪtɪŋ/betreibend, führend, ausführendoperating /ˈɒpəɹˌeɪtɪŋ/darstellend, dienend, fungierendoperating /ˈɒpəɹˌeɪtɪŋ/mitlaufendoperating /ˈɒpəɹˌeɪtɪŋ/operierendoperating /ˈɒpəɹˌeɪtɪŋ/antreibend
 operating accident	operating accident /ˈɒpəɹˌeɪtɪŋ ˈaksɪdənt/Betriebsunfall <masc>
 operating accidents	operating accidents /ˈɒpəɹˌeɪtɪŋ ˈaksɪdənts/Betriebsunfälle <pl>
 operating agreement	operating agreement /ˈɒpəɹˌeɪtɪŋ ɐɡɹˈiːmənt/Betriebsvereinbarung <fem>zwischen Betriebsrat und Arbeitgeber
@@ -3645,7 +3645,7 @@ operating voltage	operating voltage /ˈɒpəɹˌeɪtɪŋ vˈəʊltɪdʒ/Ansprec
 operating volume	operating volume /ˈɒpəɹˌeɪtɪŋ vˈɒljuːm/
 operating weight	operating weight /ˈɒpəɹˌeɪtɪŋ wˈeɪt/Betriebsgewicht <neut> [techn.]
 operatingroom nurse	operating-room nurse /ˈɒpəɹˌeɪtɪŋ ɹˈuːm nˈɜːs/"operating-room nurses"  - Operationsschwestern, OP-Schwestern
-operation	operation /ˌɒpəɹˈeɪʃən/Aktion <fem>, Operation <fem> [mil.]"false-flag operation"  - Operation unter falscher Flaggeoperation /ˌɒpəɹˈeɪʃən/Arbeitsablauf <masc>, Ablauf <masc>, Arbeitsvorgang <masc>, Vorgang [aktiver]discharge of a function"Every member of the crew must be familiar with these operations."  - Jedes Besatzungsmitglied muss mit diesen Abläufen vertraut sein.operation /ˌɒpəɹˈeɪʃən/Arbeitsvorgang <masc>operation /ˌɒpəɹˈeɪʃən/Bedienung <fem>, Handhabung <fem>einer Sache"the basis operation of the program"  - die grundlegende Bedienung des Programmsoperation /ˌɒpəɹˈeɪʃən/Betrieb <masc> [adm.]  [techn.]reguläre Arbeitsvorgänge"all-weather operation"  - Allwetterbetrieb
+operation	operation /ˌɒpəɹˈeɪʃən/Aktion <fem>, Operation <fem> [mil.]"false-flag operation"  - Operation unter falscher Flaggeoperation /ˌɒpəɹˈeɪʃən/Arbeitsablauf <masc>, Ablauf <masc>, Arbeitsvorgang <masc>, Vorgang [aktiver]discharge of a function"Every member of the crew must be familiar with these operations."  - Jedes Besatzungsmitglied muss mit diesen Abläufen vertraut sein.operation /ˌɒpəɹˈeɪʃən/Arbeitsvorgang <masc>operation /ˌɒpəɹˈeɪʃən/Bedienung <fem>, Handhabung <fem>einer Sache"the basis operation of the program"  - die grundlegende Bedienung des Programmsoperation /ˌɒpəɹˈeɪʃən/Betrieb <masc> [adm.]  [techn.]reguläre Arbeitsvorgängeoperation /ˌɒpəɹˈeɪʃən/Betrieb <masc>, Geschäft <neut> [econ.]operation /ˌɒpəɹˈeɪʃən/Betriebsablauf <masc>operation /ˌɒpəɹˈeɪʃən/Betriebsart <fem>, Betriebsweise <fem> [selten] , Betrieb <masc> [techn.]in Zusammensetzungenoperation /ˌɒpəɹˈeɪʃən/Einsatz <masc> [adm.]operation /ˌɒpəɹˈeɪʃən/Einsatz <masc>Blaulichtorganisationen, Militäroperation /ˌɒpəɹˈeɪʃən/Gang <masc>, Lauf <masc>, Laufen <neut> [mach.]Funktionieren einer Maschineoperation /ˌɒpəɹˈeɪʃən/Geschäftsfall <masc>, Geschäftsvorgang <masc>, Geschäftsvorfall <masc> [econ.]operation /ˌɒpəɹˈeɪʃən/Operation <fem>, operativer Eingriff <masc>, chirurgischer Eingriff <masc>, Eingriff <masc> [med.]
 operation alternatives	operation alternatives /ˌɒpəɹˈeɪʃən ɔːltˈɜːnətˌɪvz/Betriebsvarianten <pl>
 operation authorisation	operation authorisation /ˌɒpəɹˈeɪʃən ˌɔːθəɹaɪzˈeɪʃən/Konzession <fem>, Betriebsbewilligung <fem>
 operation code trap	operation code trap /ˌɒpəɹˈeɪʃən kˈəʊd tɹˈap/nichtdecodierbarer Operationsteil
@@ -3754,7 +3754,7 @@ operationalized	operationalized /ˌɒpəɹˈeɪʃənəlˌaɪzd/operationalisier
 operationalizing	operationalizing /ˌɒpəɹˈeɪʃənəlˌaɪzɪŋ/operationalisierend
 operationally	operationally /ˌɒpəɹˈeɪʃənəli/betrieblich <adv>
 operationally important	operationally important /ˌɒpəɹˈeɪʃənəli ɪmpˈɔːtənt/funktionswichtig <adj>
-operations	operations /ˌɒpəɹˈeɪʃənz/Aktionen <pl>, Operationen <pl>operations /ˌɒpəɹˈeɪʃənz/Arbeitsvorgänge <pl>operations /ˌɒpəɹˈeɪʃənz/Betrieb <masc> [adm.]  [techn.]reguläre Arbeitsvorgänge"all-weather operations"  - Allwetterbetrieboperations /ˌɒpəɹˈeɪʃənz/Betriebsabläufe <pl>"normal course of operations"  - normaler Betriebsablaufoperations /ˌɒpəɹˈeɪʃənz/Einsätze <pl>
+operations	operations /ˌɒpəɹˈeɪʃənz/Aktionen <pl>, Operationen <pl>operations /ˌɒpəɹˈeɪʃənz/Arbeitsvorgänge <pl>operations /ˌɒpəɹˈeɪʃənz/Betrieb <masc> [adm.]  [techn.]reguläre Arbeitsvorgänge"all-weather operations"  - Allwetterbetrieboperations /ˌɒpəɹˈeɪʃənz/Betriebsabläufe <pl>"normal course of operations"  - normaler Betriebsablaufoperations /ˌɒpəɹˈeɪʃənz/Einsätze <pl>operations /ˌɒpəɹˈeɪʃənz/Geschäftsbetrieb <masc> [econ.] , Dienstbetrieb <masc> [adm.]operations /ˌɒpəɹˈeɪʃənz/Operationen <pl>, operative Eingriffe <pl>, chirurgische Eingriffe <pl>, Eingriffe <pl>
 operations center	operations center /ˌɒpəɹˈeɪʃənz sˈɛntə/
 operations centers	operations centers /ˌɒpəɹˈeɪʃənz sˈɛntəz/Einsatzzentralen <pl>
 operations centre	operations centre /ˌɒpəɹˈeɪʃənz sˈɛntə/
@@ -3782,7 +3782,7 @@ operations scheduling	operations scheduling /ˌɒpəɹˈeɪʃənz ʃˈɛdjuːlɪ
 operations work	operations work /ˌɒpəɹˈeɪʃənz wˈɜːk/Linienarbeit <fem> [adm.]Normalbetrieb in einer Organisation
 operationstransactions in future	operations/transactions in future /ˌɒpəɹˈeɪʃənz tɹansˈakʃənz ɪn fjˈuːtʃə/Börsentermingeschäfte <pl>, Börsetermingeschäfte <pl>, Termingeschäfte <pl>
 operationtransaction in futures	operation/transaction in futures /ˌɒpəɹˈeɪʃən tɹansˈakʃən ɪn fjˈuːtʃəz/Börsentermingeschäft <neut>, Börsetermingeschäft <neut> [Ös.] , Termingeschäft <neut> [fin.]
-operative	operative /ˈɒpəɹətˌɪv/operative /ˈɒpəɹətˌɪv/Maschinenarbeiter <masc>, Maschinenarbeiterin <fem>operative /ˈɒpəɹətˌɪv/funktionsfähig, funktionstüchtig <adj>operative /ˈɒpəɹətˌɪv/geltend, rechtswirksam <adj> [jur.]"become immediately operative"  - sofort Geltung erlangen, sofort (rechts)wirksam werdenoperative /ˈɒpəɹətˌɪv/maßgeblich, entscheidend <adj>"the operative word in the sentence"  - das entscheidende Wort im Satz
+operative	operative /ˈɒpəɹətˌɪv/operative /ˈɒpəɹətˌɪv/Maschinenarbeiter <masc>, Maschinenarbeiterin <fem>operative /ˈɒpəɹətˌɪv/funktionsfähig, funktionstüchtig <adj>operative /ˈɒpəɹətˌɪv/geltend, rechtswirksam <adj> [jur.]"become immediately operative"  - sofort Geltung erlangen, sofort (rechts)wirksam werdenoperative /ˈɒpəɹətˌɪv/maßgeblich, entscheidend <adj>operative /ˈɒpəɹətˌɪv/operativ <adj> [med.]mittels Operation / bei einer Operation / einen Eingriff erforderndoperative /ˈɒpəɹətˌɪv/rechtsetzend, rechtssetzend, rechtsbegründend <adj> [jur.]
 operative coxotomy	operative coxotomy /ˈɒpəɹətˌɪv kɒksˈɒtəmi/operative Hüftgelenk(s)eröffnung <fem> [med.]
 operative dentistry	operative dentistry /ˈɒpəɹətˌɪv dˈɛntɪstɹi/rekonstruktive Zahnmedizin
 operative fact	operative fact /ˈɒpəɹətˌɪv fˈakt/
@@ -3796,7 +3796,7 @@ operative words	operative words /ˈɒpəɹətˌɪv wˈɜːdz/rechtsbegründende
 operatively	operatively /ˈɒpəɹətˌɪvli/wirkend <adv>
 operativeness	operativeness /ˈɒpəɹətˌɪvnəs/Funktionsfähigkeit <fem>
 operatives	operatives /ˈɒpəɹətˌɪvz/Fabrikarbeiter <masc>operatives /ˈɒpəɹətˌɪvz/Geheimdienstmitarbeiter <pl>, Geheimdienstler <pl>, Geheimagenten <pl>, Agenten <pl>operatives /ˈɒpəɹətˌɪvz/Maschinenarbeiter <pl>, Maschinenarbeiterinnen <pl>
-operator	operator /ˈɒpəɹˌeɪtə/Baggerfahrer <masc>"excavator's operators"  - Baggerfahreroperator /ˈɒpəɹˌeɪtə/Bedienungsperson <fem>, Bedienperson <fem>, Führer <masc> [techn.]operator /ˈɒpəɹˌeɪtə/Betreiber <masc>einer Anlage/eines Versorgungsnetzes"movie theater operator"  - Kinobetreiberoperator /ˈɒpəɹˌeɪtə/Operator <masc> [math.]Symbol einer Operationoperator /ˈɒpəɹˌeɪtə/
+operator	operator /ˈɒpəɹˌeɪtə/Baggerfahrer <masc>"excavator's operators"  - Baggerfahreroperator /ˈɒpəɹˌeɪtə/Bedienungsperson <fem>, Bedienperson <fem>, Führer <masc> [techn.]operator /ˈɒpəɹˌeɪtə/Betreiber <masc>einer Anlage/eines Versorgungsnetzes"movie theater operator"  - Kinobetreiberoperator /ˈɒpəɹˌeɪtə/Operator <masc> [math.]Symbol einer Operationoperator /ˈɒpəɹˌeɪtə/operator /ˈɒpəɹˌeɪtə/schlauer Fuchs <masc>, Schlaukopf <masc>, gewiefter Bursche <masc>, pfiffiger Kerl <masc>, Schlawiener <masc>
 operator console	operator console /ˈɒpəɹˌeɪtə kˈɒnsəʊl/Steuerpult <neut>, Schaltpult <neut>, Bedienpult <neut>, Bedienungspult <neut>, Bedientafel <fem>, Steuertafel <fem>, Bedienkonsole <fem>, Einstelltafel <fem> [techn.]
 operator consoles	operator consoles /ˈɒpəɹˌeɪtə kˈɒnsəʊlz/Steuerpulte <pl>, Schaltpulte <pl>, Bedienpulte <pl>, Bedienungspulte <pl>, Bedientafeln <pl>, Steuertafeln <pl>, Bedienkonsolen <pl>, Einstelltafeln <pl>
 operator convenience	operator convenience /ˈɒpəɹˌeɪtə kənvˈiːnɪəns/Bedienerfreundlichkeit <fem>
@@ -3938,14 +3938,14 @@ opposable	opposable /əpˈəʊzəbəl/entgegenstellbar, gegenüberstellbar <adj
 oppose	oppose /əpˈəʊz/ <v>Einspruch einlegengegen etw., etw. beeinspruchen [Ös.]oppose /əpˈəʊz/ <v>sich jdm./etw. entgegenstellen <v, refl>oppose /əpˈəʊz/ <v>widerstreiten <v>
 oppose sth	oppose sth. /əpˈəʊz ˌɛstˌiːˈeɪtʃ/gegen etw. Stellung nehmen <v, trans>oppose sth. /əpˈəʊz ˌɛstˌiːˈeɪtʃ/sich einer Sache entgegensetzen, entgegenstellen <v, refl>oppose sth. /əpˈəʊz ˌɛstˌiːˈeɪtʃ/etw. gegenüberstellen, entgegensetzen <v, trans>oppose sth. /əpˈəʊz ˌɛstˌiːˈeɪtʃ/gegen etw. opponieren <v, intr>
 oppose the government	oppose the government /əpˈəʊz ðə ɡˈʌvənmənt/regierungsfeindlich agieren
-opposed	opposed /əpˈəʊzd/sich einer Sache entgegengesetzt, entgegengestelltopposed /əpˈəʊzd/sich entgegengestelltopposed /əpˈəʊzd/gegenläufig <adj> [techn.]mechanischopposed /əpˈəʊzd/gegenübergestellt, entgegengesetztopposed /əpˈəʊzd/stellte gegenüber, setzte gegenüber
+opposed	opposed /əpˈəʊzd/sich einer Sache entgegengesetzt, entgegengestelltopposed /əpˈəʊzd/sich entgegengestelltopposed /əpˈəʊzd/gegenläufig <adj> [techn.]mechanischopposed /əpˈəʊzd/gegenübergestellt, entgegengesetztopposed /əpˈəʊzd/stellte gegenüber, setzte gegenüberopposed /əpˈəʊzd/opponiertopposed /əpˈəʊzd/widerstrittenopposed /əpˈəʊzd/widerstritt
 opposed current	opposed current /əpˈəʊzd kˈʌɹənt/Gegenstrom <masc> [electr.]
 opposed cylinder engine	opposed cylinder engine /əpˈəʊzd sˈɪlɪndəɹ ˈɛndʒɪn/Boxermotor <masc>"opposed cylinder engines"  - Boxermotoren
 opposed pistons	opposed pistons /əpˈəʊzd pˈɪstənz/gegenläufige Kolben
 opposer	opposer /əpˈəʊzə/Einsprechender <masc> [jur.]Patentrechtopposer /əpˈəʊzə/Gegner <masc> [pol.]  [soc.]einer Sache"supporters and opposers of this development"  - Befürworter und Gegner dieser Entwicklung
 opposers	opposers /əpˈəʊzəz/Gegner <pl>"supporters and opposers of this development"  - Befürworter und Gegner dieser Entwicklung
 opposes	opposes /əpˈəʊzɪz/stellt gegenüber, setzt gegenüberopposes /əpˈəʊzɪz/widerstreitet
-opposing	opposing /əpˈəʊzɪŋ/ablehnend, oppositionell, feindselig, feindselig eingestelltPerson, antagonistisch <adj> [geh.]  [pol.]  [soc.]opposing /əpˈəʊzɪŋ/sich einer Sache entgegensetzend, entgegenstellendopposing /əpˈəʊzɪŋ/sich entgegenstellendopposing /əpˈəʊzɪŋ/gegenüberstellend, entgegensetzendopposing /əpˈəʊzɪŋ/gegnerisch <adj> [jur.]"the opposing party"  - die gegnerische Partei, der Prozessgegner, die Gegenseite
+opposing	opposing /əpˈəʊzɪŋ/ablehnend, oppositionell, feindselig, feindselig eingestelltPerson, antagonistisch <adj> [geh.]  [pol.]  [soc.]opposing /əpˈəʊzɪŋ/sich einer Sache entgegensetzend, entgegenstellendopposing /əpˈəʊzɪŋ/sich entgegenstellendopposing /əpˈəʊzɪŋ/gegenüberstellend, entgegensetzendopposing /əpˈəʊzɪŋ/gegnerisch <adj> [jur.]opposing /əpˈəʊzɪŋ/opponierendopposing /əpˈəʊzɪŋ/widerstreitend
 opposing candidate	opposing candidate /əpˈəʊzɪŋ kˈandɪdˌeɪt/Gegenkandidat <masc>, Gegenkandidatin <fem>
 opposing candidates	opposing candidates /əpˈəʊzɪŋ kˈandɪdˌeɪts/Gegenkandidaten <pl>, Gegenkandidatinnen <pl>
 opposing counsel	opposing counsel /əpˈəʊzɪŋ kˈaʊnsəl/Anwalt der Gegenparteiopposing counsel /əpˈəʊzɪŋ kˈaʊnsəl/gegnerischer Anwalt
@@ -3956,7 +3956,7 @@ opposing parry	opposing parry /əpˈəʊzɪŋ pˈaɹi/Bindungsparade <fem>
 opposing traffic	opposing traffic /əpˈəʊzɪŋ tɹˈafɪk/Gegenverkehr <masc> [auto]
 opposing train	opposing train /əpˈəʊzɪŋ tɹˈeɪn/auf eingleisiger Strecke, begegnender Zug
 opposing wind	opposing wind /əpˈəʊzɪŋ wˈɪnd/Gegenwind <masc>
-opposite	opposite /ˈɒpəzˌɪt/Gegenkathete <fem> [math.]of a right-angled triangleopposite /ˈɒpəzˌɪt/Gegensatz <masc>"The terms "black" and "white" are opposites."  - Die Ausdrücke „schwarz“ und „weiß“ sind Gegensätze.opposite /ˈɒpəzˌɪt/Gegenteil <neut>"the very/exact opposite (of sth.)"  - das genaue Gegenteil (von etw.)opposite /ˈɒpəzˌɪt/ (opp. /ˈɒp/)entgegengesetzt <adj>"in the opposite direction"  - in der entgegengesetzten Richtungopposite /ˈɒpəzˌɪt/gegenständig <adj> [bot.]
+opposite	opposite /ˈɒpəzˌɪt/Gegenkathete <fem> [math.]of a right-angled triangleopposite /ˈɒpəzˌɪt/Gegensatz <masc>"The terms "black" and "white" are opposites."  - Die Ausdrücke „schwarz“ und „weiß“ sind Gegensätze.opposite /ˈɒpəzˌɪt/Gegenteil <neut>"the very/exact opposite (of sth.)"  - das genaue Gegenteil (von etw.)opposite /ˈɒpəzˌɪt/ (opp. /ˈɒp/)entgegengesetzt <adj>"in the opposite direction"  - in der entgegengesetzten Richtungopposite /ˈɒpəzˌɪt/gegenständig <adj> [bot.]opposite /ˈɒpəzˌɪt/gegenüber, vis-a-vis <adv>opposite /ˈɒpəzˌɪt/gegenüberliegend, jenseitig <adj>opposite /ˈɒpəzˌɪt/konträr <adj>opposite /ˈɒpəzˌɪt/nebenstehend <adj>abgebildet
 opposite angle	opposite angle /ˈɒpəzˌɪt ˈaŋɡəl/Gegenwinkel <masc>
 opposite angles	opposite angles /ˈɒpəzˌɪt ˈaŋɡəlz/Gegenwinkel <pl>
 opposite carriageway	opposite carriageway /ˈɒpəzˌɪt kˈaɹɪdʒwˌeɪ/Gegenfahrbahn <fem>
@@ -3988,7 +3988,7 @@ oppositeness	oppositeness /ˈɒpəzˌɪtnəs/Gegensätzlichkeit <fem>
 opposites	opposites /ˈɒpəzˌɪts/Gegenkatheten <pl>opposites /ˈɒpəzˌɪts/Gegensätze <pl>"The terms "black" and "white" are opposites."  - Die Ausdrücke „schwarz“ und „weiß“ sind Gegensätze.opposites /ˈɒpəzˌɪts/Gegenteile <pl>
 opposites attract	Opposites attract. /ˈɒpəzˌɪts ɐtɹˈakt/
 oppositetheeditorial page	opposite-the-editorial page /ˈɒpəzˌɪt ðɪ ˌɛdɪtˈɔːɹɪəl pˈeɪdʒ/in einer Zeitung
-opposition	opposition /ˌɒpəzˈɪʃən/Einspruch <masc>"give notice of opposition"  - Einspruch einlegen (gegen etw.), etw. beeinspruchenopposition /ˌɒpəzˈɪʃən/zwischen jdm./etw."the opposition between capitalism and socialism"  - der Gegensatz zwischen Kapitalismus und Sozialismusopposition /ˌɒpəzˈɪʃən/Gegenseite <fem>opposition /ˌɒpəzˈɪʃən/Opposition <fem> [astron.]"be in opposition"  - in Opposition stehenopposition /ˌɒpəzˈɪʃən/Widerstand <masc> [übtr.]von jdm. gegen etw."meet with opposition (from)"  - auf Widerstand stoßen, Widerspruch erfahren (bei)
+opposition	opposition /ˌɒpəzˈɪʃən/Einspruch <masc>"give notice of opposition"  - Einspruch einlegen (gegen etw.), etw. beeinspruchenopposition /ˌɒpəzˈɪʃən/zwischen jdm./etw."the opposition between capitalism and socialism"  - der Gegensatz zwischen Kapitalismus und Sozialismusopposition /ˌɒpəzˈɪʃən/Gegenseite <fem>opposition /ˌɒpəzˈɪʃən/Opposition <fem> [astron.]"be in opposition"  - in Opposition stehenopposition /ˌɒpəzˈɪʃən/Widerstand <masc> [übtr.]von jdm. gegen etw.opposition /ˌɒpəzˈɪʃən/Gegnerschaft <fem>Gesinnung oder Personenkreis
 opposition alliance	opposition alliance /ˌɒpəzˈɪʃən ɐlˈaɪəns/Oppositionsbündnis <neut>
 opposition division	Opposition Division /ˌɒpəzˈɪʃən dɪvˈɪʒən/Einspruchsabteilung <fem>des Patentamts
 opposition fee	opposition fee /ˌɒpəzˈɪʃən fˈiː/Einspruchsgebühr <fem> [adm.]Patentrecht
@@ -4182,7 +4182,7 @@ optimum working frequency	optimum working frequency /ˈɒptɪməm wˈɜːkɪŋ f
 opting	opting /ˈɒptɪŋ/wählend, sich aussuchend, sich entscheidend, für optierend
 opting in	opting in /ˈɒptɪŋ ˈɪn/sich dafür entscheidend, einsteigend
 opting out	opting out /ˈɒptɪŋ ˈaʊt/sich gegen entscheidend, aussteigend, abspringend, doch nicht tuend
-option	option /ˈɒpʃən/Alternative <fem>option /ˈɒpʃən/Optionsgeschäft <neut>, Option <fem> [fin.]Börse"at-the-money option"  - Option am Geldoption /ˈɒpʃən/Variante <fem>die zur Wahl stehtoption /ˈɒpʃən/Wahl <fem>"at buyer's option"  - nach Wahl des Käufersoption /ˈɒpʃən/Wahlmöglichkeit <fem>, Auswahlmöglichkeit <fem>, Möglichkeit <fem>, freie Wahl <fem>, Option <fem>, Gesaltungsoption <fem>"regardless of which option is chosen"  - unabhängig davon, welche Möglichkeit/Gestaltungsoption gewählt wird
+option	option /ˈɒpʃən/Alternative <fem>option /ˈɒpʃən/Optionsgeschäft <neut>, Option <fem> [fin.]Börse"at-the-money option"  - Option am Geldoption /ˈɒpʃən/Variante <fem>die zur Wahl stehtoption /ˈɒpʃən/Wahl <fem>"at buyer's option"  - nach Wahl des Käufersoption /ˈɒpʃən/Wahlmöglichkeit <fem>, Auswahlmöglichkeit <fem>, Möglichkeit <fem>, freie Wahl <fem>, Option <fem>, Gesaltungsoption <fem>
 option fixation	option fixation /ˈɒpʃən fɪksˈeɪʃən/Optionsfixierung <fem>
 option to double	option to double /ˈɒpʃən tə dˈʌbəl/Nochgeschäft <neut> [fin.]an der Börse
 optional	optional /ˈɒpʃənəl/fakultativ <adj>, nach eigenem Ermessen [adm.]nachgestellt"optional exceptions to the applicability of regulations"  - fakultative Ausnahmen bei der Anwendbarkeit von Regelungenoptional /ˈɒpʃənəl/wahlfrei, fakultativ, optional <adj>optional /ˈɒpʃənəl/ <adj>freiwillig, optional <adj>
@@ -4416,7 +4416,7 @@ orbicular velvetfishes	orbicular velvetfishes /ɔːbˈɪkjʊlə vˈɛlvɪtfɪʃ�
 orbiculate	orbiculate /ɔːbˈɪkjʊlˌeɪt/annähernd kreisförmig, fast kreisrund <adj>
 orbicule	orbicule /ˈɔːbɪkjˌuːl/Kugel <fem> [min.]
 orbiform curve	orbiform curve /ˈɔːbɪfˌɔːm kˈɜːv/Gleichdick <neut> [math.]
-orbit	orbit /ˈɔːbɪt/Augenhöhle <fem>, Orbita <fem> [anat.]orbit /ˈɔːbɪt/Dunstkreis <masc> [übtr.]Einflussbereich"within/from the orbit of the Mafia"  - im/aus dem Dunstkreis der Mafiaorbit /ˈɔːbɪt/"send into orbit"  - in die Erdumlaufbahn schießenorbit /ˈɔːbɪt/Umkreisung <fem> [astron.]  [phys.]complete circuit around an orbited bodyorbit /ˈɔːbɪt/Umlaufbahn <fem>, Bahn <fem>, Orbit <masc> [astron.]  [phys.]"circular path orbit"  - Kreisbahn
+orbit	orbit /ˈɔːbɪt/Augenhöhle <fem>, Orbita <fem> [anat.]orbit /ˈɔːbɪt/Dunstkreis <masc> [übtr.]Einflussbereich"within/from the orbit of the Mafia"  - im/aus dem Dunstkreis der Mafiaorbit /ˈɔːbɪt/"send into orbit"  - in die Erdumlaufbahn schießenorbit /ˈɔːbɪt/Umkreisung <fem> [astron.]  [phys.]complete circuit around an orbited bodyorbit /ˈɔːbɪt/Umlaufbahn <fem>, Bahn <fem>, Orbit <masc> [astron.]  [phys.]
 orbit around sth	orbit around sth. /ˈɔːbɪt ɐɹˈaʊnd ˌɛstˌiːˈeɪtʃ/um etw. kreisen <v, intr> [phys.]
 orbit correction	orbit correction /ˈɔːbɪt kəɹˈɛkʃən/Korrektur der Umlaufbahn, Iterativ-LenkungRaumfahrt
 orbit modification	orbit modification /ˈɔːbɪt mˌɒdɪfɪkˈeɪʃən/Änderung der Umlaufbahn
@@ -4522,7 +4522,7 @@ ordains	ordains /ɔːdˈeɪnz/bestimmtordains /ɔːdˈeɪnz/ordiniert
 ordeal	ordeal /ɔːdˈiəl/Gottesurteil <neut>, Gottesgericht <neut> [hist.]"ordeal by water"  - Wasserprobeordeal /ɔːdˈiəl/ordeal /ɔːdˈiəl/Leidensweg <masc>ordeal /ɔːdˈiəl/Tortur <fem>, Leid <neut>
 ordeal by fire	ordeal by fire /ɔːdˈiəl baɪ fˈaɪə/Feuerprobe <fem>, Bewährungsprobe <fem> [übtr.]
 ordeals by fire	ordeals by fire /ɔːdˈiəlz baɪ fˈaɪə/Feuerproben <pl>, Bewährungsproben <pl>
-order	order /ˈɔːdə/Anordnung <fem>, Befehl <masc>"by order of sb."  - auf jds. Anordnungorder /ˈɔːdə/Auftrag <masc>, Order <fem> [ugs.]  [econ.]"by order of"  - im Auftrag vonorder /ˈɔːdə/Bestellung <fem>, Order <fem> [ugs.]  [econ.]bei jdm."blanket purchase order"  - Abrufbestellungorder /ˈɔːdə/Bestellung <fem>"follow-up orders"  - Folgebestellungen, nachfolgende Bestellungenorder /ˈɔːdə/Grad <neut> [math.]
+order	order /ˈɔːdə/Anordnung <fem>, Befehl <masc>"by order of sb."  - auf jds. Anordnungorder /ˈɔːdə/Auftrag <masc>, Order <fem> [ugs.]  [econ.]"by order of"  - im Auftrag vonorder /ˈɔːdə/Bestellung <fem>, Order <fem> [ugs.]  [econ.]bei jdm."blanket purchase order"  - Abrufbestellungorder /ˈɔːdə/Bestellung <fem>"follow-up orders"  - Folgebestellungen, nachfolgende Bestellungenorder /ˈɔːdə/Grad <neut> [math.]order /ˈɔːdə/Größenordnung <fem> [math.]  [phys.]order /ˈɔːdə/Kommando <neut>order /ˈɔːdə/Orden <masc>, religiöser Orden <masc>, Glaubensorden <masc> [relig.]order /ˈɔːdə/Ordnung <fem>order /ˈɔːdə/Ordnung <fem>, Anordnung <fem>order /ˈɔːdə/Ordnung <fem> [biol.]  [math.]order /ˈɔːdə/Rangstufe <fem>order /ˈɔːdə/Reihenfolge <fem>order /ˈɔːdə/Stand <masc> [soc.]  [pol.]order /ˈɔːdə/ <v>anordnen, gliedern, reihen <v, trans>order! /ˈɔːdə/befiehl!order /ˈɔːdə/ <v>Essen bestellen, bestellen <v> [cook.]order /ˈɔːdə/Projektauftrag <masc>order /ˈɔːdə/ <v>ordnen <v, trans>
 order a meal	order a meal /ˈɔːdəɹ ɐ mˈiːl/Essen bestellen, bestellen <v> [cook.]
 order about	order about /ˈɔːdəɹ ɐbˈaʊt/herumkommandieren <v, trans>
 order acceptance	order acceptance /ˈɔːdəɹ ɐksˈɛptəns/Auftragsannahme <fem>
@@ -4606,7 +4606,7 @@ order value	order value /ˈɔːdə vˈaljuː/Auftragswert <masc>, Auftragssumme
 order values	order values /ˈɔːdə vˈaljuːz/Auftragswerte <pl>, Auftragssummen <pl>, Auftragsvolumen <pl>
 order volume	order volume /ˈɔːdə vˈɒljuːm/Auftragsumfang <masc>, Auftragsvolumen <neut> [econ.]
 orderdriven	order-driven /ˈɔːdə dɹˈɪvən/auftragsgesteuert <adj>"order-driven market"  - auftragsgesteuerter Markt
-ordered	ordered /ˈɔːdəd/angeordnet, gegliedert, gereihtordered /ˈɔːdəd/angeordnet, verfügtordered /ˈɔːdəd/befohlen, angewiesen"I/he/she ordered"  - ich/er/sie befahl, ich/er/sie wies anordered /ˈɔːdəd/bestellt, geordert, beauftragt"I/he/she ordered"  - ich/er/sie bestellteordered /ˈɔːdəd/Essen bestellt, bestellt"We sat down and ordered a meal."  - Wir setzten uns und bestellen das/unser Essen.
+ordered	ordered /ˈɔːdəd/angeordnet, gegliedert, gereihtordered /ˈɔːdəd/angeordnet, verfügtordered /ˈɔːdəd/befohlen, angewiesen"I/he/she ordered"  - ich/er/sie befahl, ich/er/sie wies anordered /ˈɔːdəd/bestellt, geordert, beauftragt"I/he/she ordered"  - ich/er/sie bestellteordered /ˈɔːdəd/Essen bestellt, bestelltordered /ˈɔːdəd/geordnet <adj>
 ordered about	ordered about /ˈɔːdəd ɐbˈaʊt/herumkommandiert
 ordered away	ordered away /ˈɔːdəd ɐwˈeɪ/fortgeschickt
 ordered back	ordered back /ˈɔːdəd bˈak/zurückgerufen, zurückbeordert, zurückgeholt
@@ -4614,7 +4614,7 @@ ordered in advance	ordered in advance /ˈɔːdəd ɪn ɐdvˈans/vorbestellt, vo
 ordered some more	ordered some more /ˈɔːdəd sˌʌm mˈɔː/nachbestellt"ordered some more"  - bestellte nach
 orderer	orderer /ˈɔːdəɹə/Auftraggeber <masc>, Besteller <masc> [econ.]
 orderers	orderers /ˈɔːdəɹəz/Auftraggeber <pl>, Besteller <pl>
-ordering	ordering /ˈɔːdəɹɪŋ/Bestellung <fem>ordering /ˈɔːdəɹɪŋ/anordnend, gliedernd, reihendordering /ˈɔːdəɹɪŋ/anordnend, verfügendordering /ˈɔːdəɹɪŋ/befehlend, anweisendordering /ˈɔːdəɹɪŋ/bestellend, ordernd, beauftragend
+ordering	ordering /ˈɔːdəɹɪŋ/Bestellung <fem>ordering /ˈɔːdəɹɪŋ/anordnend, gliedernd, reihendordering /ˈɔːdəɹɪŋ/anordnend, verfügendordering /ˈɔːdəɹɪŋ/befehlend, anweisendordering /ˈɔːdəɹɪŋ/bestellend, ordernd, beauftragendordering /ˈɔːdəɹɪŋ/Essen bestellend, bestellend
 ordering about	ordering about /ˈɔːdəɹɪŋ ɐbˈaʊt/herumkommandierend
 ordering away	ordering away /ˈɔːdəɹɪŋ ɐwˈeɪ/fortschickend
 ordering axiom	ordering axiom /ˈɔːdəɹɪŋ ˈaksɪəm/Anordnungsaxiom <neut> [math.]
@@ -4636,7 +4636,7 @@ orderly officer	orderly officer /ˈɔːdəli ˈɒfɪsə/Ordonnanzoffizier <masc
 orderly offices	orderly offices /ˈɔːdəli ˈɒfɪsɪz/Schreibstuben <pl>
 orderly room	orderly room /ˈɔːdəli ɹˈuːm/Schreibstube <fem> [mil.]orderly room /ˈɔːdəli ɹˈuːm/Wachlokal <neut> [mil.]
 orderly rooms	orderly rooms /ˈɔːdəli ɹˈuːmz/Wachlokale <pl>
-orders	orders /ˈɔːdəz/Anordnungen <pl>, Befehle <pl>"on sb.'s orders"  - auf jds. Anordnungorders /ˈɔːdəz/Aufträge <pl>, Order <pl>orders /ˈɔːdəz/Bestellungen <pl>, Order <pl>orders /ˈɔːdəz/Bestellungen <pl>"follow-up orders"  - Folgebestellungen, nachfolgende Bestellungenorders /ˈɔːdəz/Kommandos <pl>
+orders	orders /ˈɔːdəz/Anordnungen <pl>, Befehle <pl>"on sb.'s orders"  - auf jds. Anordnungorders /ˈɔːdəz/Aufträge <pl>, Order <pl>orders /ˈɔːdəz/Bestellungen <pl>, Order <pl>orders /ˈɔːdəz/Bestellungen <pl>"follow-up orders"  - Folgebestellungen, nachfolgende Bestellungenorders /ˈɔːdəz/Kommandos <pl>orders /ˈɔːdəz/Rangstufen <pl>
 orders for payment	orders for payment /ˈɔːdəz fɔː pˈeɪmənt/Auszahlungsanweisungen <pl>, Kassenanweisungen <pl>, Kassaanweisungen <pl>
 orders for possession	orders for possession /ˈɔːdəz fɔː pəzˈɛʃən/Räumungsbefehle <pl>, Delogierungsbefehle <pl>
 orders of attachment	orders of attachment /ˈɔːdəz ɒv ɐtˈatʃmənt/Beschlagnahmeanordnungen <pl>, Beschlagnahmeverfügungen <pl>, Pfändungsbeschlüsse <pl>
@@ -4660,7 +4660,7 @@ ordinand	ordinand /ˈɔːdɪnˌand/Priesteramtskandidat <masc>, Weihekandidat <
 ordinands	ordinands /ˈɔːdɪnˌandz/Priesteramtskandidaten <pl>, Weihekandidaten <pl>, Ordinanden <pl>
 ordinarily	ordinarily /ˌɔːdɪnˈɛɹɪli/gewöhnlich <adv>
 ordinariness	ordinariness /ˈɔːdɪnəɹinəs/das Gewöhnliche <neut>, Gewöhnlichkeit <fem>
-ordinary	ordinary /ˈɔːdɪnəɹi/Wappenbild <neut>, Heroldsbild <neut>, Heroldsfigur <fem>, Heroldsstück <neut>Wappenkundeordinary /ˈɔːdɪnəɹi/einfach <adj> [cook.]Weingeschmackordinary /ˈɔːdɪnəɹi/ganz gewöhnlich, unfein, primitiv, ordinär <adj> [geh.]ordinary /ˈɔːdɪnəɹi/gewöhnlich, ganz normal, gemein [geh.] , alltäglich <adj>, Alltags…, für den Alltagnachgestelltordinary /ˈɔːdɪnəɹi/
+ordinary	ordinary /ˈɔːdɪnəɹi/Wappenbild <neut>, Heroldsbild <neut>, Heroldsfigur <fem>, Heroldsstück <neut>Wappenkundeordinary /ˈɔːdɪnəɹi/einfach <adj> [cook.]Weingeschmackordinary /ˈɔːdɪnəɹi/ganz gewöhnlich, unfein, primitiv, ordinär <adj> [geh.]ordinary /ˈɔːdɪnəɹi/gewöhnlich, ganz normal, gemein [geh.] , alltäglich <adj>, Alltags…, für den Alltagnachgestelltordinary /ˈɔːdɪnəɹi/ordinary /ˈɔːdɪnəɹi/ <adj>gewöhnlich <adj>
 ordinary annuity	ordinary annuity /ˈɔːdɪnəɹi ɐnjˈuːɪti/nachschüssige Rente, Postnumerando-Rente
 ordinary diligence	ordinary diligence /ˈɔːdɪnəɹi dˈɪlɪdʒəns/übliche Sorgfalt, Sorgfalt wie in eigenen Angelegenheiten
 ordinary directions	ordinary directions /ˈɔːdɪnəɹi daɪɹˈɛkʃənz/Nebenhimmelsrichtungen auf der Kompass-Skala
@@ -4863,13 +4863,13 @@ organisations	organisations /ˌɔːɡɐnaɪzˈeɪʃənz/Organisationen <pl>
 organise	organise /ˈɔːɡɐnˌaɪz/ <v>
 organise organize sth	organise / organize sth. /ˈɔːɡɐnˌaɪz ˈɔːɡənˌaɪz ˌɛstˌiːˈeɪtʃ/sich etw. einteilen <v, refl>Zeit, Geld
 organise sth	organise sth. /ˈɔːɡɐnˌaɪz ˌɛstˌiːˈeɪtʃ/in etw., etw. gliedern <v, trans>organise sth. /ˈɔːɡɐnˌaɪz ˌɛstˌiːˈeɪtʃ/ausrichten <v, trans> [ein Fest]a celebrationorganise sth. /ˈɔːɡɐnˌaɪz ˌɛstˌiːˈeɪtʃ/
-organised	organised /ˈɔːɡɐnˌaɪzd/aufgegliedert, untergliedert, gegliedertorganised /ˈɔːɡɐnˌaɪzd/ausgestaltetorganised /ˈɔːɡɐnˌaɪzd/ausgerichtetorganised /ˈɔːɡɐnˌaɪzd/mitgestaltetorganised /ˈɔːɡɐnˌaɪzd/organisiert, auf die Beine gestellt"well-organised"  - gut organisiert
+organised	organised /ˈɔːɡɐnˌaɪzd/aufgegliedert, untergliedert, gegliedertorganised /ˈɔːɡɐnˌaɪzd/ausgestaltetorganised /ˈɔːɡɐnˌaɪzd/ausgerichtetorganised /ˈɔːɡɐnˌaɪzd/mitgestaltetorganised /ˈɔːɡɐnˌaɪzd/organisiert, auf die Beine gestelltorganised /ˈɔːɡɐnˌaɪzd/organisierteorganised /ˈɔːɡɐnˌaɪzd/veranstaltete
 organised contrived	organised contrived /ˈɔːɡɐnˌaɪzd kəntɹˈaɪvd/veranstaltet
 organised crime coordinator	organised crime coordinator /ˈɔːɡɐnˌaɪzd kɹˈaɪm kəʊˈɔːdɪnˌeɪtə/ (OCC /ˈɒk/)OK-Ermittler <masc>
 organiser	organiser /ˈɔːɡɐnˌaɪzə/
 organisers	organisers /ˈɔːɡɐnˌaɪzəz/Organisatoren <pl>, Veranstalter <pl>
 organises	organises /ˈɔːɡɐnˌaɪzɪz/organisiertorganises /ˈɔːɡɐnˌaɪzɪz/veranstaltet
-organising	organising /ˈɔːɡɐnˌaɪzɪŋ/organising /ˈɔːɡɐnˌaɪzɪŋ/aufgliedernd, untergliedernd, gliederndorganising /ˈɔːɡɐnˌaɪzɪŋ/ausgestaltendorganising /ˈɔːɡɐnˌaɪzɪŋ/ausrichtendorganising /ˈɔːɡɐnˌaɪzɪŋ/mitgestaltend
+organising	organising /ˈɔːɡɐnˌaɪzɪŋ/organising /ˈɔːɡɐnˌaɪzɪŋ/aufgliedernd, untergliedernd, gliederndorganising /ˈɔːɡɐnˌaɪzɪŋ/ausgestaltendorganising /ˈɔːɡɐnˌaɪzɪŋ/ausrichtendorganising /ˈɔːɡɐnˌaɪzɪŋ/mitgestaltendorganising /ˈɔːɡɐnˌaɪzɪŋ/organisierend, auf die Beine stellendorganising /ˈɔːɡɐnˌaɪzɪŋ/veranstaltend
 organising ability	organising ability /ˈɔːɡɐnˌaɪzɪŋ ɐbˈɪləti/
 organising committee	organising committee /ˈɔːɡɐnˌaɪzɪŋ kəmˈɪti/
 organising committees	organising committees /ˈɔːɡɐnˌaɪzɪŋ kəmˈɪtiz/Organisationsausschüsse <pl>
@@ -4906,7 +4906,7 @@ organize	organize /ˈɔːɡənˌaɪz/ <v>organize /ˈɔːɡənˌaɪz/ <v>or
 organize a coup	organize a coup /ˈɔːɡənˌaɪz ɐ kˈuːp/putschen <v, intr> [pol.]
 organize a putsch	organize a putsch /ˈɔːɡənˌaɪz ɐ pˈʌtʃ/putschen <v, intr> [pol.]
 organize sth	organize sth. /ˈɔːɡənˌaɪz ˌɛstˌiːˈeɪtʃ/etw. nach (seinen) eigenen Vorstellungen gestaltenorganize sth. /ˈɔːɡənˌaɪz ˌɛstˌiːˈeɪtʃ/etw. aufgliedern, etw. untergliedernin etw., etw. gliedern <v, trans>organize sth. /ˈɔːɡənˌaɪz ˌɛstˌiːˈeɪtʃ/organize sth. /ˈɔːɡənˌaɪz ˌɛstˌiːˈeɪtʃ/etw. organisieren, etw. auf die Beine stellen <v, trans>
-organized	organized /ˈɔːɡənˌaɪzd/aufgegliedert, untergliedert, gegliedertorganized /ˈɔːɡənˌaɪzd/ausgestaltetorganized /ˈɔːɡənˌaɪzd/ausgerichtetorganized /ˈɔːɡənˌaɪzd/mitgestaltetorganized /ˈɔːɡənˌaɪzd/organisiert, auf die Beine gestellt"well-organized"  - gut organisiert
+organized	organized /ˈɔːɡənˌaɪzd/aufgegliedert, untergliedert, gegliedertorganized /ˈɔːɡənˌaɪzd/ausgestaltetorganized /ˈɔːɡənˌaɪzd/ausgerichtetorganized /ˈɔːɡənˌaɪzd/mitgestaltetorganized /ˈɔːɡənˌaɪzd/organisiert, auf die Beine gestelltorganized /ˈɔːɡənˌaɪzd/organisierteorganized /ˈɔːɡənˌaɪzd/veranstaltetorganized /ˈɔːɡənˌaɪzd/veranstaltete
 organized a coup	organized a coup /ˈɔːɡənˌaɪzd ɐ kˈuːp/geputscht
 organized a putsch	organized a putsch /ˈɔːɡənˌaɪzd ɐ pˈʌtʃ/geputscht
 organized crime	organized crime /ˈɔːɡənˌaɪzd kɹˈaɪm/ (OC /ˈɒk/)organisierte Kriminalität <fem>OK,  /ˌəʊkˈeɪ/ , organisiertes Verbrechen <neut>
@@ -4915,7 +4915,7 @@ organized strike	organized strike /ˈɔːɡənˌaɪzd stɹˈaɪk/organisierter 
 organizer	organizer /ˈɔːɡənˌaɪzə/
 organizers	organizers /ˈɔːɡənˌaɪzəz/Organisatoren <pl>, Veranstalter <pl>
 organizes	organizes /ˈɔːɡənˌaɪzɪz/organisiertorganizes /ˈɔːɡənˌaɪzɪz/veranstaltet
-organizing	organizing /ˈɔːɡənˌaɪzɪŋ/organizing /ˈɔːɡənˌaɪzɪŋ/aufgliedernd, untergliedernd, gliederndorganizing /ˈɔːɡənˌaɪzɪŋ/ausgestaltendorganizing /ˈɔːɡənˌaɪzɪŋ/ausrichtendorganizing /ˈɔːɡənˌaɪzɪŋ/mitgestaltend
+organizing	organizing /ˈɔːɡənˌaɪzɪŋ/organizing /ˈɔːɡənˌaɪzɪŋ/aufgliedernd, untergliedernd, gliederndorganizing /ˈɔːɡənˌaɪzɪŋ/ausgestaltendorganizing /ˈɔːɡənˌaɪzɪŋ/ausrichtendorganizing /ˈɔːɡənˌaɪzɪŋ/mitgestaltendorganizing /ˈɔːɡənˌaɪzɪŋ/organisierend, auf die Beine stellendorganizing /ˈɔːɡənˌaɪzɪŋ/veranstaltend
 organizing a coup	organizing a coup /ˈɔːɡənˌaɪzɪŋ ɐ kˈuːp/putschend
 organizing a putsch	organizing a putsch /ˈɔːɡənˌaɪzɪŋ ɐ pˈʌtʃ/putschend
 organizing ability	organizing ability /ˈɔːɡənˌaɪzɪŋ ɐbˈɪləti/Organisationstalent <neut>
@@ -5024,17 +5024,17 @@ orienteering	orienteering /ˌɔːɹiəntˈiəɹɪŋ/Orientierungslauf <masc> [s
 orienteerings	orienteerings /ˌɔːɹiəntˈiəɹɪŋz/Orientierungsläufe <pl>
 orienting	orienting /ˈɔːɹiəntɪŋ/ausrichtend, orientierend
 orienting yourself	orienting yourself /ˈɔːɹiəntɪŋ jɔːsˈɛlf/sich zurechtfindend, sich orientierend
-orifice	orifice /ˈɒɹɪfɪs/Abschlussorgan <neut> [techn.]orifice /ˈɒɹɪfɪs/Drosselblende <fem> [techn.]orifice /ˈɒɹɪfɪs/Düse <fem> [techn.]orifice /ˈɒɹɪfɪs/Durchgang <masc>orifice /ˈɒɹɪfɪs/Mündung <fem>
+orifice	orifice /ˈɒɹɪfɪs/Abschlussorgan <neut> [techn.]orifice /ˈɒɹɪfɪs/Drosselblende <fem> [techn.]orifice /ˈɒɹɪfɪs/Düse <fem> [techn.]orifice /ˈɒɹɪfɪs/Durchgang <masc>orifice /ˈɒɹɪfɪs/Mündung <fem>orifice /ˈɒɹɪfɪs/Öffnung <fem>, Ausflussöffnung <fem>, Ausguss <masc>, Austritt <masc>
 orifices	orifices /ˈɒɹɪfɪsɪz/Drosselblenden <pl>orifices /ˈɒɹɪfɪsɪz/Mündungen <pl>orifices /ˈɒɹɪfɪsɪz/Öffnungen <pl>, Ausflussöffnungen <pl>, Ausgüsse <pl>, Austritte <pl>
 orig	original /əɹˈɪdʒɪnəl/ (orig. /ˈɒɹɪɡ/)Original <neut>Orig.,  /ˈɒɹɪɡ/
 origami	origami /ˌɒɹɪɡˈɑːmi/Origami <neut>japanische Papierfaltkunst
 origanum	origanum /ˈɒɹɪɡˌanəm/Dost <masc> [bot.]Origanum
-origin	origin /ˈɒɹɪdʒˌɪn/"teenagers of peasant origin"  - Jugendliche bäuerlicher Herkunftorigin /ˈɒɹɪdʒˌɪn/Herkunft <fem>, Ursprung <masc>, Provenienz <fem> [geh.]von etw."be volcanic in origin"  - vulkanischen Ursprungs seinorigin /ˈɒɹɪdʒˌɪn/Ursprung <masc> [math.]origin /ˈɒɹɪdʒˌɪn/Ausgangsort <masc> [fin.]origin /ˈɒɹɪdʒˌɪn/Ursprungseigenschaft <fem>
+origin	origin /ˈɒɹɪdʒˌɪn/"teenagers of peasant origin"  - Jugendliche bäuerlicher Herkunftorigin /ˈɒɹɪdʒˌɪn/Herkunft <fem>, Ursprung <masc>, Provenienz <fem> [geh.]von etw."be volcanic in origin"  - vulkanischen Ursprungs seinorigin /ˈɒɹɪdʒˌɪn/Ursprung <masc> [math.]origin /ˈɒɹɪdʒˌɪn/Ausgangsort <masc> [fin.]origin /ˈɒɹɪdʒˌɪn/Ursprungseigenschaft <fem>origin /ˈɒɹɪdʒˌɪn/Ausgangspunkt <masc>
 origin declaration	origin declaration /ˈɒɹɪdʒˌɪn dˌɛkləɹˈeɪʃən/Ursprungserklärung <fem> [adm.]Zollrecht
 origin mineral	origin mineral /ˈɒɹɪdʒˌɪn mˈɪnəɹəl/primäres Mineral
 origin of man	origin of man /ˈɒɹɪdʒˌɪn ɒv mˈan/Abstammung des Menschen
 origin of ordinates	origin of ordinates /ˈɒɹɪdʒˌɪn ɒv ˈɔːdɪnəts/Koordinatenursprung <masc> [math.]
-original	original /əɹˈɪdʒɪnəl/ (orig. /ˈɒɹɪɡ/)Original <neut>Orig.,  /ˈɒɹɪɡ/original /əɹˈɪdʒɪnəl/Ur…original /əɹˈɪdʒɪnəl/Urschrift <fem>original /əɹˈɪdʒɪnəl/Ursprungs…original /əɹˈɪdʒɪnəl/eigenständig, originell, originär [geh.] , grundlegend neu <adj>"a highly original design"  - eine höchst originelle Formgebung
+original	original /əɹˈɪdʒɪnəl/ (orig. /ˈɒɹɪɡ/)Original <neut>Orig.,  /ˈɒɹɪɡ/original /əɹˈɪdʒɪnəl/Ur…original /əɹˈɪdʒɪnəl/Urschrift <fem>original /əɹˈɪdʒɪnəl/Ursprungs…original /əɹˈɪdʒɪnəl/eigenständig, originell, originär [geh.] , grundlegend neu <adj>original /əɹˈɪdʒɪnəl/original, originell, ursprünglich <adj>original /əɹˈɪdʒɪnəl/unbearbeitet <adj>original /əɹˈɪdʒɪnəl/ursprünglich, original <adj>, Ur…
 original accumulation	original accumulation /əɹˈɪdʒɪnəl ɐkjˌuːmjʊlˈeɪʃən/ursprüngliche Akkumulation
 original assets	original assets /əɹˈɪdʒɪnəl ˈasɛts/Anfangsvermögen <neut>
 original bill	original bill /əɹˈɪdʒɪnəl bˈɪl/Originalwechsel <masc>
@@ -5549,13 +5549,13 @@ ostler	ostler /ˈɒslə/Stallknecht <masc> [hist.]bes. in einer Gastwirtschaft
 ostpolitik	Ostpolitik /ˈɒstpəlˌɪtɪk/Ostpolitik <fem> [pol.]
 ostracise	ostracise /ˈɒstɹɐsˌaɪz/ <v>
 ostracise sth	ostracise sth. /ˈɒstɹɐsˌaɪz ˌɛstˌiːˈeɪtʃ/etw. ächten <v, trans>
-ostracised	ostracised /ˈɒstɹɐsˌaɪzd/geächtetostracised /ˈɒstɹɐsˌaɪzd/ächteteostracised /ˈɒstɹɐsˌaɪzd/ausgegrenztostracised /ˈɒstɹɐsˌaɪzd/grenzte ausostracised /ˈɒstɹɐsˌaɪzd/verfemt, verbannt
+ostracised	ostracised /ˈɒstɹɐsˌaɪzd/geächtetostracised /ˈɒstɹɐsˌaɪzd/ächteteostracised /ˈɒstɹɐsˌaɪzd/ausgegrenztostracised /ˈɒstɹɐsˌaɪzd/grenzte ausostracised /ˈɒstɹɐsˌaɪzd/verfemt, verbanntostracised /ˈɒstɹɐsˌaɪzd/verfemte, verbannte
 ostracises	ostracises /ˈɒstɹɐsˌaɪzɪz/ächtetostracises /ˈɒstɹɐsˌaɪzɪz/grenzt ausostracises /ˈɒstɹɐsˌaɪzɪz/verfemt, verbannt
 ostracising	ostracising /ˈɒstɹɐsˌaɪzɪŋ/ächtendostracising /ˈɒstɹɐsˌaɪzɪŋ/ausgrenzendostracising /ˈɒstɹɐsˌaɪzɪŋ/verfemend, verbannend
 ostracism	ostracism /ˈɒstɹɐsˌɪzəm/Scherbengericht <neut>ostracism /ˈɒstɹɐsˌɪzəm/Verbannung <fem>, Ächtung <fem>, Verfemung <fem>ostracism /ˈɒstɹɐsˌɪzəm/Ausgrenzung <fem>
 ostracization	ostracization /ˌɒstɹɐsaɪzˈeɪʃən/Ausgrenzung <fem>, Ächtung <fem> [soc.]
 ostracize	ostracize /ˈɒstɹɐsˌaɪz/ <v>
-ostracized	ostracized /ˈɒstɹɐsˌaɪzd/geächtetostracized /ˈɒstɹɐsˌaɪzd/ächteteostracized /ˈɒstɹɐsˌaɪzd/ausgegrenztostracized /ˈɒstɹɐsˌaɪzd/grenzte ausostracized /ˈɒstɹɐsˌaɪzd/verfemt, verbannt
+ostracized	ostracized /ˈɒstɹɐsˌaɪzd/geächtetostracized /ˈɒstɹɐsˌaɪzd/ächteteostracized /ˈɒstɹɐsˌaɪzd/ausgegrenztostracized /ˈɒstɹɐsˌaɪzd/grenzte ausostracized /ˈɒstɹɐsˌaɪzd/verfemt, verbanntostracized /ˈɒstɹɐsˌaɪzd/verfemte, verbannte
 ostracizes	ostracizes /ˈɒstɹɐsˌaɪzɪz/ächtetostracizes /ˈɒstɹɐsˌaɪzɪz/grenzt ausostracizes /ˈɒstɹɐsˌaɪzɪz/verfemt, verbannt
 ostracizing	ostracizing /ˈɒstɹɐsˌaɪzɪŋ/ächtendostracizing /ˈɒstɹɐsˌaɪzɪŋ/ausgrenzendostracizing /ˈɒstɹɐsˌaɪzɪŋ/verfemend, verbannend
 ostracon	ostracon /ˈɒstɹakən/Ostrakon <neut>Tonscherbe in der Archäologie
@@ -5672,7 +5672,7 @@ oustalets whitebellied sunbird	Oustalet's white-bellied sunbird /ˈaʊstalɪt ˈ
 ousted	ousted /ˈaʊstɪd/ausgeschlossen
 ouster	ouster /ˈaʊstə/ouster /ˈaʊstə/Ausbooten <neut>, Abservieren <neut>, Hinauswurf <masc>von jdm. aus einer gemeinsamen Wohnung/Unternehmung
 ousting	ousting /ˈaʊstɪŋ/Vertreibung <fem>, Verdrängung <fem>ousting /ˈaʊstɪŋ/ausschließend
-out	out /ˈaʊt/aus, vorbei, vorüber <adv>, zu Ende"before the day is out"  - bevor der Tag zu Ende istout /ˈaʊt/außen, hinaus, heraus, auswärts <adv>out /ˈaʊt/außerhalb <adv>von"live outside Leipzig"  - außerhalb von Leipzig wohnenout /ˈaʊt/auswärts <adv>"have a meal/meals out"  - auswärts essenout /ˈaʊt/draußen, außer Haus <adv>"out in the world"  - draußen in der Welt
+out	out /ˈaʊt/aus, vorbei, vorüber <adv>, zu Ende"before the day is out"  - bevor der Tag zu Ende istout /ˈaʊt/außen, hinaus, heraus, auswärts <adv>out /ˈaʊt/außerhalb <adv>von"live outside Leipzig"  - außerhalb von Leipzig wohnenout /ˈaʊt/auswärts <adv>"have a meal/meals out"  - auswärts essenout /ˈaʊt/draußen, außer Haus <adv>out /ˈaʊt/heraus <adv>
 out at heels	out at heels /ˈaʊt at hˈiːlz/verwahrlost, heruntergekommen, schäbig <adj>
 out front	out front /ˈaʊt fɹˈʌnt/im Zuschauerraumout front /ˈaʊt fɹˈʌnt/
 out here	out here /ˈaʊt hˈiə/heraus <adv>
@@ -5775,7 +5775,7 @@ outcome	outcome /ˈaʊtkʌm/Ergebnis <neut>, Auswirkung <fem>
 outcome of consideration	outcome of consideration /ˈaʊtkʌm ɒv kənsˌɪdəɹˈeɪʃən/Abwägungsergebnis <neut>
 outcompete sb	outcompete sb. /aʊtkəmpˈiːt ˌɛsbˈiː/jdn. aus dem Feld schlagen, jdn. verdrängen <v, trans>Konkurrenz
 outcries	outcries /ˈaʊtkɹaɪz/Aufschreie <pl>
-outcrop	outcrop /ˈaʊtkɹɒp/Aufschluss <masc> [geol.]  [min.]Stelle, an der Erz zutage tritt"annotation of an outcrop"  - Erläuterung eines Aufschlussesoutcrop /ˈaʊtkɹɒp/zutagetretende Ader, anstehende Ader, Ausgehendes <neut>, Aufschluss <masc>, Ausstrich <masc>, Ausbiss <masc>outcrop /ˈaʊtkɹɒp/Zutagetreten <neut>, Zutageliegen <neut>, Zutagestreichen <neut>, Ausstreichen <neut> [geol.]  [min.]von Erzen"outcropping of an ore vein"  - Zutagestreichen einer Erzaderoutcrop /ˈaʊtkɹɒp/ <v>zutage treten, zu Tage treten, sichtbar werden <v, intr> [geol.]  [min.]outcrop /ˈaʊtkɹɒp/ <v>anstehen, ausstreichen, ausbeißen <v, intr> [geol.]  [min.]"sub-outcrop"  - anstehende, aber überdeckte Ader
+outcrop	outcrop /ˈaʊtkɹɒp/Aufschluss <masc> [geol.]  [min.]Stelle, an der Erz zutage tritt"annotation of an outcrop"  - Erläuterung eines Aufschlussesoutcrop /ˈaʊtkɹɒp/zutagetretende Ader, anstehende Ader, Ausgehendes <neut>, Aufschluss <masc>, Ausstrich <masc>, Ausbiss <masc>outcrop /ˈaʊtkɹɒp/Zutagetreten <neut>, Zutageliegen <neut>, Zutagestreichen <neut>, Ausstreichen <neut> [geol.]  [min.]von Erzen"outcropping of an ore vein"  - Zutagestreichen einer Erzaderoutcrop /ˈaʊtkɹɒp/ <v>zutage treten, zu Tage treten, sichtbar werden <v, intr> [geol.]  [min.]outcrop /ˈaʊtkɹɒp/ <v>anstehen, ausstreichen, ausbeißen <v, intr> [geol.]  [min.]outcrop /ˈaʊtkɹɒp/ <v>ausstreichen <v, trans> [min.]
 outcrop spring	outcrop spring /ˈaʊtkɹɒp spɹˈɪŋ/Schichtquelle <fem> [geol.]
 outcrop springs	outcrop springs /ˈaʊtkɹɒp spɹˈɪŋz/Schichtquellen <pl>
 outcroping	outcroping /ˈaʊtkɹəʊpɪŋ/zutage tretend, zu Tage tretend, sichtbar werdend
@@ -5930,7 +5930,7 @@ outfitting	outfitting /ˈaʊtfɪtɪŋ/ausstattend, ausstaffierend
 outflank a rival	outflank a rival /aʊtflˈaŋk ɐ ɹˈaɪvəl/
 outflank sb	outflank sb. /aʊtflˈaŋk ˌɛsbˈiː/jdn. überflügeln <v, trans>
 outflank the enemy	outflank the enemy /aʊtflˈaŋk ðɪ ˈɛnəmi/den Feind an der Flanke umgehen <v, trans> [mil.]
-outflow	outflow /aʊtflˈəʊ/Abfluss <masc> [econ.]von / nach"outflow of goods"  - Abfluss von Waren, Warenabflussoutflow /aʊtflˈəʊ/Ausflussmenge <fem>, Ausfluss <masc> [techn.]aus einem Behälteroutflow /aʊtflˈəʊ/Ausfluss <masc> [geogr.]aus einem größeren Gewässeroutflow /aʊtflˈəʊ/Ausfluss <masc> [phys.]aus einem Behälteroutflow /aʊtflˈəʊ/Ausfluss <masc>, Fluss <masc>, Ausfließen <neut> [med.]z. B. der Galle
+outflow	outflow /aʊtflˈəʊ/Abfluss <masc> [econ.]von / nach"outflow of goods"  - Abfluss von Waren, Warenabflussoutflow /aʊtflˈəʊ/Ausflussmenge <fem>, Ausfluss <masc> [techn.]aus einem Behälteroutflow /aʊtflˈəʊ/Ausfluss <masc> [geogr.]aus einem größeren Gewässeroutflow /aʊtflˈəʊ/Ausfluss <masc> [phys.]aus einem Behälteroutflow /aʊtflˈəʊ/Ausfluss <masc>, Fluss <masc>, Ausfließen <neut> [med.]z. B. der Galleoutflow /aʊtflˈəʊ/Ausströmen <neut>, Ausfließen <neut>, Ausfluss <masc>, Ablauf <masc>outflow /aʊtflˈəʊ/Erguss <masc>, Erguß <masc> [alt]outflow /aʊtflˈəʊ/Wasserabfluss <masc>, Abfluss <masc>, Abflussmenge <fem> [envir.]abfließende Wassermenge in einem Fließgewässer/Kanaloutflow /aʊtflˈəʊ/ausströmende Flüssigkeit <fem>, Ausfluss <masc>
 outflow condenser	outflow condenser /aʊtflˈəʊ kəndˈɛnsə/Ablaufkondensator <masc>Brauerei
 outflow condensers	outflow condensers /aʊtflˈəʊ kəndˈɛnsəz/Ablaufkondensatoren <pl>
 outflow pipe	outflow pipe /aʊtflˈəʊ pˈaɪp/Abflussrohr <neut>, Ablaufrohr <neut>, Abzugsrohr <neut>, Ausflussrohr <neut>, Auslassrohr <neut>, Ausgussrohr <neut>, Abflussleitung <fem>
@@ -5949,7 +5949,7 @@ outgassed	outgassed /aʊtɡˈast/ausgegast
 outgassing	outgassing /aʊtɡˈasɪŋ/Gasabgabe <fem>, Ausgasen <neut>, Ausgasung <fem>Vakuumoutgassing /aʊtɡˈasɪŋ/ausgasend
 outgo	outgo /aʊtɡˈəʊ/ (outwent /aʊtwˈɛnt/ <>, outgone /aʊtɡˈɒn/ <>) <v>ausgehen, abfahren, auslaufen <v, intr>Schiffoutgo /aʊtɡˈəʊ/ (outwent /aʊtwˈɛnt/ <>, outgone /aʊtɡˈɒn/ <>) <v>überbieten, übertreffen <v, trans>
 outgo sb	outgo sb. /aʊtɡˈəʊ ˌɛsbˈiː/weiter gehen als jdm.
-outgoing	outgoing /aʊtɡˈəʊɪŋ/abgehend, abfahrend, auslaufend [naut.] , abfliegend <adj> [aviat.]  [transp.]"outbound/outgoing luggage"  - Abfluggepäckoutgoing /aʊtɡˈəʊɪŋ/ausgehend, abfahrend, auslaufendoutgoing /aʊtɡˈəʊɪŋ/ausgehend, Ausgangs… <adj> [adm.]  [telco.]outgoing /aʊtɡˈəʊɪŋ/gesellig, kontaktfreudig, extrovertiert <adj> [psych.]outgoing /aʊtɡˈəʊɪŋ/scheidend <adj> [adm.]Funktionsbezeichnung"the outgoing president"  - der scheidende Präsident
+outgoing	outgoing /aʊtɡˈəʊɪŋ/abgehend, abfahrend, auslaufend [naut.] , abfliegend <adj> [aviat.]  [transp.]"outbound/outgoing luggage"  - Abfluggepäckoutgoing /aʊtɡˈəʊɪŋ/ausgehend, abfahrend, auslaufendoutgoing /aʊtɡˈəʊɪŋ/ausgehend, Ausgangs… <adj> [adm.]  [telco.]outgoing /aʊtɡˈəʊɪŋ/gesellig, kontaktfreudig, extrovertiert <adj> [psych.]outgoing /aʊtɡˈəʊɪŋ/scheidend <adj> [adm.]Funktionsbezeichnungoutgoing /aʊtɡˈəʊɪŋ/überbietend, übertreffendoutgoing /aʊtɡˈəʊɪŋ/ <adj>aus dem Amt scheidend
 outgoing air	outgoing air /aʊtɡˈəʊɪŋ ˈeə/Abluft <fem>, Fortluft <fem>, Ausgangsluft <fem> [techn.]
 outgoing call	outgoing call /aʊtɡˈəʊɪŋ kˈɔːl/ausgehender/abgehender Anruf, ausgehendes Gespräch
 outgoing current	outgoing current /aʊtɡˈəʊɪŋ kˈʌɹənt/auslaufender Strom
@@ -6015,7 +6015,7 @@ outlaws	outlaws /ˈaʊtlɔːz/Geächteten <pl>, Geächteteoutlaws /ˈaʊtlɔ
 outlay	outlay /ˈaʊtleɪ/Aufwand <masc>, Aufwendungen <pl>, Kostenaufwand <masc>, Kosten <pl>"recoup one's outlay"  - die Auslagen hereinwirtschaftenoutlay /ˈaʊtleɪ/Auszahlungen <pl> [econ.]  [adm.]Investitionsrechnung
 outlaying	outlaying /ˈaʊtleɪɪŋ/ausgebend
 outlays	outlays /ˈaʊtleɪz/Auslagen <pl>, Spesen <pl>, Unkosten <pl> [fin.]
-outlet	outlet /ˈaʊtlɛt/Abflussstelle <fem>, Abfluss <masc> [geogr.]eines Gewässers"on the outlet from the lake"  - am Abfluss des Seesoutlet /ˈaʊtlɛt/Abzugsgraben <masc>, Ablaufrinne <fem>Wasserbauoutlet /ˈaʊtlɛt/Ausguss <masc>outlet /ˈaʊtlɛt/Auslass <masc>, Ausflussöffnung <fem>, Ablauf <masc>, Ablass <masc>Vorrichtungoutlet /ˈaʊtlɛt/Auslauf <masc>einer Rohrleitung"outlet with shutter"  - Auslauf mit Schieber
+outlet	outlet /ˈaʊtlɛt/Abflussstelle <fem>, Abfluss <masc> [geogr.]eines Gewässers"on the outlet from the lake"  - am Abfluss des Seesoutlet /ˈaʊtlɛt/Abzugsgraben <masc>, Ablaufrinne <fem>Wasserbauoutlet /ˈaʊtlɛt/Ausguss <masc>outlet /ˈaʊtlɛt/Auslass <masc>, Ausflussöffnung <fem>, Ablauf <masc>, Ablass <masc>Vorrichtungoutlet /ˈaʊtlɛt/Auslauf <masc>einer Rohrleitungoutlet /ˈaʊtlɛt/Durchlass <masc>, Abzug <masc>outlet /ˈaʊtlɛt/Fabrikverkauf <masc>, Fabriksverkauf <masc>, Fabrikladen <masc>, Werksverkauf <masc> [econ.]outlet /ˈaʊtlɛt/Verkaufsstelle <fem>, Vertriebsstelle <fem>, Vertriebspunkt <masc> [econ.]outlet /ˈaʊtlɛt/outlet /ˈaʊtlɛt/Ausfluss <masc>, Ausfluß <fem> [alt]
 outlet camshaft	outlet camshaft /ˈaʊtlɛt kˈamʃaft/Auslassnockenwelle <fem> [techn.]
 outlet dam	outlet dam /ˈaʊtlɛt dˈam/Auslaufsperre <fem>, Abschlusssperre <fem>
 outlet filter	outlet filter /ˈaʊtlɛt fˈɪltə/Austrittsfilter <masc>
@@ -6042,12 +6042,12 @@ outlet structure	outlet structure /ˈaʊtlɛt stɹˈʌktʃə/Auslaufbauwerk <ne
 outlet temperature	outlet temperature /ˈaʊtlɛt tˈɛmpɹɪtʃə/Austrittstemperatur <fem> [techn.]
 outlet valve	outlet valve /ˈaʊtlɛt vˈalv/Auslassventil <neut>, Ablassventil <neut> [techn.]
 outlet valves	outlet valves /ˈaʊtlɛt vˈalvz/Auslassventile <pl>, Ablassventile <pl>
-outlets	outlets /ˈaʊtlɛts/Abflussstellen <pl>, Abflüsse <pl>outlets /ˈaʊtlɛts/Abzugsgräben <pl>, Ablaufrinnen <pl>outlets /ˈaʊtlɛts/Ausläufe <pl>outlets /ˈaʊtlɛts/Fabrikverkäufe <pl>, Fabriksverkäufe <pl>, Fabrikläden <pl>, Werksverkäufe <pl>outlets /ˈaʊtlɛts/Verkaufsstellen <pl>, Vertriebsstellen <pl>, Vertriebspunkte <pl>
+outlets	outlets /ˈaʊtlɛts/Abflussstellen <pl>, Abflüsse <pl>outlets /ˈaʊtlɛts/Abzugsgräben <pl>, Ablaufrinnen <pl>outlets /ˈaʊtlɛts/Ausläufe <pl>outlets /ˈaʊtlɛts/Fabrikverkäufe <pl>, Fabriksverkäufe <pl>, Fabrikläden <pl>, Werksverkäufe <pl>outlets /ˈaʊtlɛts/Verkaufsstellen <pl>, Vertriebsstellen <pl>, Vertriebspunkte <pl>outlets /ˈaʊtlɛts/Wandsteckdosen <pl>, Steckdosen <pl>, Dosen <pl>
 outlier	outlier /ˈaʊtlˌaɪə/Ausreißer <masc> [statist.]Sonderfall"high/low outlier"  - Ausreißer nach oben/untenoutlier /ˈaʊtlˌaɪə/Ausreißer <masc> [techn.]Ausschussoutlier /ˈaʊtlˌaɪə/Zeugenberg <masc>, Ausliegerberg <masc> [geol.]
 outlier test	outlier test /ˈaʊtlˌaɪə tˈɛst/Ausreißertest <masc>
 outlier tests	outlier tests /ˈaʊtlˌaɪə tˈɛsts/Ausreißertests <pl>
 outliers	outliers /ˈaʊtlˌaɪəz/Ausreißer <pl>outliers /ˈaʊtlˌaɪəz/Zeugenberge <pl>, Ausliegerberge <pl>
-outline	outline /ˈaʊtlaɪn/Abriss <masc>, Grundriss <masc>outline /ˈaʊtlaɪn/Auszug <masc>, Abriss <masc>eines Buchesoutline /ˈaʊtlaɪn/Entwurf <masc>, Textentwurf ([+ gen]) <masc>of sth.outline /ˈaʊtlaɪn/eines Dokumentsoutline /ˈaʊtlaɪn/Grundzug <masc>, Abriss <masc>
+outline	outline /ˈaʊtlaɪn/Abriss <masc>, Grundriss <masc>outline /ˈaʊtlaɪn/Auszug <masc>, Abriss <masc>eines Buchesoutline /ˈaʊtlaɪn/Entwurf <masc>, Textentwurf ([+ gen]) <masc>of sth.outline /ˈaʊtlaɪn/eines Dokumentsoutline /ˈaʊtlaɪn/Grundzug <masc>, Abriss <masc>outline /ˈaʊtlaɪn/Inhaltsübersicht <fem>outline /ˈaʊtlaɪn/Kürzel <neut>, Sigel <neut>, Sigle <neut>outline /ˈaʊtlaɪn/Umriss <masc>, Umrisslinie <fem>, Kontur <fem>, Silhouette <fem>, Profil <neut>outline /ˈaʊtlaɪn/ <v>darlegen, darstellen, umschreiben <v, trans>outline /ˈaʊtlaɪn/ <v>skizzieren, umreißen, einen Überblick geben <v, trans>outline /ˈaʊtlaɪn/ <v>umreißen <v, trans>, den Umriss zeichnen
 outline agreement	outline agreement /ˈaʊtlaɪn ɐɡɹˈiːmənt/Rahmenvereinbarung <fem>
 outline agreements	outline agreements /ˈaʊtlaɪn ɐɡɹˈiːmənts/Rahmenvereinbarungen <pl>
 outline building application	outline building application /ˈaʊtlaɪn bˈɪldɪŋ ˌaplɪkˈeɪʃən/Bauvoranfrage <fem>"outline building applications"  - Bauvoranfragen
@@ -6148,7 +6148,7 @@ outpouchings	outpouchings /aʊtpˈaʊtʃɪŋz/Schleimhautausstülpungen <pl>, S
 outpour	outpour /aʊtpˈɔː/Erguss <masc>, Erguß <masc> [alt]
 outpouring	outpouring /aʊtpˈɔːɹɪŋ/Ausströmen <neut>, Ausströmung <fem>outpouring /aʊtpˈɔːɹɪŋ/Erguss <masc>, Erguß <masc> [alt]outpouring /aʊtpˈɔːɹɪŋ/Gefühlsäußerung <fem>
 outpourings	outpourings /aʊtpˈɔːɹɪŋz/Ausströmungen <pl>outpourings /aʊtpˈɔːɹɪŋz/Ergüsse <pl>
-output	output /ˈaʊtpʊt/Abtrieb <masc> [auto]Getriebeoutput /ˈaʊtpʊt/Ausgabe <fem> [comp.]eines Programms"real-time output"  - Echtzeitausgabeoutput /ˈaʊtpʊt/Ausgang <masc> [electr.]of a circuit or deviceoutput /ˈaʊtpʊt/Ausstoß <masc>, Ausschüttung <fem> [biol.]  [envir.]output /ˈaʊtpʊt/Austrag <masc> [envir.]
+output	output /ˈaʊtpʊt/Abtrieb <masc> [auto]Getriebeoutput /ˈaʊtpʊt/Ausgabe <fem> [comp.]eines Programms"real-time output"  - Echtzeitausgabeoutput /ˈaʊtpʊt/Ausgang <masc> [electr.]of a circuit or deviceoutput /ˈaʊtpʊt/Ausstoß <masc>, Ausschüttung <fem> [biol.]  [envir.]output /ˈaʊtpʊt/Austrag <masc> [envir.]output /ˈaʊtpʊt/Fertigungsmenge <fem>, Produktionsmenge <fem>, Produktionsvolumen <neut>, Fertigungsleistung <fem>, Produktionsleistung <fem>, Produktion <fem>, Ausstoß <masc> [econ.]eines Wirtschaftssektors/Betriebsoutput /ˈaʊtpʊt/Fördergut <neut> [min.]output /ˈaʊtpʊt/Wirkleistungsabgabe <fem>, Leistungsabgabe <fem>, Leistung <fem> [abgegebene] , Ausgangsleistung <fem> [electr.]output /ˈaʊtpʊt/ (output /ˈaʊtpʊt/ <>, outputted /ˈaʊtpʌtɪd/ <>, output /ˈaʊtpʊt/ <>, outputted /ˈaʊtpʌtɪd/ <>) <v>ausgeben <v, trans>output /ˈaʊtpʊt/ausgegebenoutput /ˈaʊtpʊt/Ertrag <masc>
 output accounting	output accounting /ˈaʊtpʊt ɐkˈaʊntɪŋ/Leistungsrechnung <fem> [fin.]
 output cost	output cost /ˈaʊtpʊt kˈɒst/Herstellungskosten <pl>, Herstellkosten <pl>, Fertigungskosten <pl>, Produktionskosten <pl> [econ.]s
 output curve	output curve /ˈaʊtpʊt kˈɜːv/Leistungskurve <fem>
@@ -6253,7 +6253,7 @@ outshined	outshine sth. /aʊtʃˈaɪn ˌɛstˌiːˈeɪtʃ/ (outshined /aʊtʃˈa
 outshines	outshines /aʊtʃˈaɪnz/überstrahlt"The supernova outshines all the other stars in its galaxy."  - Die Supernova überstrahlt alle anderen Sterne in ihrer Galaxie.
 outshining	outshining /aʊtʃˈaɪnɪŋ/überstrahlend
 outshone	outshine sth. /aʊtʃˈaɪn ˌɛstˌiːˈeɪtʃ/ (outshined /aʊtʃˈaɪnd/ <>, outshone /aʊtʃˈɒn/ <>, outshined /aʊtʃˈaɪnd/ <>, outshone /aʊtʃˈɒn/ <>)etw. überstrahlen <v, trans> [phys.]outshone /aʊtʃˈɒn/überstrahltoutshone /aʊtʃˈɒn/überstrahlteoutshine sb. /aʊtʃˈaɪn ˌɛsbˈiː/ (outshined /aʊtʃˈaɪnd/ <>, outshone /aʊtʃˈɒn/ <>, outshined /aʊtʃˈaɪnd/ <>, outshone /aʊtʃˈɒn/ <>)jdn. übertreffen, jdn. überragen, jdn. in den Schatten stellen, jdn. in die Tasche stecken <v, trans>
-outside	outside /aʊtsˈaɪd/Äußere <neut>, Außenseite <fem>outside /aʊtsˈaɪd/im Freien, unter freiem Himmel [geh.]outside /aʊtsˈaɪd/außen <adv>outside /aʊtsˈaɪd/außerbörslich <adj>, außerhalb der Börse [fin.]nachgestelltoutside /aʊtsˈaɪd/außerhalb ([+ gen]) <prep>"out of/outside office hours"  - außerhalb der Bürozeiten
+outside	outside /aʊtsˈaɪd/Äußere <neut>, Außenseite <fem>outside /aʊtsˈaɪd/im Freien, unter freiem Himmel [geh.]outside /aʊtsˈaɪd/außen <adv>outside /aʊtsˈaɪd/außerbörslich <adj>, außerhalb der Börse [fin.]nachgestelltoutside /aʊtsˈaɪd/außerhalb ([+ gen]) <prep>outside /aʊtsˈaɪd/außerhalb <adv>vonoutside /aʊtsˈaɪd/draußen <adv>, im Freien, buten [Norddt.]
 outside air	outside air /aʊtsˈaɪd ˈeə/Außenluft <fem>
 outside air temperature	outside air temperature /aʊtsˈaɪd ˈeə tˈɛmpɹɪtʃə/ (oat /ˈəʊt/)Außentemperatur <fem> [meteo.]"outside air temperatures"  - Außentemperaturen
 outside bend	outside bend /aʊtsˈaɪd bˈɛnd/Außenkurve <fem> [auto]
@@ -6463,7 +6463,7 @@ ovenfresh	oven-fresh /ˈʌvən fɹˈɛʃ/ofenfrisch <adj>, frisch aus dem Ofen
 ovenproof	ovenproof /ˈʌvənpɹˌuːf/ofenfest, feuerfest <adj>"an ovenproof baking tin"  - eine feuerfeste Backform
 ovens	ovens /ˈʌvənz/Backöfen <pl>, Öfen <pl>, Backröhren <pl>, Röhren <pl>, Backrohre <pl>, Rohre <pl>ovens /ˈʌvənz/Öfen <pl>
 ovenware	ovenware /ˈʌvənwˌeə/hitzefestes Geschirr <neut>
-over	over- /ˈəʊvə/Über…over /ˈəʊvə/aus, vorbei, vorüber <adv>, zu Ende"So you think it's all over?"  - Du glaubst also, es ist alles vorbei?over /ˈəʊvə/darüber, quer darüber, hinüber, herüber, quer durch <adv>over /ˈəʊvə/gegenüber jdm./einer Sache <prep>in Bezug auf"have an advantage over the pursuer"  - gegenüber dem Verfolger im Vorteil seinover /ˈəʊvə/herüber, rüber <adv>
+over	over- /ˈəʊvə/Über…over /ˈəʊvə/aus, vorbei, vorüber <adv>, zu Ende"So you think it's all over?"  - Du glaubst also, es ist alles vorbei?over /ˈəʊvə/darüber, quer darüber, hinüber, herüber, quer durch <adv>over /ˈəʊvə/gegenüber jdm./einer Sache <prep>in Bezug auf"have an advantage over the pursuer"  - gegenüber dem Verfolger im Vorteil seinover /ˈəʊvə/herüber, rüber <adv>over /ˈəʊvə/länger alszeitlichover /ˈəʊvə/über ([wo?+ dat]) <prep>where or where to?over /ˈəʊvə/über ([+ acc]) <prep>zeitlichover /ˈəʊvə/über, hinüber, herüber, drüben <adv>over /ˈəʊvə/übrig <adv>
 over again	over again /ˌəʊvəɹ ɐɡˈɛn/nochmals <adv>
 over and over	over and over /ˌəʊvəɹ and ˈəʊvə/immer wieder
 over breakfast	over breakfast /ˌəʊvə bɹˈɛkfəst/beim Frühstück
@@ -6499,7 +6499,7 @@ overacts	overacts /ˌəʊvəɹˈakts/reagiert über
 overadaptation	over-adaptation /ˌəʊvəɹ ˌadaptˈeɪʃən/Überformung <fem>
 overage	overage /ˈəʊvəɹˌeɪdʒ/Überschuss <masc>overage /ˈəʊvəɹˌeɪdʒ/veraltet, überholt, überaltert <adj>, zu alt
 overaged	overaged /ˌəʊvəɹˈeɪdʒd/abgebaut <adj> [cook.]Weingeschmackoveraged /ˌəʊvəɹˈeɪdʒd/überaltert <adj>overaged /ˌəʊvəɹˈeɪdʒd/veraltet, überholt, überaltert <adj>, zu alt
-overall	overall /ˌəʊvəɹˈɔːl/overall /ˌəʊvəɹˈɔːl/Außen…over-all /ˌəʊvəɹ ˈɔːl/Gesamt…overall /ˌəʊvəɹˈɔːl/Kittelschürze <fem>overall /ˌəʊvəɹˈɔːl/alles in allem, insgesamt gesehen/betrachtet, insgesamt, im Ganzen gesehen, im Gesamten gesehen [geh.] , gesamthaft [Schw.] , alles zusammengenommen <adv> [ugs.]"She made a few mistakes but did well overall."  - Sie hat ein paar Fehler gemacht, sich aber insgesamt gut geschlagen.
+overall	overall /ˌəʊvəɹˈɔːl/overall /ˌəʊvəɹˈɔːl/Außen…over-all /ˌəʊvəɹ ˈɔːl/Gesamt…overall /ˌəʊvəɹˈɔːl/Kittelschürze <fem>overall /ˌəʊvəɹˈɔːl/alles in allem, insgesamt gesehen/betrachtet, insgesamt, im Ganzen gesehen, im Gesamten gesehen [geh.] , gesamthaft [Schw.] , alles zusammengenommen <adv> [ugs.]overall /ˌəʊvəɹˈɔːl/allgemein <adj>, Gesamt…overall /ˌəʊvəɹˈɔːl/insgesamt, im Gesamten [veraltend] , zusammen [ugs.]  [alles] , summa summarum [geh.] , gesamthaft <adv> [Schw.]overall /ˌəʊvəɹˈɔːl/überhaupt <adv>ganz allgemein
 overall account	overall account /ˌəʊvəɹˈɔːl ɐkˈaʊnt/Gesamtrechnung <fem> [fin.]
 overall accounts	overall accounts /ˌəʊvəɹˈɔːl ɐkˈaʊnts/Gesamtrechnungen <pl>overall accounts /ˌəʊvəɹˈɔːl ɐkˈaʊnts/Gesamtrechnungskonten <pl>
 overall agreement	overall agreement /ˌəʊvəɹˈɔːl ɐɡɹˈiːmənt/Globalabkommen <neut> [pol.]
@@ -6604,7 +6604,7 @@ overbearance	overbearance /ˌəʊvəbˈeəɹəns/Anmaßung <fem>
 overbearing	overbearing /ˌəʊvəbˈeəɹɪŋ/anmaßend, herrisch <adj>
 overbearingly	overbearingly /ˌəʊvəbˈeəɹɪŋli/anmaßend <adv>overbearingly /ˌəʊvəbˈeəɹɪŋli/ <adv>herrisch <adv>
 overbelt magnetic separator	overbelt magnetic separator /ˌəʊvəbˈɛlt maɡnˈɛtɪk sˈɛpəɹˌeɪtə/Überbandmagnetabscheider <masc> [techn.]"overbelt magnetic separators"  - Überbandmagnetabscheider
-overbid	overbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>mehr bieten, ein höheres Angebot machenoverbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>überbieten <v, trans>bei einer Auktionoverbid /ˌəʊvəbˈɪd/überbotenoverbid /ˌəʊvəbˈɪd/überbotoverbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>überreizen <v, trans>
+overbid	overbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>mehr bieten, ein höheres Angebot machenoverbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>überbieten <v, trans>bei einer Auktionoverbid /ˌəʊvəbˈɪd/überbotenoverbid /ˌəʊvəbˈɪd/überbotoverbid /ˌəʊvəbˈɪd/ (overbid /ˌəʊvəbˈɪd/ <>, overbid /ˌəʊvəbˈɪd/ <>) <v>überreizen <v, trans>overbid /ˌəʊvəbˈɪd/überreizt
 overbidding	overbidding /ˌəʊvəbˈɪdɪŋ/überbietendoverbidding /ˌəʊvəbˈɪdɪŋ/überreizend
 overbids	overbids /ˌəʊvəbˈɪdz/überbietet
 overbite	overbite /ˌəʊvəbˈaɪt/Überbiss <masc>, Vorbiss <masc>
@@ -6668,7 +6668,7 @@ overclouded	overclouded /ˌəʊvəklˈaʊdɪd/sich bewölkt
 overclouding	overclouding /ˌəʊvəklˈaʊdɪŋ/sich bewölkend
 overcoat	overcoat /ˈəʊvəkˌəʊt/warmer Wettermantel
 overcomb	overcomb /ˌəʊvəkˈəʊm/ <v>die restlichen Haare über Kahlstellen kämmen [sich]
-overcome	overcome /ˌəʊvəkˈʌm/ <v>herüber kommen <v, intr>overcome /ˌəʊvəkˈʌm/herüber gekommenovercome /ˌəʊvəkˈʌm/ (overcame /ˌəʊvəkˈeɪm/ <>, overcome /ˌəʊvəkˈʌm/ <>) <v>überwältigen <v, trans>overcome /ˌəʊvəkˈʌm/überwältigtovercome /ˌəʊvəkˈʌm/ (overcame /ˌəʊvəkˈeɪm/ <>, overcome /ˌəʊvəkˈʌm/ <>) <v>überwinden, überstehen, bewältigen <v, trans>"he/she overcomes"  - er/sie überwindet, er/sie übersteht, er/sie bewältigt
+overcome	overcome /ˌəʊvəkˈʌm/ <v>herüber kommen <v, intr>overcome /ˌəʊvəkˈʌm/herüber gekommenovercome /ˌəʊvəkˈʌm/ (overcame /ˌəʊvəkˈeɪm/ <>, overcome /ˌəʊvəkˈʌm/ <>) <v>überwältigen <v, trans>overcome /ˌəʊvəkˈʌm/überwältigtovercome /ˌəʊvəkˈʌm/ (overcame /ˌəʊvəkˈeɪm/ <>, overcome /ˌəʊvəkˈʌm/ <>) <v>überwinden, überstehen, bewältigen <v, trans>overcome /ˌəʊvəkˈʌm/überwunden, überstanden, bewältigt
 overcomes	overcomes /ˌəʊvəkˈʌmz/überwältigt
 overcoming	overcoming /ˌəʊvəkˈʌmɪŋ/Überwindung <fem>overcoming /ˌəʊvəkˈʌmɪŋ/überwältigendovercoming /ˌəʊvəkˈʌmɪŋ/überwindend, überstehend, bewältigend
 overcoming the crisis	overcoming the crisis /ˌəʊvəkˈʌmɪŋ ðə kɹˈaɪsɪs/Krisenbewältigung <fem>
@@ -6840,7 +6840,7 @@ overflight permission	overflight permission /ˌəʊvəflˈaɪt pəmˈɪʃən/Ü
 overflight permissions	overflight permissions /ˌəʊvəflˈaɪt pəmˈɪʃənz/Überflugrechte <pl>
 overflight right	overflight right /ˌəʊvəflˈaɪt ɹˈaɪt/Überflugrecht <neut>
 overflight rights	overflight rights /ˌəʊvəflˈaɪt ɹˈaɪts/Überflugrechte <pl>
-overflow	overflow /ˌəʊvəflˈəʊ/Hochwasserüberlauf <masc>, Hochwasserentlastungsanlage <fem>, Hochwasserentlastung <fem> [ugs.]eines Dammes/Rückhaltebeckensoverflow /ˌəʊvəflˈəʊ/Überfall <masc>Absturz von Wasser über die Krone eines Wasserbauwerksoverflow /ˌəʊvəflˈəʊ/Überfallbauwerk <neut>, Überfall <masc>Wasserbauoverflow /ˌəʊvəflˈəʊ/Überlauf <masc>overflow /ˌəʊvəflˈəʊ/Überlaufen <neut>
+overflow	overflow /ˌəʊvəflˈəʊ/Hochwasserüberlauf <masc>, Hochwasserentlastungsanlage <fem>, Hochwasserentlastung <fem> [ugs.]eines Dammes/Rückhaltebeckensoverflow /ˌəʊvəflˈəʊ/Überfall <masc>Absturz von Wasser über die Krone eines Wasserbauwerksoverflow /ˌəʊvəflˈəʊ/Überfallbauwerk <neut>, Überfall <masc>Wasserbauoverflow /ˌəʊvəflˈəʊ/Überlauf <masc>overflow /ˌəʊvəflˈəʊ/Überlaufen <neut>overflow /ˌəʊvəflˈəʊ/Überschuss <masc>overflow /ˌəʊvəflˈəʊ/Überströmen <neut>, Überströmung <fem>bei einem Wasserbauwerkoverflow /ˌəʊvəflˈəʊ/ <v>über die Ufer treten, ausufern, übertreten <v, intr> [veraltet]  [envir.]Fließgewässeroverflow /ˌəʊvəflˈəʊ/ <v>überlaufen, überfließen <v, intr>overflow /ˌəʊvəflˈəʊ/ <v>überschwemmen, überlaufen lassen <v, trans>
 overflow channel	overflow channel /ˌəʊvəflˈəʊ tʃˈanəl/Hochwassergerinne <neut>
 overflow its banks	overflow its banks /ˌəʊvəflˈəʊ ɪts bˈaŋks/über die Ufer treten, ausufern, übertreten <v, intr> [veraltet]  [envir.]Fließgewässer
 overflow pipe	overflow pipe /ˌəʊvəflˈəʊ pˈaɪp/Überlaufrohr <neut>
@@ -6853,7 +6853,7 @@ overflow trap	overflow trap /ˌəʊvəflˈəʊ tɹˈap/Überlaufschutz <masc>W
 overflow valve	overflow valve /ˌəʊvəflˈəʊ vˈalv/Überströmventil <neut> [techn.]overflow valve /ˌəʊvəflˈəʊ vˈalv/Überlaufventil <neut>
 overflow valves	overflow valves /ˌəʊvəflˈəʊ vˈalvz/Überströmventile <pl>
 overflow weir	overflow weir /ˌəʊvəflˈəʊ wˈiə/Überfallwehr <neut>, Überlaufwehr <neut>
-overflowed	overflowed /ˌəʊvəflˈəʊd/über die Ufer getreten, ausgeufert, übertretenoverflowed /ˌəʊvəflˈəʊd/geflutetoverflowed /ˌəʊvəflˈəʊd/übergelaufen, überflossenoverflowed /ˌəʊvəflˈəʊd/lief überoverflowed /ˌəʊvəflˈəʊd/überschwemmt, überlaufen lassen
+overflowed	overflowed /ˌəʊvəflˈəʊd/über die Ufer getreten, ausgeufert, übertretenoverflowed /ˌəʊvəflˈəʊd/geflutetoverflowed /ˌəʊvəflˈəʊd/übergelaufen, überflossenoverflowed /ˌəʊvəflˈəʊd/lief überoverflowed /ˌəʊvəflˈəʊd/überschwemmt, überlaufen lassenoverflowed /ˌəʊvəflˈəʊd/überströmt
 overflowing	overflowing /ˌəʊvəflˈəʊɪŋ/über die Ufer tretend, ausufernd, übertretendoverflowing /ˌəʊvəflˈəʊɪŋ/flutendoverflowing /ˌəʊvəflˈəʊɪŋ/überlaufend, überfließendoverflowing /ˌəʊvəflˈəʊɪŋ/überschwemmend, überlaufen lassendoverflowing /ˌəʊvəflˈəʊɪŋ/überströmend
 overflown	overfly /ˌəʊvəflˈaɪ/ (overflew /ˌəʊvəflˈuː/ <>, overflown /ˌəʊvəflˈəʊn/ <>) <v>überfliegen <v, trans>overflown /ˌəʊvəflˈəʊn/überflogen
 overflows	overflows /ˌəʊvəflˈəʊz/läuft über
@@ -7039,17 +7039,17 @@ overlain	overlie sth. /ˌəʊvəlˈaɪ ˌɛstˌiːˈeɪtʃ/ (overlay /ˌəʊvəl
 overland	overland /ˌəʊvəlˈand/auf dem Landweg
 overland flow	overland flow /ˌəʊvəlˈand flˈəʊ/oberirdischer Abfluss, Oberflächenabfluss <masc>, Flächenabfluss <masc>overland flow /ˌəʊvəlˈand flˈəʊ/Bodenerosion durch diffusen Regenwassertransport, Flächenerosion durch abfließendes Regenwasser [geol.]
 overland transport	overland transport /ˌəʊvəlˈand tɹˈanspɔːt/Landweg <masc> [transp.]ation
-overlap	overlap /ˌəʊvəlˈap/Blockschutzstrecke <fem>Bahnoverlap /ˌəʊvəlˈap/Überlappung <fem>overlap /ˌəʊvəlˈap/Überschneidung <fem>overlap /ˌəʊvəlˈap/Überstand <masc>, Deckfläche am Schieber [techn.]Dampfmaschineoverlap /ˌəʊvəlˈap/ <v>transgredieren <v> [min.]
+overlap	overlap /ˌəʊvəlˈap/Blockschutzstrecke <fem>Bahnoverlap /ˌəʊvəlˈap/Überlappung <fem>overlap /ˌəʊvəlˈap/Überschneidung <fem>overlap /ˌəʊvəlˈap/Überstand <masc>, Deckfläche am Schieber [techn.]Dampfmaschineoverlap /ˌəʊvəlˈap/ <v>transgredieren <v> [min.]overlap /ˌəʊvəlˈap/ <v>übergreifen <v, intr>overlap /ˌəʊvəlˈap/ <v>sich überlappen, sich teilweise überdecken <v, refl>overlap /ˌəʊvəlˈap/ <v>sich überschneiden <v, refl>overlap /ˌəʊvəlˈap/Überlappung <fem> [geol.]
 overlap closure	overlap closure /ˌəʊvəlˈap klˈəʊʒə/Hotelverschluss <masc> [textil.]bei Bettwäschebezügen
 overlap fault	overlap fault /ˌəʊvəlˈap fˈɒlt/Überschiebung <fem>, Aufschiebung <fem> [geol.]Verwerfungsformoverlap fault /ˌəʊvəlˈap fˈɒlt/Faltenverwerfung <fem> [geol.]overlap fault /ˌəʊvəlˈap fˈɒlt/Überlappung <fem> [geol.]
 overlap sth	overlap sth. /ˌəʊvəlˈap ˌɛstˌiːˈeɪtʃ/etw. überlappen, etw. teilweise überdecken <v, trans>
 overlaping	overlaping /ˌəʊvəlˈeɪpɪŋ/transgredierend
 overlapped	overlapped /ˌəʊvəlˈapt/transgrediertoverlapped /ˌəʊvəlˈapt/übergegriffenoverlapped /ˌəʊvəlˈapt/griff überoverlapped /ˌəʊvəlˈapt/überlappt, teilweise überdecktoverlapped /ˌəʊvəlˈapt/sich überschnitten
-overlapping	overlapping /ˌəʊvəlˈapɪŋ/Überlappung <fem>overlapping /ˌəʊvəlˈapɪŋ/Überschiebung <fem>, Aufschiebung <fem> [geol.]Verwerfungsformoverlapping /ˌəʊvəlˈapɪŋ/Überschneidung <fem>overlapping /ˌəʊvəlˈapɪŋ/übergreifendoverlapping /ˌəʊvəlˈapɪŋ/überlappend, teilweise überdeckend"overlapping by three centimetres"  - drei Zentimeter überlappend
+overlapping	overlapping /ˌəʊvəlˈapɪŋ/Überlappung <fem>overlapping /ˌəʊvəlˈapɪŋ/Überschiebung <fem>, Aufschiebung <fem> [geol.]Verwerfungsformoverlapping /ˌəʊvəlˈapɪŋ/Überschneidung <fem>overlapping /ˌəʊvəlˈapɪŋ/übergreifendoverlapping /ˌəʊvəlˈapɪŋ/überlappend, teilweise überdeckendoverlapping /ˌəʊvəlˈapɪŋ/sich überlappend, sich teilweise überdeckendoverlapping /ˌəʊvəlˈapɪŋ/sich überschneidendoverlapping /ˌəʊvəlˈapɪŋ/Überlappung <fem> [geol.]
 overlapping mean	overlapping mean /ˌəʊvəlˈapɪŋ mˈiːn/gleitender Mittelwert <masc>, gleitendes Mittel <neut>, gleitender Durchschnitt <masc> [statist.]
 overlappings	overlappings /ˌəʊvəlˈapɪŋz/Überlappungen <pl>overlappings /ˌəʊvəlˈapɪŋz/Überschneidungen <pl>
 overlaps	overlaps /ˌəʊvəlˈaps/Blockschutzstrecken <pl>overlaps /ˌəʊvəlˈaps/Überlappungen <pl>overlaps /ˌəʊvəlˈaps/Überschneidungen <pl>overlaps /ˌəʊvəlˈaps/greift über
-overlay	overlay /ˌəʊvəlˈeɪ/Overlay <neut>overlay /ˌəʊvəlˈeɪ/Überlagerung <fem>overlay /ˌəʊvəlˈeɪ/Überzug <masc>, Auflage <fem>overlay /ˌəʊvəlˈeɪ/ (overlaid /ˌəʊvəlˈeɪd/ <>, overlaid /ˌəʊvəlˈeɪd/ <>) <v>einblenden, überlagern <v, trans>overlay /ˌəʊvəlˈeɪ/ (overlaid /ˌəʊvəlˈeɪd/ <>, overlaid /ˌəʊvəlˈeɪd/ <>) <v>überdecken <v, trans>
+overlay	overlay /ˌəʊvəlˈeɪ/Overlay <neut>overlay /ˌəʊvəlˈeɪ/Überlagerung <fem>overlay /ˌəʊvəlˈeɪ/Überzug <masc>, Auflage <fem>overlay /ˌəʊvəlˈeɪ/ (overlaid /ˌəʊvəlˈeɪd/ <>, overlaid /ˌəʊvəlˈeɪd/ <>) <v>einblenden, überlagern <v, trans>overlay /ˌəʊvəlˈeɪ/ (overlaid /ˌəʊvəlˈeɪd/ <>, overlaid /ˌəʊvəlˈeɪd/ <>) <v>überdecken <v, trans>overlie sth. /ˌəʊvəlˈaɪ ˌɛstˌiːˈeɪtʃ/ (overlay /ˌəʊvəlˈeɪ/ <>, overlain /ˌəʊvəlˈeɪn/ <>)über etw. liegen, etw. überlagern <v, trans> [geol.]
 overlay sheet	overlay sheet /ˌəʊvəlˈeɪ ʃˈiːt/Zurichtebogen <masc> [print]
 overlay sheets	overlay sheets /ˌəʊvəlˈeɪ ʃˈiːts/Zurichtebögen <pl>
 overlay sth	overlay sth. /ˌəʊvəlˈeɪ ˌɛstˌiːˈeɪtʃ/etw. überziehen, belegen, verkleiden <v, trans>
@@ -7066,7 +7066,7 @@ overleapt	overleap /ˌəʊvəlˈiːp/ (overleaped /ˌəʊvəlˈiːpt/ <>, overle
 overlength	overlength /ˌəʊvəlˈɛŋθ/überlang, zu lange <adj>
 overlie sth	overlie sth. /ˌəʊvəlˈaɪ ˌɛstˌiːˈeɪtʃ/ (overlay /ˌəʊvəlˈeɪ/ <>, overlain /ˌəʊvəlˈeɪn/ <>)über etw. liegen, etw. überlagern <v, trans> [geol.]
 overline line equipment	overline (line) equipment /ˌəʊvəlˈaɪn lˈaɪn ɪkwˈɪpmənt/ (OLE /ˈəʊl/, ) (OHLE /ˈəʊəl/, ) (OHE /ˈəʊh/)Bahn
-overload	overload /ˌəʊvəlˈəʊd/Überbeanspruchung <fem>, Überlastung <fem> [techn.]von Maschinen/Materialoverload /ˌəʊvəlˈəʊd/Überlastung <fem>durch Gewichtoverload /ˌəʊvəlˈəʊd/Überlastung <fem>, Überlast <fem> [electr.]overload /ˌəʊvəlˈəʊd/Übersteuern <neut>, Übersteuerung <fem> [electr.]overload /ˌəʊvəlˈəʊd/ <v>etw. überbeanspruchen, etw. überlasten <v, trans>Maschine/Material
+overload	overload /ˌəʊvəlˈəʊd/Überbeanspruchung <fem>, Überlastung <fem> [techn.]von Maschinen/Materialoverload /ˌəʊvəlˈəʊd/Überlastung <fem>durch Gewichtoverload /ˌəʊvəlˈəʊd/Überlastung <fem>, Überlast <fem> [electr.]overload /ˌəʊvəlˈəʊd/Übersteuern <neut>, Übersteuerung <fem> [electr.]overload /ˌəʊvəlˈəʊd/ <v>etw. überbeanspruchen, etw. überlasten <v, trans>Maschine/Materialoverload /ˌəʊvəlˈəʊd/ <v>überbeanspruchen [Material] , überlasten <v, trans>materialsoverload /ˌəʊvəlˈəʊd/ <v>etw. überladen, etw. überfüllen <v, trans>zu viel laden/einfüllenoverload /ˌəʊvəlˈəʊd/
 overload breakage	overload breakage /ˌəʊvəlˈəʊd bɹˈeɪkɪdʒ/Gewaltbruch <masc>
 overload capability	overload capability /ˌəʊvəlˈəʊd kˌeɪpəbˈɪlɪti/Überlastungsfähigkeit <fem>, Überlastbarkeit <fem> [electr.]  [techn.]overload capability /ˌəʊvəlˈəʊd kˌeɪpəbˈɪlɪti/Überlastfähigkeit <fem> [techn.]
 overload capacity	overload capacity /ˌəʊvəlˈəʊd kəpˈasɪti/Überlastungsfähigkeit <fem>, Überlastbarkeit <fem> [electr.]  [techn.]
@@ -7105,10 +7105,10 @@ overload switchoff	overload switch-off /ˌəʊvəlˈəʊd swˈɪtʃ ˈɒf/Über
 overload test	overload test /ˌəʊvəlˈəʊd tˈɛst/Überbelastungsversuch <masc>, Überbelastungstest <masc> [constr.]overload test /ˌəʊvəlˈəʊd tˈɛst/Überlastungsprobe <masc>
 overload tests	overload tests /ˌəʊvəlˈəʊd tˈɛsts/Überbelastungsversuche <pl>, Überbelastungstests <pl>overload tests /ˌəʊvəlˈəʊd tˈɛsts/Überlastungsproben <pl>
 overload trip	overload trip /ˌəʊvəlˈəʊd tɹˈɪp/
-overloaded	overloaded /ˌəʊvəlˈəʊdɪd/zu schwer beladenoverloaded /ˌəʊvəlˈəʊdɪd/überansprucht, überlastetoverloaded /ˌəʊvəlˈəʊdɪd/überbeanspruchte, überlasteteoverloaded /ˌəʊvəlˈəʊdɪd/überbeansprucht, überlastetoverloaded /ˌəʊvəlˈəʊdɪd/überladen, überfüllt
+overloaded	overloaded /ˌəʊvəlˈəʊdɪd/zu schwer beladenoverloaded /ˌəʊvəlˈəʊdɪd/überansprucht, überlastetoverloaded /ˌəʊvəlˈəʊdɪd/überbeanspruchte, überlasteteoverloaded /ˌəʊvəlˈəʊdɪd/überbeansprucht, überlastetoverloaded /ˌəʊvəlˈəʊdɪd/überladen, überfülltoverloaded /ˌəʊvəlˈəʊdɪd/überlastetoverloaded /ˌəʊvəlˈəʊdɪd/übersteuert
 overloader	overloader /ˌəʊvəlˈəʊdə/Überkopflader <masc>overloader /ˌəʊvəlˈəʊdə/Schütter <masc> [auto]
 overloaders	overloaders /ˌəʊvəlˈəʊdəz/Schütter <pl>
-overloading	overloading /ˌəʊvəlˈəʊdɪŋ/Überlastung <fem>, Überlast <fem> [electr.]overloading /ˌəʊvəlˈəʊdɪŋ/Übersteuern <neut>, Übersteuerung <fem> [electr.]overloading /ˌəʊvəlˈəʊdɪŋ/zu schwer beladendoverloading /ˌəʊvəlˈəʊdɪŋ/überbeanspruchend, überlastendoverloading /ˌəʊvəlˈəʊdɪŋ/überladend, überfüllend
+overloading	overloading /ˌəʊvəlˈəʊdɪŋ/Überlastung <fem>, Überlast <fem> [electr.]overloading /ˌəʊvəlˈəʊdɪŋ/Übersteuern <neut>, Übersteuerung <fem> [electr.]overloading /ˌəʊvəlˈəʊdɪŋ/zu schwer beladendoverloading /ˌəʊvəlˈəʊdɪŋ/überbeanspruchend, überlastendoverloading /ˌəʊvəlˈəʊdɪŋ/überladend, überfüllendoverloading /ˌəʊvəlˈəʊdɪŋ/überlastendoverloading /ˌəʊvəlˈəʊdɪŋ/übersteuernd
 overloadproof	overload-proof /ˌəʊvəlˈəʊd pɹˈuːf/überlastfest <adj> [electr.]  [techn.]
 overloadproof output	overload-proof output /ˌəʊvəlˈəʊd pɹˈuːf ˈaʊtpʊt/überlastfester Ausgang
 overloads	overloads /ˌəʊvəlˈəʊdz/überbeansprucht, überlastet
@@ -7125,7 +7125,7 @@ overlook sb	overlook sb. /ˌəʊvəlˈʊk ˌɛsbˈiː/
 overlook sbs faults	overlook sb.'s faults /ˌəʊvəlˈʊk ˌɛsbˈiː ˈɛs fˈɒlts/über jds. Fehler hinwegsehen
 overlook sbs mistake	overlook sb.'s mistake /ˌəʊvəlˈʊk ˌɛsbˈiː ˈɛs mɪstˈeɪk/jdm. einen Fehler nachsehen
 overlook sth	overlook sth. /ˌəʊvəlˈʊk ˌɛstˌiːˈeɪtʃ/Aussicht auf etw. bieten, den Blick auf etw. bieten <v, intr>Sacheoverlook sth. /ˌəʊvəlˈʊk ˌɛstˌiːˈeɪtʃ/über etw. (wissentlich) hinwegsehen <v, intr>, etw. bewusst ignorieren <v, trans>overlook sth. /ˌəʊvəlˈʊk ˌɛstˌiːˈeɪtʃ/etw. übersehen, überlesen, nicht beachten <v, trans>not noticeoverlook sth. /ˌəʊvəlˈʊk ˌɛstˌiːˈeɪtʃ/überschauen <v, trans>, übersehen <v, trans>, nicht bemerken <v, trans>
-overlooked	overlooked /ˌəʊvəlˈʊkt/beaufsichtigt, überwacht, betreutoverlooked /ˌəʊvəlˈʊkt/beaufsichtigte, überwachte, betreuteoverlooked /ˌəʊvəlˈʊkt/hinweggesehen, bewusst ignoriertoverlooked /ˌəʊvəlˈʊkt/übersehen, überlesen, nicht beachtet"I'm sorry, I (somehow/completely) overlooked that."  - Tut mir leid, das habe ich (irgendwie/völlig) übersehen.overlooked /ˌəʊvəlˈʊkt/übersah, überlas, beachtete nicht"I'm sorry, I (somehow/completely) overlooked that."  - Tut mir leid, das habe ich (irgendwie/völlig) übersehen.
+overlooked	overlooked /ˌəʊvəlˈʊkt/beaufsichtigt, überwacht, betreutoverlooked /ˌəʊvəlˈʊkt/beaufsichtigte, überwachte, betreuteoverlooked /ˌəʊvəlˈʊkt/hinweggesehen, bewusst ignoriertoverlooked /ˌəʊvəlˈʊkt/übersehen, überlesen, nicht beachtet"I'm sorry, I (somehow/completely) overlooked that."  - Tut mir leid, das habe ich (irgendwie/völlig) übersehen.overlooked /ˌəʊvəlˈʊkt/übersah, überlas, beachtete nicht
 overlooking	overlooking /ˌəʊvəlˈʊkɪŋ/beaufsichtigend, überwachend, betreuendoverlooking /ˌəʊvəlˈʊkɪŋ/hinwegsehend, bewusst ignorierendoverlooking /ˌəʊvəlˈʊkɪŋ/übersehend, überlesend, nicht beachtend
 overlooks	overlooks /ˌəʊvəlˈʊks/Aussichtspunkte <pl>overlooks /ˌəʊvəlˈʊks/beaufsichtigt, überwacht, betreutoverlooks /ˌəʊvəlˈʊks/übersieht, überliest, beachtet nicht
 overlord	overlord /ˈəʊvəlˌɔːd/Oberherr <masc>
@@ -7281,7 +7281,7 @@ override switches	override switches /ˌəʊvəɹˈaɪd swˈɪtʃɪz/Umgehungssc
 override the pavement	override the pavement /ˌəʊvəɹˈaɪd ðə pˈeɪvmənt/den Gehweg überfahren [auto]
 overrided a signal	overrided a signal /ˌəʊvəɹˈaɪdɪd ɐ sˈɪɡnəl/ein Signal beeinträchtigt, gestört
 overriden	overriden /ˌəʊvəɹˈaɪdən/hinweggefahren, überfahren, überzogen
-overriding	overriding /ˌəʊvəɹˈaɪdɪŋ/außer Kraft setzend, aufhebend, sich hinwegsetzendoverriding /ˌəʊvəɹˈaɪdɪŋ/Überschreiten <neut>overriding /ˌəʊvəɹˈaɪdɪŋ/Dislocatio ad axim cum contractioneKnochenbruchoverriding /ˌəʊvəɹˈaɪdɪŋ/hinausragend, hinausreichend, überstehendoverriding /ˌəʊvəɹˈaɪdɪŋ/hinwegfahrend, überfahrend, überziehend
+overriding	overriding /ˌəʊvəɹˈaɪdɪŋ/außer Kraft setzend, aufhebend, sich hinwegsetzendoverriding /ˌəʊvəɹˈaɪdɪŋ/Überschreiten <neut>overriding /ˌəʊvəɹˈaɪdɪŋ/Dislocatio ad axim cum contractioneKnochenbruchoverriding /ˌəʊvəɹˈaɪdɪŋ/hinausragend, hinausreichend, überstehendoverriding /ˌəʊvəɹˈaɪdɪŋ/hinwegfahrend, überfahrend, überziehendoverriding /ˌəʊvəɹˈaɪdɪŋ/nichtig machendoverriding /ˌəʊvəɹˈaɪdɪŋ/ <adj>vorrangig, vordringlich, prioritär <adj>
 overriding a signal	overriding a signal /ˌəʊvəɹˈaɪdɪŋ ɐ sˈɪɡnəl/ein Signal beeinträchtigend, störend
 overriding commission	overriding commission /ˌəʊvəɹˈaɪdɪŋ kəmˈɪʃən/Abschlussprovision des Generalvertreters
 overripe	overripe /ˌəʊvəɹˈaɪp/überreif <adj>
@@ -7294,7 +7294,7 @@ overrule sbsth	overrule sb./sth. /ˌəʊvəɹˈuːl ˌɛsbˈiː ˌɛstˌiːˈeɪ
 overruled	overruled /ˌəʊvəɹˈuːld/außer Kraft gesetzt, aufgehoben, sich hinweggesetzt"The verdict was overruled by the Supreme Court."  - Das Urteil wurde vom Obersten Gerichtshof außer Kraft gesetzt.
 overruleoverride an objection	overrule/override an objection /ˌəʊvəɹˈuːl ˌəʊvəɹˈaɪd ɐn ɒbdʒˈɛkʃən/einen Einspruch verwerfen
 overruling	overruling /ˌəʊvəɹˈuːlɪŋ/außer Kraft setzend, aufhebend, sich hinwegsetzend
-overrun	overrun /ˌəʊvəɹˈʌn/Überlauf <masc>overrun /ˌəʊvəɹˈʌn/Überrollstrecke <fem> [aviat.]overrun sth. /ˌəʊvəɹˈʌn ˌɛstˌiːˈeɪtʃ/ (overran /ˌəʊvəɹˈan/ <>, overrun /ˌəʊvəɹˈʌn/ <>)in etw. einfallen, etw. überrollen <v, trans> [mil.]overrun /ˌəʊvəɹˈʌn/eingefallen, überrollt"The city was being overrun by enemy troops."  - Die Stadt wurde von den feindlichen Truppen überrollt.overrun sth. /ˌəʊvəɹˈʌn ˌɛstˌiːˈeɪtʃ/ (overran /ˌəʊvəɹˈan/ <>, overrun /ˌəʊvəɹˈʌn/ <>)etw. überfluten, überschwemmen, überlaufen <v, trans> [übtr.]
+overrun	overrun /ˌəʊvəɹˈʌn/Überlauf <masc>overrun /ˌəʊvəɹˈʌn/Überrollstrecke <fem> [aviat.]overrun sth. /ˌəʊvəɹˈʌn ˌɛstˌiːˈeɪtʃ/ (overran /ˌəʊvəɹˈan/ <>, overrun /ˌəʊvəɹˈʌn/ <>)in etw. einfallen, etw. überrollen <v, trans> [mil.]overrun /ˌəʊvəɹˈʌn/eingefallen, überrollt"The city was being overrun by enemy troops."  - Die Stadt wurde von den feindlichen Truppen überrollt.overrun sth. /ˌəʊvəɹˈʌn ˌɛstˌiːˈeɪtʃ/ (overran /ˌəʊvəɹˈan/ <>, overrun /ˌəʊvəɹˈʌn/ <>)etw. überfluten, überschwemmen, überlaufen <v, trans> [übtr.]overrun /ˌəʊvəɹˈʌn/überflutet, überschwemmt, übergelaufenoverrun sth. /ˌəʊvəɹˈʌn ˌɛstˌiːˈeɪtʃ/ (overran /ˌəʊvəɹˈan/ <>, overrun /ˌəʊvəɹˈʌn/ <>)etw. überwuchern <v, trans> [bot.]overrun /ˌəʊvəɹˈʌn/überwuchertoverrun /ˌəʊvəɹˈʌn/ <v>überziehen <v, intr> [zeitlich]umoverrun /ˌəʊvəɹˈʌn/überzogenoverrun /ˌəʊvəɹˈʌn/Überziehung <fem>, Überschreitung <fem> [fin.]
 overrun brake	overrun brake /ˌəʊvəɹˈʌn bɹˈeɪk/Auflaufbremse <fem> [techn.]
 overrun brakes	overrun brakes /ˌəʊvəɹˈʌn bɹˈeɪks/Auflaufbremsen <pl>
 overrun cutoff	overrun cut-off /ˌəʊvəɹˈʌn kˈʌt ˈɒf/Schubabschaltung <fem> [techn.]
@@ -7348,7 +7348,7 @@ overshadows	overshadows /ˌəʊvəʃˈadəʊz/überschattet
 overshare	overshare /ˌəʊvəʃˈeə/ <v>bes. in sozialen Netzwerken
 overshoe	overshoe /ˌəʊvəʃˈuː/Überschuh <masc>
 overshoes	overshoes /ˌəʊvəʃˈuːz/Überschuhe <pl>
-overshoot	overshoot /ˌəʊvəʃˈuːt/Überschwingen <neut> [techn.]overshoot /ˌəʊvəʃˈuːt/ (overshot /ˌəʊvəʃˈɒt/ <>, overshot /ˌəʊvəʃˈɒt/ <>) <v>durchstarten <v, trans>overshoot /ˌəʊvəʃˈuːt/ <v>hinausschießen über"overshoot the mark"  - übers Ziel hinausschießenovershoot /ˌəʊvəʃˈuːt/ <v>überschwingen <v, intr> [techn.]overshoot /ˌəʊvəʃˈuːt/ <v>übertreffen, überschreiten <v, trans>
+overshoot	overshoot /ˌəʊvəʃˈuːt/Überschwingen <neut> [techn.]overshoot /ˌəʊvəʃˈuːt/ (overshot /ˌəʊvəʃˈɒt/ <>, overshot /ˌəʊvəʃˈɒt/ <>) <v>durchstarten <v, trans>overshoot /ˌəʊvəʃˈuːt/ <v>hinausschießen über"overshoot the mark"  - übers Ziel hinausschießenovershoot /ˌəʊvəʃˈuːt/ <v>überschwingen <v, intr> [techn.]overshoot /ˌəʊvəʃˈuːt/ <v>übertreffen, überschreiten <v, trans>overshoot /ˌəʊvəʃˈuːt/ <v>zu weit kommen <v, intr> [aviat.]bei Landung
 overshoot performance	overshoot performance /ˌəʊvəʃˈuːt pəfˈɔːməns/Durchstartleistung <fem> [aviat.]
 overshooting	overshooting /ˌəʊvəʃˈuːtɪŋ/Überschießen <neut>Überreaktion der Börseovershooting /ˌəʊvəʃˈuːtɪŋ/durchstartendovershooting /ˌəʊvəʃˈuːtɪŋ/hinausschießendovershooting /ˌəʊvəʃˈuːtɪŋ/übertreffend, überschreitend
 overshoots	overshoots /ˌəʊvəʃˈuːts/schießt hinaus
@@ -7460,7 +7460,7 @@ overt	overt /əʊvˈɜːt/unverhohlen, offen, offenkundig <adj>, mit offenen Ka
 overt aggression	overt aggression /əʊvˈɜːt ɐɡɹˈɛʃən/offene Aggression
 overtake	overtake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>einholen, überholen, übertreffen <v, trans>"be overtaken by events"  - von den Ereignissen überholt werdenovertake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>ereilen, hereinbrechenüber, überraschen <v, intr>
 overtake a vehicle	overtake a vehicle /ˌəʊvətˈeɪk ɐ vˈiəkəl/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>)
-overtaken	overtake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>einholen, überholen, übertreffen <v, trans>"be overtaken by events"  - von den Ereignissen überholt werdenovertaken /ˌəʊvətˈeɪkən/eingeholt, überholt, übertroffen"be overtaken by events"  - von den Ereignissen überholt werdenovertake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>ereilen, hereinbrechenüber, überraschen <v, intr>overtaken /ˌəʊvətˈeɪkən/ereilt, hereingebrochen, überraschtovertake a vehicle /ˌəʊvətˈeɪk ɐ vˈiəkəl/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>)
+overtaken	overtake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>einholen, überholen, übertreffen <v, trans>"be overtaken by events"  - von den Ereignissen überholt werdenovertaken /ˌəʊvətˈeɪkən/eingeholt, überholt, übertroffen"be overtaken by events"  - von den Ereignissen überholt werdenovertake /ˌəʊvətˈeɪk/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>) <v>ereilen, hereinbrechenüber, überraschen <v, intr>overtaken /ˌəʊvətˈeɪkən/ereilt, hereingebrochen, überraschtovertake a vehicle /ˌəʊvətˈeɪk ɐ vˈiəkəl/ (overtook /ˌəʊvətˈʊk/ <>, overtaken /ˌəʊvətˈeɪkən/ <>)overtaken /ˌəʊvətˈeɪkən/überholt
 overtakes	overtakes /ˌəʊvətˈeɪks/er/sie überholt
 overtaking	overtaking /ˌəʊvətˈeɪkɪŋ/"improper overtaking/passing"  - falsches Überholenovertaking /ˌəʊvətˈeɪkɪŋ/einholend, überholend, übertreffendovertaking /ˌəʊvətˈeɪkɪŋ/ereilend, hereinbrechend, überraschendovertaking /ˌəʊvətˈeɪkɪŋ/überholend
 overtaking lane	overtaking lane /ˌəʊvətˈeɪkɪŋ lˈeɪn/
@@ -7540,14 +7540,14 @@ overture	overture /ˈəʊvətjˌʊə/Ouvertüre <fem>overture /ˈəʊvətjˌ
 overture of peace	overture of peace /ˈəʊvətjˌʊəɹ ɒv pˈiːs/Friedensangebot <neut> [pol.]
 overtures	overtures /ˈəʊvətjˌʊəz/Annäherungsversuch <masc>"make overtures to sb."  - Annäherungsversuche bei jdm. machen
 overtures of peace	overtures of peace /ˈəʊvətjˌʊəz ɒv pˈiːs/Friedensangebote <pl>
-overturn	overturn /ˌəʊvətˈɜːn/ <v>kentern <v, intr> [naut.]overturn /ˌəʊvətˈɜːn/ <v>überkippen <v, intr>overturn /ˌəʊvətˈɜːn/ <v>umkanten <v, trans>overturn /ˌəʊvətˈɜːn/ <v>umkippen, umstürzen <v, intr>, sich überschlagen <v, refl>overturn /ˌəʊvətˈɜːn/ <v>eine Entscheidung/ein Gerichtsurteil umstoßen, zurücknehmen, rückgängig machen, revidieren <v, trans> [adm.]
+overturn	overturn /ˌəʊvətˈɜːn/ <v>kentern <v, intr> [naut.]overturn /ˌəʊvətˈɜːn/ <v>überkippen <v, intr>overturn /ˌəʊvətˈɜːn/ <v>umkanten <v, trans>overturn /ˌəʊvətˈɜːn/ <v>umkippen, umstürzen <v, intr>, sich überschlagen <v, refl>overturn /ˌəʊvətˈɜːn/ <v>eine Entscheidung/ein Gerichtsurteil umstoßen, zurücknehmen, rückgängig machen, revidieren <v, trans> [adm.]overturn /ˌəʊvətˈɜːn/Vergenz <fem> [geol.]
 overturn sb	overturn sb. /ˌəʊvətˈɜːn ˌɛsbˈiː/jdn. stürzen, zu Fall bringen <v, trans> [übtr.]  [pol.]
 overturn sth	overturn sth. /ˌəʊvətˈɜːn ˌɛstˌiːˈeɪtʃ/etw. umstürzen, umstoßen <v, trans>
-overturned	overturned /ˌəʊvətˈɜːnd/gekentertoverturned /ˌəʊvətˈɜːnd/gestürzt, zu Fall gebrachtoverturned /ˌəʊvətˈɜːnd/übergekipptoverturned /ˌəʊvətˈɜːnd/umgekantetoverturned /ˌəʊvətˈɜːnd/umgekippt, umgestürzt, sich überschlagen
+overturned	overturned /ˌəʊvətˈɜːnd/gekentertoverturned /ˌəʊvətˈɜːnd/gestürzt, zu Fall gebrachtoverturned /ˌəʊvətˈɜːnd/übergekipptoverturned /ˌəʊvətˈɜːnd/umgekantetoverturned /ˌəʊvətˈɜːnd/umgekippt, umgestürzt, sich überschlagenoverturned /ˌəʊvətˈɜːnd/umgestoßen, zurückgenommen, rückgängig gemacht, revidiertoverturned /ˌəʊvətˈɜːnd/umgestürzt, umgestoßenoverturned /ˌəʊvətˈɜːnd/stürzte um, stieß umoverturned /ˌəʊvətˈɜːnd/überkippt <adj> [geol.]
 overturned anticline	overturned anticline /ˌəʊvətˈɜːnd ˈantɪklˌaɪn/überkippte Antiklinale
 overturned fold	overturned fold /ˌəʊvətˈɜːnd fˈəʊld/überkippte Falte
 overturned limb	overturned limb /ˌəʊvətˈɜːnd lˈɪm/überkippter Schenkel
-overturning	overturning /ˌəʊvətˈɜːnɪŋ/kenterndoverturning /ˌəʊvətˈɜːnɪŋ/stürzend, zu Fall bringendoverturning /ˌəʊvətˈɜːnɪŋ/überkippendoverturning /ˌəʊvətˈɜːnɪŋ/umkantendoverturning /ˌəʊvətˈɜːnɪŋ/umkippend, umstürzend, sich überschlagend
+overturning	overturning /ˌəʊvətˈɜːnɪŋ/kenterndoverturning /ˌəʊvətˈɜːnɪŋ/stürzend, zu Fall bringendoverturning /ˌəʊvətˈɜːnɪŋ/überkippendoverturning /ˌəʊvətˈɜːnɪŋ/umkantendoverturning /ˌəʊvətˈɜːnɪŋ/umkippend, umstürzend, sich überschlagendoverturning /ˌəʊvətˈɜːnɪŋ/umstoßend, zurücknehmend, rückgängig machend, revidierendoverturning /ˌəʊvətˈɜːnɪŋ/umstürzend, umstoßendoverturning /ˌəʊvətˈɜːnɪŋ/Überkippung <fem> [geol.]
 overturns	overturns /ˌəʊvətˈɜːnz/stürzt um, stößt um
 overtwist	overtwist /ˌəʊvətwˈɪst/ <v>etw. überdrehen <v, trans>
 overtwisted	overtwisted /ˌəʊvətwˈɪstɪd/überdreht
@@ -7585,7 +7585,7 @@ overweight	overweight /ˌəʊvəwˈeɪt/Übergewicht <neut> [med.]overweight
 overwhelm	overwhelm /ˌəʊvəwˈɛlm/ <v>erdrücken <v, trans>overwhelm /ˌəʊvəwˈɛlm/ <v>überschütten, überhäufen <v, trans>mit Geschenken; Fragenoverwhelm /ˌəʊvəwˈɛlm/ <v>jdn. überwältigen, übermannen <v, trans>"be overwhelmed with joy/grief"  - von Freude/Kummer überwältigt sein
 overwhelm sb	overwhelm sb. /ˌəʊvəwˈɛlm ˌɛsbˈiː/jdn. besiegen, überwältigen, überrennen <v, trans>
 overwhelm sbs capacities	overwhelm sb.'s capacities /ˌəʊvəwˈɛlm ˌɛsbˈiː ˈɛs kəpˈasɪtiz/jds. Kapazitäten überfordern
-overwhelmed	overwhelmed /ˌəʊvəwˈɛlmd/besiegt, überwältigt, überranntoverwhelmed /ˌəʊvəwˈɛlmd/erdrücktoverwhelmed /ˌəʊvəwˈɛlmd/überschüttet, überhäuftoverwhelmed /ˌəʊvəwˈɛlmd/überwältigt, übermannt"be overwhelmed with joy/grief"  - von Freude/Kummer überwältigt seinoverwhelmed /ˌəʊvəwˈɛlmd/überwältigte, übermannte"be overwhelmed with joy/grief"  - von Freude/Kummer überwältigt sein
+overwhelmed	overwhelmed /ˌəʊvəwˈɛlmd/besiegt, überwältigt, überranntoverwhelmed /ˌəʊvəwˈɛlmd/erdrücktoverwhelmed /ˌəʊvəwˈɛlmd/überschüttet, überhäuftoverwhelmed /ˌəʊvəwˈɛlmd/überwältigt, übermannt"be overwhelmed with joy/grief"  - von Freude/Kummer überwältigt seinoverwhelmed /ˌəʊvəwˈɛlmd/überwältigte, übermannteoverwhelmed /ˌəʊvəwˈɛlmd/überwältigt <adj>
 overwhelmed with work	overwhelmed with work /ˌəʊvəwˈɛlmd wɪð wˈɜːk/überlastet <adj>
 overwhelming	overwhelming /ˌəʊvəwˈɛlmɪŋ/besiegend, überwältigend, überrennendoverwhelming /ˌəʊvəwˈɛlmɪŋ/erdrückendoverwhelming /ˌəʊvəwˈɛlmɪŋ/überschüttend, überhäufendoverwhelming /ˌəʊvəwˈɛlmɪŋ/überwältigend, übermannend
 overwhelming majority	overwhelming majority /ˌəʊvəwˈɛlmɪŋ mədʒˈɒɹɪti/überwiegende Mehrheit

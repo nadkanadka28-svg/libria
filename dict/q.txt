@@ -40,7 +40,7 @@ qtip	Q-tip /kjˈuː tˈɪp/"Q-tips"  - Wattestäbchen
 qty	quantity /kwˈɒntɪti/ (qty /kjˌuːtˌiːwˈaɪ/)Stück <pl>Stk.,  /ˌɛstˌiːkˈeɪ/Stückzahl
 qua	qua /kwˈɑː/als [in der Eigenschaft]
 quaalude	Quaalude /kwˈɑːluːd/Quaalude <fem> [med.]ein Beruhigungsmittel, wurde in Nordamerika und wird in Südafrika als Droge missbraucht
-quack	quack /kwˈak/Kurpfuscher <masc>"a quack doctor"  - ein Kurpfuscherquack /kwˈak/Quacksalber <masc> [hist.]quack /kwˈak/Wunderdoktor <masc>quack /kwˈak/ <v>plappern <v, intr>quack /kwˈak/ <v>quacksalbern <v, intr> [pej.]  [hist.]
+quack	quack /kwˈak/Kurpfuscher <masc>"a quack doctor"  - ein Kurpfuscherquack /kwˈak/Quacksalber <masc> [hist.]quack /kwˈak/Wunderdoktor <masc>quack /kwˈak/ <v>plappern <v, intr>quack /kwˈak/ <v>quacksalbern <v, intr> [pej.]  [hist.]quack /kwˈak/ <v>quaken <v, intr> [zool.]Entequack /kwˈak/Quaken <neut> [zool.]der Ente
 quacked	quacked /kwˈakt/geplappertquacked /kwˈakt/plappertequacked /kwˈakt/gequacksalbertquacked /kwˈakt/gequaktquacked /kwˈakt/quakte
 quackeries	quackeries /kwˈakəɹiz/Quacksalbereien <pl>
 quackery	quackery /kwˈakəɹi/Kurpfuscherei <fem> [jur.]Straftatbestandquackery /kwˈakəɹi/Quacksalberei <fem>quackery /kwˈakəɹi/Schwindel <masc>
@@ -183,7 +183,7 @@ qualification requirements	qualification requirements /kwˌɒlɪfɪkˈeɪʃən �
 qualification status	qualification status /kwˌɒlɪfɪkˈeɪʃən stˈeɪtəs/Qualifikationsstand <masc>
 qualification to teach	qualification to teach /kwˌɒlɪfɪkˈeɪʃən tə tˈiːtʃ/Lehrbefähigung <fem>, Lehrbefugnis <fem>, Lehrerlaubnis <fem> [school]  [stud.]
 qualifications	qualifications /kwˌɒlɪfɪkˈeɪʃənz/Befähigungen <pl>, Eignungen <pl>"recognition of professional qualifications"  - Anerkennung von Berufsqualifikationenqualifications /kwˌɒlɪfɪkˈeɪʃənz/Qualifikationen <pl>"Candidates must possess the following qualifications:"  - Bewerber müssen folgende Qualifikationen mitbringen:
-qualified	qualified /kwˈɒlɪfˌaɪd/ausgebildet, qualifiziert, kompetent, examiniert <adj> [adm.]qualified /kwˈɒlɪfˌaɪd/ausgebildet, geschult, gelernt <adj>"a skilled/trained/qualified"  - ein gelernter Kochqualified /kwˈɒlɪfˌaɪd/bedingt, nicht uneingeschränkt <adj>, unter Vorbehaltqualified /kwˈɒlɪfˌaɪd/berechtigt, zugelassen <adj>qualified /kwˈɒlɪfˌaɪd/diplomiert <adj>
+qualified	qualified /kwˈɒlɪfˌaɪd/ausgebildet, qualifiziert, kompetent, examiniert <adj> [adm.]qualified /kwˈɒlɪfˌaɪd/ausgebildet, geschult, gelernt <adj>"a skilled/trained/qualified"  - ein gelernter Kochqualified /kwˈɒlɪfˌaɪd/bedingt, nicht uneingeschränkt <adj>, unter Vorbehaltqualified /kwˈɒlɪfˌaɪd/berechtigt, zugelassen <adj>qualified /kwˈɒlɪfˌaɪd/diplomiert <adj>qualified /kwˈɒlɪfˌaɪd/geeignet, qualifiziert <adj>fürqualified /kwˈɒlɪfˌaɪd/gegolten, angesehen wordenqualified /kwˈɒlɪfˌaɪd/kompetent, sachkundig, fachkundig <adj>
 qualified acceptance	qualified acceptance /kwˈɒlɪfˌaɪd ɐksˈɛptəns/bedingte Annahme
 qualified approval	qualified approval /kwˈɒlɪfˌaɪd ɐpɹˈuːvəl/Zustimmung unter Vorbehalt
 qualified electrician	qualified electrician /kwˈɒlɪfˌaɪd ɪlɛktɹˈɪʃən/Elektrofachkraft <fem>
@@ -503,7 +503,7 @@ quartan ague	quartan ague /kwˈɔːtən ˈeɪɡjuː/Viertagefieber <neut>, Quar
 quartan fever	quartan fever /kwˈɔːtən fˈiːvə/Viertagefieber <neut>, Quartanfieber <neut>, Quartana <fem> [med.]Malaria quartana
 quartan malaria	quartan malaria /kwˈɔːtən malˈeəɹiə/Viertagefieber <neut>, Quartanfieber <neut>, Quartana <fem> [med.]Malaria quartana
 quartation	quartation /kwɔːtˈeɪʃən/Quartierung <fem>, Quartation <fem> [hist.]Gold-Silberscheidung mit einem Viertelanteil Gold
-quarter	quarter /kwˈɔːtə/Gegend <fem>, Viertel <neut>quarter /kwˈɔːtə/Himmelsrichtung <fem>des Windesquarter /kwˈɔːtə/Seite <fem> [adm.]  [pol.]  [soc.]die Akteure in einem bestimmten Lebensbereich"from official quarters"  - von amtlicher Seitequarter /kwˈɔːtə/Viertel <neut>"a quarter to 10"  - Viertel vor 10, drei viertel 10quarter /kwˈɔːtə/
+quarter	quarter /kwˈɔːtə/Gegend <fem>, Viertel <neut>quarter /kwˈɔːtə/Himmelsrichtung <fem>des Windesquarter /kwˈɔːtə/Seite <fem> [adm.]  [pol.]  [soc.]die Akteure in einem bestimmten Lebensbereich"from official quarters"  - von amtlicher Seitequarter /kwˈɔːtə/Viertel <neut>"a quarter to 10"  - Viertel vor 10, drei viertel 10quarter /kwˈɔːtə/quarter /kwˈɔːtə/ <v>einquartieren <v, trans>quarter /kwˈɔːtə/ (qr /kjˌuːˈɑː/)Viertel...
 quarter bond	quarter bond /kwˈɔːtə bˈɒnd/Binderverband <masc> [constr.]
 quarter day	quarter day /kwˈɔːtə dˈeɪ/Quartalstag <masc>für Zahlungenquarter day /kwˈɔːtə dˈeɪ/Zahltag <masc>, Zinstag <masc>
 quarter days	quarter days /kwˈɔːtə dˈeɪz/Quartalstage <pl>quarter days /kwˈɔːtə dˈeɪz/Zahltage <pl>, Zinstage <pl>
@@ -828,7 +828,7 @@ quibblings	quibblings /kwˈɪblɪŋz/Wortklaubereien <pl>
 quibinary	quibinary /kwˈɪbaɪnəɹi/quibinär <adj> [comp.]
 quibinary code	quibinary code /kwˈɪbaɪnəɹi kˈəʊd/Quibinärcode <masc> [comp.]
 quiche	quiche /kˈiːʃ/Quiche <fem> [cook.]
-quick	quick /kwˈɪk/Expressschlinge <fem>Kletternquick /kwˈɪk/Schnellsortieren <neut>quick /kwˈɪk/baldig <adj>quick /kwˈɪk/flott <adj>quick /kwˈɪk/schnell, rasch, zügig <adj>Zeitablauf"the quicker the better"  - je schneller, desto besser
+quick	quick /kwˈɪk/Expressschlinge <fem>Kletternquick /kwˈɪk/Schnellsortieren <neut>quick /kwˈɪk/baldig <adj>quick /kwˈɪk/flott <adj>quick /kwˈɪk/schnell, rasch, zügig <adj>Zeitablauf
 quick access	quick access /kwˈɪk ˈaksɛs/Schnellzugriff <masc>
 quick access toolbar	quick access toolbar /kwˈɪk ˈaksɛs tˈuːlbɑː/Schnellzugriffsleiste <fem> [comp.]auf einer grafischen Benutzeroberfläche
 quick accesses	quick accesses /kwˈɪk ˈaksɛsɪz/Schnellzugriffe <pl>
@@ -980,7 +980,7 @@ quietude	quietude /kwˈaɪətjuːd/Ruhe <fem>, Friede <masc>, Frieden <masc>
 quietus	quietus /kwˈaɪətəs/Ende <neut>, Tod <masc>quietus /kwˈaɪətəs/Schuldtilgung <fem>, endgültige Tilgung einer Schuld [fin.]
 quiff	quiff /kwˈɪf/Herrenfrisur
 quilete	quilete /kwˈaɪliːt/Gartenfuchsschwanz, KiwichaAmaranthus caudatus
-quill	quill /kwˈɪl/Feder <fem>, Federkiel <masc>, Kiel <masc>, Schreibfeder <fem> [hist.]quill /kwˈɪl/Hohlwelle <fem>quill /kwˈɪl/Rohrpfeife <fem>quill /kwˈɪl/Schwungfeder <fem> [techn.]quill /kwˈɪl/ <v>aufspulen <v, trans>
+quill	quill /kwˈɪl/Feder <fem>, Federkiel <masc>, Kiel <masc>, Schreibfeder <fem> [hist.]quill /kwˈɪl/Hohlwelle <fem>quill /kwˈɪl/Rohrpfeife <fem>quill /kwˈɪl/Schwungfeder <fem> [techn.]quill /kwˈɪl/ <v>aufspulen <v, trans>quill /kwˈɪl/Hülse <fem>
 quill bit	quill bit /kwˈɪl bˈɪt/Hohlbohrer <masc>Fassherstellung
 quill bits	quill bits /kwˈɪl bˈɪts/Hohlbohrer <pl>
 quill pedal	quill pedal /kwˈɪl pˈɛdəl/Rennpedal <neut>
@@ -1090,7 +1090,7 @@ quirks	quirks /kwˈɜːks/Kapriolen <pl>, Launen <pl>, Unwägbarkeiten <pl> [ge
 quirky	quirky /kwˈɜːki/eigentümlich, eigenwillig, eigen, kurios, absonderlich [geh.] , schräg [ugs.] , wunderlich <adj> [poet.]Person oder Sache"a quirky (sense of) humor"  - ein schräger Humor
 quirkyalone	quirkyalone /kwˈɜːkɪˌaləʊn/Single aus Leidenschaft, eingefleischter Junggeselle
 quisling	quisling /kwˈɪslɪŋ/Quisling <masc>
-quit	quit /kwˈɪt/ (quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>, quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>) <v>aufgeben, aufhören <v, intr>quit /kwˈɪt/ <v>aus einer Institution austreten, ausscheiden <v, intr> [adm.]an institution"quit the service"  - aus dem Dienst ausscheidenquit /kwˈɪt/ausgetreten, ausgeschieden"quit the service"  - aus dem Dienst ausscheidenquit /kwˈɪt/ <v>kündigen <v, intr> [seine Anstellung]your jobquit /kwˈɪt/kündigte
+quit	quit /kwˈɪt/ (quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>, quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>) <v>aufgeben, aufhören <v, intr>quit /kwˈɪt/ <v>aus einer Institution austreten, ausscheiden <v, intr> [adm.]an institution"quit the service"  - aus dem Dienst ausscheidenquit /kwˈɪt/ausgetreten, ausgeschieden"quit the service"  - aus dem Dienst ausscheidenquit /kwˈɪt/ <v>kündigen <v, intr> [seine Anstellung]your jobquit /kwˈɪt/kündigtequit /kwˈɪt/ (quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>, quitted /kwˈɪtɪd/ <>, quit /kwˈɪt/ <>) <v>verlassen <v, trans>quit /kwˈɪt/verlassenquit /kwˈɪt/verließ
 quit joking	Quit joking! /kwˈɪt dʒˈəʊkɪŋ/Mach keine Witze!
 quitch grass	quitch grass /kwˈɪtʃ ɡɹˈas/Gemeine Quecke, Gewöhnliche Quecke, KriechqueckeElymus repens
 quitclaim deed	quitclaim deed /kwˈɪtkleɪm dˈiːd/
@@ -1172,7 +1172,7 @@ quotable	quotable /kwˈəʊtəbəl/offiziell, für die Öffentlichkeit bestimmt
 quotable texts	quotable texts /kwˈəʊtəbəl tˈɛksts/zitierfähige Texte
 quotas	quotas /kwˈəʊtəz/Quanten <pl>, Anteile <pl>quotas /kwˈəʊtəz/Quoten <pl>
 quotas of catch	quotas of catch /kwˈəʊtəz ɒv kˈatʃ/Fischfangquoten <pl>, Fangquoten <pl>
-quotation	quotation /kwəʊtˈeɪʃən/Bezugnahme <fem>, Belegstelle <fem>quotation /kwəʊtˈeɪʃən/Kostenvoranschlag <masc>KV,  /kˌeɪvˈiː/ , Voranschlag <masc>, Kostenanschlag <masc> [fin.]quotation /kwəʊtˈeɪʃən/Kurs <masc> [fin.]eines Wertpapiersquotation /kwəʊtˈeɪʃən/ (quot. /kwˈɒt/)Kursnotierung <fem>quotation /kwəʊtˈeɪʃən/Notierung <fem> [fin.]an der Börse
+quotation	quotation /kwəʊtˈeɪʃən/Bezugnahme <fem>, Belegstelle <fem>quotation /kwəʊtˈeɪʃən/Kostenvoranschlag <masc>KV,  /kˌeɪvˈiː/ , Voranschlag <masc>, Kostenanschlag <masc> [fin.]quotation /kwəʊtˈeɪʃən/Kurs <masc> [fin.]eines Wertpapiersquotation /kwəʊtˈeɪʃən/ (quot. /kwˈɒt/)Kursnotierung <fem>quotation /kwəʊtˈeɪʃən/Notierung <fem> [fin.]an der Börsequotation /kwəʊtˈeɪʃən/Angebot mit Preisangabequotation /kwəʊtˈeɪʃən/Quotierung <fem>quotation /kwəʊtˈeɪʃən/Zitat <neut> [wörtliches] , Zitieren <neut>von jdm.
 quotation date	quotation date /kwəʊtˈeɪʃən dˈeɪt/Angebotsdatum <neut> [econ.]
 quotation fee	quotation fee /kwəʊtˈeɪʃən fˈiː/Börsenzulassungsgebühr <fem>, Börsezulassungsgebühr <fem> [Ös.]  [fin.]
 quotation fees	quotation fees /kwəʊtˈeɪʃən fˈiːz/Börsenzulassungsgebühren <pl>, Börsezulassungsgebühren <pl>
@@ -1191,7 +1191,7 @@ quote request	quote request /kwˈəʊt ɹɪkwˈɛst/Preisanfrage <fem>
 quote sb sth	quote sb. sth. /kwˈəʊt ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdm. etw. (als Preis) nennen, veranschlagen, anbieten <v, trans> [econ.]  [zu einem Preis]as the price
 quote sbsth	quote sb./sth. /kwˈəʊt ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. (wörtlich) zitieren, etw. (genau) anführen, angeben <v, intr>
 quote sth	quote sth. /kwˈəʊt ˌɛstˌiːˈeɪtʃ/etw. (mit einem bestimmten Kurswert) notieren <v, trans> [fin.]Börse"quote sth. flat"  - etw. ohne Zinsen notieren
-quoted	quoted /kwˈəʊtɪd/börsennotiert, börsenotiert, börsenkotiert [Schw.] , börsengehandelt <adj> [fin.]"quoted/listed bonds"  - börsennotierte Anleihenquoted /kwˈəʊtɪd/genannt, veranschlagt, angeboten"One garage quoted me £30."  - Eine Werkstatt hat es mir für 30£ angeboten.quoted /kwˈəʊtɪd/notiertquoted /kwˈəʊtɪd/notiertequoted /kwˈəʊtɪd/zitiert, angeführt, angegeben"The government spokesman was quoted as saying that …"  - Der Regierungssprecher wurde mit den Worten zitiert, dass …
+quoted	quoted /kwˈəʊtɪd/börsennotiert, börsenotiert, börsenkotiert [Schw.] , börsengehandelt <adj> [fin.]"quoted/listed bonds"  - börsennotierte Anleihenquoted /kwˈəʊtɪd/genannt, veranschlagt, angeboten"One garage quoted me £30."  - Eine Werkstatt hat es mir für 30£ angeboten.quoted /kwˈəʊtɪd/notiertquoted /kwˈəʊtɪd/notiertequoted /kwˈəʊtɪd/zitiert, angeführt, angegeben
 quoted company	quoted company /kwˈəʊtɪd kˈʌmpəni/börsennotiertes Unternehmen
 quoted price	quoted price /kwˈəʊtɪd pɹˈaɪs/Kurswert <masc> [fin.]Börsequoted price /kwˈəʊtɪd pɹˈaɪs/Preisangebot <neut>
 quoted prices	quoted prices /kwˈəʊtɪd pɹˈaɪsɪz/Kurswerte <pl>

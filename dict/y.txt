@@ -60,7 +60,7 @@ yank sth	yank sth. /jˈaŋk ˌɛstˌiːˈeɪtʃ/an etw. zerren, an etw. (ruckar
 yanked	yanked /jˈaŋkt/herausgezogen, herausgerissenyanked /jˈaŋkt/zog heraus, riss heraus
 yanked out	yanked out /jˈaŋkt ˈaʊt/herausgerissen, herausgezerrt
 yanked sth	yanked sth. /jˈaŋkt ˌɛstˌiːˈeɪtʃ/an etw. gezerrt, an etw. gezogen
-yankee	Yankee /jˈaŋkiː/Ami <masc> [ugs.]  [soc.]AmerikanerYankee /jˈaŋkiː/Yankee /jˈaŋkiː/der Dialekt der Neuengländer, neuenglischer DialektYankee /jˈaŋkiː/USAYankee /jˈaŋkiː/USA"a Southern girl who married a Yankee"  - ein Mädchen aus den Südstaaten, das einen Nordstaatler geheiratet hat
+yankee	Yankee /jˈaŋkiː/Ami <masc> [ugs.]  [soc.]AmerikanerYankee /jˈaŋkiː/Yankee /jˈaŋkiː/der Dialekt der Neuengländer, neuenglischer DialektYankee /jˈaŋkiː/USA
 yankee dialect	Yankee dialect /jˈaŋkiː dˈaɪəlɛkt/der Dialekt der Neuengländer, neuenglischer Dialekt
 yankee drier	yankee drier /jˈaŋkiː dɹˈaɪə/Glättzylinder <masc>Papierherstellung
 yankee frugality	Yankee frugality /jˈaŋkiː fɹuːɡˈalɪti/die Sparsamkeit der Neuengländer, neuenglische Sparsamkeit
@@ -86,7 +86,7 @@ yapped	yapped /jˈapt/kläffteyapped /jˈapt/gequasselt, geschwatzt, geklaf
 yapping	yapping /jˈapɪŋ/Gekläff <neut>yapping /jˈapɪŋ/kläffend
 yappy	yappy /jˈapi/kläffend <adj>
 yaps	yaps /jˈaps/kläfft
-yard	yard /jˈɑːd/"The house has a large garden/yard."  - Zum Haus gehört ein großer Garten.yard /jˈɑːd/Hof <masc>yard /jˈɑːd/Lagerplatz <masc>yard /jˈɑːd/Rah <fem>, Rahe <fem> [naut.]Segelträgeryard /jˈɑːd/Schiffswerft <fem>, Werft <fem> [naut.]
+yard	yard /jˈɑːd/"The house has a large garden/yard."  - Zum Haus gehört ein großer Garten.yard /jˈɑːd/Hof <masc>yard /jˈɑːd/Lagerplatz <masc>yard /jˈɑːd/Rah <fem>, Rahe <fem> [naut.]Segelträgeryard /jˈɑːd/Schiffswerft <fem>, Werft <fem> [naut.]yard /jˈɑːd/ (yd. /wˌaɪdˈiː/)Yard <masc>Längenmaß
 yard duty	yard duty /jˈɑːd djˈuːti/Gangaufsicht <fem>, Fluraufsicht <fem> [Dt.]  [school]Dienst
 yard duty supervisor	yard duty supervisor /jˈɑːd djˈuːti sˈuːpəvˌaɪzə/Person
 yard gate	yard gate /jˈɑːd ɡˈeɪt/Hoftor <neut>
@@ -105,7 +105,7 @@ yardlong bean	yardlong bean /jˈɑːdlɒŋ bˈiːn/Spargelbohne <fem>, Meterboh
 yardman	yardman /jˈɑːdmən/Stallarbeiter <masc>yardman /jˈɑːdmən/Werftarbeiter <masc>
 yardmaster	yardmaster /jˈɑːdmastə/Leiter des/eines BetriebsbahnhofsBahn
 yardmen	yardmen /jˈɑːdmɛn/Stallarbeiter <pl>yardmen /jˈɑːdmɛn/Werftarbeiter <pl>
-yards	yards /jˈɑːdz/Gärten <pl>, Hausgärten <pl>yards /jˈɑːdz/Höfe <pl>yards /jˈɑːdz/Lagerplätze <pl>yards /jˈɑːdz/Rahen <pl>yards /jˈɑːdz/Schiffswerften <pl>, Werften <pl>
+yards	yards /jˈɑːdz/Gärten <pl>, Hausgärten <pl>yards /jˈɑːdz/Höfe <pl>yards /jˈɑːdz/Lagerplätze <pl>yards /jˈɑːdz/Rahen <pl>yards /jˈɑːdz/Schiffswerften <pl>, Werften <pl>yards /jˈɑːdz/Yards <pl>
 yardstick	yardstick /jˈɑːdstɪk/Gradmesser <masc>, Zeichen <neut>, Indikator <masc>für etw.yardstick /jˈɑːdstɪk/Messlatte <fem>, Meßlatte <fem> [alt]
 yardsticks	yardsticks /jˈɑːdstɪks/Gradmesser <pl>, Zeichen <pl>, Indikatoren <pl>yardsticks /jˈɑːdstɪks/Messlatten <pl>, Meßlatten <pl>
 yaren	Yaren /jˈaɹən/Yaren [geogr.]Hauptstadt von Nauru
@@ -162,7 +162,7 @@ yd	yard /jˈɑːd/ (yd. /wˌaɪdˈiː/)Yard <masc>Längenmaß
 ye	ye /jˈiː/euer; euch; euch
 yea	yea /jˈeɪ/
 yeah	Yeah? /jˈɛh/Na, na!Yeah? /jˈɛh/So?
-year	year /jˈiə/"the A-level year group of 2014"  - der Abiturjahrgang/Maturajahrgang 2014year /jˈiə/Jahr <neut>"year after year"  - Jahr für Jahryear /jˈiə/Personen eines Geburtsjahrs"We were born in the same year, both 1964."  - Wir sind ein Jahrgang, beide 1964.year /jˈiə/Jahrgang <masc>"2008 was not a vintage year for the cinema/movies."  - 2008 war kein gutes Jahr für die Kinobranche.year /jˈiə/Jahrgang <masc> [school]alle Schüler eines Schuljahres"most of the girls in my year"  - die meisten Mädchen aus meinem Jahrgang
+year	year /jˈiə/"the A-level year group of 2014"  - der Abiturjahrgang/Maturajahrgang 2014year /jˈiə/Jahr <neut>"year after year"  - Jahr für Jahryear /jˈiə/Personen eines Geburtsjahrs"We were born in the same year, both 1964."  - Wir sind ein Jahrgang, beide 1964.year /jˈiə/Jahrgang <masc>"2008 was not a vintage year for the cinema/movies."  - 2008 war kein gutes Jahr für die Kinobranche.year /jˈiə/Jahrgang <masc> [school]alle Schüler eines SchuljahresYear /jˈiə/
 year 2000	year 2000 /jˈiə tˈuː θˈaʊzənd/Jahr 2000
 year abroad	year abroad /jˈiəɹ ɐbɹˈɔːd/Auslandsjahr <neut>
 year date	year date /jˈiə dˈeɪt/Jahreszahl <fem>
@@ -691,7 +691,7 @@ yesterdays	yesterdays /jˈɛstədˌeɪz/Vergangenheit <fem>yesterday's /jˈ�
 yestereve	yestereve /jˈɛstəɹˌɛv/gestern abend
 yesteryear	yesteryear /jˈɛstəjˌiə/voriges Jahr <neut>
 yesteryears	yesteryears /jˈɛstəjˌiəz/vorige Jahre
-yet	yet /jˈɛt/in verneinten Aussagen und mit Superlativ"the hottest planet yet found"  - der heißeste bisher entdeckte Planetyet /jˈɛt/doch, dennoch, allein <adv> [geh.]"It is strange and yet true."  - Es ist eigenartig und doch wahr.yet /jˈɛt/yet /jˈɛt/noch, noch dazu <adv>"another and yet another"  - eine anderer und wieder ein andereryet /jˈɛt/noch, sogar noch <adv>bei Vergleichen"yet more important"  - sogar noch wichtiger
+yet	yet /jˈɛt/in verneinten Aussagen und mit Superlativ"the hottest planet yet found"  - der heißeste bisher entdeckte Planetyet /jˈɛt/doch, dennoch, allein <adv> [geh.]"It is strange and yet true."  - Es ist eigenartig und doch wahr.yet /jˈɛt/yet /jˈɛt/noch, noch dazu <adv>"another and yet another"  - eine anderer und wieder ein andereryet /jˈɛt/noch, sogar noch <adv>bei Vergleichenyet /jˈɛt/schon <adv>in Fragesätzenyet /jˈɛt/schon wieder <adv>betontyet /jˈɛt/wobei, wobei aber, wobei allerdings <pron, rel>Einschränkung
 yet again	yet again /jˈɛt ɐɡˈɛn/wieder einmal"This regulation has yet again been violated."  - Gegen diese Vorschrift wurde nun schon zum wiederholten Male verstoßen.yet again /jˈɛt ɐɡˈɛn/immer wiederyet again /jˈɛt ɐɡˈɛn/schon wieder <adv>betont"He is ill yet again."  - Er ist schon wieder krank.
 yet another	yet another /jˈɛt ɐnˈʌðə/noch ein anderer, noch eine andere, noch ein anderesyayet another /jˈɛt ɐnˈʌðə/ein weiterer [noch] , eine weitere, ein weiteres <adj>
 yet another acronym	yet another acronym /jˈɛt ɐnˈʌðəɹ ˈakɹənˌɪm/ (YAA /jˈɑː/)wieder eine neue Abkürzung
@@ -711,7 +711,7 @@ yha card	YHA card /wˌaɪˌeɪtʃˈeɪ kˈɑːd/Jugendherbergsausweis <masc>
 yha cards	YHA cards /wˌaɪˌeɪtʃˈeɪ kˈɑːdz/Jugendherbergsausweise <pl>
 yi people	Yi people /ji pˈiːpəl/Yi <pl>, Lolo <pl> [soc.]
 yiddish	Yiddish /jˈɪdɪʃ/Jiddisch <neut>
-yield	yield /jˈiːld/Ausbeute <fem>yield /jˈiːld/Fördermenge <fem>, Förderleistung <fem>, Ausbeute <fem> [min.]eines Bergwerksyield /jˈiːld/Kapitalertrag <masc>, Ertrag <masc>, Rendite <fem>, Kapitalrentabilität <fem> [econ.]  [fin.]"yield on capitals"  - Kapitalerträge, Erträge, Renditen, Kapitalrentabilitätenyield /jˈiːld/ <v>die Vorfahrt beachtenyield /jˈiːld/ <v>
+yield	yield /jˈiːld/Ausbeute <fem>yield /jˈiːld/Fördermenge <fem>, Förderleistung <fem>, Ausbeute <fem> [min.]eines Bergwerksyield /jˈiːld/Kapitalertrag <masc>, Ertrag <masc>, Rendite <fem>, Kapitalrentabilität <fem> [econ.]  [fin.]"yield on capitals"  - Kapitalerträge, Erträge, Renditen, Kapitalrentabilitätenyield /jˈiːld/ <v>die Vorfahrt beachtenyield /jˈiːld/ <v>yield /jˈiːld/yield /jˈiːld/ <v>Zinsen tragen <v>yield /jˈiːld/ <v>einbringen, erbringen, hervorbringen, bringen, abwerfen <v, trans>yield /jˈiːld/ <v>sich fügen <v, refl>, nachgeben <v, intr>yield /jˈiːld/ <v>liefern, ergeben <v, trans>Ergebnis einer math. Gleichungyield /jˈiːld/ <v>nachgeben <v, intr> [unter Druck/Krafteinwirkung]Materialyield /jˈiːld/Ertrag <masc>
 yield a profit	yield a profit /jˈiːld ɐ pɹˈɒfɪt/sich rentieren <v, refl>, Nutzen abwerfen
 yield curve	yield curve /jˈiːld kˈɜːv/Zinsstrukturkurve <fem>, Zinskurve <fem> [fin.]  [econ.]
 yield fruit	yield fruit /jˈiːld fɹˈuːt/Früchte tragen
@@ -741,9 +741,9 @@ yield strengths	yield strengths /jˈiːld stɹˈɛŋθs/Streckgrenzen <pl>, Deh
 yield stress	yield stress /jˈiːld stɹˈɛs/Fließspannung <fem> [phys.]  [techn.]"lower yield stress"  - untere Fließspannungyield stress /jˈiːld stɹˈɛs/Streckgrenze <fem>, Dehnungsgrenze <fem>, Fließgrenze <fem> [techn.]eines Werkstoffs bei Zugbeanspruchung
 yield stresses	yield stresses /jˈiːld stɹˈɛsɪz/Streckgrenzen <pl>, Dehnungsgrenzen <pl>, Fließgrenzen <pl>
 yield to maturity	yield to maturity /jˈiːld tə mətʃˈʊəɹɪti/Effektivverzinsung <fem> [fin.]
-yielded	yielded /jˈiːldɪd/eingebracht, erbracht, hervorbracht, gebracht, abgeworfenyielded /jˈiːldɪd/brachte ein, erbrachte, brachte hervor, brachte, warf abyielded /jˈiːldɪd/sich gefügt, nachgegebenyielded /jˈiːldɪd/geliefert, ergebenyielded /jˈiːldɪd/nachgegeben"The rope yielded."  - Das Seil gab nach
+yielded	yielded /jˈiːldɪd/eingebracht, erbracht, hervorbracht, gebracht, abgeworfenyielded /jˈiːldɪd/brachte ein, erbrachte, brachte hervor, brachte, warf abyielded /jˈiːldɪd/sich gefügt, nachgegebenyielded /jˈiːldɪd/geliefert, ergebenyielded /jˈiːldɪd/nachgegebenyielded /jˈiːldɪd/gab nachyielded /jˈiːldɪd/übergeben, ausgeliefert
 yielded a profit	yielded a profit /jˈiːldɪd ɐ pɹˈɒfɪt/sich rentiert, Nutzen abgeworfen
-yielding	yielding /jˈiːldɪŋ/einbringend, erbringend, hervorbringend, bringend, abwerfendyielding /jˈiːldɪŋ/sich fügend, nachgebendyielding /jˈiːldɪŋ/liefernd, ergebendyielding /jˈiːldɪŋ/nachgebendyielding /jˈiːldɪŋ/nachgiebig <adj>
+yielding	yielding /jˈiːldɪŋ/einbringend, erbringend, hervorbringend, bringend, abwerfendyielding /jˈiːldɪŋ/sich fügend, nachgebendyielding /jˈiːldɪŋ/liefernd, ergebendyielding /jˈiːldɪŋ/nachgebendyielding /jˈiːldɪŋ/nachgiebig <adj>yielding /jˈiːldɪŋ/übergebend, auslieferndyielding /jˈiːldɪŋ/ergiebig <adj>
 yielding a profit	yielding a profit /jˈiːldɪŋ ɐ pɹˈɒfɪt/sich rentierend, Nutzen abwerfend
 yielding carbon	yielding carbon /jˈiːldɪŋ kˈɑːbən/Kohlenstoff abgebend <adj>
 yielding parry	yielding parry /jˈiːldɪŋ pˈaɹi/Nachgebungsparade <fem>, Zedierungsparade <fem>
@@ -805,7 +805,7 @@ yogurt pot lid	yogurt pot lid /jˈɒɡɜːt pˈɒt lˈɪd/"yogurt pot lids"  
 yogurt pots	yogurt pots /jˈɒɡɜːt pˈɒts/Joghurtbecher <pl>, Jogurtbecher <pl>
 yohimbic acid	yohimbic acid /jəʊhˈɪmbɪk ˈasɪd/Yohimbinsäure <fem> [chem.]
 yohimbine	yohimbine /jˈəʊhɪmbˌaɪn/Yohimbin <neut> [chem.]
-yoke	yoke /jˈəʊk/Ablenksystem <neut>, Ablenkjoch <neut>, Ablenkspulenjoch <neut> [electr.]bei einer Kathodenstrahlröhreyoke /jˈəʊk/Abstandhalter zwischen Leiterseilen [electr.]Hochspannungsleitungyoke /jˈəʊk/Abstandsarm <masc> [electr.]beim Solarzellenauslegeryoke /jˈəʊk/Bockaufsatz <masc> [techn.]beim Schieberyoke /jˈəʊk/Bügel <masc> [techn.]Ventil, Nietmaschine
+yoke	yoke /jˈəʊk/Ablenksystem <neut>, Ablenkjoch <neut>, Ablenkspulenjoch <neut> [electr.]bei einer Kathodenstrahlröhreyoke /jˈəʊk/Abstandhalter zwischen Leiterseilen [electr.]Hochspannungsleitungyoke /jˈəʊk/Abstandsarm <masc> [electr.]beim Solarzellenauslegeryoke /jˈəʊk/Bockaufsatz <masc> [techn.]beim Schieberyoke /jˈəʊk/Bügel <masc> [techn.]Ventil, Nietmaschineyoke /jˈəʊk/Gabel <fem> [techn.]des Kardangelenksyoke /jˈəʊk/Joch <neut> [agr.]  [übtr.]yoke /jˈəʊk/Kragen <masc>, Reifen <masc>, Rand <masc> [techn.]yoke /jˈəʊk/Laterne <fem> [mach.]Ventilaufsatzyoke /jˈəʊk/Magnetjoch <neut>, magnetisches Joch <neut>, Joch <neut> [electr.]yoke /jˈəʊk/Schultertrage <fem>, Tragjoch <neut>yoke /jˈəʊk/Wippe <fem>Uhryoke /jˈəʊk/ <v>einspannen <v, trans> [ins Joch]yoke /jˈəʊk/transportables Gleisjoch <neut>, transportables Gleis <neut>Bahnyoke /jˈəʊk/ <v>sich zusammenschließen, sich vereinen <v, refl>yoke /jˈəʊk/Schloss <neut>u.a. Bivalvia
 yoke assemblies	yoke assemblies /jˈəʊk ɐsˈɛmblɪz/Spulensätze <pl>
 yoke assembly	yoke assembly /jˈəʊk ɐsˈɛmblɪ/Spulensatz <masc> [electr.]
 yoke ring	yoke ring /jˈəʊk ɹˈɪŋ/Jochring <masc>, Feldgestell <neut> [electr.]

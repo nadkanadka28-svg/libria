@@ -112,7 +112,7 @@ zephyr	zephyr /zˈɛfə/warmer milder Westwindzephyr /zˈɛfə/Zephir <masc
 zeppelin	zeppelin /zˈɛpɪlˌɪn/Zeppelin <masc>, lenkbares Luftschiff <neut> [aviat.]
 zeppelins	zeppelins /zˈɛpɪlˌɪnz/Zeppeline <pl>
 zepto	zepto /zˈɛptəʊ/Zepto… [phys.] z,  /zˈɛd/10 hoch -21; ein Trilliardstel
-zero	zero /zˈiəɹəʊ/Null <fem>, Nuller <masc> [Ös.]  [math.]Ziffer, Zahl"non-zero"  - nicht nullzero /zˈiəɹəʊ/Nullcoupon-Anleihe <fem> [fin.]"synthetic zero bond"  - synthetische Nullcoupon-Anleihezero /zˈiəɹəʊ/Nulllinie <fem>, Nullinie <fem> [alt]zero /zˈiəɹəʊ/Nullpunkt <masc>zero /zˈiəɹəʊ/Nullstelle <fem> [math.]
+zero	zero /zˈiəɹəʊ/Null <fem>, Nuller <masc> [Ös.]  [math.]Ziffer, Zahl"non-zero"  - nicht nullzero /zˈiəɹəʊ/Nullcoupon-Anleihe <fem> [fin.]"synthetic zero bond"  - synthetische Nullcoupon-Anleihezero /zˈiəɹəʊ/Nulllinie <fem>, Nullinie <fem> [alt]zero /zˈiəɹəʊ/Nullpunkt <masc>zero /zˈiəɹəʊ/Nullstelle <fem> [math.]zero /zˈiəɹəʊ/null <num>
 zero access	zero access /zˈiəɹəʊ ˈaksɛs/Schnellzugriff <masc>
 zero address	zero address /zˈiəɹəʊ ɐdɹˈɛs/Nulladresse <fem> [comp.]
 zero adjust	zero adjust /zˈiəɹəʊ ɐdʒˈʌst/Nulleichung <fem>
@@ -215,7 +215,7 @@ zibo	Zibo /zˈiːbəʊ/Zibo [geogr.]Stadt in China
 zigger	zigger /zˈɪɡə/ <v>versickern <v, intr> [min.]
 ziggurat	ziggurat /zˈɪɡjʊɹˌeɪt/Stufenpyramide <fem>, Etagenpyramide <fem>, Tempelturm <masc>, Zikkurat <fem>, Schiggorat <fem> [arch.]  [hist.]
 ziggurats	ziggurats /zˈɪɡjʊɹˌeɪts/Stufenpyramiden <pl>, Etagenpyramiden <pl>, Tempeltürme <pl>, Zikkurats <pl>, Schiggorats <pl>
-zigzag	zigzag /zˈɪɡzaɡ/ <v>Haken schlagen <v>Hase auf der Flucht usw.zigzag /zˈɪɡzaɡ/Zickzack <masc>, Zickzacklinie <fem>"in a zigzag"  - im Zickzackzigzag /zˈɪɡzaɡ/ <v>im Zickzack laufen, im Zickzack fahren <v, intr>zigzag /zˈɪɡzaɡ/ <v>im Zickzack verlaufen <v, intr>zigzag /zˈɪɡzaɡ/leporellogefalzt, zickzackgefalzt <adj>, Leporello… [print]printed publication
+zigzag	zigzag /zˈɪɡzaɡ/ <v>Haken schlagen <v>Hase auf der Flucht usw.zigzag /zˈɪɡzaɡ/Zickzack <masc>, Zickzacklinie <fem>"in a zigzag"  - im Zickzackzigzag /zˈɪɡzaɡ/ <v>im Zickzack laufen, im Zickzack fahren <v, intr>zigzag /zˈɪɡzaɡ/ <v>im Zickzack verlaufen <v, intr>zigzag /zˈɪɡzaɡ/leporellogefalzt, zickzackgefalzt <adj>, Leporello… [print]printed publicationzigzag /zˈɪɡzaɡ/zickzackförmig <adv>, im Zickzack
 zigzag border ribbon	zigzag border ribbon /zˈɪɡzaɡ bˈɔːdə ɹˈɪbən/Zickzack-Borte <fem>, Zackenlitze <fem>
 zigzag braid	zigzag braid /zˈɪɡzaɡ bɹˈeɪd/Zickzack-Borte <fem>, Zackenlitze <fem>
 zigzag course	zigzag course /zˈɪɡzaɡ kˈɔːs/Zickzackkurs <masc>
@@ -436,7 +436,7 @@ zones of reduction	zones of reduction /zˈəʊnz ɒv ɹɪdˈʌkʃən/Zementatio
 zones of urbanisation	zones of urbanisation /zˈəʊnz ɒv ˌɜːbɐnaɪzˈeɪʃən/Verstädterungszonen <pl>
 zones of urbanization	zones of urbanization /zˈəʊnz ɒv ˌɜːbɐnaɪzˈeɪʃən/Verstädterungszonen <pl>
 zonetailed hawk	zone-tailed hawk /zˈəʊn tˈeɪld hˈɔːk/Mohrenbussard <masc> [ornith.]
-zoning	zoning /zˈəʊnɪŋ/Verzonung <fem> [telco.]zoning /zˈəʊnɪŋ/Unterteilung in Zonenzoning /zˈəʊnɪŋ/Zonenbildung <fem>, Schichtbildung <fem> [geol.]  [techn.]Metallurgie, Geologiezoning /zˈəʊnɪŋ/Zoneneinteilung <fem>zoning /zˈəʊnɪŋ/in Zonen unterteilend
+zoning	zoning /zˈəʊnɪŋ/Verzonung <fem> [telco.]zoning /zˈəʊnɪŋ/Unterteilung in Zonenzoning /zˈəʊnɪŋ/Zonenbildung <fem>, Schichtbildung <fem> [geol.]  [techn.]Metallurgie, Geologiezoning /zˈəʊnɪŋ/Zoneneinteilung <fem>zoning /zˈəʊnɪŋ/in Zonen unterteilendzoning /zˈəʊnɪŋ/Zonalität <fem>
 zoning category	zoning category /zˈəʊnɪŋ kˈatɪɡəɹi/Raumplanung
 zoning district	zoning district /zˈəʊnɪŋ dˈɪstɹɪkt/Raumplanung
 zoning district category	zoning district category /zˈəʊnɪŋ dˈɪstɹɪkt kˈatɪɡəɹi/
@@ -472,7 +472,7 @@ zoologically	zoologically /zˌuːəlˈɒdʒɪkli/zoologisch <adv>
 zoologist	zoologist /zuːˈɒlədʒˌɪst/Zoologe <masc>, Zoologin <fem> [sci.]
 zoologists	zoologists /zuːˈɒlədʒˌɪsts/Zoologen <pl>, Zoologinnen <pl>
 zoology	zoology /zuːˈɒlədʒi/Zoologie <fem>, Tierkunde <fem>
-zoom	zoom /zˈuːm/ <v>die Brennweite verstellen, zoomen <v, intr>Optik"zoom in on sb./sth."  - auf jdn./etw. zoomenzoom /zˈuːm/Steilflug <masc>, steiler Aufstiegzoom /zˈuːm/Surren <neut>zoom /zˈuːm/Zoomobjektiv <neut>, Gummilinse <fem> [photo.]zoom /zˈuːm/ <v>steil hochziehen <v, trans>
+zoom	zoom /zˈuːm/ <v>die Brennweite verstellen, zoomen <v, intr>Optik"zoom in on sb./sth."  - auf jdn./etw. zoomenzoom /zˈuːm/Steilflug <masc>, steiler Aufstiegzoom /zˈuːm/Surren <neut>zoom /zˈuːm/Zoomobjektiv <neut>, Gummilinse <fem> [photo.]zoom /zˈuːm/ <v>steil hochziehen <v, trans>zoom /zˈuːm/ <v>rasen, sausen <v, intr>zoom /zˈuːm/ <v>steil aufsteigen <v, intr>zoom /zˈuːm/ <v>surren <v, intr>
 zoom box	zoom box /zˈuːm bˈɒks/Zoomfenster <neut>
 zoom finder	zoom finder /zˈuːm fˈaɪndə/Mehrfachsucher <masc>, Universalsucher <masc> [photo.]
 zoom in	zoom in /zˈuːm ˈɪn/nah herangehen, heranzoomen, ranzoomen <v, intr> [ugs.]  [photo.]
@@ -489,7 +489,7 @@ zoomed	zoomed /zˈuːmd/steil hochgezogenzoomed /zˈuːmd/gerast, gesaust
 zoomed in	zoomed in /zˈuːmd ˈɪn/herangeholt, herangezoomtzoomed in /zˈuːmd ˈɪn/nah herangegangen, herangezoomt, rangezoomt
 zoomed off	zoomed off /zˈuːmd ˈɒf/abgedüstzoomed off /zˈuːmd ˈɒf/abgeschwirrt, laut abgesurrt
 zoomed out	zoomed out /zˈuːmd ˈaʊt/weggezoomt
-zooming	zooming /zˈuːmɪŋ/Brennweitenverstellung <fem>, Zoomen <neut>Optikzooming /zˈuːmɪŋ/steil hochziehendzooming /zˈuːmɪŋ/rasend, sausendzooming /zˈuːmɪŋ/steil aufsteigendzooming /zˈuːmɪŋ/stufenlose optische Formatänderung <fem>
+zooming	zooming /zˈuːmɪŋ/Brennweitenverstellung <fem>, Zoomen <neut>Optikzooming /zˈuːmɪŋ/steil hochziehendzooming /zˈuːmɪŋ/rasend, sausendzooming /zˈuːmɪŋ/steil aufsteigendzooming /zˈuːmɪŋ/stufenlose optische Formatänderung <fem>zooming /zˈuːmɪŋ/surrend
 zooming in	zooming in /zˈuːmɪŋ ˈɪn/heranholend, heranzoomendzooming in /zˈuːmɪŋ ˈɪn/nah herangehend, heranzoomend, ranzoomen
 zooming off	zooming off /zˈuːmɪŋ ˈɒf/abdüsendzooming off /zˈuːmɪŋ ˈɒf/abschwirrend, laut absurrend
 zooming out	zooming out /zˈuːmɪŋ ˈaʊt/wegzoomend

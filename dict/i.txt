@@ -147,7 +147,7 @@ ibrd	International Bank for Reconstruction and Development /ˌɪntənˈaʃənəl
 ibtd	I beg to disagree. /aɪ bˈɛɡ tə dˌɪsɐɡɹˈiː/ (IBTD /ˈɪbtd/)Da bin ich anderer Ansicht., Das sehe ich anders.chat acronym
 ibuprofen	Ibuprofen /ˌaɪbjuːpɹˈəʊfən/Ibuprofen <neut>Mittel gegen Fieber, Entzündungen, Schmerzen
 ibv	avian infectious bronchitis virus /ˈeɪvɪən ɪnfˈɛkʃəs bɹəŋkˈaɪtɪs vˈaɪɹəs/ (IBV /ˈɪbv/)Infektiöses Bronchitisvirus des HuhnesIBV,  /ˈɪbv/ , Hühnerbronchitisvirus <neut>, aviäres infektiöses Bronchitisvirus <neut>, aviäres Coronavirus <neut> [med.]
-ic	intensive care /ɪntˈɛnsɪv kˈeə/ (IC /ˈaɪk/)Intensivpflege <fem> [med.]internal communications /ɪntˈɜːnəl kəmjˌuːnɪkˈeɪʃənz/ (IC /ˈaɪk/)interne Kommunikation, Binnenkommunikation <fem>integrated circuit /ˈɪntɪɡɹˌeɪtɪd sˈɜːkɪt/ (IC /ˈaɪk/)integrierter SchaltkreisIS,  /ˈɪz/ , integrierte Schaltung <fem>"application-specific integrated circuit"  - anwendungsspezifischer integrierter Schaltkreisinternal combustion /ɪntˈɜːnəl kəmbˈʌstʃən/ (IC /ˈaɪk/)innere Verbrennungintracordal /ˈɪntɹəkˌɔːdəl/ (i.c. /ˈaɪ sˈiː/)intrakardial, endokardial, innerhalb des Herzens <adj> [anat.]liegend/gelegen
+ic	intensive care /ɪntˈɛnsɪv kˈeə/ (IC /ˈaɪk/)Intensivpflege <fem> [med.]internal communications /ɪntˈɜːnəl kəmjˌuːnɪkˈeɪʃənz/ (IC /ˈaɪk/)interne Kommunikation, Binnenkommunikation <fem>integrated circuit /ˈɪntɪɡɹˌeɪtɪd sˈɜːkɪt/ (IC /ˈaɪk/)integrierter SchaltkreisIS,  /ˈɪz/ , integrierte Schaltung <fem>"application-specific integrated circuit"  - anwendungsspezifischer integrierter Schaltkreisinternal combustion /ɪntˈɜːnəl kəmbˈʌstʃən/ (IC /ˈaɪk/)innere Verbrennungintracordal /ˈɪntɹəkˌɔːdəl/ (i.c. /ˈaɪ sˈiː/)intrakardial, endokardial, innerhalb des Herzens <adj> [anat.]liegend/gelegenI see /aɪ sˈiː/ (IC /ˈaɪk/)Ich verstehe.
 ic design	IC design /ˌaɪsˈiː dɪzˈaɪn/Chipdesign <neut>, Chipentwurf <masc>, Chipentwicklung <fem> [comp.]
 ic manufacture	IC manufacture /ˌaɪsˈiː mˌanjuːfˈaktʃə/Chipfertigung <fem>, Chipherstellung <fem>, Chipproduktion <fem> [comp.]
 ic nurse	IC nurse /ˌaɪsˈiː nˈɜːs/Pfleger in der Intensivpflege, Pflegerin in der Intensivpflege
@@ -351,7 +351,7 @@ icier	icier /ˈaɪsiə/eisiger
 iciest	iciest /ˈaɪsiɪst/am eisigsten
 icily	icily /ˈaɪsili/eisig <adv>
 iciness	iciness /ˈaɪsinəs/klirrende Kälte <fem>, Eiseskälte <fem>, Frostigkeit <fem>iciness /ˈaɪsinəs/Vereisung <fem>
-icing	icing /ˈaɪsɪŋ/Glasur <fem>, Zuckerglasur <fem>Kuchenicing /ˈaɪsɪŋ/Vereisung <fem>icing /ˈaɪsɪŋ/glasierend, mit einer Glasur überziehendicing /ˈaɪsɪŋ/umbringend, ums Leben bringend, um die Ecke bringend, abmurksend, kaltmachend, allemachendicing /ˈaɪsɪŋ/unerlaubter Befreiungsschuss, unerlaubter Weitschuss, Icing <neut> [sport]
+icing	icing /ˈaɪsɪŋ/Glasur <fem>, Zuckerglasur <fem>Kuchenicing /ˈaɪsɪŋ/Vereisung <fem>icing /ˈaɪsɪŋ/glasierend, mit einer Glasur überziehendicing /ˈaɪsɪŋ/umbringend, ums Leben bringend, um die Ecke bringend, abmurksend, kaltmachend, allemachendicing /ˈaɪsɪŋ/unerlaubter Befreiungsschuss, unerlaubter Weitschuss, Icing <neut> [sport]icing /ˈaɪsɪŋ/vereisend
 icing bag	icing bag /ˈaɪsɪŋ bˈaɡ/
 icing bags	icing bags /ˈaɪsɪŋ bˈaɡz/Dressiersäcke <pl>, Spritzsäcke <pl>, Spritzbeutel <pl>, Teigspritzen <pl>
 icing conditions	icing conditions /ˈaɪsɪŋ kəndˈɪʃənz/Vereisungsbedingungen <pl> [aviat.]
@@ -502,7 +502,7 @@ identifiability	identifiability /aɪdˌɛntɪfˌaɪəbˈɪlɪti/Identifizierbar
 identifiable	identifiable /aɪdˈɛntɪfˌaɪəbəl/erkennbar, identifizierbar <adj>identifiable /aɪdˈɛntɪfˌaɪəbəl/merklich, merkbar, bemerkbar, spürbar, sichtbar, erkennbar <adj>
 identifiable data	identifiable data /aɪdˈɛntɪfˌaɪəbəl dˈeɪtə/personenbeziehbare Daten <pl>Datenschutz
 identifiably	identifiably /aɪdˈɛntɪfˌaɪəbli/sichtlich, zusehends, merklich, merkbar, spürbar, erkennbar <adv>
-identification	identification /aɪdˈɛntɪfɪkˈeɪʃən/Ausweis <masc>, Ausweispapier <neut> [Dt.] , Legitimation <fem> [adm.]"official identification papers/documents"  - amtliche Ausweiseidentification /aɪdˈɛntɪfɪkˈeɪʃən/Entdeckung <fem>, Feststellung <fem>, Ermittlung <fem>, Herausarbeiten <neut>, Herausfiltern <neut> [adm.]von etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/Identifizierung <fem>, Erkennung <fem>, Kennung <fem>von etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/Identifizierung <fem>, Identifikation <fem>von jdm./etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/
+identification	identification /aɪdˈɛntɪfɪkˈeɪʃən/Ausweis <masc>, Ausweispapier <neut> [Dt.] , Legitimation <fem> [adm.]"official identification papers/documents"  - amtliche Ausweiseidentification /aɪdˈɛntɪfɪkˈeɪʃən/Entdeckung <fem>, Feststellung <fem>, Ermittlung <fem>, Herausarbeiten <neut>, Herausfiltern <neut> [adm.]von etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/Identifizierung <fem>, Erkennung <fem>, Kennung <fem>von etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/Identifizierung <fem>, Identifikation <fem>von jdm./etw.identification /aɪdˈɛntɪfɪkˈeɪʃən/identification /aɪdˈɛntɪfɪkˈeɪʃən/Feststellung der Nämlichkeitvon Waren
 identification bracelet	identification bracelet /aɪdˈɛntɪfɪkˈeɪʃən bɹˈeɪslɪt/Erkennungsband <neut>
 identification bracelets	identification bracelets /aɪdˈɛntɪfɪkˈeɪʃən bɹˈeɪslɪts/Erkennungsbänder <pl>
 identification card	identification card /aɪdˈɛntɪfɪkˈeɪʃən kˈɑːd/Identifikationskarte <fem>identification card /aɪdˈɛntɪfɪkˈeɪʃən kˈɑːd/Personalausweis <masc>, Identitätskarte <fem> [Schw.]
@@ -541,7 +541,7 @@ identification taggant	identification taggant /aɪdˈɛntɪfɪkˈeɪʃən tˈaɡ
 identification taggants	identification taggants /aɪdˈɛntɪfɪkˈeɪʃən tˈaɡənts/Sprengmittelkennstoffe <pl>
 identification tags	identification tags /aɪdˈɛntɪfɪkˈeɪʃən tˈaɡz/Erkennungsmarken <pl>, Hundemarken <pl>
 identifications	identifications /aɪdˈɛntɪfɪkˈeɪʃənz/Ausweise <pl>, Ausweispapiere <pl>, Legitimationen <pl>
-identified	identified /aɪdˈɛntɪfˌaɪd/entdeckt, festgestellt, ermittelt, herausgearbeitet, herausgefiltert"Scientists have identified the missing gene."  - Wissenschaftler haben das fehlende Gen entdeckt.identified /aɪdˈɛntɪfˌaɪd/gleichgesetztidentified /aɪdˈɛntɪfˌaɪd/identifiziert, jds. Identität festgestelltidentified /aɪdˈɛntɪfˌaɪd/identifizierteidentified /aɪdˈɛntɪfˌaɪd/sich identifiziert
+identified	identified /aɪdˈɛntɪfˌaɪd/entdeckt, festgestellt, ermittelt, herausgearbeitet, herausgefiltert"Scientists have identified the missing gene."  - Wissenschaftler haben das fehlende Gen entdeckt.identified /aɪdˈɛntɪfˌaɪd/gleichgesetztidentified /aɪdˈɛntɪfˌaɪd/identifiziert, jds. Identität festgestelltidentified /aɪdˈɛntɪfˌaɪd/identifizierteidentified /aɪdˈɛntɪfˌaɪd/sich identifiziertidentified /aɪdˈɛntɪfˌaɪd/namhaft gemacht, benannt
 identified oneself	identified oneself /aɪdˈɛntɪfˌaɪd wɒnsˈɛlf/sich ausgewiesen, sich legitimietidentified oneself /aɪdˈɛntɪfˌaɪd wɒnsˈɛlf/wies sich aus
 identifier	identifier /aɪdˈɛntɪfˌaɪə/Erkennungsmerkmal <neut>, Erkennungszeichen <neut>, Kennzeichen <neut>, Kennung <fem>, Kennnummer <fem>, Identifikator <masc>
 identifier expected	Identifier expected. /aɪdˈɛntɪfˌaɪəɹ ɛkspˈɛktɪd/Bezeichner erwartet. [comp.]Fehlermeldung
@@ -553,7 +553,7 @@ identify oneself	identify oneself /aɪdˈɛntɪfˌaɪ wɒnsˈɛlf/sich ausweise
 identify sb	identify sb. /aɪdˈɛntɪfˌaɪ ˌɛsbˈiː/jdn. identifizieren, jds. Identität feststellen <v, trans> [adm.]"misidentify sb./sth."  - jdn./etw. falsch identifizieren, jdn./etw. verwechselnidentify sb. /aɪdˈɛntɪfˌaɪ ˌɛsbˈiː/jdn. (für eine bestimmte Aufgabe) namhaft machen, jdn. benennen <v, trans> [adm.]for a particular task
 identify sth	identify sth. /aɪdˈɛntɪfˌaɪ ˌɛstˌiːˈeɪtʃ/etw. entdecken, feststellen, ermitteln, herausarbeiten, herausfiltern <v, trans> [adm.]
 identify with sth	identify with sth. /aɪdˈɛntɪfˌaɪ wɪð ˌɛstˌiːˈeɪtʃ/sich mit etw. identifizieren <v, intr> [psych.]
-identifying	identifying /aɪdˈɛntɪfˌaɪɪŋ/Identifizierung <fem>, Identifikation <fem>von jdm./etw.identifying /aɪdˈɛntɪfˌaɪɪŋ/entdeckend, feststellend, ermittelnd, herausarbeitend, herausfilterndidentifying /aɪdˈɛntɪfˌaɪɪŋ/gleichsetzendidentifying /aɪdˈɛntɪfˌaɪɪŋ/identifizierend, jds. Identität feststellendidentifying /aɪdˈɛntɪfˌaɪɪŋ/sich identifizierend
+identifying	identifying /aɪdˈɛntɪfˌaɪɪŋ/Identifizierung <fem>, Identifikation <fem>von jdm./etw.identifying /aɪdˈɛntɪfˌaɪɪŋ/entdeckend, feststellend, ermittelnd, herausarbeitend, herausfilterndidentifying /aɪdˈɛntɪfˌaɪɪŋ/gleichsetzendidentifying /aɪdˈɛntɪfˌaɪɪŋ/identifizierend, jds. Identität feststellendidentifying /aɪdˈɛntɪfˌaɪɪŋ/sich identifizierendidentifying /aɪdˈɛntɪfˌaɪɪŋ/namhaft machend, benennend
 identifying material	identifying material /aɪdˈɛntɪfˌaɪɪŋ mətˈiəɹiəl/erkennungsdienstliches Material <neut>Lichtbild, Fingerabdrücke, DNS-Profil
 identifying oneself	identifying oneself /aɪdˈɛntɪfˌaɪɪŋ wɒnsˈɛlf/sich ausweisend, sich legitimierend
 identikit	identikit /aɪdˈɛntɪkˌɪt/ <adj>
@@ -658,7 +658,7 @@ idiotypes	idiotypes /ˈɪdɪˌɒtaɪps/Idiotypen <pl>
 idiotypic	idiotypic /ˌɪdɪətˈɪpɪk/idiotypisch <masc> [med.]
 idiotypic antibody	idiotypic antibody /ˌɪdɪətˈɪpɪk ˈantɪbˌɒdi/idiotypischer Antikörper
 idk	I don't know. /aɪ dˈɒn tˈiː nˈəʊ/ (IDK /ˈaɪdk/)Ich weiß es nicht.
-idle	idle /ˈaɪdəl/Leerbefehl <masc>idle /ˈaɪdəl/Leerlauf <masc> [techn.]einer Maschine"let a machine idle"  - eine Maschine auf Leerlauf stellenidle /ˈaɪdəl/ <v>idle /ˈaɪdəl/ <v>faulenzen <v, intr>, untätig sein <v>idle /ˈaɪdəl/ <v>leer laufen, im Leergang laufen <v, intr> [techn.]
+idle	idle /ˈaɪdəl/Leerbefehl <masc>idle /ˈaɪdəl/Leerlauf <masc> [techn.]einer Maschine"let a machine idle"  - eine Maschine auf Leerlauf stellenidle /ˈaɪdəl/ <v>idle /ˈaɪdəl/ <v>faulenzen <v, intr>, untätig sein <v>idle /ˈaɪdəl/ <v>leer laufen, im Leergang laufen <v, intr> [techn.]idle /ˈaɪdəl/müßig, untätig, faul, träge <adj>idle /ˈaɪdəl/nichtstuend <adj>idle /ˈaɪdəl/nutzlos, leer <adj>idle /ˈaɪdəl/träge <adj>idle /ˈaɪdəl/unbeschäftigt, stillstehend <adj>idle /ˈaɪdəl/untätig, müßig <adj>, nicht in Betriebidle /ˈaɪdəl/ <adj>unbegründet <adj>Frage, Angst...
 idle adjusting screw	idle adjusting screw /ˈaɪdəl ɐdʒˈʌstɪŋ skɹˈuː/Leerlaufeinstellschraube <fem> [techn.]"idle adjusting screws"  - Leerlaufeinstellschrauben
 idle away	idle away /ˈaɪdəl ɐwˈeɪ/verbummeln <v, trans>idle away /ˈaɪdəl ɐwˈeɪ/die Zeit/den Tag usw. vertrödeln, verplempern [ugs.] , verbummeln [Mitteldt.]  [Süddt.]  [ugs.] , verbrodeln [Ös.]  [ugs.] , vertrölen <v, trans> [Schw.]
 idle axle	idle axle /ˈaɪdəl ˈaksəl/Laufachse <fem>Bahn
@@ -1093,7 +1093,7 @@ illconsidered	ill-considered /ˈɪl kənsˈɪdəd/unüberlegt, unbedacht, unklu
 illdefined	ill-defined /ˈɪl dɪfˈaɪnd/unklar definiert <adj>
 illdisposed	ill-disposed /ˈɪl dɪspˈəʊzd/übelgesinnt <adj>"be ill-disposed (to; towards)"  - übelgesinnt sein
 illeffect	ill-effect /ˈɪl ɪfˈɛkt/schädliche Wirkung <fem>
-illegal	illegal /ɪlˈiːɡəl/außerhalb der Legalitätillegal /ɪlˈiːɡəl/gesetzeswidrig <adj>illegal /ɪlˈiːɡəl/illegal, widerrechtlich, ungesetzlich, unerlaubt <adj>illegal /ɪlˈiːɡəl/rechtswidrig, gesetzwidrig, ungesetzlich <adj> [jur.]illegal /ɪlˈiːɡəl/ungültig, unzulässig <adj> [comp.]
+illegal	illegal /ɪlˈiːɡəl/außerhalb der Legalitätillegal /ɪlˈiːɡəl/gesetzeswidrig <adj>illegal /ɪlˈiːɡəl/illegal, widerrechtlich, ungesetzlich, unerlaubt <adj>illegal /ɪlˈiːɡəl/rechtswidrig, gesetzwidrig, ungesetzlich <adj> [jur.]illegal /ɪlˈiːɡəl/ungültig, unzulässig <adj> [comp.]illegal /ɪlˈiːɡəl/unrechtmäßig <adj>illegal /ɪlˈiːɡəl/ <adj>extralegal <adj>, außergesetzlich <adj>
 illegal activity	illegal activity /ɪlˈiːɡəl aktˈɪvɪti/rechtswidrige Handlung
 illegal aliens	illegal aliens /ɪlˈiːɡəl ˈeɪliənz/illegale Ausländer, Illegale [ugs.]  [adm.]ohne Aufenthaltserlaubnis
 illegal annexation	illegal annexation /ɪlˈiːɡəl ˌanɪksˈeɪʃən/rechtswidrige Annexion
@@ -1216,18 +1216,18 @@ illuminant	illuminant /ɪlˈuːmɪnənt/Leuchtmittel <neut>
 illuminants	illuminants /ɪlˈuːmɪnənts/Leuchtmittel <pl>
 illuminate	illuminate /ɪlˈuːmɪnˌeɪt/ <v>aufleuchten <v, intr> [techn.]Lampe usw."If the bulb fails to illuminate …"  - Wenn die Lampe nicht aufleuchtet, …illuminate /ɪlˈuːmɪnˌeɪt/ <v>leuchten <v, intr> [techn.]Kontrolllampe, Fernsehbild usw.
 illuminate sth	illuminate sth. /ɪlˈuːmɪnˌeɪt ˌɛstˌiːˈeɪtʃ/etw. beleuchten, etw. ausleuchten <v, trans>"illuminate sth."  - etw. festlich beleuchten, etw. illuminierenilluminate sth. /ɪlˈuːmɪnˌeɪt ˌɛstˌiːˈeɪtʃ/etw. beleuchten, ausleuchten, ausstrahlen <v, trans> [photo.]illuminate sth. /ɪlˈuːmɪnˌeɪt ˌɛstˌiːˈeɪtʃ/etw. erhellen, erleuchten [geh.] , ausleuchten <v, trans>
-illuminated	illuminated /ɪlˈuːmɪnˌeɪtɪd/aufgeleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtet, ausgeleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtete, leuchtete ausilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtet, ausgeleuchtet, ausgestrahltilluminated /ɪlˈuːmɪnˌeɪtɪd/erhellt, erleuchtet, ausgeleuchtet"Candles illuminated their faces."  - Kerzen erleuchteten die Gesichter.
+illuminated	illuminated /ɪlˈuːmɪnˌeɪtɪd/aufgeleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtet, ausgeleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtete, leuchtete ausilluminated /ɪlˈuːmɪnˌeɪtɪd/beleuchtet, ausgeleuchtet, ausgestrahltilluminated /ɪlˈuːmɪnˌeɪtɪd/erhellt, erleuchtet, ausgeleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/erhellte, erleuchtete, leuchtete ausilluminated /ɪlˈuːmɪnˌeɪtɪd/geleuchtetilluminated /ɪlˈuːmɪnˌeɪtɪd/illuminiert <adj>
 illuminated diagram	illuminated diagram /ɪlˈuːmɪnˌeɪtɪd dˈaɪəɡɹˌam/Gleistafel <fem>, Meldetafel <fem>Bahn
 illuminated diagrams	illuminated diagrams /ɪlˈuːmɪnˌeɪtɪd dˈaɪəɡɹˌamz/Gleistafeln <pl>, Meldetafeln <pl>
 illuminated display	illuminated display /ɪlˈuːmɪnˌeɪtɪd dɪsplˈeɪ/beleuchtetes Display, Leuchtanzeige <fem>
 illuminated magnifier	illuminated magnifier /ɪlˈuːmɪnˌeɪtɪd mˈaɡnɪfˌaɪə/Leuchtlupe <fem>
 illuminated manuscript	illuminated manuscript /ɪlˈuːmɪnˌeɪtɪd mˈanjuːskɹˌɪpt/Bilderhandschrift <fem>
 illuminates	illuminates /ɪlˈuːmɪnˌeɪts/beleuchtet, leuchtet ausilluminates /ɪlˈuːmɪnˌeɪts/erhellt, erleuchtet, leuchtet aus
-illuminating	illuminating /ɪlˈuːmɪnˌeɪtɪŋ/aufleuchtendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/aufschlussreich, erhellend <adj> [geh.]illuminating /ɪlˈuːmɪnˌeɪtɪŋ/beleuchtend, ausleuchtendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/beleuchtend, ausleuchtend, ausstrahlendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/erhellend, erleuchtend, ausleuchtend
+illuminating	illuminating /ɪlˈuːmɪnˌeɪtɪŋ/aufleuchtendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/aufschlussreich, erhellend <adj> [geh.]illuminating /ɪlˈuːmɪnˌeɪtɪŋ/beleuchtend, ausleuchtendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/beleuchtend, ausleuchtend, ausstrahlendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/erhellend, erleuchtend, ausleuchtendilluminating /ɪlˈuːmɪnˌeɪtɪŋ/leuchtend
 illuminating bomb	illuminating bomb /ɪlˈuːmɪnˌeɪtɪŋ bˈɒm/Leuchtbombe <fem>
 illuminating gas	illuminating gas /ɪlˈuːmɪnˌeɪtɪŋ ɡˈas/Leuchtgas <neut>
 illuminating projectiles	illuminating projectiles /ɪlˈuːmɪnˌeɪtɪŋ pɹədʒˈɛktaɪlz/Leuchtgeschosse <pl>, Leuchtmunition <fem>
-illumination	illumination /ɪlˌuːmɪnˈeɪʃən/Ausleuchtung <fem>, Ausleuchten <neut> [photo.]illumination /ɪlˌuːmɪnˈeɪʃən/Beleuchtung <fem>, Licht <neut>"illumination by incident light"  - Auflichtbeleuchtungillumination /ɪlˌuːmɪnˈeɪʃən/Beleuchtungsstärke <fem> [phys.]in Luxillumination /ɪlˌuːmɪnˈeɪʃən/Buchmalerei <fem>, Illumination <fem>illumination /ɪlˌuːmɪnˈeɪʃən/Erleuchtung <fem>, Eingebung <fem>, Einsicht <fem>
+illumination	illumination /ɪlˌuːmɪnˈeɪʃən/Ausleuchtung <fem>, Ausleuchten <neut> [photo.]illumination /ɪlˌuːmɪnˈeɪʃən/Beleuchtung <fem>, Licht <neut>"illumination by incident light"  - Auflichtbeleuchtungillumination /ɪlˌuːmɪnˈeɪʃən/Beleuchtungsstärke <fem> [phys.]in Luxillumination /ɪlˌuːmɪnˈeɪʃən/Buchmalerei <fem>, Illumination <fem>illumination /ɪlˌuːmɪnˈeɪʃən/Erleuchtung <fem>, Eingebung <fem>, Einsicht <fem>illumination /ɪlˌuːmɪnˈeɪʃən/göttliche Erleuchtung <fem>, Illumination <fem> [relig.]illumination /ɪlˌuːmɪnˈeɪʃən/Illumination <fem>
 illumination advertisement	illumination advertisement /ɪlˌuːmɪnˈeɪʃən ɐdvˈɜːtɪsmənt/Leuchtreklame <fem>, Lichtreklame <fem>neonbeleuchtetes Schild
 illumination circuit coupling	illumination circuit coupling /ɪlˌuːmɪnˈeɪʃən sˈɜːkɪt kˈʌplɪŋ/Beleuchtungskupplung <fem>Bahn
 illumination concept	illumination concept /ɪlˌuːmɪnˈeɪʃən kˈɒnsɛpt/Beleuchtungskonzept <neut>
@@ -1330,7 +1330,7 @@ im reluctant to	I'm reluctant to … /aɪ ˈɛm ɹɪlˈʌktənt tuː/Mir widers
 im sorry	I'm sorry. /aɪ ˈɛm sˈɒɹi/Ich bedaure.
 im to	I'm to /aɪ ˈɛm tuː/ich soll"I'm to go tomorrow."  - Ich soll morgen gehen.
 im torn	I'm torn. /aɪ ˈɛm tˈɔːn/Zwei Seelen wohnen in meiner Brust.
-image	image /ˈɪmɪdʒ/Abbild <neut>image /ˈɪmɪdʒ/Bild <neut> [optisches/geistiges]im Gegensatz zu Sprache und Text"In the dream, the psyche speaks in images."  - Im Traum spricht die Psyche in Bildern.image /ˈɪmɪdʒ/Bild <neut> [math.]image /ˈɪmɪdʒ/Datenkopie <fem> [bitgenaue] , Datenabbild <neut> [comp.]"forensic data image"  - forensische Datenkopie, Datenkopie zur kriminaltechnischen Auswertungimage /ˈɪmɪdʒ/Image <neut>, Bild in der Öffentlichkeit [soc.]von jdm./etw."This public image is firmly/indelibly fixed in the minds of consumers."  - Dieses Image ist fest in den Köpfen der Verbraucher verankert.
+image	image /ˈɪmɪdʒ/Abbild <neut>image /ˈɪmɪdʒ/Bild <neut> [optisches/geistiges]im Gegensatz zu Sprache und Text"In the dream, the psyche speaks in images."  - Im Traum spricht die Psyche in Bildern.image /ˈɪmɪdʒ/Bild <neut> [math.]image /ˈɪmɪdʒ/Datenkopie <fem> [bitgenaue] , Datenabbild <neut> [comp.]"forensic data image"  - forensische Datenkopie, Datenkopie zur kriminaltechnischen Auswertungimage /ˈɪmɪdʒ/Image <neut>, Bild in der Öffentlichkeit [soc.]von jdm./etw.image /ˈɪmɪdʒ/Konterfei <neut>image /ˈɪmɪdʒ/Profilierung <fem>, Unterscheidung <fem>image /ˈɪmɪdʒ/ <v>abbilden <v, trans>
 image alienation	image alienation /ˈɪmɪdʒ ˌeɪliənˈeɪʃən/fototechnische Verfremdung, Bildverfremdung <fem>
 image analysis	image analysis /ˈɪmɪdʒ ɐnˈaləsˌɪs/Bildauswertung <fem>, Bildanalyse <fem> [comp.]
 image analysis computer	image analysis computer /ˈɪmɪdʒ ɐnˈaləsˌɪs kəmpjˈuːtə/Bildanalyserechner <masc> [comp.]"image analysis computers"  - Bildanalyserechner
@@ -1437,7 +1437,7 @@ imam	Imam /ɪmˈam/Imam <masc> [relig.]
 imao	in my arrogant opinion /ɪn maɪ ˈaɹəɡənt əpˈɪniən/ (IMAO /ɪmˈaʊ/)meiner arroganten Meinung nach
 imbabala	imbabala /ɪmbɐbˈɑːlə/Südliche Schirrantilope <fem>Tragelaphus sylvaticus
 imbabala antelope	imbabala antelope /ɪmbɐbˈɑːləɹ ˈantɪlˌəʊp/Südliche Schirrantilope <fem>Tragelaphus sylvaticus
-imbalance	imbalance /ɪmbˈaləns/Einseitigkeit <fem>, Unausgewogenheit <fem>imbalance /ɪmbˈaləns/Schieflage <fem> [übtr.]"correct an imbalance"  - eine Schieflage korrigierenimbalance /ɪmbˈaləns/Unausgeglichenheit <fem>, Unausgewogenheit <fem>imbalance /ɪmbˈaləns/Ungleichgewicht <neut>imbalance /ɪmbˈaləns/Unwucht <fem>"imbalance of a tyre"  - Reifenunwucht
+imbalance	imbalance /ɪmbˈaləns/Einseitigkeit <fem>, Unausgewogenheit <fem>imbalance /ɪmbˈaləns/Schieflage <fem> [übtr.]"correct an imbalance"  - eine Schieflage korrigierenimbalance /ɪmbˈaləns/Unausgeglichenheit <fem>, Unausgewogenheit <fem>imbalance /ɪmbˈaləns/Ungleichgewicht <neut>imbalance /ɪmbˈaləns/Unwucht <fem>
 imbalanced	imbalanced /ɪmbˈalənst/unausgewogen, unausgeglichen <adj>
 imbecile	imbecile /ˈɪmbɪsˌiːl/Schwachsinnige <masc, fem>, Schwachsinniger [ugs.]
 imbeciles	imbeciles /ˈɪmbɪsˌiːlz/Schwachsinnigen <pl>, Schwachsinnige
@@ -1449,7 +1449,7 @@ imbedding	imbedding /ɪmbˈɛdɪŋ/einbettendimbedding /ɪmbˈɛdɪŋ/einsc
 imbeds	imbeds /ˈɪmdz/bettet ein
 imbibe	imbibe /ɪmbˈaɪb/ <v>in sich aufsaugen <v, intr> [eine Flüssigkeit] , sich mit etw. vollsaugen <v, refl>a liquidimbibe /ɪmbˈaɪb/ <v>durchtränken <v, trans>
 imbibe sth	imbibe sth. /ɪmbˈaɪb ˌɛstˌiːˈeɪtʃ/Idee, Tradition usw.imbibe sth. /ɪmbˈaɪb ˌɛstˌiːˈeɪtʃ/trinken
-imbibed	imbibed /ɪmbˈaɪbd/aufgesaugt, aufgesogen, vollgesaugtimbibed /ɪmbˈaɪbd/saugte aufimbibed /ɪmbˈaɪbd/in sich aufgesaugt, in sich aufgenommen, sich einverleibtimbibed /ɪmbˈaɪbd/gebechert, getankt, geschöppelt, gedudelt, gesüffelt, sich einverleibtimbibed /ɪmbˈaɪbd/getränkt
+imbibed	imbibed /ɪmbˈaɪbd/aufgesaugt, aufgesogen, vollgesaugtimbibed /ɪmbˈaɪbd/saugte aufimbibed /ɪmbˈaɪbd/in sich aufgesaugt, in sich aufgenommen, sich einverleibtimbibed /ɪmbˈaɪbd/gebechert, getankt, geschöppelt, gedudelt, gesüffelt, sich einverleibtimbibed /ɪmbˈaɪbd/getränktimbibed /ɪmbˈaɪbd/durchtränkt
 imbibes	imbibes /ɪmbˈaɪbz/saugt auf
 imbibing	imbibing /ɪmbˈaɪbɪŋ/aufsaugend, vollsaugendimbibing /ɪmbˈaɪbɪŋ/in sich aufsaugend, in sich aufnehmend, sich einverleibendimbibing /ɪmbˈaɪbɪŋ/bechernd, tankend, schöppelnd, dudelnd, süffelnd, sich einverleibendimbibing /ɪmbˈaɪbɪŋ/tränkendimbibing /ɪmbˈaɪbɪŋ/durchtränkend
 imbibition	imbibition /ɪmbɪbˈɪʃən/Durchtränken <neut>, Durchtränkung <fem>, Tränken <neut>, Tränkung <fem>mit etw.imbibition /ɪmbɪbˈɪʃən/Aufsaugung <fem> [chem.]
@@ -1811,7 +1811,7 @@ imo	International Maritime Organization /ˌɪntənˈaʃənəl mˈaɹɪtˌaɪm ˌ
 imolamine	imolamine /ɪmˈɒlɐmˌiːn/Imolamin <neut> [pharm.]
 imp	Individual Meal Pack /ˌɪndɪvˈɪdʒuːəl mˈiːl pˈak/ (IMP /ˈɪmp/)Einmannpackung <fem> [mil.]EPaimp /ˈɪmp/Gauner <masc>, Strolch <masc>, krummer Hund <masc>, Früchtchen <neut>, Haderlump <masc> [Bayr.]  [Ös.]imp /ˈɪmp/Kobold <masc>, Teufelchen <neut>
 imp feathers	imp feathers /ˈɪmp fˈɛðəz/gebrochene Federn reparieren, Federn aufpfropfen <v>bei Greifvögeln
-impact	impact /ˈɪmpakt/Aufprallen <neut>, Aufprall <masc>, Aufschlagen <neut>, Aufschlag <masc>, Einschlagen <neut>, Einschlag <masc>"the force of the impact"  - die Wucht des Aufprallsimpact /ˈɪmpakt/Beeinflussung <fem>, Einfluss <masc> [starker] , Auswirkung <fem>, Wirkung <fem>"a seminal impact"  - eine richtungsweisende Wirkungimpact /ˈɪmpakt/Einwirkung <fem> [phys.]impact /ˈɪmpakt/Stoß <masc> [phys.]impact /ˈɪmpakt/Stoßwirkung <fem>
+impact	impact /ˈɪmpakt/Aufprallen <neut>, Aufprall <masc>, Aufschlagen <neut>, Aufschlag <masc>, Einschlagen <neut>, Einschlag <masc>"the force of the impact"  - die Wucht des Aufprallsimpact /ˈɪmpakt/Beeinflussung <fem>, Einfluss <masc> [starker] , Auswirkung <fem>, Wirkung <fem>"a seminal impact"  - eine richtungsweisende Wirkungimpact /ˈɪmpakt/Einwirkung <fem> [phys.]impact /ˈɪmpakt/Stoß <masc> [phys.]impact /ˈɪmpakt/Stoßwirkung <fem>impact /ˈɪmpakt/Zusammenprall <masc> [phys.]zweier sich bewegender Objekteimpact /ˈɪmpakt/ <v>zusammenpressen <v, trans>impact /ˈɪmpakt/Folgewirkung <fem>impact /ˈɪmpakt/Anprall <masc>impact /ˈɪmpakt/ <v>aufprallen <v, intr>
 impact absorber	impact absorber /ˈɪmpakt ɐbsˈɔːbə/Pralltopf <masc> [techn.]
 impact absorbers	impact absorbers /ˈɪmpakt ɐbsˈɔːbəz/Pralltöpfe <pl>
 impact angle	impact angle /ˈɪmpakt ˈaŋɡəl/Aufprallwinkel <masc>
@@ -1926,7 +1926,7 @@ imparity	imparity /ɪmpˈaɹɪti/Ungradzahligkeit <fem>
 impart	impart /ɪmpˈɑːt/ <v>gewähren <v, trans>impart /ɪmpˈɑːt/ <v>mitteilen <v, trans>impart /ɪmpˈɑːt/ <v>verleihen <v, trans>impart /ɪmpˈɑːt/ <v>vermitteln, weitergeben <v, trans>an"impart knowledge to sb."  - jdm. Wissen vermitteln
 impartation	impartation /ɪmpɑːtˈeɪʃən/Mitteilung <fem>
 impartations	impartations /ɪmpɑːtˈeɪʃənz/Mitteilungen <pl>
-imparted	imparted /ɪmpˈɑːtɪd/gewährtimparted /ɪmpˈɑːtɪd/gewährteimparted /ɪmpˈɑːtɪd/mitgeteiltimparted /ɪmpˈɑːtɪd/verliehenimparted /ɪmpˈɑːtɪd/verlieh
+imparted	imparted /ɪmpˈɑːtɪd/gewährtimparted /ɪmpˈɑːtɪd/gewährteimparted /ɪmpˈɑːtɪd/mitgeteiltimparted /ɪmpˈɑːtɪd/verliehenimparted /ɪmpˈɑːtɪd/verliehimparted /ɪmpˈɑːtɪd/vermittelt, weitergegebenimparted /ɪmpˈɑːtɪd/vermittelte, gab weiter
 impartial	impartial /ɪmpˈɑːʃəl/unparteiisch, ausgewogen, neutral, objektiv, fair <adj> [jur.]  [pol.]  [soc.]impartial /ɪmpˈɑːʃəl/ <adj>unbefangen, unvoreigenommen <adj>
 impartiality	impartiality /ɪmpˌɑːʃɪˈalɪti/Objektivität <fem>, Unbefangenheit <fem>, Unvoreingenommenheit <fem>impartiality /ɪmpˌɑːʃɪˈalɪti/Unparteilichkeit <fem>
 impartially	impartially /ɪmpˈɑːʃəli/unparteiisch, ausgewogen, neutral, objektiv, fair <adv> [jur.]  [pol.]  [soc.]
@@ -1987,7 +1987,7 @@ impeding	impeding /ɪmpˈiːdɪŋ/aufhaltendimpeding /ɪmpˈiːdɪŋ/behind
 impel	impel /ɪmpˈɛl/ <v>antreiben, vorantreiben, treiben <v, trans>impel /ɪmpˈɛl/ <v>nötigen <v, trans>"impel sb. to do sth."  - jdn. nötigen, etw. zu tun
 impelled	impelled /ɪmpˈɛld/angetrieben, vorangetrieben, getriebenimpelled /ɪmpˈɛld/trieb an, trieb voran, triebimpelled /ɪmpˈɛld/genötigt
 impellent	impellent /ɪmpˈɛlənt/Antrieb <masc>
-impeller	impeller /ɪmpˈɛlə/Antriebsrad <neut>, Laufrad <neut> [techn.]impeller /ɪmpˈɛlə/Drallzündtrichter <masc> [mach.]Brennerimpeller /ɪmpˈɛlə/Gebläserad <neut>impeller /ɪmpˈɛlə/Pumpenrad <neut>impeller /ɪmpˈɛlə/Schaufelrad <neut>Lüfter
+impeller	impeller /ɪmpˈɛlə/Antriebsrad <neut>, Laufrad <neut> [techn.]impeller /ɪmpˈɛlə/Drallzündtrichter <masc> [mach.]Brennerimpeller /ɪmpˈɛlə/Gebläserad <neut>impeller /ɪmpˈɛlə/Pumpenrad <neut>impeller /ɪmpˈɛlə/Schaufelrad <neut>Lüfterimpeller /ɪmpˈɛlə/Zündschirm <masc> [techn.]Brenner
 impellers	impellers /ɪmpˈɛləz/Antriebsräder <pl>, Laufräder <pl>impellers /ɪmpˈɛləz/Drallzündtrichter <pl>impellers /ɪmpˈɛləz/Gebläseräder <pl>impellers /ɪmpˈɛləz/Zündschirme <pl>
 impelling	impelling /ɪmpˈɛlɪŋ/antreibend, vorantreibend, treibendimpelling /ɪmpˈɛlɪŋ/nötigend
 impels	impels /ɪmpˈɛlz/treibt an, treibt voran, treibt
@@ -2127,7 +2127,7 @@ imping	imping /ˈɪmpɪŋ/Federreparatur <fem>, Federaufpfropfen <neut>bei Gre
 imping feathers	imping feathers /ˈɪmpɪŋ fˈɛðəz/Federreparatur <fem>, Federaufpfropfen <neut>bei Greifvögeln
 impinge on sth	impinge on sth. /ɪmpˈɪndʒ ˌɒn ˌɛstˌiːˈeɪtʃ/sich auf jdn./etw. auswirken, auf etw. wirken, etw. berühren <v> [jur.]Sacheimpinge on sth. /ɪmpˈɪndʒ ˌɒn ˌɛstˌiːˈeɪtʃ/etw. beaufschlagen <v, trans> [techn.]Turbineimpinge on sth. /ɪmpˈɪndʒ ˌɒn ˌɛstˌiːˈeɪtʃ/etw. beeinflussen, beeinträchtigen, in Mitleidenschaft ziehen <v, trans>Sacheimpinge on sth. /ɪmpˈɪndʒ ˌɒn ˌɛstˌiːˈeɪtʃ/in etw. eindringen, in etw. eingreifen, einen Eingriff in etw. darstellen <v, intr>
 impinge onagainst sth	impinge on/against sth. /ɪmpˈɪndʒ ˌɒn ɐɡˈɛnst ˌɛstˌiːˈeɪtʃ/auf etw. auftreffen, aufprallen, in etw. eintreten, einfallen <v, intr> [phys.]Licht, Elektronen, Strahlen
-impinged	impinged /ɪmpˈɪndʒd/aufgetroffen, aufgeprallt, eingetreten, eingefallenimpinged /ɪmpˈɪndʒd/sich ausgewirkt, gewirkt, berührtimpinged /ɪmpˈɪndʒd/beaufschlagtimpinged /ɪmpˈɪndʒd/beeinflusst, beeinträchtigt, in Mitleidenschaft gezogenimpinged /ɪmpˈɪndʒd/beeinflusste, beeinträchtigte, zog in Mitleidenschaft
+impinged	impinged /ɪmpˈɪndʒd/aufgetroffen, aufgeprallt, eingetreten, eingefallenimpinged /ɪmpˈɪndʒd/sich ausgewirkt, gewirkt, berührtimpinged /ɪmpˈɪndʒd/beaufschlagtimpinged /ɪmpˈɪndʒd/beeinflusst, beeinträchtigt, in Mitleidenschaft gezogenimpinged /ɪmpˈɪndʒd/beeinflusste, beeinträchtigte, zog in Mitleidenschaftimpinged /ɪmpˈɪndʒd/eingedrungen, eingegriffen, einen Eingriff in dargestellt
 impingement	impingement /ɪmpˈɪndʒmənt/Auftreffen <neut>, Aufprallen <neut> [phys.]einer Sache auf eine andereimpingement /ɪmpˈɪndʒmənt/Auswirkung <fem> [negative]auf etw., Beeinträchtigung ([+ gen]) <fem>impingement /ɪmpˈɪndʒmənt/Eingriff <masc>in etw., Übergriff <masc>
 impingement area	impingement area /ɪmpˈɪndʒmənt ˈeəɹiə/Aufblasstelle <fem> [techn.]im Sauerstoff-Blasverfahren
 impingement attack	impingement attack /ɪmpˈɪndʒmənt ɐtˈak/Aufprallkorrosion <fem>
@@ -2142,7 +2142,7 @@ impingements	impingements /ɪmpˈɪndʒmənts/Auswirkungen <pl>, Beeinträchtig
 impinger	impinger /ɪmpˈɪŋɡə/Gaswaschflasche <fem>, Waschflasche <fem> [chem.]
 impingers	impingers /ɪmpˈɪŋɡəz/Gaswaschflaschen <pl>, Waschflaschen <pl>
 impinges	impinges /ɪmpˈɪndʒɪz/beeinflusst, beeinträchtigt, zieht in Mitleidenschaft
-impinging	impinging /ɪmpˈɪndʒɪŋ/auftreffend, aufprallend, eintretend, einfallendimpinging /ɪmpˈɪndʒɪŋ/auftreffend, eintretend, einfallend <adj> [phys.]Licht, Elektronen, Strahlenimpinging /ɪmpˈɪndʒɪŋ/sich auswirkend, wirkend, berührendimpinging /ɪmpˈɪndʒɪŋ/beaufschlagendimpinging /ɪmpˈɪndʒɪŋ/beeinflussend, beeinträchtigend, in Mitleidenschaft ziehend
+impinging	impinging /ɪmpˈɪndʒɪŋ/auftreffend, aufprallend, eintretend, einfallendimpinging /ɪmpˈɪndʒɪŋ/auftreffend, eintretend, einfallend <adj> [phys.]Licht, Elektronen, Strahlenimpinging /ɪmpˈɪndʒɪŋ/sich auswirkend, wirkend, berührendimpinging /ɪmpˈɪndʒɪŋ/beaufschlagendimpinging /ɪmpˈɪndʒɪŋ/beeinflussend, beeinträchtigend, in Mitleidenschaft ziehendimpinging /ɪmpˈɪndʒɪŋ/eindringend, eingreifend, einen Eingriff darstellend
 impinging light	impinging light /ɪmpˈɪndʒɪŋ lˈaɪt/einfallendes Licht <neut>, auftreffendes Licht <neut>, Auflicht <neut> [phys.]
 impious	impious /ɪmpˈiəs/pietätlos <adj>
 impiously	impiously /ɪmpˈiəslaɪ/pietätlos <adv>
@@ -2222,7 +2222,7 @@ implicit function	implicit function /ɪmplˈɪsɪt fˈʌŋkʃən/implizite Funk
 implicit obedience	implicit obedience /ɪmplˈɪsɪt əʊbˈiːdiəns/bedingungsloser Gehorsam
 implicitly	implicitly /ɪmplˈɪsɪtli/eingeschlossen <adv>implicitly /ɪmplˈɪsɪtli/implizit, stillschweigend, vorbehaltlos <adv>implicitly /ɪmplˈɪsɪtli/unbedingt <adv>
 implicitness	implicitness /ɪmplˈɪsɪtnəs/Selbstverständlichkeit <fem>
-implied	implied /ɪmplˈaɪd/angedeutet, unterstelltimplied /ɪmplˈaɪd/deutete animplied /ɪmplˈaɪd/eingeschlossen, beinhaltetimplied /ɪmplˈaɪd/schloss ein, beinhalteteimplied /ɪmplˈaɪd/impliziert, besagt, bedeutet, schließen lassen"No waiver by me can be implied from this."  - Daraus kann kein Verzicht meinerseits abgeleitet werden.
+implied	implied /ɪmplˈaɪd/angedeutet, unterstelltimplied /ɪmplˈaɪd/deutete animplied /ɪmplˈaɪd/eingeschlossen, beinhaltetimplied /ɪmplˈaɪd/schloss ein, beinhalteteimplied /ɪmplˈaɪd/impliziert, besagt, bedeutet, schließen lassenimplied /ɪmplˈaɪd/implizierte, besagte, bedeutete, ließ schließenimplied /ɪmplˈaɪd/konkludent <adj> [adm.]  [jur.]
 implied behaviour	implied behaviour /ɪmplˈaɪd bɪhˈeɪvjə/konkludentes Verhalten
 implied contract	implied contract /ɪmplˈaɪd kˈɒntɹakt/stillschweigend geschlossener Vertrag, Vertrag, der durch konkludentes Handeln zustande gekommen istimplied contract /ɪmplˈaɪd kˈɒntɹakt/konkludent geschlossener Vertrag
 implied intent	implied intent /ɪmplˈaɪd ɪntˈɛnt/konkludente Absicht
@@ -2334,7 +2334,7 @@ imposed load	imposed load /ɪmpˈəʊzd lˈəʊd/Auflast <fem>imposed load /
 imposes	imposes /ɪmpˈəʊzɪz/verhängt
 imposing	imposing /ɪmpˈəʊzɪŋ/Achtung gebietend, achtunggebietend <adj>imposing /ɪmpˈəʊzɪŋ/aufdrängend, aufzwingend, aufnötigend, aufbürdend, auferlegend, oktroyierend, aufoktroyierend, aufs Auge drücken, zwangsbeglückendimposing /ɪmpˈəʊzɪŋ/repräsentabel <adj>imposing /ɪmpˈəʊzɪŋ/stattlich, eindrucksvoll, beeindruckend, imponierend, imposant <adj>imposing /ɪmpˈəʊzɪŋ/verhängend
 imposingly	imposingly /ɪmpˈəʊzɪŋli/imponierend <adv>imposingly /ɪmpˈəʊzɪŋli/repräsentabel <adv>
-imposition	imposition /ɪmpəzˈɪʃən/Abgabe <fem> [staatliche] , Finanzabgabe <fem>, Gebühr <fem> [adm.]auf etw.imposition /ɪmpəzˈɪʃən/Auferlegung <fem>, Verhängung <fem>von etw., Belegung [adm.]"the imposition of conditions"  - die Auferlegung von Bedingungenimposition /ɪmpəzˈɪʃən/Ausschießen <neut> [print]imposition /ɪmpəzˈɪʃən/Erhebung <fem> [Dt.]  [Schw.] , Einhebung [Bayr.]  [Ös.]  [Lie.] , Bezug [Schw.]  [adm.]von Gebühren/Steuern"imposition of tax"  - Steuererhebung, Steuereinhebungimposition /ɪmpəzˈɪʃən/Zumutung <fem>"if that wouldn't be too much of an imposition"  - wenn das nicht zu viel verlangt ist
+imposition	imposition /ɪmpəzˈɪʃən/Abgabe <fem> [staatliche] , Finanzabgabe <fem>, Gebühr <fem> [adm.]auf etw.imposition /ɪmpəzˈɪʃən/Auferlegung <fem>, Verhängung <fem>von etw., Belegung [adm.]"the imposition of conditions"  - die Auferlegung von Bedingungenimposition /ɪmpəzˈɪʃən/Ausschießen <neut> [print]imposition /ɪmpəzˈɪʃən/Erhebung <fem> [Dt.]  [Schw.] , Einhebung [Bayr.]  [Ös.]  [Lie.] , Bezug [Schw.]  [adm.]von Gebühren/Steuern"imposition of tax"  - Steuererhebung, Steuereinhebungimposition /ɪmpəzˈɪʃən/Zumutung <fem>imposition /ɪmpəzˈɪʃən/Zwangsbeglückung <fem> [iron.]mit etw.imposition /ɪmpəzˈɪʃən/punishment in school
 imposition of hands	imposition of hands /ɪmpəzˈɪʃən ɒv hˈandz/Handauflegen <neut>, Handauflegung <fem>
 impositions	impositions /ɪmpəzˈɪʃənz/Abgaben <pl>, Finanzabgaben <pl>, Gebühren <pl>impositions /ɪmpəzˈɪʃənz/Auferlegungen <pl>, Verhängungen <pl>, Belegungen <pl>
 impossibility	impossibility /ɪmpˌɒsəbˈɪlɪti/Unmöglichkeit <fem>
@@ -2427,7 +2427,7 @@ impresses	impresses /ɪmpɹˈɛsɪz/prägt ein
 impressible	impressible /ɪmpɹˈɛsɪbəl/beeinflussbar, beeindruckbar <adj>
 impressibly	impressibly /ɪmpɹˈɛsɪbli/empfindungsfähig <adv>
 impressing	impressing /ɪmpɹˈɛsɪŋ/vor Augen führend, ins Bewusstsein rufend, bewusst machend, klarmachend, verdeutlichend, vergegenwärtigendimpressing /ɪmpɹˈɛsɪŋ/aufdrückend, beeindruckend <adj>impressing /ɪmpɹˈɛsɪŋ/beeindruckend, Eindruck machend, imponierendimpressing /ɪmpɹˈɛsɪŋ/einprägendimpressing /ɪmpɹˈɛsɪŋ/zwangsrekrutierend, zum Militärdienst pressend
-impression	impression /ɪmpɹˈɛʃən/Abdruck <masc>, Prägung <fem>"take an impression"  - einen Abdruck nehmenimpression /ɪmpɹˈɛʃən/Abguss <masc>, Gussform <fem> [techn.]impression /ɪmpɹˈɛʃən/Drucklegung <fem> [print]impression /ɪmpɹˈɛʃən/Eindruck <masc>"give the impression"  - den Eindruck machenimpression /ɪmpɹˈɛʃən/Nachdruck <masc>, Neuauflage <fem> [unveränderte] , Auflage <fem> [print]
+impression	impression /ɪmpɹˈɛʃən/Abdruck <masc>, Prägung <fem>"take an impression"  - einen Abdruck nehmenimpression /ɪmpɹˈɛʃən/Abguss <masc>, Gussform <fem> [techn.]impression /ɪmpɹˈɛʃən/Drucklegung <fem> [print]impression /ɪmpɹˈɛʃən/Eindruck <masc>"give the impression"  - den Eindruck machenimpression /ɪmpɹˈɛʃən/Nachdruck <masc>, Neuauflage <fem> [unveränderte] , Auflage <fem> [print]impression /ɪmpɹˈɛʃən/Vertiefung <fem>, Eindruck <masc>, Eindrückung <fem>in Werkstoffenimpression /ɪmpɹˈɛʃən/Impression <fem>
 impression die	impression die /ɪmpɹˈɛʃən dˈaɪ/Schmiedegesenk <neut>, Gesenk <neut> [techn.]Schmiede
 impression dies	impression dies /ɪmpɹˈɛʃən dˈaɪz/Schmiedegesenke <pl>, Gesenke <pl>
 impression evidence	impression evidence /ɪmpɹˈɛʃən ˈɛvɪdəns/Eindruckspuren <pl>
@@ -2477,7 +2477,7 @@ impromidine	impromidine /ɪmpɹˈɒmɪdˌiːn/Impromidin <neut> [pharm.]
 impromptu	impromptu /ɪmpɹˈɒmptuː/improvisiert <adj>"an impromptu press conference"  - eine improvisierte Pressekonferenz
 impromptu demonstration	impromptu demonstration /ɪmpɹˈɒmptuː dˌɛmənstɹˈeɪʃən/
 impromptu demonstrations	impromptu demonstrations /ɪmpɹˈɒmptuː dˌɛmənstɹˈeɪʃənz/Spontandemonstrationen <pl>
-improper	improper /ɪmpɹˈɒpə/nicht angemessenimproper /ɪmpɹˈɒpə/unangebracht, ungehörig, ungebührlich, unmanierlich, unschön, deplatziert, unkorrekt, nicht korrekt, unschicklich [geh.] , ungeziemend <adj> [geh.]  [soc.]für jdn.improper /ɪmpɹˈɒpə/unsachgemäß, nicht ordnungsgemäß, nicht vorschriftsmäßig, nicht vorschriftsgemäß <adj>"The venue is improper."  - Das Gericht ist örtlich nicht zuständig.improper /ɪmpɹˈɒpə/unecht <adj> [math.]Bruchimproper /ɪmpɹˈɒpə/ungeeignet, unpassend, ungenau, falsch <adj>
+improper	improper /ɪmpɹˈɒpə/nicht angemessenimproper /ɪmpɹˈɒpə/unangebracht, ungehörig, ungebührlich, unmanierlich, unschön, deplatziert, unkorrekt, nicht korrekt, unschicklich [geh.] , ungeziemend <adj> [geh.]  [soc.]für jdn.improper /ɪmpɹˈɒpə/unsachgemäß, nicht ordnungsgemäß, nicht vorschriftsmäßig, nicht vorschriftsgemäß <adj>"The venue is improper."  - Das Gericht ist örtlich nicht zuständig.improper /ɪmpɹˈɒpə/unecht <adj> [math.]Bruchimproper /ɪmpɹˈɒpə/ungeeignet, unpassend, ungenau, falsch <adj>improper /ɪmpɹˈɒpə/unzulässig <adj>
 improper fraction	improper fraction /ɪmpɹˈɒpə fɹˈakʃən/unechter Bruch
 improper methods	improper methods /ɪmpɹˈɒpə mˈɛθədz/unzulässige Methoden
 improper treatment	improper treatment /ɪmpɹˈɒpə tɹˈiːtmənt/Fehlbehandlung <fem>
@@ -2499,7 +2499,7 @@ improved	improved /ɪmpɹˈuːvd/besser geworden, sich verbessert, sich gebesse
 improved aeration	improved aeration /ɪmpɹˈuːvd eəɹˈeɪʃən/gute Bewetterung
 improved service	improved service /ɪmpɹˈuːvd sˈɜːvɪs/verbessertes Service, besseres Serviceangebot
 improved ventilation	improved ventilation /ɪmpɹˈuːvd vˌɛntɪlˈeɪʃən/gute Bewetterung
-improvement	improvement /ɪmpɹˈuːvmənt/Ausbau <masc> [constr.]  [envir.]improvement /ɪmpɹˈuːvmənt/Steigerung <fem>, Erhöhung <fem>bei etw."improvement in performance"  - Leistungssteigerung, Verbesserung der Leistung, verbesserte Leistungimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>bei etw."an improvement in his medical condition"  - eine Verbesserung seines Gesundheitszustandsimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>an/bei etw."some safety improvements at the playground"  - einige Verbesserungen bei der Sicherheit auf dem Spielplatzimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>als Ergebnis, Fortschritt <masc>"flavour/flavor improvement"  - Geschmacksverbesserung
+improvement	improvement /ɪmpɹˈuːvmənt/Ausbau <masc> [constr.]  [envir.]improvement /ɪmpɹˈuːvmənt/Steigerung <fem>, Erhöhung <fem>bei etw."improvement in performance"  - Leistungssteigerung, Verbesserung der Leistung, verbesserte Leistungimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>bei etw."an improvement in his medical condition"  - eine Verbesserung seines Gesundheitszustandsimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>an/bei etw."some safety improvements at the playground"  - einige Verbesserungen bei der Sicherheit auf dem Spielplatzimprovement /ɪmpɹˈuːvmənt/Verbesserung <fem>als Ergebnis, Fortschritt <masc>improvement /ɪmpɹˈuːvmənt/Verbesserungsmaßnahme <fem>improvement /ɪmpɹˈuːvmənt/Verfeinerung <fem>
 improvement action	improvement action /ɪmpɹˈuːvmənt ˈakʃən/Verbesserungsmaßnahme <fem>
 improvement actions	improvement actions /ɪmpɹˈuːvmənt ˈakʃənz/Verbesserungsmaßnahmen <pl>
 improvement felling	improvement felling /ɪmpɹˈuːvmənt fˈɛlɪŋ/Aushieb schlechter HölzerForstwesen
@@ -3620,14 +3620,14 @@ include a player	include a player /ɪŋklˈuːd ɐ plˈeɪə/einen Spieler aufs
 include me out	Include me out. /ɪŋklˈuːd mˌiː ˈaʊt/Mich lass(t) da raus/außen vor., Ohne mich.
 include sbsth	include sb./sth. /ɪŋklˈuːd ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. aufnehmen, einschließen, einbeziehen <v, trans> [mit]in etw."include sb./sth. in/on a list"  - jdn./etw. auf eine Liste setzeninclude sb./sth. /ɪŋklˈuːd ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. mitrechnen, mit einrechnen, mitzählen <v, trans>in einer Berechnung
 include sth	include sth. /ɪŋklˈuːd ˌɛstˌiːˈeɪtʃ/etw. in sich begreifen <v, trans>include sth. /ɪŋklˈuːd ˌɛstˌiːˈeɪtʃ/etw. mitliefern <v, trans> [econ.]in the consignmentinclude sth. /ɪŋklˈuːd ˌɛstˌiːˈeɪtʃ/etw. umfassen, etw. enthalten, etw. einschließen <v, trans>
-included	included /ɪŋklˈuːdɪd/aufgenommen, eingeschlossen, einbezogen"We are not included on the list."  - Wir stehen nicht auf der Liste.included /ɪŋklˈuːdɪd/aufgenommen, eingeschlossen"We are not included on the list."  - Wir stehen nicht auf der Liste.included /ɪŋklˈuːdɪd/beigefügtincluded /ɪŋklˈuːdɪd/einbegriffen, enthalten <adj> [im Preis]included /ɪŋklˈuːdɪd/einbezogen, miteinbezogen, hineingenommen, inkludiert
+included	included /ɪŋklˈuːdɪd/aufgenommen, eingeschlossen, einbezogen"We are not included on the list."  - Wir stehen nicht auf der Liste.included /ɪŋklˈuːdɪd/aufgenommen, eingeschlossen"We are not included on the list."  - Wir stehen nicht auf der Liste.included /ɪŋklˈuːdɪd/beigefügtincluded /ɪŋklˈuːdɪd/einbegriffen, enthalten <adj> [im Preis]included /ɪŋklˈuːdɪd/einbezogen, miteinbezogen, hineingenommen, inkludiertincluded /ɪŋklˈuːdɪd/inbegriffen, inkludiert <adj> [Ös.]nachgestelltincluded /ɪŋklˈuːdɪd/mitgeliefertincluded /ɪŋklˈuːdɪd/mitgerechnet, mit eingerechnet, mitgezähltincluded /ɪŋklˈuːdɪd/umfasst, enthalten, eingeschlossenincluded /ɪŋklˈuːdɪd/zugerechnet
 included angle	included angle /ɪŋklˈuːdɪd ˈaŋɡəl/eingeschlossener Winkel
 included grain	included grain /ɪŋklˈuːdɪd ɡɹˈeɪn/verwachsenens Korn
-including	including /ɪŋklˈuːdɪŋ/unter Anrechnung, unter Einrechnung"including an anticipated real estate gain of …"  - unter Einrechnung eines erwarteten Liegenschaftsgewinnes von …including /ɪŋklˈuːdɪŋ/aufnehmend, einschließend, einbeziehendincluding /ɪŋklˈuːdɪŋ/beifügendincluding /ɪŋklˈuːdɪŋ/einbeziehend, miteinbeziehend, hineinnehmend, inkludierendincluding /ɪŋklˈuːdɪŋ/"Some people, including Peggy and Tom"  - einige Leute, darunter Peggy und Tom
+including	including /ɪŋklˈuːdɪŋ/unter Anrechnung, unter Einrechnung"including an anticipated real estate gain of …"  - unter Einrechnung eines erwarteten Liegenschaftsgewinnes von …including /ɪŋklˈuːdɪŋ/aufnehmend, einschließend, einbeziehendincluding /ɪŋklˈuːdɪŋ/beifügendincluding /ɪŋklˈuːdɪŋ/einbeziehend, miteinbeziehend, hineinnehmend, inkludierendincluding /ɪŋklˈuːdɪŋ/including /ɪŋklˈuːdɪŋ/ (incl. /ˈɪŋkəl/)einschließlicheinschl.,  /ˈaɪnʃl/ , inklusive ([+ gen]) <prep>inkl.,  /ˈɪŋkəl/including /ɪŋklˈuːdɪŋ/mitlieferndincluding /ɪŋklˈuːdɪŋ/mitrechnend, mit einrechnend, mitzählendincluding /ɪŋklˈuːdɪŋ/umfassend, enthaltend, einschließendincluding /ɪŋklˈuːdɪŋ/zurechnend
 including design approval	including design approval /ɪŋklˈuːdɪŋ dɪzˈaɪn ɐpɹˈuːvəl/bauartgeprüft <adj>
 including everything	including everything /ɪŋklˈuːdɪŋ ˈɛvɹɪθˌɪŋ/alles eingerechnet
 including when	including when /ɪŋklˈuːdɪŋ wˈɛn/auch in den Fällen, wo, auch bei, u. a. bei
-inclusion	inclusion /ɪŋklˈuːʒən/Aufnahme <fem>, Einbeziehen <neut>von jdm./etw. in etw."the inclusion of a term in a dictionary"  - die Aufnahme eines Terminus in ein Wörterbuchinclusion /ɪŋklˈuːʒən/Einbindung <fem>, Einbeziehung <fem>, Einbeziehen <neut>, Einbezug <masc> [Schw.]von jdm./etw. in etw.inclusion /ɪŋklˈuːʒən/Einfügung <fem>inclusion /ɪŋklˈuːʒən/Einschluss <masc>, Einschließung <fem>, Okklusion <fem> [chem.]  [phys.]  [techn.]"inclusion of air"  - Lufteinschlussinclusion /ɪŋklˈuːʒən/Einsprengung <fem>, Einschluss <masc> [geol.]im Gestein
+inclusion	inclusion /ɪŋklˈuːʒən/Aufnahme <fem>, Einbeziehen <neut>von jdm./etw. in etw."the inclusion of a term in a dictionary"  - die Aufnahme eines Terminus in ein Wörterbuchinclusion /ɪŋklˈuːʒən/Einbindung <fem>, Einbeziehung <fem>, Einbeziehen <neut>, Einbezug <masc> [Schw.]von jdm./etw. in etw.inclusion /ɪŋklˈuːʒən/Einfügung <fem>inclusion /ɪŋklˈuːʒən/Einschluss <masc>, Einschließung <fem>, Okklusion <fem> [chem.]  [phys.]  [techn.]"inclusion of air"  - Lufteinschlussinclusion /ɪŋklˈuːʒən/Einsprengung <fem>, Einschluss <masc> [geol.]im Gesteininclusion /ɪŋklˈuːʒən/Implikation <fem>, WENN-DANN-Operation <fem> [comp.]inclusion /ɪŋklˈuːʒən/Inklusion <fem> [math.]inclusion /ɪŋklˈuːʒən/Inklusion <fem> [soc.]inclusion /ɪŋklˈuːʒən/Versetzung <fem>nachinclusion /ɪŋklˈuːʒən/Einschluss <masc>, Einschluß <masc> [min.]
 inclusion compound	inclusion compound /ɪŋklˈuːʒən kˈɒmpaʊnd/Käfigeinschlussverbindung <fem>, Einschlussverbindung <fem>, Käfigverbindung <fem>, Inklusionsverbindung <fem>, Clathrat <neut> [chem.]
 inclusion count	inclusion count /ɪŋklˈuːʒən kˈaʊnt/Auszählungsverfahren <neut>bez. nichtmetallischer Einschlüsse
 inclusion molecule	inclusion molecule /ɪŋklˈuːʒən mˈɒlɪkjˌuːl/Einschlussmolekül <neut>
@@ -3833,7 +3833,7 @@ inconvincible	inconvincible /ɪŋkənvˈɪnsɪbəl/Person"Unfortunately, you 
 incoordination	incoordination /ɪŋkəʊˈɔːdɪnˈeɪʃən/Bewegungskoordinationsstörung <fem>, Dystaxie <fem>, Ataxie <fem> [med.]
 incorporate	incorporate /ɪŋkˈɔːpəɹˌeɪt/ <v>aufnehmen, einbauen, integrieren <v, trans>"reincorporate sth."  - etw. wieder aufnehmen, zurückeinbauenincorporate /ɪŋkˈɔːpəɹˌeɪt/ <v>etw. in etw. einbeziehen, miteinbeziehen, hineinnehmen, inkludieren <v, trans> [geh.]"The findings will be incorporated in our next publications."  - Die Ergebnisse werden in unsere nächsten Publikationen einfließen.incorporate /ɪŋkˈɔːpəɹˌeɪt/ <v>eingemeinden <v, trans>in; nachincorporate /ɪŋkˈɔːpəɹˌeɪt/ <v>eingliedern <v, trans>inincorporate /ɪŋkˈɔːpəɹˌeɪt/ <v>vereinigen <v, trans>
 incorporate a company	incorporate a company /ɪŋkˈɔːpəɹˌeɪt ɐ kˈʌmpəni/eine Gesellschaft handelsgerichtlich eintragen <v> [econ.]  [jur.]
-incorporated	incorporated /ɪŋkˈɔːpəɹˌeɪtɪd/aufgenommen, eingebaut, integriertincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/nahm auf, baute ein, integrierteincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/einbezogen, miteinbezogen, hineingenommen, inkludiert"The findings will be incorporated in our next publications."  - Die Ergebnisse werden in unsere nächsten Publikationen einfließen.incorporated /ɪŋkˈɔːpəɹˌeɪtɪd/eingemeindetincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/eingegliedert
+incorporated	incorporated /ɪŋkˈɔːpəɹˌeɪtɪd/aufgenommen, eingebaut, integriertincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/nahm auf, baute ein, integrierteincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/einbezogen, miteinbezogen, hineingenommen, inkludiert"The findings will be incorporated in our next publications."  - Die Ergebnisse werden in unsere nächsten Publikationen einfließen.incorporated /ɪŋkˈɔːpəɹˌeɪtɪd/eingemeindetincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/eingegliedertincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/handelsgerichtlich eingetragenincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/vereinigtincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/vereinigteincorporated /ɪŋkˈɔːpəɹˌeɪtɪd/ (Inc. /ˈɪŋk/, ) (inc. /ˈɪŋk/)amtlich eingetragen
 incorporated bank	incorporated bank /ɪŋkˈɔːpəɹˌeɪtɪd bˈaŋk/
 incorporated banks	incorporated banks /ɪŋkˈɔːpəɹˌeɪtɪd bˈaŋks/Aktienbanken <pl>
 incorporates	incorporates /ɪŋkˈɔːpəɹˌeɪts/nimmt auf, baut ein, integriertincorporates /ɪŋkˈɔːpəɹˌeɪts/vereinigt
@@ -3867,7 +3867,7 @@ incorruptness	incorruptness /ɪŋkəɹˈʌptnəs/Unbestechlichkeit <fem>
 incoterms	Incoterms /ɪŋkˈəʊtɜːmz/Lieferbedingungen <pl>der ICC, internationale Handelsbedingungen der ICC
 incourt	in-court /ɪn kˈɔːt/ <adj>bei Gericht, vor Gericht [jur.]nachgestellt"in-court appearance"  - Erscheinen vor Gericht
 increasable	increasable /ɪŋkɹˈiːsəbəl/steigerungsfähig <adj>
-increase	increase /ˈɪŋkɹiːs/Anhebung <fem>von"increase of 3% in salaries"  - Anhebung der Gehälter um 3%increase /ˈɪŋkɹiːs/Ansteigen <neut>, Anstieg ([+ gen]) <masc> [med.]  [phys.]"a sudden increase/rise in blood pressure"  - ein plötzlicher Anstieg des Blutdrucksincrease /ˈɪŋkɹiːs/Aufstockung <fem>, Vermehrung <fem>increase /ˈɪŋkɹiːs/Erhöhung <fem>, Steigerung ([+ gen]) <fem>, Anstieg <masc>bei etw., Zunahme <fem>, Zuwachs <masc> [econ.]  [fin.]"across-the-board increase"  - pauschale Erhöhungincrease /ˈɪŋkɹiːs/Mehr <neut>an
+increase	increase /ˈɪŋkɹiːs/Anhebung <fem>von"increase of 3% in salaries"  - Anhebung der Gehälter um 3%increase /ˈɪŋkɹiːs/Ansteigen <neut>, Anstieg ([+ gen]) <masc> [med.]  [phys.]"a sudden increase/rise in blood pressure"  - ein plötzlicher Anstieg des Blutdrucksincrease /ˈɪŋkɹiːs/Aufstockung <fem>, Vermehrung <fem>increase /ˈɪŋkɹiːs/Erhöhung <fem>, Steigerung ([+ gen]) <fem>, Anstieg <masc>bei etw., Zunahme <fem>, Zuwachs <masc> [econ.]  [fin.]"across-the-board increase"  - pauschale Erhöhungincrease /ˈɪŋkɹiːs/Mehr <neut>anincrease /ˈɪŋkɹiːs/Mehren <neut>, Mehrung <fem> [geh.]increase /ˈɪŋkɹiːs/Steigerung <fem>, Erhöhung <fem>bei etw.increase /ˈɪŋkɹiːs/ <v>anwachsen, wachsen, zunehmen <v, intr>increase /ˈɪŋkɹiːs/ <v>aufstocken <v, trans> [Kapital]increase /ˈɪŋkɹiːs/ <v>sich erhöhen, sich mehren <v, refl>increase /ˈɪŋkɹiːs/ <v>sich häufen <v, refl>, zahlreicher werden <v, intr>increase /ˈɪŋkɹiːs/ <v>etw. heraufsetzen, hochsetzen <v, trans>increase /ˈɪŋkɹiːs/ <v>vergrößern, vermehren, steigern, erweitern, erhöhen <v, trans>auf; umincrease /ˈɪŋkɹiːs/ <v>zunehmen, steigen, ansteigen, erhöht werden, wachsen, anwachsen, mehren <v, intr>auf; um
 increase alarmingly	increase alarmingly /ˈɪŋkɹiːs ɐlˈɑːmɪŋli/überhandnehmen, außer Kontrolle geraten <v, intr>
 increase eightfold	increase eightfold /ˈɪŋkɹiːs ˈeɪtfəʊld/sich verachtfachen <v, refl>, um das Achtfache steigen <v, intr>
 increase fivefold	increase fivefold /ˈɪŋkɹiːs fˈaɪvfəʊld/sich verfünffachen <v, refl>, um das Fünffache steigen <v, intr>
@@ -3901,7 +3901,7 @@ increase sth tenfold	increase sth. tenfold /ˈɪŋkɹiːs ˌɛstˌiːˈeɪtʃ t�
 increase tenfold	increase tenfold /ˈɪŋkɹiːs tˈɛnfəʊld/sich verzehnfachen <v, refl>, um das Zehnfache steigen <v, intr>
 increase the price	increase the price /ˈɪŋkɹiːs ðə pɹˈaɪs/verteuern <v, trans>
 increase threefold	increase threefold /ˈɪŋkɹiːs θɹˈiːfəʊld/sich verdreifachen, um das Dreifache steigen <v, refl>
-increased	increased /ɪŋkɹˈiːst/angewachsen, gewachsen, zugenommenincreased /ɪŋkɹˈiːst/aufgestocktincreased /ɪŋkɹˈiːst/sich erhöht, sich gemehrtincreased /ɪŋkɹˈiːst/sich gehäuft, zahlreicher gewordenincreased /ɪŋkɹˈiːst/heraufgesetzt, hochgesetzt
+increased	increased /ɪŋkɹˈiːst/angewachsen, gewachsen, zugenommenincreased /ɪŋkɹˈiːst/aufgestocktincreased /ɪŋkɹˈiːst/sich erhöht, sich gemehrtincreased /ɪŋkɹˈiːst/sich gehäuft, zahlreicher gewordenincreased /ɪŋkɹˈiːst/heraufgesetzt, hochgesetztincreased /ɪŋkɹˈiːst/vergrößert, vermehrt, gesteigert, erweitert, erhöhtincreased /ɪŋkɹˈiːst/zugenommen, gestiegen, angestiegen, erhöht worden, gewachsen, angewachsen, gemehrt
 increased consumption	increased consumption /ɪŋkɹˈiːst kənsˈʌmpʃən/Mehrverbrauch <masc>
 increased costs	increased costs /ɪŋkɹˈiːst kˈɒsts/erhöhte Kosten
 increased demand	increased demand /ɪŋkɹˈiːst dɪmˈand/Mehrbedarf <masc>anincreased demand /ɪŋkɹˈiːst dɪmˈand/erhöhte Nachfrage
@@ -3928,7 +3928,7 @@ increases in tariff	increases in tariff /ˈɪŋkɹiːsɪz ɪn tˈaɹɪf/Tarifer
 increases in value	increases in value /ˈɪŋkɹiːsɪz ɪn vˈaljuː/Wertsteigerungen <pl>, Wertzuwächse <pl>
 increases of capital	increases of capital /ˈɪŋkɹiːsɪz ɒv kˈapɪtəl/Kapitalerhöhungen <pl>
 increases the price	increases the price /ˈɪŋkɹiːsɪz ðə pɹˈaɪs/verteuert
-increasing	increasing /ɪŋkɹˈiːsɪŋ/anwachsend, wachsend, zunehmendincreasing /ɪŋkɹˈiːsɪŋ/aufstockendincreasing /ɪŋkɹˈiːsɪŋ/sich erhöhend, sich mehrend"These incidents are increasing in number."  - Diese Vorfälle mehren sich.increasing /ɪŋkɹˈiːsɪŋ/sich häufend, zahlreicher werdendincreasing /ɪŋkɹˈiːsɪŋ/heraufsetzend, hochsetzend
+increasing	increasing /ɪŋkɹˈiːsɪŋ/anwachsend, wachsend, zunehmendincreasing /ɪŋkɹˈiːsɪŋ/aufstockendincreasing /ɪŋkɹˈiːsɪŋ/sich erhöhend, sich mehrend"These incidents are increasing in number."  - Diese Vorfälle mehren sich.increasing /ɪŋkɹˈiːsɪŋ/sich häufend, zahlreicher werdendincreasing /ɪŋkɹˈiːsɪŋ/heraufsetzend, hochsetzendincreasing /ɪŋkɹˈiːsɪŋ/steigend, wachsend <adj> [math.]increasing /ɪŋkɹˈiːsɪŋ/vergrößernd, vermehrend, steigernd, erweiternd, erhöhendincreasing /ɪŋkɹˈiːsɪŋ/zunehmend, steigend, ansteigend, erhöht werdend, wachsend, anwachsend, mehrendincreasing /ɪŋkɹˈiːsɪŋ/zunehmend, steigend, wachsend <adj>
 increasing economic activity	increasing economic activity /ɪŋkɹˈiːsɪŋ ˌiːkənˈɒmɪk aktˈɪvɪti/steigende Konjunktur <fem>
 increasing eightfold	increasing eightfold /ɪŋkɹˈiːsɪŋ ˈeɪtfəʊld/verachtfachend, um das Achtfache steigernd
 increasing fivefold	increasing fivefold /ɪŋkɹˈiːsɪŋ fˈaɪvfəʊld/verfünffachend, um das Fünffache steigerndincreasing fivefold /ɪŋkɹˈiːsɪŋ fˈaɪvfəʊld/sich verfünffachend, um das Fünffache steigend
@@ -4148,9 +4148,9 @@ indemnity insurance	indemnity insurance /ˌɪndˈɛmnɪti ɪnʃˈʊəɹəns/Sch
 indemnity payment	indemnity payment /ˌɪndˈɛmnɪti pˈeɪmənt/Entschädigungszahlung <fem>, Kompensationszahlung <fem> [fin.]
 indemnity payments	indemnity payments /ˌɪndˈɛmnɪti pˈeɪmənts/Entschädigungszahlungen <pl>, Kompensationszahlungen <pl>
 indemnity period	indemnity period /ˌɪndˈɛmnɪti pˈiəɹɪəd/Haftungszeitraum <masc>, versicherter Zeitraum <masc>Versicherungswesen
-indent	indent /ˌɪndˈɛnt/Beule <fem>, Einbeulung <fem>, Delle <fem>, Kerbe <fem>indent /ˌɪndˈɛnt/Einkerbung <fem>, Kerbe <fem>indent /ˌɪndˈɛnt/Einrückung <fem>, Einzug <masc> [print]Textindent /ˌɪndˈɛnt/Einschnitt <masc>indent /ˌɪndˈɛnt/ <v>einkerben <v, trans>
+indent	indent /ˌɪndˈɛnt/Beule <fem>, Einbeulung <fem>, Delle <fem>, Kerbe <fem>indent /ˌɪndˈɛnt/Einkerbung <fem>, Kerbe <fem>indent /ˌɪndˈɛnt/Einrückung <fem>, Einzug <masc> [print]Textindent /ˌɪndˈɛnt/Einschnitt <masc>indent /ˌɪndˈɛnt/ <v>einkerben <v, trans>indent /ˌɪndˈɛnt/ <v>einrücken, einziehen <v, trans>Text
 indent sth	indent sth. /ˌɪndˈɛnt ˌɛstˌiːˈeɪtʃ/etw. verzahnen, zacken <v, trans> [techn.]
-indentation	indentation /ˌɪndɛntˈeɪʃən/Beule <fem>, Delle <fem>indentation /ˌɪndɛntˈeɪʃən/Druckform <fem>, Eindruckform <fem> [textil.]Textildruckindentation /ˌɪndɛntˈeɪʃən/Einbuchtung <fem>, Bucht <fem>, Einschnitt <masc> [geogr.]Küsteindentation /ˌɪndɛntˈeɪʃən/Einrückung <fem>, Einzug <masc> [print]Textindentation /ˌɪndɛntˈeɪʃən/Hinterschneidung <fem>, Hinterschnitt <masc>
+indentation	indentation /ˌɪndɛntˈeɪʃən/Beule <fem>, Delle <fem>indentation /ˌɪndɛntˈeɪʃən/Druckform <fem>, Eindruckform <fem> [textil.]Textildruckindentation /ˌɪndɛntˈeɪʃən/Einbuchtung <fem>, Bucht <fem>, Einschnitt <masc> [geogr.]Küsteindentation /ˌɪndɛntˈeɪʃən/Einrückung <fem>, Einzug <masc> [print]Textindentation /ˌɪndɛntˈeɪʃən/Hinterschneidung <fem>, Hinterschnitt <masc>indentation /ˌɪndɛntˈeɪʃən/Vertiefung <fem>, Eindruck <masc>, Eindrückung <fem>in Werkstoffenindentation /ˌɪndɛntˈeɪʃən/Zahneinschnitt <masc>, Einschnitt <masc>, Einkerbung <fem>, Kerbe <fem>, Zahnung <fem>, Zacke <fem>, Zacken <masc> [techn.]
 indentation cup	indentation cup /ˌɪndɛntˈeɪʃən kˈʌp/Eindruckkalotte <fem> [techn.]Härteprüfung
 indentation cups	indentation cups /ˌɪndɛntˈeɪʃən kˈʌps/Eindruckkalotten <pl>
 indentation hardness	indentation hardness /ˌɪndɛntˈeɪʃən hˈɑːdnəs/Eindruckhärte <fem> [techn.]
@@ -4235,7 +4235,7 @@ indeterminately	indeterminately /ˌɪndɪtˈɜːmɪnətli/unbestimmt <adv>
 indeterminateness	indeterminateness /ˌɪndɪtˈɜːmɪnətnəs/Unbestimmtheit <fem>
 indetermination	indetermination /ˌɪndɪtˌɜːmɪnˈeɪʃən/Unbestimmtheit <fem>
 indeterministic	indeterministic /ˌɪndɪtˌɜːmɪnˈɪstɪk/indeterministisch <adj> [phil.]
-index	index /ˈɪndɛks/Index <masc>Index /ˈɪndɛks/Index <masc>, Verbotsliste <fem>index /ˈɪndɛks/Indexzahl <fem>, Indexziffer <fem>, Index <masc> [statist.]Verhältnis zweier Messgrößen"α-index"  - Pareto-Indexindex /ˈɪndɛks/Messziffer <fem>index /ˈɪndɛks/Stichwortverzeichnis <neut>, Index <masc>
+index	index /ˈɪndɛks/Index <masc>Index /ˈɪndɛks/Index <masc>, Verbotsliste <fem>index /ˈɪndɛks/Indexzahl <fem>, Indexziffer <fem>, Index <masc> [statist.]Verhältnis zweier Messgrößen"α-index"  - Pareto-Indexindex /ˈɪndɛks/Messziffer <fem>index /ˈɪndɛks/Stichwortverzeichnis <neut>, Index <masc>index /ˈɪndɛks/Tabelle <fem>, Zeiger <masc>, Index <masc>, Hinweis <masc>index /ˈɪndɛks/ <v>etw. katalogisieren, etw. in einen Katalog aufnehmen <v, trans>Bibliothek
 index bolt	index bolt /ˈɪndɛks bˈəʊlt/Rastbolzen <masc> [techn.]
 index card	index card /ˈɪndɛks kˈɑːd/Karteikarte <fem>
 index cards	index cards /ˈɪndɛks kˈɑːdz/Karteikarten <pl>
@@ -4273,7 +4273,7 @@ indexed addressing	indexed addressing /ˈɪndɛkst ɐdɹˈɛsɪŋ/indizierte Ad
 indexed shifter	indexed shifter /ˈɪndɛkst ʃˈɪftə/indexierte Schaltung
 indexes	indexes /ˈɪndɛksɪz/Indexe <pl>, Indizes <pl>, Indices <pl>indexes /ˈɪndɛksɪz/Indexzahlen <pl>, Indexziffern <pl>, Indexe <pl>, Indizes <pl>
 indexes of topics	indexes of topics /ˈɪndɛksɪz ɒv tˈɒpɪks/Sachverzeichnisse <pl>
-indexing	indexing /ˈɪndɛksɪŋ/Anzeige <fem>indexing /ˈɪndɛksɪŋ/Erschließung <fem>indexing /ˈɪndɛksɪŋ/Indizierung <fem>indexing /ˈɪndɛksɪŋ/Schaltbewegung <fem> [mach.]indexing /ˈɪndɛksɪŋ/Verschlagwortung <fem>
+indexing	indexing /ˈɪndɛksɪŋ/Anzeige <fem>indexing /ˈɪndɛksɪŋ/Erschließung <fem>indexing /ˈɪndɛksɪŋ/Indizierung <fem>indexing /ˈɪndɛksɪŋ/Schaltbewegung <fem> [mach.]indexing /ˈɪndɛksɪŋ/Verschlagwortung <fem>indexing /ˈɪndɛksɪŋ/indexierend, indizierendindexing /ˈɪndɛksɪŋ/katalogisierend, in einen Katalog aufnehmend
 indexing bolt	indexing bolt /ˈɪndɛksɪŋ bˈəʊlt/Schaltbolzen <masc> [mach.]
 indexing bolts	indexing bolts /ˈɪndɛksɪŋ bˈəʊlts/Schaltbolzen <pl>
 indexing mechanism	indexing mechanism /ˈɪndɛksɪŋ mˈɛkənˌɪzəm/Rastmechanismus <masc>
@@ -4381,7 +4381,7 @@ indianstyle sitting	Indian-style sitting /ˈɪndiən stˈaɪl sˈɪtɪŋ/Schnei
 indicate	indicate /ˈɪndɪkˌeɪt/ <v>"Don't forget to indicate / signal before you pull out."  - Vergiss nicht zu blinken, bevor du abbiegst.indicate /ˈɪndɪkˌeɪt/ <v>zeigen, deuten auf <v, trans>
 indicate sth	indicate sth. /ˈɪndɪkˌeɪt ˌɛstˌiːˈeɪtʃ/etw. anzeigen, angeben, bezeichnen, kennzeichnen <v, trans>indicate sth. /ˈɪndɪkˌeɪt ˌɛstˌiːˈeɪtʃ/auf etw. hindeuten, auf etw. hinweisen <v, intr>, etw. erkennen lassen <v, trans>indicate sth. /ˈɪndɪkˌeɪt ˌɛstˌiːˈeɪtʃ/etw. indizieren, nahelegen, sinnvoll erscheinen lassen <v, trans> [med.]Zustandindicate sth. /ˈɪndɪkˌeɪt ˌɛstˌiːˈeɪtʃ/indicate sth. /ˈɪndɪkˌeɪt ˌɛstˌiːˈeɪtʃ/etw. andeuten, zu verstehen geben <v, trans>
 indicate the beat	indicate the beat /ˈɪndɪkˌeɪt ðə bˈiːt/den Takt angeben
-indicated	indicated /ˈɪndɪkˌeɪtɪd/angezeigt, angegeben, bezeichnet, gekennzeichnetindicated /ˈɪndɪkˌeɪtɪd/zeigte an, gab an, bezeichnete, kennzeichneteindicated /ˈɪndɪkˌeɪtɪd/geblinktindicated /ˈɪndɪkˌeɪtɪd/hingedeutet, hingewiesen, erkennen lassenindicated /ˈɪndɪkˌeɪtɪd/indiziert, nahegelegt, sinnvoll erscheinen lassen
+indicated	indicated /ˈɪndɪkˌeɪtɪd/angezeigt, angegeben, bezeichnet, gekennzeichnetindicated /ˈɪndɪkˌeɪtɪd/zeigte an, gab an, bezeichnete, kennzeichneteindicated /ˈɪndɪkˌeɪtɪd/geblinktindicated /ˈɪndɪkˌeɪtɪd/hingedeutet, hingewiesen, erkennen lassenindicated /ˈɪndɪkˌeɪtɪd/indiziert, nahegelegt, sinnvoll erscheinen lassenindicated /ˈɪndɪkˌeɪtɪd/gezeigt, gedeutetindicated /ˈɪndɪkˌeɪtɪd/zeigte, deutete auf
 indicated time	indicated time /ˈɪndɪkˌeɪtɪd tˈaɪm/angegebene Zeit
 indicated value	indicated value /ˈɪndɪkˌeɪtɪd vˈaljuː/Messwert <masc>indicated value /ˈɪndɪkˌeɪtɪd vˈaljuː/angezeigter Wert <neut>, abgelesener Wert <masc>, Anzeigewert <masc>, Anzeige <fem>in Zusammensetzungen, Stand <masc> [techn.]
 indicates	indicates /ˈɪndɪkˌeɪts/zeigt an, gibt an, bezeichnet, kennzeichnetindicates /ˈɪndɪkˌeɪts/zeigt, deutet auf
@@ -4399,7 +4399,7 @@ indicating lamps	indicating lamps /ˈɪndɪkˌeɪtɪŋ lˈamps/Leuchtmelder <pl
 indicating panel	indicating panel /ˈɪndɪkˌeɪtɪŋ pˈanəl/Anzeigetafel <fem>
 indicating panels	indicating panels /ˈɪndɪkˌeɪtɪŋ pˈanəlz/Anzeigetafeln <pl>
 indicating range	indicating range /ˈɪndɪkˌeɪtɪŋ ɹˈeɪndʒ/Anzeigebereich <masc>
-indication	indication /ˌɪndɪkˈeɪʃən/Anzeichen <neut>, Hinweis <masc>, Andeutung <fem>, Zeichen <neut>, Indiz <neut>, Symptom <neut>für"strong indications of sth."  - starke Hinweise auf etw.indication /ˌɪndɪkˈeɪʃən/Anzeige ([+ gen]) <fem> [techn.]of sth."discontinuity of indication"  - Sprunghaftigkeit der Anzeigeindication /ˌɪndɪkˈeɪʃən/medizinische Indikation <fem>, Indikation <fem> [med.]für eine bestimmte Behandlung"indication for vaccination"  - Impfindikationindication /ˌɪndɪkˈeɪʃən/Kennzeichen <neut>, Merkmal <neut>indication /ˌɪndɪkˈeɪʃən/angezeigter Wert <neut>, abgelesener Wert <masc>, Anzeigewert <masc>, Anzeige <fem>in Zusammensetzungen, Stand <masc> [techn.]"the thermometer indication"  - die Thermometeranzeige, der Thermometerstand
+indication	indication /ˌɪndɪkˈeɪʃən/Anzeichen <neut>, Hinweis <masc>, Andeutung <fem>, Zeichen <neut>, Indiz <neut>, Symptom <neut>für"strong indications of sth."  - starke Hinweise auf etw.indication /ˌɪndɪkˈeɪʃən/Anzeige ([+ gen]) <fem> [techn.]of sth."discontinuity of indication"  - Sprunghaftigkeit der Anzeigeindication /ˌɪndɪkˈeɪʃən/medizinische Indikation <fem>, Indikation <fem> [med.]für eine bestimmte Behandlung"indication for vaccination"  - Impfindikationindication /ˌɪndɪkˈeɪʃən/Kennzeichen <neut>, Merkmal <neut>indication /ˌɪndɪkˈeɪʃən/angezeigter Wert <neut>, abgelesener Wert <masc>, Anzeigewert <masc>, Anzeige <fem>in Zusammensetzungen, Stand <masc> [techn.]
 indication error	indication error /ˌɪndɪkˈeɪʃən ˈɛɹə/Anzeigefehler <masc>, Fehlanzeige <fem>, Falschanzeige <fem> [techn.]
 indication errors	indication errors /ˌɪndɪkˈeɪʃən ˈɛɹəz/Anzeigefehler <pl>, Fehlanzeigen <pl>, Falschanzeigen <pl>
 indication of location	indication of location /ˌɪndɪkˈeɪʃən ɒv ləʊkˈeɪʃən/Ortsangabe <fem> [geogr.]
@@ -4594,7 +4594,7 @@ indite a text	indite a text /ɪndˈaɪt ɐ tˈɛkst/einen Text verfassen, abfas
 indited a text	indited a text /ɪndˈaɪtɪd ɐ tˈɛkst/einen Text verfasst, abgefasst
 inditing a text	inditing a text /ɪndˈaɪtɪŋ ɐ tˈɛkst/einen Text verfassend, abfassend
 indium	indium /ˈɪndiəm/Indium <neut> [chem.] In,  /ˈɪn/
-individual	individual /ˌɪndɪvˈɪdʒuːəl/Einzelwesen <neut>individual /ˌɪndɪvˈɪdʒuːəl/Person <fem>, Mensch <masc>individual /ˌɪndɪvˈɪdʒuːəl/apart, eigenartig, reizvoll, besonders <adj>"be individual in style"  - apart seinindividual /ˌɪndɪvˈɪdʒuːəl/einzeln <adj>, Einzel…individual /ˌɪndɪvˈɪdʒuːəl/individuell <adj>"individual educational plan"  - individueller Förderplan
+individual	individual /ˌɪndɪvˈɪdʒuːəl/Einzelwesen <neut>individual /ˌɪndɪvˈɪdʒuːəl/Person <fem>, Mensch <masc>individual /ˌɪndɪvˈɪdʒuːəl/apart, eigenartig, reizvoll, besonders <adj>"be individual in style"  - apart seinindividual /ˌɪndɪvˈɪdʒuːəl/einzeln <adj>, Einzel…individual /ˌɪndɪvˈɪdʒuːəl/individuell <adj>
 individual abundance	individual abundance /ˌɪndɪvˈɪdʒuːəl ɐbˈʌndəns/Populationsdichte <fem>, Besiedelungsdichte <fem>, Individuenabundanz <fem> [envir.]
 individual aid	individual aid /ˌɪndɪvˈɪdʒuːəl ˈeɪd/Einzelbeihilfe <fem> [econ.]  [pol.]
 individual aid measure	individual aid measure /ˌɪndɪvˈɪdʒuːəl ˈeɪd mˈɛʒə/Einzelbeihilfe <fem> [econ.]  [pol.]
@@ -4800,7 +4800,7 @@ induce birthlabour	induce birth/labour /ɪndjˈuːs bˈɜːθ lˈeɪbə/die Geb
 induce labour	induce labour /ɪndjˈuːs lˈeɪbə/die Geburt einleiteninduce labour /ɪndjˈuːs lˈeɪbə/die Wehen herbeiführen
 induce ovulation	induce ovulation /ɪndjˈuːs ˌɒvjʊlˈeɪʃən/den Eisprung einleiten
 induce sth	induce sth. /ɪndjˈuːs ˌɛstˌiːˈeɪtʃ/etw. induzieren <v, trans> [electr.]
-induced	induced /ɪndjˈuːst/bewogen"I/he/she induced"  - ich/er/sie bewoginduced /ɪndjˈuːst/eingeleitet, in die Wege geleitet, in Gang gebracht, induziert"a medically induced coma"  - ein medizinisch induziertes Komainduced /ɪndjˈuːst/eingeleitet, herbeigeführtinduced /ɪndjˈuːst/hervorgebracht, verursacht, geführt zuinduced /ɪndjˈuːst/induziert
+induced	induced /ɪndjˈuːst/bewogen"I/he/she induced"  - ich/er/sie bewoginduced /ɪndjˈuːst/eingeleitet, in die Wege geleitet, in Gang gebracht, induziert"a medically induced coma"  - ein medizinisch induziertes Komainduced /ɪndjˈuːst/eingeleitet, herbeigeführtinduced /ɪndjˈuːst/hervorgebracht, verursacht, geführt zuinduced /ɪndjˈuːst/induziertinduced /ɪndjˈuːst/veranlasst, bewegt, bestimmtinduced /ɪndjˈuːst/veranlasste, bewegte, bestimmte
 induced abortion	induced abortion /ɪndjˈuːst ɐbˈɔːʃən/eingeleitete/ausgelöste Fehlgeburtinduced abortion /ɪndjˈuːst ɐbˈɔːʃən/Schwangerschaftsabbruch <masc>, Schwangerschaftsunterbrechung <fem>, Abtreibung <fem> [ugs.] , Abort <masc> [med.]
 induced abortions	induced abortions /ɪndjˈuːst ɐbˈɔːʃənz/Schwangerschaftsabbrüche <pl>, Schwangerschaftsunterbrechungen <pl>, Abtreibungen <pl>, Aborte <pl>
 induced allergy	induced allergy /ɪndjˈuːst ˈalədʒi/provozierte Allergie
@@ -4819,14 +4819,14 @@ inducement to buy	inducement to buy /ɪndjˈuːsmənt tə bˈaɪ/Kaufanreiz <ma
 inducements to buy	inducements to buy /ɪndjˈuːsmənts tə bˈaɪ/Kaufanreize <pl>
 induces	induces /ɪndjˈuːsɪz/veranlasst, bewegt, bestimmt
 inducible	inducible /ɪndjˈuːsɪbəl/indizierbar <adj>
-inducing	inducing /ɪndjˈuːsɪŋ/bewegendinducing /ɪndjˈuːsɪŋ/einleitend, in die Wege leitend, in Gang bringend, induzierendinducing /ɪndjˈuːsɪŋ/einleitend, herbeiführendinducing /ɪndjˈuːsɪŋ/hervorbringend, verursachend, führen zuinducing /ɪndjˈuːsɪŋ/induzierend
+inducing	inducing /ɪndjˈuːsɪŋ/bewegendinducing /ɪndjˈuːsɪŋ/einleitend, in die Wege leitend, in Gang bringend, induzierendinducing /ɪndjˈuːsɪŋ/einleitend, herbeiführendinducing /ɪndjˈuːsɪŋ/hervorbringend, verursachend, führen zuinducing /ɪndjˈuːsɪŋ/induzierendinducing /ɪndjˈuːsɪŋ/veranlassend, bewegend, bestimmend
 induct	induct /ɪndˈʌkt/ <v>einführen <v, trans> [in ein Amt]induct /ɪndˈʌkt/ <v>einweihen <v, trans>
 inductance	inductance /ɪndˈʌktəns/Induktion <fem> [electr.]inductance /ɪndˈʌktəns/Induktanz <fem> [electr.]inductance /ɪndˈʌktəns/Induktivität <fem> [electr.]
 inducted	inducted /ɪndˈʌktɪd/eingeführtinducted /ɪndˈʌktɪd/führte eininducted /ɪndˈʌktɪd/eingeweihtinducted /ɪndˈʌktɪd/weihte ein
 inductee	inductee /ɪndˈʌktiː/
 inductees	inductees /ɪndˈʌktiːz/Wehrdienstpflichtige <pl>, Wehrpflichtige <pl>, Präsenzdiener <masc>, Eingezogene <pl>
 inducting	inducting /ɪndˈʌktɪŋ/einführendinducting /ɪndˈʌktɪŋ/einweihend
-induction	induction /ɪndˈʌkʃən/Einarbeitung <fem>induction /ɪndˈʌkʃən/Einleitung <fem>, Herbeiführen <neut>induction /ɪndˈʌkʃən/Induktion <fem> [math.]überinduction /ɪndˈʌkʃən/vollständige Induktion <fem> [math.]induction /ɪndˈʌkʃən/Induktion <fem> [electr.]
+induction	induction /ɪndˈʌkʃən/Einarbeitung <fem>induction /ɪndˈʌkʃən/Einleitung <fem>, Herbeiführen <neut>induction /ɪndˈʌkʃən/Induktion <fem> [math.]überinduction /ɪndˈʌkʃən/vollständige Induktion <fem> [math.]induction /ɪndˈʌkʃən/Induktion <fem> [electr.]induction /ɪndˈʌkʃən/Influenz <fem>induction /ɪndˈʌkʃən/induktives Schlussfolgen, induktiver Schluss, Induktionsschluss <masc>, verallgemeinerndes Folgern, Schließen vom Besonderen auf das Allgemeine
 induction air	induction air /ɪndˈʌkʃən ˈeə/Ansaugluft <fem>
 induction coil	induction coil /ɪndˈʌkʃən kˈɔɪl/Induktionsspule <fem>
 induction coils	induction coils /ɪndˈʌkʃən kˈɔɪlz/Induktionsspulen <pl>
@@ -5453,7 +5453,7 @@ inferences	inferences /ˈɪnfəɹənsɪz/Schlussfolgerungen <pl>, Folgerungen <
 inferential	inferential /ɪnfəɹˈɛnʃəl/herleitbar, folgernd, sich als Schlussfolgerung ergebend <adj>
 inferential statistics	inferential statistics /ɪnfəɹˈɛnʃəl stɐtˈɪstɪks/analytische Statistik, schließende Statistik
 inferentially	inferentially /ɪnfəɹˈɛnʃəli/folgernd <adv>
-inferior	inferior /ɪnfˈiəɹiə/Untergebene <masc, fem>, Untergebenerinferior /ɪnfˈiəɹiə/inferior <adj>inferior /ɪnfˈiəɹiə/minder…, unter…, nieder…inferior /ɪnfˈiəɹiə/minderwertig, geringwertig, von minderer Güte <adj> [geh.]inferior /ɪnfˈiəɹiə/tiefgestellt <adj>Schrift
+inferior	inferior /ɪnfˈiəɹiə/Untergebene <masc, fem>, Untergebenerinferior /ɪnfˈiəɹiə/inferior <adj>inferior /ɪnfˈiəɹiə/minder…, unter…, nieder…inferior /ɪnfˈiəɹiə/minderwertig, geringwertig, von minderer Güte <adj> [geh.]inferior /ɪnfˈiəɹiə/tiefgestellt <adj>Schriftinferior /ɪnfˈiəɹiə/untergeordnet <adj>inferior /ɪnfˈiəɹiə/unterlegen <adj>, schlechterals
 inferior assets	inferior assets /ɪnfˈiəɹiəɹ ˈasɛts/geringwertige Wirtschaftsgüterdes Anlagevermögens
 inferior character	inferior character /ɪnfˈiəɹiə kˈaɹɪktə/tiefgestelltes Zeichen, tiefstehendes Zeichen
 inferior endplate	inferior endplate /ɪnfˈiəɹiəɹ ɛndplˈeɪt/untere Abschlussplatte, Grundplatte
@@ -5511,7 +5511,7 @@ infill wall	infill wall /ˈɪnfɪl wˈɔːl/
 infill walls	infill walls /ˈɪnfɪl wˈɔːlz/Ausfachungswände <pl>
 infiltrate	infiltrate /ˈɪnfɪltɹˌeɪt/ <v>durchsickern, einsickern <v, intr>infiltrate /ˈɪnfɪltɹˌeɪt/ <v>eindringen <v, intr>infiltrate /ˈɪnfɪltɹˌeɪt/ <v>einschleusen <v, trans> [einen Spion usw.]a spy etc.infiltrate /ˈɪnfɪltɹˌeɪt/ <v>infiltrieren <v, trans>infiltrate /ˈɪnfɪltɹˌeɪt/ <v>versickern <v, intr> [min.]
 infiltrate sth	infiltrate sth. /ˈɪnfɪltɹˌeɪt ˌɛstˌiːˈeɪtʃ/
-infiltrated	infiltrated /ˈɪnfɪltɹˌeɪtɪd/durchgesickert, eingesickertinfiltrated /ˈɪnfɪltɹˌeɪtɪd/sickerte durch, sickerte eininfiltrated /ˈɪnfɪltɹˌeɪtɪd/eingedrungeninfiltrated /ˈɪnfɪltɹˌeɪtɪd/drang eininfiltrated /ˈɪnfɪltɹˌeɪtɪd/eingeschleust
+infiltrated	infiltrated /ˈɪnfɪltɹˌeɪtɪd/durchgesickert, eingesickertinfiltrated /ˈɪnfɪltɹˌeɪtɪd/sickerte durch, sickerte eininfiltrated /ˈɪnfɪltɹˌeɪtɪd/eingedrungeninfiltrated /ˈɪnfɪltɹˌeɪtɪd/drang eininfiltrated /ˈɪnfɪltɹˌeɪtɪd/eingeschleustinfiltrated /ˈɪnfɪltɹˌeɪtɪd/eingesickert, unterwandertinfiltrated /ˈɪnfɪltɹˌeɪtɪd/infiltriertinfiltrated /ˈɪnfɪltɹˌeɪtɪd/infiltrierte
 infiltrates	infiltrates /ˈɪnfɪltɹˌeɪts/sickert durch, sickert eininfiltrates /ˈɪnfɪltɹˌeɪts/dringt eininfiltrates /ˈɪnfɪltɹˌeɪts/infiltriert
 infiltrating	infiltrating /ˈɪnfɪltɹˌeɪtɪŋ/durchsickernd, einsickerndinfiltrating /ˈɪnfɪltɹˌeɪtɪŋ/eindringendinfiltrating /ˈɪnfɪltɹˌeɪtɪŋ/einschleusendinfiltrating /ˈɪnfɪltɹˌeɪtɪŋ/einsickernd, unterwanderndinfiltrating /ˈɪnfɪltɹˌeɪtɪŋ/infiltrierend
 infiltration	infiltration /ˌɪnfɪltɹˈeɪʃən/in etw., Unterwanderung <fem> [pol.]  [soc.]infiltration /ˌɪnfɪltɹˈeɪʃən/Einsickerung <fem>, Versickerung <fem> [envir.]  [geol.]von Niederschlagswasserinfiltration /ˌɪnfɪltɹˈeɪʃən/Infiltration <fem>infiltration /ˌɪnfɪltɹˈeɪʃən/Infiltration <fem> [geol.]
@@ -5588,7 +5588,7 @@ inflatable mattresses	inflatable mattresses /ɪnflˈeɪtəbəl mˈatɹəsɪz/Lu
 inflatable pillow	inflatable pillow /ɪnflˈeɪtəbəl pˈɪləʊ/aufblasbares Kissen
 inflatables	inflatables /ɪnflˈeɪtəbəlz/Schlauchboote <pl>
 inflate sth	inflate sth. /ɪnflˈeɪt ˌɛstˌiːˈeɪtʃ/etw. aufblähen, aufschwellen, auftreiben <v, intr> [techn.]inflate sth. /ɪnflˈeɪt ˌɛstˌiːˈeɪtʃ/etw. aufblasen, mit Luft/Gas füllen <v, trans>inflate sth. /ɪnflˈeɪt ˌɛstˌiːˈeɪtʃ/etw. aufpumpen <v, trans>
-inflated	inflated /ɪnflˈeɪtɪd/aufgebläht, aufgeschwollen, aufgetriebeninflated /ɪnflˈeɪtɪd/aufgeblasen, Luft/Gas gefülltinflated /ɪnflˈeɪtɪd/blies aufinflated /ɪnflˈeɪtɪd/aufgepumptinflated /ɪnflˈeɪtɪd/schwülstig, geschwollen <adj> [pej.]
+inflated	inflated /ɪnflˈeɪtɪd/aufgebläht, aufgeschwollen, aufgetriebeninflated /ɪnflˈeɪtɪd/aufgeblasen, Luft/Gas gefülltinflated /ɪnflˈeɪtɪd/blies aufinflated /ɪnflˈeɪtɪd/aufgepumptinflated /ɪnflˈeɪtɪd/schwülstig, geschwollen <adj> [pej.]inflated /ɪnflˈeɪtɪd/überhöht, überzogen, überrissen [Schw.] , übersetzt <adj> [Schw.]  [fin.]inflated /ɪnflˈeɪtɪd/übertrieben, überzogen, übersteigert <adj>
 inflated air foil	inflated air foil /ɪnflˈeɪtɪd ˈeə fˈɔɪl/Tragluftdach <neut>
 inflated income	inflated income /ɪnflˈeɪtɪd ˈɪŋkʌm/überhöhtes Einkommen <neut>
 inflates	inflates /ɪnflˈeɪts/bläst auf
@@ -5713,7 +5713,7 @@ informally	informally /ɪnfˈɔːməli/formlos <adv>informally /ɪnfˈɔːm�
 informant	informant /ɪnfˈɔːmənt/Auskunftsperson <fem> [adm.]in der Forschung, vor Gerichtinformant /ɪnfˈɔːmənt/Informant <masc>, Informantin <fem>, Hinweisgeber <masc>, Hinweisgeberin <fem>
 informants	informants /ɪnfˈɔːmənts/Auskunftspersonen <pl>informants /ɪnfˈɔːmənts/Informanten <pl>, Informantinnen <pl>, Hinweisgeber <pl>, Hinweisgeberinnen <pl>informants /ɪnfˈɔːmənts/V-Leute <pl>, Verbindungsleute <pl>
 informatics	informatics /ɪnfɔːmˈatɪks/Informatik <fem>, Computerwissenschaft <fem>
-information	information /ˌɪnfəmˈeɪʃən/Angabe <fem>, Auskunft <fem>, Information <fem>, Info <fem> [ugs.]über jdn./etw."pieces of information"  - Angaben, Auskünfte, Informationen, Infosinformation /ˌɪnfəmˈeɪʃən/Angaben <pl>, Auskünfte <pl>, Informationen <pl>, Infos <pl>"for your information"  - zur Information, zu Ihrer Informationinformation /ˌɪnfəmˈeɪʃən/Auskunft <fem>"a few scraps of information"  - ein paar magere Auskünfteinformation /ˌɪnfəmˈeɪʃən/"a few scraps of information"  - ein paar magere Auskünfteinformation /ˌɪnfəmˈeɪʃən/Benachrichtigung <fem>
+information	information /ˌɪnfəmˈeɪʃən/Angabe <fem>, Auskunft <fem>, Information <fem>, Info <fem> [ugs.]über jdn./etw."pieces of information"  - Angaben, Auskünfte, Informationen, Infosinformation /ˌɪnfəmˈeɪʃən/Angaben <pl>, Auskünfte <pl>, Informationen <pl>, Infos <pl>"for your information"  - zur Information, zu Ihrer Informationinformation /ˌɪnfəmˈeɪʃən/Auskunft <fem>"a few scraps of information"  - ein paar magere Auskünfteinformation /ˌɪnfəmˈeɪʃən/"a few scraps of information"  - ein paar magere Auskünfteinformation /ˌɪnfəmˈeɪʃən/Benachrichtigung <fem>information /ˌɪnfəmˈeɪʃən/Daten <pl>information /ˌɪnfəmˈeɪʃən/Hinweis <masc>
 information access	information access /ˌɪnfəmˈeɪʃən ˈaksɛs/Informationszugang <masc>
 information behavior	information behavior /ˌɪnfəmˈeɪʃən bɪhˈeɪvjə/Informationsverhalten <neut>
 information behaviour	information behaviour /ˌɪnfəmˈeɪʃən bɪhˈeɪvjə/
@@ -6360,7 +6360,7 @@ initiate sth	initiate sth. /ɪnˈɪʃɪˌeɪt ˌɛstˌiːˈeɪtʃ/etw. einleite
 initiated	initiated /ɪnˈɪʃɪˌeɪtɪd/eingeleitet, in die Wege geleitetinitiated /ɪnˈɪʃɪˌeɪtɪd/initiiert, den Anstoß gegeben, angestoßen, in Gang gesetzt, angeleiert"have initiated a new project"  - ein neues Projekt initiiert habeninitiated /ɪnˈɪʃɪˌeɪtɪd/initiierte, gab den Anstoß, stieß an, setzte in Gang, leierte an"have initiated a new project"  - ein neues Projekt initiiert habeninitiated /ɪnˈɪʃɪˌeɪtɪd/initiiert
 initiates	initiates /ɪnˈɪʃɪˌeɪts/initiiert, gibt den Anstoß, stößt an, setzt in Gang, leiert an
 initiating	initiating /ɪnˈɪʃɪˌeɪtɪŋ/einleitend, in die Wege leitendinitiating /ɪnˈɪʃɪˌeɪtɪŋ/initiierend, den Anstoß gebend, anstoßend, in Gang setzend, anleierndinitiating /ɪnˈɪʃɪˌeɪtɪŋ/initiierend
-initiation	initiation /ɪnˌɪʃɪˈeɪʃən/Anstoß <masc>, Einleitung <fem>initiation /ɪnˌɪʃɪˈeɪʃən/Aufnahme <fem>ininitiation /ɪnˌɪʃɪˈeɪʃən/Einweihung <fem>initiation /ɪnˌɪʃɪˈeɪʃən/Eröffnung <fem>, Einleitung <fem>, Einführung <fem>in"the initiation of talks"  - die Eröffnung der Gesprächeinitiation /ɪnˌɪʃɪˈeɪʃən/Initiation <fem>
+initiation	initiation /ɪnˌɪʃɪˈeɪʃən/Anstoß <masc>, Einleitung <fem>initiation /ɪnˌɪʃɪˈeɪʃən/Aufnahme <fem>ininitiation /ɪnˌɪʃɪˈeɪʃən/Einweihung <fem>initiation /ɪnˌɪʃɪˈeɪʃən/Eröffnung <fem>, Einleitung <fem>, Einführung <fem>in"the initiation of talks"  - die Eröffnung der Gesprächeinitiation /ɪnˌɪʃɪˈeɪʃən/Initiation <fem>initiation /ɪnˌɪʃɪˈeɪʃən/Initiierung <fem>
 initiation and training	initiation and training /ɪnˌɪʃɪˈeɪʃən and tɹˈeɪnɪŋ/Heranführung <fem>an etw.
 initiation ceremonies	initiation ceremonies /ɪnˌɪʃɪˈeɪʃən sˈɛɹɪməniz/Aufnahmezeremonien <pl>initiation ceremonies /ɪnˌɪʃɪˈeɪʃən sˈɛɹɪməniz/Initiationsriten <pl>
 initiation ceremony	initiation ceremony /ɪnˌɪʃɪˈeɪʃən sˈɛɹɪməni/Aufnahmezeremonie <fem>initiation ceremony /ɪnˌɪʃɪˈeɪʃən sˈɛɹɪməni/Initiationsritus <masc>
@@ -6369,13 +6369,13 @@ initiatively	initiatively /ɪnˈɪʃiətˌɪvli/einleitend <adv>
 initiatives	initiatives /ɪnˈɪʃiətˌɪvz/Initiativen <pl>, Veranlassungen <pl>
 initiator	initiator /ɪnˈɪʃɪˌeɪtə/Initiator <masc>, Initiatorin <fem>, Anreger <masc>, Anregerin <fem>, Initiant <masc> [Schw.]
 initiators	initiators /ɪnˈɪʃɪˌeɪtəz/Initiatoren <pl>, Initiatorinnen <pl>, Anreger <pl>, Anregerinnen <pl>, Initianten <pl>
-inject	inject /ɪndʒˈɛkt/ <v>etw. anlegen, zuführen, einspeisen <v, trans> [electr.]Spannung; Signal; Feldinject /ɪndʒˈɛkt/ <v>einspeisen <v, trans>inject /ɪndʒˈɛkt/ <v>einspritzen <v, trans>inject /ɪndʒˈɛkt/ <v>injizieren, spritzen <v, trans>inject /ɪndʒˈɛkt/ <v>verpressen <v, trans> [techn.]
+inject	inject /ɪndʒˈɛkt/ <v>etw. anlegen, zuführen, einspeisen <v, trans> [electr.]Spannung; Signal; Feldinject /ɪndʒˈɛkt/ <v>einspeisen <v, trans>inject /ɪndʒˈɛkt/ <v>einspritzen <v, trans>inject /ɪndʒˈɛkt/ <v>injizieren, spritzen <v, trans>inject /ɪndʒˈɛkt/ <v>verpressen <v, trans> [techn.]inject /ɪndʒˈɛkt/ <v>injizieren <v, trans>
 injectable	injectable /ɪndʒˈɛktəbəl/einspritzbar, einspritzfähig <adj> [techn.]injectable /ɪndʒˈɛktəbəl/injizierbar, zur Injektion geeignet <adj> [pharm.]
 injected	injected /ɪndʒˈɛktɪd/eingespeistinjected /ɪndʒˈɛktɪd/eingespritztinjected /ɪndʒˈɛktɪd/injiziert, gespritztinjected /ɪndʒˈɛktɪd/verpresst
 injected bodies	injected bodies /ɪndʒˈɛktɪd bˈɒdiz/Intrusivkörper <pl>
 injected body	injected body /ɪndʒˈɛktɪd bˈɒdi/Intrusivkörper <masc>
 injecting	injecting /ɪndʒˈɛktɪŋ/einspeisendinjecting /ɪndʒˈɛktɪŋ/einspritzendinjecting /ɪndʒˈɛktɪŋ/injizierend, spritzendinjecting /ɪndʒˈɛktɪŋ/verpressend
-injection	injection /ɪndʒˈɛkʃən/Einspritzung <fem> [auto]injection /ɪndʒˈɛkʃən/Injektion <fem> [math.]injection /ɪndʒˈɛkʃən/Injektion <fem>, Spritze <fem> [med.]Vorgang"lumbar subarachnoid injection"  - Injektion in das Cavum subarachnoidaleinjection /ɪndʒˈɛkʃən/Injektionslösung <fem>, Injektion <fem>, gespritztes Medikament <neut> [med.]"an injection of insuline"  - eine Insulin-Injektioninjection /ɪndʒˈɛkʃən/Injizieren <neut>, Injektion <fem>, Spritzen <neut> [med.]eines Medikaments"the injection of a local anesthetic"  - das Injizieren eines örtlichen Betäubungsmittels
+injection	injection /ɪndʒˈɛkʃən/Einspritzung <fem> [auto]injection /ɪndʒˈɛkʃən/Injektion <fem> [math.]injection /ɪndʒˈɛkʃən/Injektion <fem>, Spritze <fem> [med.]Vorgang"lumbar subarachnoid injection"  - Injektion in das Cavum subarachnoidaleinjection /ɪndʒˈɛkʃən/Injektionslösung <fem>, Injektion <fem>, gespritztes Medikament <neut> [med.]"an injection of insuline"  - eine Insulin-Injektioninjection /ɪndʒˈɛkʃən/Injizieren <neut>, Injektion <fem>, Spritzen <neut> [med.]eines Medikamentsinjection /ɪndʒˈɛkʃən/
 injection cooler	injection cooler /ɪndʒˈɛkʃən kˈuːlə/Einspritzkühler <masc> [mach.]Rauchgaswäscher
 injection coolers	injection coolers /ɪndʒˈɛkʃən kˈuːləz/Einspritzkühler <pl>
 injection grout	injection grout /ɪndʒˈɛkʃən ɡɹˈaʊt/Einpressmörtel <masc>, Injektionsmörtel <masc>, Injektionsmittel <neut>, Mörtelschlamm <masc>
@@ -6436,7 +6436,7 @@ injunctive	injunctive /ɪndʒˈʌŋktɪv/gerichtlich <adj>
 injure	injure /ˈɪndʒə/ <v>jdn. schädigen <v, trans>gesundheitlich
 injure sb	injure sb. /ˈɪndʒəɹ ˌɛsbˈiː/jdn. schädigen <v, trans> [jur.]injure sb. /ˈɪndʒəɹ ˌɛsbˈiː/jdn. (emotional) verletzen <v, trans> [psych.]emotionallyinjure sb. /ˈɪndʒəɹ ˌɛsbˈiː/jdn. verletzen, jdn. verwunden <v, trans> [med.]
 injure yourself	injure yourself /ˈɪndʒə jɔːsˈɛlf/sich verletzen, sich eine Verletzung zuziehen <v, refl> [geh.]  [med.]
-injured	injured /ˈɪndʒəd/geschädigtinjured /ˈɪndʒəd/schädigteinjured /ˈɪndʒəd/geschädigt"the injured party"  - der/die Geschädigte, die geschädigte Partei, die beschwerte Parteiinjured /ˈɪndʒəd/verletzt"sb.'s injured pride"  - jds. verletzter Stolzinjured /ˈɪndʒəd/verletzte"sb.'s injured pride"  - jds. verletzter Stolz
+injured	injured /ˈɪndʒəd/geschädigtinjured /ˈɪndʒəd/schädigteinjured /ˈɪndʒəd/geschädigt"the injured party"  - der/die Geschädigte, die geschädigte Partei, die beschwerte Parteiinjured /ˈɪndʒəd/verletzt"sb.'s injured pride"  - jds. verletzter Stolzinjured /ˈɪndʒəd/verletzteinjured /ˈɪndʒəd/verletzt, verwundet
 injured person	injured person /ˈɪndʒəd pˈɜːsən/Verletzte <masc, fem>, Verletzter [med.]
 injured yourself	injured yourself /ˈɪndʒəd jɔːsˈɛlf/sich verletzt, sich eine Verletzung zugezogen
 injures	injures /ˈɪndʒəz/schädigtinjures /ˈɪndʒəz/verletzt
@@ -6557,7 +6557,7 @@ inlay sth	inlay sth. /ˈɪnleɪ ˌɛstˌiːˈeɪtʃ/ (inlaid /ˈɪnleɪd/ <>, in
 inlay work	inlay work /ˈɪnleɪ wˈɜːk/Einlegearbeit <fem>, Intarsia <fem>, eingelegte Arbeit <fem>, eingelegtes Muster
 inlaying	inlaying /ˈɪnleɪɪŋ/Einlegearbeit <fem>, Intarsia <fem>, eingelegte Arbeit <fem>, eingelegtes Musterinlaying /ˈɪnleɪɪŋ/Einlegetechnik <fem>inlaying /ˈɪnleɪɪŋ/einlegend, furnierendinlaying /ˈɪnleɪɪŋ/parkettierend, täfelnd, auslegend
 inlays	inlays /ˈɪnleɪz/Einlegearbeiten <pl>, Intarsien <pl>inlays /ˈɪnleɪz/Zahnfüllungen <pl>, Inlays <pl>, Plomben <pl>
-inlet	inlet /ˈɪnlɪt/Ansaugung <fem>inlet /ˈɪnlɪt/Einbuchtung <fem>, Bucht <fem>, Einschnitt <masc> [geogr.]Küsteinlet /ˈɪnlɪt/Eingang <masc>, Eintritt <masc>inlet /ˈɪnlɪt/Einlass <masc> [techn.]"fresh-air inlet"  - Frischlufteinlassinlet /ˈɪnlɪt/Einlassöffnung <fem>, Einlass <masc>, Einströmöffnung <fem>, Einströmungsöffnung <fem>, Eintrittsöffnung <fem> [techn.]
+inlet	inlet /ˈɪnlɪt/Ansaugung <fem>inlet /ˈɪnlɪt/Einbuchtung <fem>, Bucht <fem>, Einschnitt <masc> [geogr.]Küsteinlet /ˈɪnlɪt/Eingang <masc>, Eintritt <masc>inlet /ˈɪnlɪt/Einlass <masc> [techn.]"fresh-air inlet"  - Frischlufteinlassinlet /ˈɪnlɪt/Einlassöffnung <fem>, Einlass <masc>, Einströmöffnung <fem>, Einströmungsöffnung <fem>, Eintrittsöffnung <fem> [techn.]inlet /ˈɪnlɪt/Einlauf <masc>, Zulauf <masc>Wasserbauinlet /ˈɪnlɪt/Fjord <masc> [geol.]inlet /ˈɪnlɪt/
 inlet air	inlet air /ˈɪnlɪt ˈeə/Ansaugluft <fem>inlet air /ˈɪnlɪt ˈeə/Zuluft <fem> [techn.]
 inlet camshaft	inlet camshaft /ˈɪnlɪt kˈamʃaft/Einlassnockenwelle <fem> [techn.]
 inlet dam	inlet dam /ˈɪnlɪt dˈam/Einlaufsperre <fem>
@@ -6683,7 +6683,7 @@ innkeeper	innkeeper /ˈɪŋkiːpə/
 innkeepers	innkeepers /ˈɪŋkiːpəz/Gastwirte <pl>, Wirte <pl>, Gastwirtinnen <pl>, Wirtinnen <pl>innkeepers /ˈɪŋkiːpəz/Wirtsleute <pl>
 innocence	innocence /ˈɪnəsəns/Arglosigkeit <fem>innocence /ˈɪnəsəns/Unschuld <fem>"protest one's innocence"  - seine Unschuld beteuern
 innocency	innocency /ˈɪnəsənsi/Unschuld <fem>
-innocent	innocent /ˈɪnəsənt/Unschuld <fem>innocent /ˈɪnəsənt/Unschuldige <masc, fem>, Unschuldigerinnocent /ˈɪnəsənt/arglos, naiv <adj>innocent /ˈɪnəsənt/gutgläubig <adj>, in gutem Glauben, nach Treu und Glauben [jur.]nachgestellt"innocent third party"  - gutgläubiger Dritterinnocent /ˈɪnəsənt/harmlos <adj>"a passage which is not innocent"  - eine nichtfriedliche Durchfahrt
+innocent	innocent /ˈɪnəsənt/Unschuld <fem>innocent /ˈɪnəsənt/Unschuldige <masc, fem>, Unschuldigerinnocent /ˈɪnəsənt/arglos, naiv <adj>innocent /ˈɪnəsənt/gutgläubig <adj>, in gutem Glauben, nach Treu und Glauben [jur.]nachgestellt"innocent third party"  - gutgläubiger Dritterinnocent /ˈɪnəsənt/harmlos <adj>innocent /ˈɪnəsənt/sittlich rein, unberührt <adj>innocent /ˈɪnəsənt/unschuldig, schuldlos <adj>an
 innocent air	innocent air /ˈɪnəsənt ˈeə/Unschuldsmiene <fem>
 innocent misrepresentation	innocent misrepresentation /ˈɪnəsənt mɪsɹˌɛpɹɪzˈɛntˈeɪʃən/schuldlose Falschdarstellung
 innocently	innocently /ˈɪnəsəntli/unschuldig <adv>
@@ -6790,7 +6790,7 @@ inplant	in-plant /ɪn plˈant/werksintern <adj>
 inpo	in no particular order /ɪn nˈəʊ pətˈɪkjʊləɹ ˈɔːdə/ (INPO /ˈɪnpəʊ/)in keiner bestimmten Reihenfolge
 inprocess	in-process /ɪn pɹˈəʊsɛs/prozessintern <adj>
 inprocess inspection	in-process inspection /ɪn pɹˈəʊsɛs ɪnspˈɛkʃən/Fertigungsprüfung <fem>
-input	input /ˈɪnpʊt/Eingabe <fem>, Input <masc> [comp.]"real-time input"  - Echtzeiteingabeinput /ˈɪnpʊt/Eingang <masc> [techn.]AV-Technikinput /ˈɪnpʊt/Einspeisematerial <neut> [techn.]Kerntechnikinput /ˈɪnpʊt/Eintrag <masc> [envir.]Einbringen in die Umwelt"heavy-metal input"  - Schwermetalleintraginput /ˈɪnpʊt/Energiezufuhr <fem>
+input	input /ˈɪnpʊt/Eingabe <fem>, Input <masc> [comp.]"real-time input"  - Echtzeiteingabeinput /ˈɪnpʊt/Eingang <masc> [techn.]AV-Technikinput /ˈɪnpʊt/Einspeisematerial <neut> [techn.]Kerntechnikinput /ˈɪnpʊt/Eintrag <masc> [envir.]Einbringen in die Umwelt"heavy-metal input"  - Schwermetalleintraginput /ˈɪnpʊt/Energiezufuhr <fem>input /ˈɪnpʊt/eingesetzte Produktionsmittel <pl> [econ.]input /ˈɪnpʊt/ <v>etw. anlegen, zuführen, einspeisen <v, trans> [electr.]Spannung; Signal; Feldinput /ˈɪnpʊt/ (input /ˈɪnpʊt/ <>, inputted /ˈɪnpʌtɪd/ <>, input /ˈɪnpʊt/ <>, inputted /ˈɪnpʌtɪd/ <>) <v>eingeben <v, trans>input /ˈɪnpʊt/eingegebeninput /ˈɪnpʊt/Zuarbeit <fem>Informationeninput /ˈɪnpʊt/Antrieb <masc> [auto]Getriebe
 input basin	input basin /ˈɪnpʊt bˈeɪsən/Annahmemulde <fem>
 input basins	input basins /ˈɪnpʊt bˈeɪsənz/Annahmemulden <pl>
 input coefficient	input coefficient /ˈɪnpʊt kˌəʊɪfˈɪʃənt/Inputkoeffizient <masc> [econ.]
@@ -6880,7 +6880,7 @@ inquirer	inquirer /ɪŋkwˈaɪəɹə/Fragesteller <masc>, Fragestellerin <fem>,
 inquiries	inquiries /ɪŋkwˈaɪəɹiz/Anfragen <pl>, Nachfragen <pl>, Bitten um Auskunft"An answer to inquiries is not possible in the moment."  - Die Beantwortung von Anfragen ist momentan nicht möglich.inquiries /ɪŋkwˈaɪəɹiz/Befragungen <pl>, Erhebungen <pl>inquiries /ɪŋkwˈaɪəɹiz/Nachforschungen <pl>, Recherchen <pl>inquiries /ɪŋkwˈaɪəɹiz/Untersuchungen <pl>, Erhebungen <pl>, Nachforschungen <pl>"conduct desktop inquiries"  - Bürorecherchen durchführen
 inquiring	inquiring /ɪŋkwˈaɪəɹɪŋ/sich erkundigend, anfragend, nachfragendinquiring /ɪŋkwˈaɪəɹɪŋ/Personinquiring /ɪŋkwˈaɪəɹɪŋ/rückfragend
 inquiringly	inquiringly /ɪŋkwˈaɪəɹɪŋli/forschend <adv>
-inquiry	inquiry /ɪŋkwˈaɪəɹi/bei jdm. / zu etw.inquiry /ɪŋkwˈaɪəɹi/Befragung <fem>, Erhebung <fem>inquiry /ɪŋkwˈaɪəɹi/Ermittlungen <pl> [behördliche] , Ermittlung <fem>, Untersuchung <fem> [adm.]  [amtliche]wegen etw."an investigation/inquiry into suspected arson"  - Ermittlungen wegen Brandstiftunginquiry /ɪŋkwˈaɪəɹi/Nachforschung <fem>, Recherche <fem>inquiry /ɪŋkwˈaɪəɹi/Untersuchung ([+ gen]) <fem>, Erhebung <fem>, Nachforschungen <pl>bezüglich einer Sache"conduct/hold/make an inquiry"  - Ermittlungen/Nachforschungen anstellen
+inquiry	inquiry /ɪŋkwˈaɪəɹi/bei jdm. / zu etw.inquiry /ɪŋkwˈaɪəɹi/Befragung <fem>, Erhebung <fem>inquiry /ɪŋkwˈaɪəɹi/Ermittlungen <pl> [behördliche] , Ermittlung <fem>, Untersuchung <fem> [adm.]  [amtliche]wegen etw."an investigation/inquiry into suspected arson"  - Ermittlungen wegen Brandstiftunginquiry /ɪŋkwˈaɪəɹi/Nachforschung <fem>, Recherche <fem>inquiry /ɪŋkwˈaɪəɹi/Untersuchung ([+ gen]) <fem>, Erhebung <fem>, Nachforschungen <pl>bezüglich einer Sache
 inquiry board	inquiry board /ɪŋkwˈaɪəɹi bˈɔːd/Untersuchungsausschuss <masc> [pol.]
 inquiry boards	inquiry boards /ɪŋkwˈaɪəɹi bˈɔːdz/Untersuchungsausschüsse <pl>
 inquiry commission	inquiry commission /ɪŋkwˈaɪəɹi kəmˈɪʃən/Untersuchungsausschuss <masc> [pol.]
@@ -6944,7 +6944,7 @@ insc	inscribed /ɪnskɹˈaɪbd/ (insc. /ˈɪnsk/)eingeschrieben <adj>
 inscribable	inscribable /ɪnskɹˈaɪbəbəl/ <adj>beschriftbar <adj>
 inscribe	inscribe /ɪnskɹˈaɪb/ <v>eingravieren <v, trans>ininscribe /ɪnskɹˈaɪb/ <v>eintragen <v, trans>in"inscribe one's name in the visitors' book"  - sich ins Gästebuch eintragen
 inscribe sth	inscribe sth. /ɪnskɹˈaɪb ˌɛstˌiːˈeɪtʃ/etw. einmeißelnin, etw. mit einer Inschrift versehen <v, trans>inscribe sth. /ɪnskɹˈaɪb ˌɛstˌiːˈeɪtʃ/etw. (in/auf etw.) schreiben, mit etw. beschriften <v, trans> [etw.]in/on sth.
-inscribed	inscribed /ɪnskɹˈaɪbd/ (insc. /ˈɪnsk/)eingeschrieben <adj>inscribed /ɪnskɹˈaɪbd/eingraviertinscribed /ɪnskɹˈaɪbd/eingemeißelt, mit einer Inschrift verseheninscribed /ɪnskɹˈaɪbd/eingetrageninscribed /ɪnskɹˈaɪbd/trug ein
+inscribed	inscribed /ɪnskɹˈaɪbd/ (insc. /ˈɪnsk/)eingeschrieben <adj>inscribed /ɪnskɹˈaɪbd/eingraviertinscribed /ɪnskɹˈaɪbd/eingemeißelt, mit einer Inschrift verseheninscribed /ɪnskɹˈaɪbd/eingetrageninscribed /ɪnskɹˈaɪbd/trug eininscribed /ɪnskɹˈaɪbd/geschrieben, beschriftetinscribed /ɪnskɹˈaɪbd/gewidmet
 inscribed circle	inscribed circle /ɪnskɹˈaɪbd sˈɜːkəl/Inkreis <masc>
 inscribes	inscribes /ɪnskɹˈaɪbz/trägt ein
 inscribing	inscribing /ɪnskɹˈaɪbɪŋ/eingravierendinscribing /ɪnskɹˈaɪbɪŋ/einmeißelnd, mit einer Inschrift versehendinscribing /ɪnskɹˈaɪbɪŋ/eintragendinscribing /ɪnskɹˈaɪbɪŋ/schreibend, beschriftendinscribing /ɪnskɹˈaɪbɪŋ/widmend
@@ -7031,7 +7031,7 @@ inseparability	inseparability /ɪnsˌɛpəɹəbˈɪlɪti/Untrennbarkeit <fem>
 inseparable	inseparable /ɪnsˈɛpəɹəbəl/nicht trennbarinseparable /ɪnsˈɛpəɹəbəl/untrennbar <adj>inseparable /ɪnsˈɛpəɹəbəl/unzertrennlich <adj>
 inseparableness	inseparableness /ɪnsˈɛpəɹəbəlnəs/Unzertrennlichkeit <fem>
 inseparably	inseparably /ɪnsˈɛpəɹəbli/untrennbar, auf das/aufs Engste <adv>"be inseparably/inextricably connected/linked with/to sth."  - mit etw. untrennbar verbunden seininseparably /ɪnsˈɛpəɹəbli/unzertrennlich <adv>
-insert	insert /ˈɪnsɜːt/Einblendfenster <neut>TV, Videoinsert /ˈɪnsɜːt/Einsatz <masc>, Einsatzteil <neut>insert /ˈɪnsɜːt/Einspielung <fem>TVinsert /ˈɪnsɜːt/Nebenbild <neut>, Nebenkarte <fem>in einer größeren Karteinsert /ˈɪnsɜːt/Ventilkörper <masc> [techn.]valve
+insert	insert /ˈɪnsɜːt/Einblendfenster <neut>TV, Videoinsert /ˈɪnsɜːt/Einsatz <masc>, Einsatzteil <neut>insert /ˈɪnsɜːt/Einspielung <fem>TVinsert /ˈɪnsɜːt/Nebenbild <neut>, Nebenkarte <fem>in einer größeren Karteinsert /ˈɪnsɜːt/Ventilkörper <masc> [techn.]valveinsert /ˈɪnsɜːt/ <v>einblenden <v, trans>
 insert a cd	insert a CD /ˈɪnsɜːt ɐ sˌiːdˈiː/eine CD einlegen
 insert barrel	insert barrel /ˈɪnsɜːt bˈaɹəl/Einstecklauf <masc>, Futterlauf <masc>
 insert connector	insert connector /ˈɪnsɜːt kənˈɛktə/Kontakteinsatz <masc>
@@ -7047,7 +7047,7 @@ insert ring	insert ring /ˈɪnsɜːt ɹˈɪŋ/Einsatzring <masc>
 insert rings	insert rings /ˈɪnsɜːt ɹˈɪŋz/Einsatzringe <pl>
 insert shell	insert shell /ˈɪnsɜːt ʃˈɛl/Einsatzbüchse <fem>
 insert sth	insert sth. /ˈɪnsɜːt ˌɛstˌiːˈeɪtʃ/etw. einfügen, einsetzen <v, trans, v, trans>insert sth. /ˈɪnsɜːt ˌɛstˌiːˈeɪtʃ/etw. einlegen <v, trans>
-inserted	inserted /ɪnsˈɜːtɪd/eingeblendetinserted /ɪnsˈɜːtɪd/eingefügt, eingesetztinserted /ɪnsˈɜːtɪd/fügte ein, setzte eininserted /ɪnsˈɜːtɪd/eingelegtinserted /ɪnsˈɜːtɪd/legte ein
+inserted	inserted /ɪnsˈɜːtɪd/eingeblendetinserted /ɪnsˈɜːtɪd/eingefügt, eingesetztinserted /ɪnsˈɜːtɪd/fügte ein, setzte eininserted /ɪnsˈɜːtɪd/eingelegtinserted /ɪnsˈɜːtɪd/legte eininserted /ɪnsˈɜːtɪd/eingeschoben
 inserted tenon	inserted tenon /ɪnsˈɜːtɪd tˈɛnɒn/eingelegter Hartholzzapfen
 inserted text	inserted text /ɪnsˈɜːtɪd tˈɛkst/Zwischentext <masc>
 inserted texts	inserted texts /ɪnsˈɜːtɪd tˈɛksts/Zwischentexte <pl>
@@ -7057,7 +7057,7 @@ inserting	inserting /ɪnsˈɜːtɪŋ/einblendendinserting /ɪnsˈɜːtɪŋ/
 inserting a tube	inserting a tube /ɪnsˈɜːtɪŋ ɐ tjˈuːb/Einführen eines Schlauches / einer Schlauchsonde, Sondeneinführung <fem>, Tubuseinführung <fem>, Intubation <fem> [med.]
 inserting machine	inserting machine /ɪnsˈɜːtɪŋ məʃˈiːn/Kuvertiermaschine <fem> [adm.]"mail inserting machines"  - Kuvertiermaschinen
 inserting machines	inserting machines /ɪnsˈɜːtɪŋ məʃˈiːnz/Kuvertiermaschinen <pl>
-insertion	insertion /ɪnsˈɜːʃən/Einfügung <fem>, Einschub <masc>insertion /ɪnsˈɜːʃən/Einstich <masc>insertion /ɪnsˈɜːʃən/Einwurf <masc>, Einwerfen <neut>, Hineinwerfen <neut>einer Münzeinsertion /ɪnsˈɜːʃən/Insertionsmutation <fem>, Mutation durch Insertion, Insertion <fem>insertion /ɪnsˈɜːʃən/Insertion <fem>, Ansatzpunkt eines Muskels am Knochen [anat.]
+insertion	insertion /ɪnsˈɜːʃən/Einfügung <fem>, Einschub <masc>insertion /ɪnsˈɜːʃən/Einstich <masc>insertion /ɪnsˈɜːʃən/Einwurf <masc>, Einwerfen <neut>, Hineinwerfen <neut>einer Münzeinsertion /ɪnsˈɜːʃən/Insertionsmutation <fem>, Mutation durch Insertion, Insertion <fem>insertion /ɪnsˈɜːʃən/Insertion <fem>, Ansatzpunkt eines Muskels am Knochen [anat.]insertion /ɪnsˈɜːʃən/Schalten <neut>, Schaltung <fem>von Inseraten
 insertion and withdrawal	insertion and withdrawal /ɪnsˈɜːʃən and wɪθdɹˈɔːl/Steck- und Ziehvorgang <masc>
 insertion cursor	insertion cursor /ɪnsˈɜːʃən kˈɜːsə/Einfügemarke <fem>, Textzeiger <masc>, Text-Cursor <masc>, I-Schreibmarke <fem>, Schreibmarke <fem> [comp.]Bildschirmmarke
 insertion cursors	insertion cursors /ɪnsˈɜːʃən kˈɜːsəz/Einfügemarken <pl>, Textzeiger <pl>, Text-Cursors <pl>, I-Schreibmarken <pl>, Schreibmarken <pl>
@@ -7073,7 +7073,7 @@ insertion tool	insertion tool /ɪnsˈɜːʃən tˈuːl/Einbauwerkzeug <neut>, E
 insertion tools	insertion tools /ɪnsˈɜːʃən tˈuːlz/Einbauwerkzeuge <pl>, Einsatzwerkzeuge <pl>
 insertions	insertions /ɪnsˈɜːʃənz/Einfügungen <pl>, Einschübe <pl>insertions /ɪnsˈɜːʃənz/Einstiche <pl>
 insertive	insertive /ɪnsˈɜːtɪv/eindringend, einführend <adj>
-inserts	inserts /ˈɪnsɜːts/Einblendfenster <pl>inserts /ˈɪnsɜːts/Einsätze <pl>inserts /ˈɪnsɜːts/Nebenbilder <pl>, Nebenkarten <pl>inserts /ˈɪnsɜːts/Pressform <fem> [techn.]Sinterninserts /ˈɪnsɜːts/fügt ein, setzt ein
+inserts	inserts /ˈɪnsɜːts/Einblendfenster <pl>inserts /ˈɪnsɜːts/Einsätze <pl>inserts /ˈɪnsɜːts/Nebenbilder <pl>, Nebenkarten <pl>inserts /ˈɪnsɜːts/Pressform <fem> [techn.]Sinterninserts /ˈɪnsɜːts/fügt ein, setzt eininserts /ˈɪnsɜːts/legt ein
 inservice training	in-service training /ɪn sˈɜːvɪs tɹˈeɪnɪŋ/Fortbildung <fem>, Weiterbildung <fem>
 inservice training course	in-service training course /ɪn sˈɜːvɪs tɹˈeɪnɪŋ kˈɔːs/Weiterbildungskurs <masc>, Weiterbildungslehrgang <masc>, Fortbildungskurs <masc>, Fortbildungsveranstaltung <fem>"in-service training courses"  - Weiterbildungskurse, Weiterbildungslehrgänge, Fortbildungskurse, Fortbildungsveranstaltungen
 inset	inset /ˈɪnsɛt/Einlage <fem>, Beilage <fem>inset /ˈɪnsɛt/positive Einpresstiefeinset /ˈɪnsɛt/Einsatz <masc>, Einsatzteil <neut>inset /ˈɪnsɛt/eingesetzt, eingefügt
@@ -7088,7 +7088,7 @@ inshore	inshore /ˈɪnʃɔː/an der Küsteliegend, an Land
 inshore fishing	inshore fishing /ˈɪnʃɔː fˈɪʃɪŋ/Küstenfischerei <fem>
 inshore minesweeper	inshore minesweeper /ˈɪnʃɔː mˈaɪnswiːpə/Binnenminensuchboot <neut>
 inshore waters	inshore waters /ˈɪnʃɔː wˈɔːtəz/flache Küstengewässer
-inside	inside /ɪnsˈaɪd/Innenseite <fem>"on the inside"  - auf der Innenseite, inneninside /ɪnsˈaɪd/Innere <neut>, Inneresinside /ɪnsˈaɪd/inside /ɪnsˈaɪd/innen, drinnen, innen drin [ugs.] , drin [ugs.] , binnen [Norddt.]drin, dinne [BW]  [Schw.]  [ugs.] , im Inneren <adv>"It can be left inside."  - Es kann drinnen bleiben.inside /ɪnsˈaɪd/innerhalb <adv>, im Innernvon
+inside	inside /ɪnsˈaɪd/Innenseite <fem>"on the inside"  - auf der Innenseite, inneninside /ɪnsˈaɪd/Innere <neut>, Inneresinside /ɪnsˈaɪd/inside /ɪnsˈaɪd/innen, drinnen, innen drin [ugs.] , drin [ugs.] , binnen [Norddt.]drin, dinne [BW]  [Schw.]  [ugs.] , im Inneren <adv>"It can be left inside."  - Es kann drinnen bleiben.inside /ɪnsˈaɪd/innerhalb <adv>, im Innernvoninside /ɪnsˈaɪd/inwendig, im Innern, innerhalb <adv>
 inside bearing	inside bearing /ɪnsˈaɪd bˈeəɹɪŋ/Innenlager <neut> [techn.]
 inside bearings	inside bearings /ɪnsˈaɪd bˈeəɹɪŋz/Innenlager <pl>
 inside bend	inside bend /ɪnsˈaɪd bˈɛnd/Innenkurve <fem> [auto]
@@ -7232,7 +7232,7 @@ inspecting	inspecting /ɪnspˈɛktɪŋ/beschauend, inspizierend, untersuchend, 
 inspecting and approving	inspecting and approving /ɪnspˈɛktɪŋ and ɐpɹˈuːvɪŋ/abnehmend
 inspecting authorities	inspecting authorities /ɪnspˈɛktɪŋ ɐθˈɒɹɪtiz/Abnahmebehörden <pl>, Prüfstellen <pl>
 inspecting authority	inspecting authority /ɪnspˈɛktɪŋ ɐθˈɒɹɪti/Abnahmebehörde <fem>, Prüfstelle <fem> [adm.]
-inspection	inspection /ɪnspˈɛkʃən/Augenschein <masc>"give sth. a close inspection"  - etw. in Augenschein nehmeninspection /ɪnspˈɛkʃən/Besichtigung <fem>von Truppeninspection /ɪnspˈɛkʃən/Betrachtung <fem>, Beschauung <fem>inspection /ɪnspˈɛkʃən/Einsichtnahme <fem>, Einsicht <fem>, Einblick <masc> [adm.]in etw.inspection /ɪnspˈɛkʃən/Überprüfung <fem>vor Ort, Inspektion <fem>, Begehung <fem>"inspection of disarmament"  - Abrüstungsinspektion
+inspection	inspection /ɪnspˈɛkʃən/Augenschein <masc>"give sth. a close inspection"  - etw. in Augenschein nehmeninspection /ɪnspˈɛkʃən/Besichtigung <fem>von Truppeninspection /ɪnspˈɛkʃən/Betrachtung <fem>, Beschauung <fem>inspection /ɪnspˈɛkʃən/Einsichtnahme <fem>, Einsicht <fem>, Einblick <masc> [adm.]in etw.inspection /ɪnspˈɛkʃən/Überprüfung <fem>vor Ort, Inspektion <fem>, Begehung <fem>
 inspection activities	inspection activities /ɪnspˈɛkʃən aktˈɪvɪtiz/Inspektionsmaßnahmen <pl>
 inspection activity	inspection activity /ɪnspˈɛkʃən aktˈɪvɪti/Inspektionsmaßnahme <fem>
 inspection and approval	inspection and approval /ɪnspˈɛkʃən and ɐpɹˈuːvəl/Genehmigung <fem>, Abnahme <fem>, Gutbefund <masc> [techn.]
@@ -7308,7 +7308,7 @@ inspection walkway	inspection walkway /ɪnspˈɛkʃən wˈɔːkweɪ/Kontrollgan
 inspection window	inspection window /ɪnspˈɛkʃən wˈɪndəʊ/Sichtfenster <neut> [techn.]
 inspection windows	inspection windows /ɪnspˈɛkʃən wˈɪndəʊz/Sichtfenster <pl>
 inspections	inspections /ɪnspˈɛkʃənz/Besichtigungen <pl>inspections /ɪnspˈɛkʃənz/Überprüfungen <pl>, Inspektionen <pl>, Begehungen <pl>inspections /ɪnspˈɛkʃənz/Inspektionsmaßnahmen <pl>
-inspector	inspector /ɪnspˈɛktə/Aufseher <masc>inspector /ɪnspˈɛktə/Bauaufseher <masc>, Bauaufseherin <fem>inspector /ɪnspˈɛktə/Beschauer <masc>inspector /ɪnspˈɛktə/Kontrolleur <masc>, Kontrolleurin <fem>inspector /ɪnspˈɛktə/Schaffner <masc>, Schaffnerin <fem> [transp.]
+inspector	inspector /ɪnspˈɛktə/Aufseher <masc>inspector /ɪnspˈɛktə/Bauaufseher <masc>, Bauaufseherin <fem>inspector /ɪnspˈɛktə/Beschauer <masc>inspector /ɪnspˈɛktə/Kontrolleur <masc>, Kontrolleurin <fem>inspector /ɪnspˈɛktə/Schaffner <masc>, Schaffnerin <fem> [transp.]inspector /ɪnspˈɛktə/Inspekteur <masc>inspector /ɪnspˈɛktə/Kontrollbeamter <masc>, Kontrollbeamtin <fem>
 inspectorate	inspectorate /ɪnspˈɛktəɹˌeɪt/Inspektion <fem>Amt
 inspectors	inspectors /ɪnspˈɛktəz/Aufseher <pl>inspectors /ɪnspˈɛktəz/Kontrolleure <pl>, Kontrolleurinnen <pl>inspectors /ɪnspˈɛktəz/Schaffner <pl>, Schaffnerinnen <pl>
 inspects	inspects /ɪnspˈɛkts/beschaut, inspiziert, untersucht, sieht an
@@ -7344,7 +7344,7 @@ install a stand	install a stand /ɪnstˈɔːl ɐ stˈand/einen Stand aufbauen
 install oneselfsb	install oneself/sb. /ɪnstˈɔːl wɒnsˈɛlf ˌɛsbˈiː/es sich/jdm. gemütlich machen
 install sth	install sth. /ɪnstˈɔːl ˌɛstˌiːˈeɪtʃ/etw. einbauen <v, trans>
 installable	installable /ɪnstˈɔːləbəl/installierbar <adj>installable /ɪnstˈɔːləbəl/ <adj>einbaubar <adj>
-installation	installation /ˌɪnstəlˈeɪʃən/Amtseinführung <fem>, Einsetzung in sein Amt [adm.]installation /ˌɪnstəlˈeɪʃən/Anlage <fem>"scientific research installations"  - wissenschaftliche Forschungsanlageninstallation /ˌɪnstəlˈeɪʃən/Einrichtung <fem>installation /ˌɪnstəlˈeɪʃən/Installation <fem> [comp.]  [techn.]Anlage, System"automated installation and diagnostic service"  - automatisches Installations- und Diagnosesysteminstallation /ˌɪnstəlˈeɪʃən/Installation <fem> [art]
+installation	installation /ˌɪnstəlˈeɪʃən/Amtseinführung <fem>, Einsetzung in sein Amt [adm.]installation /ˌɪnstəlˈeɪʃən/Anlage <fem>"scientific research installations"  - wissenschaftliche Forschungsanlageninstallation /ˌɪnstəlˈeɪʃən/Einrichtung <fem>installation /ˌɪnstəlˈeɪʃən/Installation <fem> [comp.]  [techn.]Anlage, System"automated installation and diagnostic service"  - automatisches Installations- und Diagnosesysteminstallation /ˌɪnstəlˈeɪʃən/Installation <fem> [art]installation /ˌɪnstəlˈeɪʃən/Installieren <neut>, Installierung <fem>, Installation <fem> [comp.]  [techn.]einer Anlage / eines Systemsinstallation /ˌɪnstəlˈeɪʃən/Verlegen <neut>, Verlegung <fem>, Montage <fem>, Einbau <masc>
 installation accessories	installation accessories /ˌɪnstəlˈeɪʃən ɐksˈɛsəɹiz/Installationsmaterial <neut>, Installationszubehör <neut> [techn.]
 installation bus	installation bus /ˌɪnstəlˈeɪʃən bˈʌs/Installationsbus <masc> [comp.]
 installation bus system	installation bus system /ˌɪnstəlˈeɪʃən bˈʌs sˈɪstəm/Installationsbussystem <neut> [comp.]
@@ -7429,14 +7429,14 @@ instalmentinstallment mortgage	instalment/installment mortgage /ɪnstˈɔːlmən
 instalmentinstallment purchasesale business	instalment/installment purchase/sale business /ɪnstˈɔːlmənt ɪnstˈɔːlmənt pˈɜːtʃɪs sˈeɪl bˈɪznəs/Teilzahlungsgeschäft <neut>, Teilzahlungssystem <neut>, Abzahlungsgeschäft <neut>, Abzahlungssystem <neut> [econ.]
 instalmentinstallment salepurchase transaction	instalment/installment sale/purchase transaction /ɪnstˈɔːlmənt ɪnstˈɔːlmənt sˈeɪl pˈɜːtʃɪs tɹansˈakʃən/Teilzahlungsgeschäft <neut>, Abzahlungsgeschäft <neut> [econ.]einzelne Transaktion
 instalments	instalments /ɪnstˈɔːlmənts/Raten <pl>, Teilbeträge <pl>"pay by (in) instalments"  - in Raten zahleninstalments /ɪnstˈɔːlmənts/Teilbeträge <pl>
-instance	instance /ˈɪnstəns/Beispiel <neut>"as an instance of"  - als Beispiel fürinstance /ˈɪnstəns/ <v>Beispiele anführen, als Beispiel anführen, anführen <v>instance /ˈɪnstəns/spezieller Fall <masc>, typischer Fall <masc>, Fall <masc>von etw."in this instance"  - in diesem speziellen Fallinstance /ˈɪnstəns/Instanz <fem> [jur.]"court of first instance"  - erste Instanzinstance /ˈɪnstəns/Instanz <fem>, Exemplar <neut> [comp.]
+instance	instance /ˈɪnstəns/Beispiel <neut>"as an instance of"  - als Beispiel fürinstance /ˈɪnstəns/ <v>Beispiele anführen, als Beispiel anführen, anführen <v>instance /ˈɪnstəns/spezieller Fall <masc>, typischer Fall <masc>, Fall <masc>von etw."in this instance"  - in diesem speziellen Fallinstance /ˈɪnstəns/Instanz <fem> [jur.]"court of first instance"  - erste Instanzinstance /ˈɪnstəns/Instanz <fem>, Exemplar <neut> [comp.]instance /ˈɪnstəns/Vorgang <masc>, Gelegenheit <fem>
 instance of maladministration	instance of maladministration /ˈɪnstəns ɒv mˌalɐdmˌɪnɪstɹˈeɪʃən/
 instanced	instanced /ˈɪnstənst/Beispiele angeführt, als Beispiel angeführt, angeführtinstanced /ˈɪnstənst/führte als Beispiel an
 instances	instances /ˈɪnstənsɪz/Instanzen <pl>, Exemplare <pl>
 instances of maladministration	instances of maladministration /ˈɪnstənsɪz ɒv mˌalɐdmˌɪnɪstɹˈeɪʃən/Missstände <pl>
 instancing	instancing /ˈɪnstənsɪŋ/Beispiele anführend, als Beispiel anführend, anführend
 instancy	instancy /ˈɪnstənsi/
-instant	instant /ˈɪnstənt/Augenblick <masc> [kurzer] , Moment <masc>"in an instant"  - im Augenblick, im Nuinstant /ˈɪnstənt/Instant… [cook.]instant /ˈɪnstənt/ (inst. /ˈɪnst/)"on 10th instant"  - am 10. diesen Monatsinstant /ˈɪnstənt/augenblicklich, sofortig, umgehend [adm.] , alsbaldig <adj> [adm.]  [altertümlich]"an instant success"  - ein sofortiger Erfolginstant /ˈɪnstənt/fristlos <adj>
+instant	instant /ˈɪnstənt/Augenblick <masc> [kurzer] , Moment <masc>"in an instant"  - im Augenblick, im Nuinstant /ˈɪnstənt/Instant… [cook.]instant /ˈɪnstənt/ (inst. /ˈɪnst/)"on 10th instant"  - am 10. diesen Monatsinstant /ˈɪnstənt/augenblicklich, sofortig, umgehend [adm.] , alsbaldig <adj> [adm.]  [altertümlich]"an instant success"  - ein sofortiger Erfolginstant /ˈɪnstənt/fristlos <adj>instant /ˈɪnstənt/tafelfertig <adj> [cook.]
 instant access	instant access /ˈɪnstənt ˈaksɛs/Zugriff ohne Wartezeit
 instant agent	instant agent /ˈɪnstənt ˈeɪdʒənt/sofort wirkender Kampfstoff
 instant camera	instant camera /ˈɪnstənt kˈamɹə/Sofortbildkamera <fem> [photo.]
@@ -7542,7 +7542,7 @@ instream flow	instream flow /ɪnstɹˈiːm flˈəʊ/Restwasserabführung <fem>,
 instruct sb	instruct sb. /ɪnstɹˈʌkt ˌɛsbˈiː/jdn. in Kenntnis setzen, jdn. belehren <v, trans>über etw.instruct sb. /ɪnstɹˈʌkt ˌɛsbˈiː/jdn. anleiten, instruieren, unterweisen, unterrichten <v, trans>in etw.
 instructed	instructed /ɪnstɹˈʌktɪd/in Kenntnis gesetzt, belehrt"The suspect was instructed on his right to remain silent."  - Der Verdächtige wurde über sein Recht belehrt, die Aussage zu verweigern.instructed /ɪnstɹˈʌktɪd/angeleitet, instruiert, unterwiesen, unterrichtet"Children need to be instructed in road safety."  - Kinder müssen in Verkehrssicherheit ausgebildet/unterrichtet werden.
 instructing	instructing /ɪnstɹˈʌktɪŋ/Anweisung <fem>instructing /ɪnstɹˈʌktɪŋ/in Kenntnis setzend, belehrendinstructing /ɪnstɹˈʌktɪŋ/anleitend, instruierend, unterweisend, unterrichtend
-instruction	instruction /ɪnstɹˈʌkʃən/Anleitung <fem>zu etw."as per instructions"  - laut Anleitung, nach Anleitunginstruction /ɪnstɹˈʌkʃən/Anweisung <fem>, Weisung <fem>, Anordnung <fem>, Instruktion <fem>"a precise instruction"  - eine genaue Anweisunginstruction /ɪnstɹˈʌkʃən/Maßgabe <fem>, Vorgabe <fem> [adm.]instruction /ɪnstɹˈʌkʃən/Programmbefehl <masc>, Befehl <masc>, Programmanweisung <fem>, Anweisung <fem>, Kommando <neut> [ugs.]  [comp.]Programmieren"process an instruction"  - einen Befehl abarbeiteninstruction /ɪnstɹˈʌkʃən/Unterweisung <fem>, Unterricht <masc>in etw."computer aided instruction"  - computerunterstütztes Lehren und Lernen
+instruction	instruction /ɪnstɹˈʌkʃən/Anleitung <fem>zu etw."as per instructions"  - laut Anleitung, nach Anleitunginstruction /ɪnstɹˈʌkʃən/Anweisung <fem>, Weisung <fem>, Anordnung <fem>, Instruktion <fem>"a precise instruction"  - eine genaue Anweisunginstruction /ɪnstɹˈʌkʃən/Maßgabe <fem>, Vorgabe <fem> [adm.]instruction /ɪnstɹˈʌkʃən/Programmbefehl <masc>, Befehl <masc>, Programmanweisung <fem>, Anweisung <fem>, Kommando <neut> [ugs.]  [comp.]Programmieren"process an instruction"  - einen Befehl abarbeiteninstruction /ɪnstɹˈʌkʃən/Unterweisung <fem>, Unterricht <masc>in etw.
 instruction book	instruction book /ɪnstɹˈʌkʃən bˈʊk/Bedienungshandbuch <neut>, Bedienungsanleitung <fem>, Betriebsanleitung <fem> [techn.]
 instruction books	instruction books /ɪnstɹˈʌkʃən bˈʊks/Bedienungshandbücher <pl>, Bedienungsanleitungen <pl>, Betriebsanleitungen <pl>
 instruction box	instruction box /ɪnstɹˈʌkʃən bˈɒks/Merkkasten <masc>, Merkkästchen <neut> [print]
@@ -7571,14 +7571,14 @@ instructional aid	instructional aid /ɪnstɹˈʌkʃənəl ˈeɪd/Lernhilfe <fem
 instructional constant	instructional constant /ɪnstɹˈʌkʃənəl kˈɒnstənt/Konstante in Befehlsform [comp.]
 instructional film	instructional film /ɪnstɹˈʌkʃənəl fˈɪlm/Lehrfilm <masc>
 instructional films	instructional films /ɪnstɹˈʌkʃənəl fˈɪlmz/Lehrfilme <pl>
-instructions	instructions /ɪnstɹˈʌkʃənz/Anleitung <fem>zu etw."as per instructions"  - laut Anleitung, nach Anleitunginstructions /ɪnstɹˈʌkʃənz/Anleitungen <pl>"as per instructions"  - laut Anleitung, nach Anleitunginstructions /ɪnstɹˈʌkʃənz/Anweisungen <pl>, Weisungen <pl>, Anordnungen <pl>, Instruktionen <pl>"give explicit instructions to do sth."  - die ausdrückliche Anweisung geben, etw. zu tuninstructions /ɪnstɹˈʌkʃənz/Merkblatt <neut>, Merkzettel <masc>instructions /ɪnstɹˈʌkʃənz/Merkblätter <pl>, Merkzettel <pl>
+instructions	instructions /ɪnstɹˈʌkʃənz/Anleitung <fem>zu etw."as per instructions"  - laut Anleitung, nach Anleitunginstructions /ɪnstɹˈʌkʃənz/Anleitungen <pl>"as per instructions"  - laut Anleitung, nach Anleitunginstructions /ɪnstɹˈʌkʃənz/Anweisungen <pl>, Weisungen <pl>, Anordnungen <pl>, Instruktionen <pl>"give explicit instructions to do sth."  - die ausdrückliche Anweisung geben, etw. zu tuninstructions /ɪnstɹˈʌkʃənz/Merkblatt <neut>, Merkzettel <masc>instructions /ɪnstɹˈʌkʃənz/Merkblätter <pl>, Merkzettel <pl>instructions /ɪnstɹˈʌkʃənz/Programmbefehle <pl>, Befehle <pl>, Programmanweisungen <pl>, Anweisungen <pl>, Kommandos <pl>instructions /ɪnstɹˈʌkʃənz/Rechtsbelehrung <fem>, Belehrung <fem> [adm.]  [jur.]einer Person
 instructions by superiors	instructions by superiors /ɪnstɹˈʌkʃənz baɪ suːpˈiəɹɪəz/Belehrung durch Vorgesetzte
 instructions for use	instructions for use /ɪnstɹˈʌkʃənz fɔː jˈuːs/Anwendungshinweise <pl>, Gebrauchshinweise <pl>instructions for use /ɪnstɹˈʌkʃənz fɔː jˈuːs/Anwendungshinweis <masc>, Einnahmehinweis <masc> [pharm.]für ein Medikamentinstructions for use /ɪnstɹˈʌkʃənz fɔː jˈuːs/Bedienungsanleitung <fem>, Bedienungsanweisung <fem>, Gebrauchsanleitung <fem>, Gebrauchsanweisung <fem>
 instructive	instructive /ɪnstɹˈʌktɪv/lehrreich, aufschlussreich, instruktiv <adj> [geh.]
 instructively	instructively /ɪnstɹˈʌktɪvli/anschaulich <adv>
 instructor	instructor /ɪnstɹˈʌktə/Lehrer <masc>, Lehrerin <fem>von Fertigkeiteninstructor /ɪnstɹˈʌktə/Lehrmeister <masc>, Lehrmeisterin <fem>instructor /ɪnstɹˈʌktə/Sportlehrer <masc> [sport]instructor /ɪnstɹˈʌktə/Lehrperson <fem>instructor /ɪnstɹˈʌktə/Instrukteur <masc>, Instrukteurin <fem>
 instructors	instructors /ɪnstɹˈʌktəz/Lehrer <pl>, Lehrerinnen <pl>instructors /ɪnstɹˈʌktəz/Lehrmeister <pl>, Lehrmeisterinnen <pl>instructors /ɪnstɹˈʌktəz/Sportlehrer <pl>
-instrument	instrument /ˈɪnstɹəmənt/Ableseinstrument <neut>, Armatur <fem> [auto]  [aviat.]  [mach.]instrument /ˈɪnstɹəmənt/Instrument <neut>, Werkzeug <neut>, Gerät <neut>, Apparat <masc>instrument /ˈɪnstɹəmənt/medizinisches Instrument <neut>, Instrument <neut> [med.]instrument /ˈɪnstɹəmənt/Musikinstrument <neut>, Instrument <neut> [mus.]"play in an instrument"  - ein Instrument einspieleninstrument /ˈɪnstɹəmənt/Übereinkunft <fem> [pol.]  [diplomatische]
+instrument	instrument /ˈɪnstɹəmənt/Ableseinstrument <neut>, Armatur <fem> [auto]  [aviat.]  [mach.]instrument /ˈɪnstɹəmənt/Instrument <neut>, Werkzeug <neut>, Gerät <neut>, Apparat <masc>instrument /ˈɪnstɹəmənt/medizinisches Instrument <neut>, Instrument <neut> [med.]instrument /ˈɪnstɹəmənt/Musikinstrument <neut>, Instrument <neut> [mus.]"play in an instrument"  - ein Instrument einspieleninstrument /ˈɪnstɹəmənt/Übereinkunft <fem> [pol.]  [diplomatische]instrument /ˈɪnstɹəmənt/Urkunde <fem>, amtliches Schriftstück mit Rechtskraft [jur.]instrument /ˈɪnstɹəmənt/Urkunde <fem> [jur.]  [juristisch bedeutsame]instrument /ˈɪnstɹəmənt/begebbares Wertpapier <neut>, übertragbares Wertpapier <neut> [fin.]Börseinstrument /ˈɪnstɹəmənt/ <v>instrumentieren <v, trans>
 instrument amplifier	instrument amplifier /ˈɪnstɹəmənt ˈamplɪfˌaɪə/Instrumentenverstärker <masc> [mus.]
 instrument board	instrument board /ˈɪnstɹəmənt bˈɔːd/Instrumententafel <fem>, Armaturentafel <fem> [auto]  [aviat.]im Cockpit eines Flugzeugs/Rennwagens
 instrument boards	instrument boards /ˈɪnstɹəmənt bˈɔːdz/Instrumententafeln <pl>, Armaturentafeln <pl>
@@ -7884,7 +7884,7 @@ intact	intact /ɪntˈakt/intakt, unbeschädigt, wohlbehalten, unversehrt, ganz 
 intactly	intactly /ɪntˈaktli/unversehrt <adv>
 intaglio	intaglio /ɪntˈaɡlɪˌəʊ/Intaglien-Stein <masc>, vertiefte Gemme <fem>Schmucksteinintaglio /ɪntˈaɡlɪˌəʊ/Tiefdruck <masc> [art]  [print]
 intaglio printing	intaglio printing /ɪntˈaɡlɪˌəʊ pɹˈɪntɪŋ/Tiefdruck <masc> [art]  [print]
-intake	intake /ˈɪnteɪk/Ansaugöffnung <fem>intake /ˈɪnteɪk/Ansaugung <fem>intake /ˈɪnteɪk/Aufnahme <fem>von Wasser, Nahrung"dietary intake of given substances"  - ernährungsbedingte Aufnahme von bestimmten Substanzenintake /ˈɪnteɪk/Eingabe <fem>intake /ˈɪnteɪk/Einlauf <masc>, Zulauf <masc>Wasserbau
+intake	intake /ˈɪnteɪk/Ansaugöffnung <fem>intake /ˈɪnteɪk/Ansaugung <fem>intake /ˈɪnteɪk/Aufnahme <fem>von Wasser, Nahrung"dietary intake of given substances"  - ernährungsbedingte Aufnahme von bestimmten Substanzenintake /ˈɪnteɪk/Eingabe <fem>intake /ˈɪnteɪk/Einlauf <masc>, Zulauf <masc>Wasserbauintake /ˈɪnteɪk/Einsickerung <fem>, Versickerung <fem> [envir.]  [geol.]von Niederschlagswasser
 intake air	intake air /ˈɪnteɪk ˈeə/Ansaugluft <fem>
 intake airway	intake airway /ˈɪnteɪk ˈeəweɪ/einziehende Wetterstrecke
 intake basin	intake basin /ˈɪnteɪk bˈeɪsən/Einlaufbecken <neut> [techn.]
@@ -8257,7 +8257,7 @@ intercepters	intercepters /ˌɪntəsˈɛptəz/Abfangjäger <pl>
 intercepting	intercepting /ˌɪntəsˈɛptɪŋ/abfangendintercepting /ˌɪntəsˈɛptɪŋ/abhörend
 intercepting grid	intercepting grid /ˌɪntəsˈɛptɪŋ ɡɹˈɪd/Fanggitter <neut> [telco.]
 intercepting grids	intercepting grids /ˌɪntəsˈɛptɪŋ ɡɹˈɪdz/Fanggitter <pl>
-interception	interception /ˌɪntəsˈɛpʃən/Abfangen <neut>von Sendungen, Nachrichten usw."interception of a pass (ball sports)"  - Abfangen eines Passes (Ballsport)interception /ˌɪntəsˈɛpʃən/Abfangen <neut> [mil.]von Flugzeugen"ground-controlled interception"  - vom Boden geleitetes Abfangen, Abfangen über Bodenradarinterception /ˌɪntəsˈɛpʃən/Abfangjagd <fem> [mil.]  [aviat.]"ground controlled interception"  - bodengeführte Abfangjagdinterception /ˌɪntəsˈɛpʃən/Abhören <neut> [telco.]interception /ˌɪntəsˈɛpʃən/Interzeption <fem>, Abfangen von Niederschlag [envir.]"leaf litter interception"  - Interzeption durch die Laubstreu
+interception	interception /ˌɪntəsˈɛpʃən/Abfangen <neut>von Sendungen, Nachrichten usw."interception of a pass (ball sports)"  - Abfangen eines Passes (Ballsport)interception /ˌɪntəsˈɛpʃən/Abfangen <neut> [mil.]von Flugzeugen"ground-controlled interception"  - vom Boden geleitetes Abfangen, Abfangen über Bodenradarinterception /ˌɪntəsˈɛpʃən/Abfangjagd <fem> [mil.]  [aviat.]"ground controlled interception"  - bodengeführte Abfangjagdinterception /ˌɪntəsˈɛpʃən/Abhören <neut> [telco.]interception /ˌɪntəsˈɛpʃən/Interzeption <fem>, Abfangen von Niederschlag [envir.]interception /ˌɪntəsˈɛpʃən/Unterbrechung <fem>
 interception cicuit	interception cicuit /ˌɪntəsˈɛpʃən sˈɪkjuːˌɪt/Fangschaltung <fem> [telco.]
 interception cicuits	interception cicuits /ˌɪntəsˈɛpʃən sˈɪkjuːˌɪts/Fangschaltungen <pl>
 interception loss	interception loss /ˌɪntəsˈɛpʃən lˈɒs/Interzeptionsverlust <masc> [envir.]
@@ -8335,7 +8335,7 @@ intercondyloid	intercondyloid /ˌɪntəkəndˈɪlɔɪd/interkondylär, zwischen
 intercondylous	intercondylous /ˌɪntəkəndˈɪləs/interkondylär, zwischen den Gelenkfortsätzen <adj> [anat.]liegend/gelegen
 interconnect	interconnect /ˌɪntəkənˈɛkt/ <v>verbinden <v, trans>interconnect /ˌɪntəkənˈɛkt/ <v>zusammenbinden <v, trans>
 interconnect sth	interconnect sth. /ˌɪntəkənˈɛkt ˌɛstˌiːˈeɪtʃ/etw. verschalten <v, trans> [electr.]interconnect sth. /ˌɪntəkənˈɛkt ˌɛstˌiːˈeɪtʃ/etw. zusammenschalten <v, trans> [electr.]
-interconnected	interconnected /ˌɪntəkənˈɛktɪd/verbundeninterconnected /ˌɪntəkənˈɛktɪd/verfilzt <adj>interconnected /ˌɪntəkənˈɛktɪd/verschaltetinterconnected /ˌɪntəkənˈɛktɪd/zusammengebundeninterconnected /ˌɪntəkənˈɛktɪd/band zusammen
+interconnected	interconnected /ˌɪntəkənˈɛktɪd/verbundeninterconnected /ˌɪntəkənˈɛktɪd/verfilzt <adj>interconnected /ˌɪntəkənˈɛktɪd/verschaltetinterconnected /ˌɪntəkənˈɛktɪd/zusammengebundeninterconnected /ˌɪntəkənˈɛktɪd/band zusammeninterconnected /ˌɪntəkənˈɛktɪd/zusammengeschaltetinterconnected /ˌɪntəkənˈɛktɪd/zwischengeschaltet <adj>
 interconnected call	interconnected call /ˌɪntəkənˈɛktɪd kˈɔːl/zusammengeschaltete Verbindung
 interconnected grid	interconnected grid /ˌɪntəkənˈɛktɪd ɡɹˈɪd/Verbundnetz <neut> [electr.]
 interconnected pores	interconnected pores /ˌɪntəkənˈɛktɪd pˈɔːz/durchgängige Poren
@@ -8415,7 +8415,7 @@ interdisciplinary verification	interdisciplinary verification /ˌɪntədˈɪsɪp
 interdivisional	inter-divisional /ɪntˈɜː dɪvˈɪʒənəl/abteilungsübergreifend <adj>
 interductal	interductal /ˌɪntədˈʌktəl/interduktal, zwischen Gängen <adj> [anat.]liegend/gelegen
 intered	intered /ɪntˈɜːd/begraben, beerdigt, bestattet, beigesetzt, zur Ruhe gebettetintered /ɪntˈɜːd/begrub, beerdigte, bestattete, setzte bei, bettete zur Ruhe
-interest	interest /ˈɪntɹɛst/Beteiligung <fem>, Anteil <masc> [fin.]  [econ.]an etw."sb.'s interest in a business"  - jds. Geschäftsanteilinterest /ˈɪntɹɛst/Interesse <neut>an jdm./etw.; für jdn./etw."essential security interests"  - wesentliche Sicherheitsinteresseninterest /ˈɪntɹɛst/Interesse <neut>, Interessiertheit <fem>, Aufmerksamkeit <fem>"in the interest of"  - im Interesseinterest /ˈɪntɹɛst/Sinn <masc>Intentionen"This is also in the interest of the other stakeholders."  - Das ist auch im Sinne der anderen Beteiligten.interest /ˈɪntɹɛst/Verzinsung <fem>
+interest	interest /ˈɪntɹɛst/Beteiligung <fem>, Anteil <masc> [fin.]  [econ.]an etw."sb.'s interest in a business"  - jds. Geschäftsanteilinterest /ˈɪntɹɛst/Interesse <neut>an jdm./etw.; für jdn./etw."essential security interests"  - wesentliche Sicherheitsinteresseninterest /ˈɪntɹɛst/Interesse <neut>, Interessiertheit <fem>, Aufmerksamkeit <fem>"in the interest of"  - im Interesseinterest /ˈɪntɹɛst/Sinn <masc>Intentionen"This is also in the interest of the other stakeholders."  - Das ist auch im Sinne der anderen Beteiligten.interest /ˈɪntɹɛst/Verzinsung <fem>interest /ˈɪntɹɛst/Vorteil <masc>interest /ˈɪntɹɛst/Zinsen <pl>, Zins <masc> [veraltet]  [fin.]auf etw.interest /ˈɪntɹɛst/ <v>interessieren <v, trans>an
 interest amount	interest amount /ˈɪntɹɛst ɐmˈaʊnt/Zinsbetrag <masc> [fin.]
 interest barrier	interest barrier /ˈɪntɹɛst bˈaɹiə/Zinsschranke <fem> [fin.]
 interest barriers	interest barriers /ˈɪntɹɛst bˈaɹiəz/Zinsschranken <pl>
@@ -8496,7 +8496,7 @@ interestingly enough	interestingly enough /ˈɪntɹɪstɪŋli ɪnˈʌf/interess
 interestingness	interestingness /ˈɪntɹɪstɪŋnəs/Interessantheit <fem>
 interests	interests /ˈɪntɹɛsts/Belange <pl>"look after sb.'s interests"  - jds. Belange wahrnehmeninterests /ˈɪntɹɛsts/Interessen <pl>"Do you have other interests?"  - Hast du andere Interessen?interests /ˈɪntɹɛsts/ <pl>Interessenlage <fem>, Interessenlagen <pl>
 interestyielding	interest-yielding /ˈɪntɹɛst jˈiːldɪŋ/verzinslich <adj> [fin.]
-interface	interface /ˈɪntəfˌeɪs/Grenzfläche <fem> [phys.]Fläche zwischen zwei Stoffen/Phasen"interface boundary surfaces"  - Grenzflächeninterface /ˈɪntəfˌeɪs/Parallelschnittstelle <fem>, Interface parallel <neut>parallelinterface /ˈɪntəfˌeɪs/zwischen jdm. / zu jdm./einer Sache"at an interface"  - an einer Schnittstelleinterface /ˈɪntəfˌeɪs/Schnittstelle <fem>, Interface <neut> [comp.]  [telco.]"image input interface"  - Bildeingabeschnittstelleinterface /ˈɪntəfˌeɪs/Seriellschnittstelle <fem>, Interface seriell <neut>serial
+interface	interface /ˈɪntəfˌeɪs/Grenzfläche <fem> [phys.]Fläche zwischen zwei Stoffen/Phasen"interface boundary surfaces"  - Grenzflächeninterface /ˈɪntəfˌeɪs/Parallelschnittstelle <fem>, Interface parallel <neut>parallelinterface /ˈɪntəfˌeɪs/zwischen jdm. / zu jdm./einer Sache"at an interface"  - an einer Schnittstelleinterface /ˈɪntəfˌeɪs/Schnittstelle <fem>, Interface <neut> [comp.]  [telco.]"image input interface"  - Bildeingabeschnittstelleinterface /ˈɪntəfˌeɪs/Seriellschnittstelle <fem>, Interface seriell <neut>serialinterface /ˈɪntəfˌeɪs/Phasengrenze <fem> [chem.]
 interface adapter	interface adapter /ˈɪntəfˌeɪs ɐdˈaptə/Schnittstellenanpassungseinrichtung <fem>
 interface board	interface board /ˈɪntəfˌeɪs bˈɔːd/Schnittstellenplatine <fem> [electr.]
 interface boundary plane	interface boundary plane /ˈɪntəfˌeɪs bˈaʊndəɹi plˈeɪn/Grenzfläche <fem> [phys.]Fläche zwischen zwei Stoffen/Phasen"interface boundary planes"  - Grenzflächen
@@ -8522,12 +8522,12 @@ interfaith	interfaith /ˌɪntəfˈeɪθ/ <adj>interreligiös <adj>
 interfascicular	interfascicular /ˌɪntəfasˈɪkjʊlə/interfaszikulär, zwischen kleinen Bündeln <adj> [anat.]liegend/gelegen
 interfascicular cambium	interfascicular cambium /ˌɪntəfasˈɪkjʊlə kˈambiəm/Zwischenbündelkambium <neut>
 interfemoral	interfemoral /ˌɪntəfˈɛməɹəl/interfemoral, zwischen den Oberschenkeln <adj> [anat.]liegend/gelegen
-interfere	interfere /ˌɪntəfˈiə/ <v>eingreifen <v, intr>, sich einmischen <v, refl>ininterfere /ˌɪntəfˈiə/ <v>interferieren <v, intr> [phys.]interfere /ˌɪntəfˈiə/ <v>mitmischen <v, intr> [ugs.]beiinterfere /ˌɪntəfˈiə/ <v>stören [etw.] , beeinträchtigen, störend einwirken <v, trans>with sth.interfere /ˌɪntəfˈiə/ <v>einschreiten <v, intr>
+interfere	interfere /ˌɪntəfˈiə/ <v>eingreifen <v, intr>, sich einmischen <v, refl>ininterfere /ˌɪntəfˈiə/ <v>interferieren <v, intr> [phys.]interfere /ˌɪntəfˈiə/ <v>mitmischen <v, intr> [ugs.]beiinterfere /ˌɪntəfˈiə/ <v>stören [etw.] , beeinträchtigen, störend einwirken <v, trans>with sth.interfere /ˌɪntəfˈiə/ <v>einschreiten <v, intr>interfere /ˌɪntəfˈiə/ <v>jdm. (in etw.) hineinreden <v, intr>in sth.
 interfere with sbsth	interfere with sb./sth. /ˌɪntəfˈiə wɪð ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/sich an etw. zu schaffen machen, sich an jdm./etw. vergreifen <v, refl>
 interfere with sth	interfere with sth. /ˌɪntəfˈiə wɪð ˌɛstˌiːˈeɪtʃ/etw. stören, überlagern <v, trans> [telco.]
-interfered	interfered /ˌɪntəfˈiəd/eingegriffen, sich eingemischtinterfered /ˌɪntəfˈiəd/griff ein, mischte sich eininterfered /ˌɪntəfˈiəd/interferiertinterfered /ˌɪntəfˈiəd/sich zu schaffen gemacht, sich vergriffen"Someone has interfered with the car."  - Jemand hat sich an dem Auto zu schaffen gemacht.interfered /ˌɪntəfˈiəd/gestört, beeinträchtigt, störend eingewirkt
+interfered	interfered /ˌɪntəfˈiəd/eingegriffen, sich eingemischtinterfered /ˌɪntəfˈiəd/griff ein, mischte sich eininterfered /ˌɪntəfˈiəd/interferiertinterfered /ˌɪntəfˈiəd/sich zu schaffen gemacht, sich vergriffen"Someone has interfered with the car."  - Jemand hat sich an dem Auto zu schaffen gemacht.interfered /ˌɪntəfˈiəd/gestört, beeinträchtigt, störend eingewirktinterfered /ˌɪntəfˈiəd/eingeschritten
 interfered with	interfered with /ˌɪntəfˈiəd wɪð/gestört, überlagert
-interference	interference /ˌɪntəfˈiəɹəns/interference /ˌɪntəfˈiəɹəns/Einflussnahme <fem>, Eingriff <masc>, Einmischung <fem>in etw."government/state interference"  - staatliche Einflussnahmeinterference /ˌɪntəfˈiəɹəns/Interferenz <fem> [electr.]  [phys.]bei der Überlagerung von mehreren Welleninterference /ˌɪntəfˈiəɹəns/Störung <fem>, Störgeräusch <neut>, Beeinträchtigung <fem> [telco.]interference /ˌɪntəfˈiəɹəns/Störungen <pl>, Wellensalat <masc>Störung durch andere Frequenzen
+interference	interference /ˌɪntəfˈiəɹəns/interference /ˌɪntəfˈiəɹəns/Einflussnahme <fem>, Eingriff <masc>, Einmischung <fem>in etw."government/state interference"  - staatliche Einflussnahmeinterference /ˌɪntəfˈiəɹəns/Interferenz <fem> [electr.]  [phys.]bei der Überlagerung von mehreren Welleninterference /ˌɪntəfˈiəɹəns/Störung <fem>, Störgeräusch <neut>, Beeinträchtigung <fem> [telco.]interference /ˌɪntəfˈiəɹəns/Störungen <pl>, Wellensalat <masc>Störung durch andere Frequenzeninterference /ˌɪntəfˈiəɹəns/Störungseinstreuung <fem>, Einstreuung <fem>, Störung <fem> [electr.]interference /ˌɪntəfˈiəɹəns/Überlagerungsstörung <fem>to a wanted signalinterference /ˌɪntəfˈiəɹəns/Übermaß <neut> [techn.]Differenz zwischen Innen- und Außenpassflächeinterference /ˌɪntəfˈiəɹəns/störende Einwirkung <fem>, Störung <fem>, Eingriff <masc> [techn.]
 interference color	interference color /ˌɪntəfˈiəɹəns kˈʌlə/Interferenzfarbe <fem>
 interference colors	interference colors /ˌɪntəfˈiəɹəns kˈʌləz/Interferenzfarben <pl>
 interference colour	interference colour /ˌɪntəfˈiəɹəns kˈʌlə/Interferenzfarbe <fem>
@@ -8679,7 +8679,7 @@ interinstitutional agreement	interinstitutional agreement /ˌɪntəɹˌɪnstɪtj
 interinstitutional cooperation	interinstitutional cooperation /ˌɪntəɹˌɪnstɪtjˈuːʃənəl kəʊˈɒpəɹˈeɪʃən/interinstitutionelle Zusammenarbeit
 interinsurance	interinsurance /ˌɪntəɹɪnʃˈʊəɹəns/
 interionic distance	interionic distance /ɪntˈiəɹiˈɒnɪk dˈɪstəns/Ionenabstand <masc>
-interior	interior /ɪntˈiəɹiə/Innen…interior /ɪntˈiəɹiə/Innenraum <masc>interior /ɪntˈiəɹiə/Innere <neut>, Inneresinterior /ɪntˈiəɹiə/innerer, innere, inwendig, intern <adj>interior /ɪntˈiəɹiə/Interieur <neut>, Innere <neut>eines Raumes
+interior	interior /ɪntˈiəɹiə/Innen…interior /ɪntˈiəɹiə/Innenraum <masc>interior /ɪntˈiəɹiə/Innere <neut>, Inneresinterior /ɪntˈiəɹiə/innerer, innere, inwendig, intern <adj>interior /ɪntˈiəɹiə/Interieur <neut>, Innere <neut>eines Raumesinterior /ɪntˈiəɹiə/Innenbereich <masc>
 interior area	interior area /ɪntˈiəɹiəɹ ˈeəɹiə/Innenbereich <masc>
 interior construction	interior construction /ɪntˈiəɹiə kənstɹˈʌkʃən/Innenausbau <masc> [constr.]
 interior decoration	interior decoration /ɪntˈiəɹiə dˌɛkəɹˈeɪʃən/Innenausstattung <fem>interior decoration /ɪntˈiəɹiə dˌɛkəɹˈeɪʃən/Innendekoration <fem>interior decoration /ɪntˈiəɹiə dˌɛkəɹˈeɪʃən/Raumgestaltung <fem>, Innenraumgestaltung <fem>
@@ -8805,7 +8805,7 @@ interlock signal	interlock signal /ˌɪntəlˈɒk sˈɪɡnəl/Verriegelungssign
 interlock signals	interlock signals /ˌɪntəlˈɒk sˈɪɡnəlz/Verriegelungssignale <pl>
 interlock sth	interlock sth. /ˌɪntəlˈɒk ˌɛstˌiːˈeɪtʃ/etw. ineinandergreifen lassen <v, trans> [techn.]interlock sth. /ˌɪntəlˈɒk ˌɛstˌiːˈeɪtʃ/etw. gegenseitig verriegeln, verblocken <v, trans> [techn.]
 interlocked	interlocked /ˌɪntəlˈɒkt/sich gegenseitig durchdrungen, sich vermischt, sich vermengtinterlocked /ˌɪntəlˈɒkt/ineinandergegriffen, miteinander verzahnt geweseninterlocked /ˌɪntəlˈɒkt/gegenseitig verriegelt, verblocktinterlocked /ˌɪntəlˈɒkt/zusammengesteckt, fest ineinander gesteckt
-interlocking	interlocking /ˌɪntəlˈɒkɪŋ/Verriegeln <neut>interlocking /ˌɪntəlˈɒkɪŋ/Verriegelung <fem>, Verschluss <masc>interlocking /ˌɪntəlˈɒkɪŋ/sich gegenseitig durchdringend, sich vermischend, sich vermengendinterlocking /ˌɪntəlˈɒkɪŋ/formschlüssig <adj> [techn.]interlocking /ˌɪntəlˈɒkɪŋ/ineinandergreifend, miteinander verzahnt seiend
+interlocking	interlocking /ˌɪntəlˈɒkɪŋ/Verriegeln <neut>interlocking /ˌɪntəlˈɒkɪŋ/Verriegelung <fem>, Verschluss <masc>interlocking /ˌɪntəlˈɒkɪŋ/sich gegenseitig durchdringend, sich vermischend, sich vermengendinterlocking /ˌɪntəlˈɒkɪŋ/formschlüssig <adj> [techn.]interlocking /ˌɪntəlˈɒkɪŋ/ineinandergreifend, miteinander verzahnt seiendinterlocking /ˌɪntəlˈɒkɪŋ/gegenseitig verriegelnd, verblockendinterlocking /ˌɪntəlˈɒkɪŋ/zusammensteckend, fest ineinander steckendinterlocking /ˌɪntəlˈɒkɪŋ/interlocking /ˌɪntəlˈɒkɪŋ/wechselseitige Verzahnung
 interlocking cabin	interlocking cabin /ˌɪntəlˈɒkɪŋ kˈabɪn/Bahn"all-electric interlocking cabin"  - elektrisches Stellwerk
 interlocking cabins	interlocking cabins /ˌɪntəlˈɒkɪŋ kˈabɪnz/Signalstellwerke <pl>, Weichenstellwerke <pl>, Stellwerke <pl>
 interlocking construction	interlocking construction /ˌɪntəlˈɒkɪŋ kənstɹˈʌkʃən/Schachtelbauweise <fem>Spulenkörper
@@ -8849,7 +8849,7 @@ intermediary	intermediary /ˌɪntəmˈiːdiːəɹi/Vermittler <masc>, Mittler <
 intermediary bank	intermediary bank /ˌɪntəmˈiːdiːəɹi bˈaŋk/eingeschaltete Bank
 intermediary function	intermediary function /ˌɪntəmˈiːdiːəɹi fˈʌŋkʃən/Mittlerfunktion <fem>
 intermediary role	intermediary role /ˌɪntəmˈiːdiːəɹi ɹˈəʊl/Mittlerrolle <fem>, Vermittlerrolle <fem>, vermittelnde Rolle <fem>
-intermediate	intermediate /ˌɪntəmˈiːdiət/Mittelklassewagen <masc> [auto]intermediate /ˌɪntəmˈiːdiət/Zwischen…intermediate /ˌɪntəmˈiːdiət/dazwischenliegend, zwischenliegend <adj>intermediate /ˌɪntəmˈiːdiət/ <v>vermitteln, als Vermittler fungieren <v, intr>zwischen jdm./bei etw.intermediate /ˌɪntəmˈiːdiət/zwischenzeitlich <adj>
+intermediate	intermediate /ˌɪntəmˈiːdiət/Mittelklassewagen <masc> [auto]intermediate /ˌɪntəmˈiːdiət/Zwischen…intermediate /ˌɪntəmˈiːdiət/dazwischenliegend, zwischenliegend <adj>intermediate /ˌɪntəmˈiːdiət/ <v>vermitteln, als Vermittler fungieren <v, intr>zwischen jdm./bei etw.intermediate /ˌɪntəmˈiːdiət/zwischenzeitlich <adj>intermediate /ˌɪntəmˈiːdiət/Zwischenprodukt <neut>, Intermediat <neut> [comp.]  [techn.]
 intermediate alloy	intermediate alloy /ˌɪntəmˈiːdiət ˈalɔɪ/Vorlegierung <fem> [techn.]Gießerei
 intermediate beam	intermediate beam /ˌɪntəmˈiːdiət bˈiːm/Zwischenträger <masc>
 intermediate bending	intermediate bending /ˌɪntəmˈiːdiət bˈɛndɪŋ/Zwischenbiegung <fem>
@@ -9347,7 +9347,7 @@ interpolation	interpolation /ɪntˌɜːpəlˈeɪʃən/Erweiterung <fem>, Interp
 interpolation formula	interpolation formula /ɪntˌɜːpəlˈeɪʃən fˈɔːmjʊlə/Interpolationsformel <fem> [math.]"Everett's interpolation formula"  - Interpolationsformel nach Everett, Everett'sche Interpolationsformel
 interpolation node	interpolation node /ɪntˌɜːpəlˈeɪʃən nˈəʊd/Interpolationsknoten, Stützstelle bei der Interpolation
 interpose	interpose /ˌɪntəpˈəʊz/ <v>dazwischenstellen <v, trans>interpose /ˌɪntəpˈəʊz/ <v>einwerfen, einfügen <v, trans>interpose /ˌɪntəpˈəʊz/ <v>zwischenschalten <v, trans>
-interposed	interposed /ˌɪntəpˈəʊzd/dazwischengestelltinterposed /ˌɪntəpˈəʊzd/stellte dazwischeninterposed /ˌɪntəpˈəʊzd/eingeworfen, eingefügtinterposed /ˌɪntəpˈəʊzd/warf ein, fügte eininterposed /ˌɪntəpˈəʊzd/zwischengeschaltet
+interposed	interposed /ˌɪntəpˈəʊzd/dazwischengestelltinterposed /ˌɪntəpˈəʊzd/stellte dazwischeninterposed /ˌɪntəpˈəʊzd/eingeworfen, eingefügtinterposed /ˌɪntəpˈəʊzd/warf ein, fügte eininterposed /ˌɪntəpˈəʊzd/zwischengeschaltetinterposed /ˌɪntəpˈəʊzd/eingebettet <adj>interposed /ˌɪntəpˈəʊzd/eingeschaltet <adj>
 interposed question	interposed question /ˌɪntəpˈəʊzd kwˈɛstʃən/Zwischenfrage <fem>
 interposed questions	interposed questions /ˌɪntəpˈəʊzd kwˈɛstʃənz/Zwischenfragen <pl>
 interposes	interposes /ˌɪntəpˈəʊzɪz/stellt dazwischeninterposes /ˌɪntəpˈəʊzɪz/wirft ein, fügt ein
@@ -9467,13 +9467,13 @@ inters	inters /ɪntˈɜːz/begräbt, beerdigt, bestattet, setzt bei, bettet zur
 interscapular	interscapular /ˌɪntəskˈapjʊlə/interskapulär, zwischen den Schulterblättern <adj> [anat.]liegend/gelegen
 interscapulothoracic	interscapulothoracic /ˌɪntəskˌapjʊlˌɒθɔːɹˈasɪk/interskapulothorakal, zwischen Schulterblatt und Brustkorb <adj> [anat.]liegend/gelegen
 interscene continuity	interscene continuity /ˌɪntəsˈiːn kɒntɪnjˈuːɪti/Szenenanschluss <masc>, Anschluss <masc>Film, TV
-intersect	intersect /ˌɪntəsˈɛkt/ <v>durchschneiden <v, trans>intersect /ˌɪntəsˈɛkt/ <v>sich schneiden, sich kreuzen <v, refl>, durchkreuzen <v, trans>intersect /ˌɪntəsˈɛkt/ <v>teilen <v, trans>intersect /ˌɪntəsˈɛkt/ <v>sich überkreuzen <v, refl>intersect /ˌɪntəsˈɛkt/ <v>überschneiden <v, trans>
+intersect	intersect /ˌɪntəsˈɛkt/ <v>durchschneiden <v, trans>intersect /ˌɪntəsˈɛkt/ <v>sich schneiden, sich kreuzen <v, refl>, durchkreuzen <v, trans>intersect /ˌɪntəsˈɛkt/ <v>teilen <v, trans>intersect /ˌɪntəsˈɛkt/ <v>sich überkreuzen <v, refl>intersect /ˌɪntəsˈɛkt/ <v>überschneiden <v, trans>intersect /ˌɪntəsˈɛkt/ <v>durchsetzen <v, trans>lodes
 intersect with sth	intersect with sth. /ˌɪntəsˈɛkt wɪð ˌɛstˌiːˈeɪtʃ/sich mit etw. kreuzen <v, refl>, etw. kreuzen <v, trans>
-intersected	intersected /ˌɪntəsˈɛktɪd/durchschnittenintersected /ˌɪntəsˈɛktɪd/durchschnittintersected /ˌɪntəsˈɛktɪd/sich geschnitten, sich gekreuzt, durchgekreuztintersected /ˌɪntəsˈɛktɪd/geteiltintersected /ˌɪntəsˈɛktɪd/sich überkreuzt
-intersecting	intersecting /ˌɪntəsˈɛktɪŋ/durchschneidendintersecting /ˌɪntəsˈɛktɪŋ/sich schneidend, sich kreuzend, durchkreuzendintersecting /ˌɪntəsˈɛktɪŋ/teilendintersecting /ˌɪntəsˈɛktɪŋ/sich überkreuzendintersecting /ˌɪntəsˈɛktɪŋ/überschneidend
+intersected	intersected /ˌɪntəsˈɛktɪd/durchschnittenintersected /ˌɪntəsˈɛktɪd/durchschnittintersected /ˌɪntəsˈɛktɪd/sich geschnitten, sich gekreuzt, durchgekreuztintersected /ˌɪntəsˈɛktɪd/geteiltintersected /ˌɪntəsˈɛktɪd/sich überkreuztintersected /ˌɪntəsˈɛktɪd/überschnittenintersected /ˌɪntəsˈɛktɪd/durchsetzt
+intersecting	intersecting /ˌɪntəsˈɛktɪŋ/durchschneidendintersecting /ˌɪntəsˈɛktɪŋ/sich schneidend, sich kreuzend, durchkreuzendintersecting /ˌɪntəsˈɛktɪŋ/teilendintersecting /ˌɪntəsˈɛktɪŋ/sich überkreuzendintersecting /ˌɪntəsˈɛktɪŋ/überschneidendintersecting /ˌɪntəsˈɛktɪŋ/durchsetzend
 intersecting line	intersecting line /ˌɪntəsˈɛktɪŋ lˈaɪn/Schnittlinie <fem>
 intersecting lines	intersecting lines /ˌɪntəsˈɛktɪŋ lˈaɪnz/Schnittlinien <pl>intersecting lines /ˌɪntəsˈɛktɪŋ lˈaɪnz/sich überkreuzende Linien
-intersection	intersection /ˌɪntəsˈɛkʃən/Durchschnitt <masc>von Mengen, Schnittmenge <fem> [math.]intersection /ˌɪntəsˈɛkʃən/Schnittfläche <fem>, Schnittpunkt <masc>intersection /ˌɪntəsˈɛkʃən/intersection /ˌɪntəsˈɛkʃən/Überschneidung <fem>, Kreuzung <fem>intersection /ˌɪntəsˈɛkʃən/Verschneidung von Flächen [math.]
+intersection	intersection /ˌɪntəsˈɛkʃən/Durchschnitt <masc>von Mengen, Schnittmenge <fem> [math.]intersection /ˌɪntəsˈɛkʃən/Schnittfläche <fem>, Schnittpunkt <masc>intersection /ˌɪntəsˈɛkʃən/intersection /ˌɪntəsˈɛkʃən/Überschneidung <fem>, Kreuzung <fem>intersection /ˌɪntəsˈɛkʃən/Verschneidung von Flächen [math.]intersection /ˌɪntəsˈɛkʃən/Zwischensektion <fem>
 intersection of strings	intersection of strings /ˌɪntəsˈɛkʃən ɒv stɹˈɪŋz/Schnurkreuz <neut>
 intersection point	intersection point /ˌɪntəsˈɛkʃən pˈɔɪnt/Schnittpunkt <masc>
 intersection points	intersection points /ˌɪntəsˈɛkʃən pˈɔɪnts/Schnittpunkte <pl>
@@ -9992,7 +9992,7 @@ intriguers	intriguers /ɪntɹˈiːɡəz/Intriganten <pl>
 intrigues	intrigues /ɪntɹˈiːɡz/Intrigen <pl>
 intriguing	intriguing /ɪntɹˈiːɡɪŋ/faszinierend, verblüffend, interessant <adj>intriguing /ɪntɹˈiːɡɪŋ/intrigant, intrigierend <adj>intriguing /ɪntɹˈiːɡɪŋ/intrigierendintriguing /ɪntɹˈiːɡɪŋ/neugierig machend, faszinierend
 intriguingly	intriguingly /ɪntɹˈiːɡɪŋli/fesselnd <adv>
-intrinsic	intrinsic /ɪntɹˈɪnsɪk/eigenleitend <adj>, Eigenleitungs… [electr.]intrinsic /ɪntɹˈɪnsɪk/innenliegend, innen gelegen <adj> [anat.]intrinsic /ɪntɹˈɪnsɪk/inner, immanent, inhärent, ureigen <adj>, Eigen…"an intrinsic part of sth."  - ein fester/untrennbarer Bestandteil/das Kernstück von etw.intrinsic /ɪntɹˈɪnsɪk/innerhalb eines Organs gelegen, innenliegend <adj> [anat.]  [med.]intrinsic /ɪntɹˈɪnsɪk/intrinsisch, inner, von innen her wirkend <adj> [med.]  [psych.]
+intrinsic	intrinsic /ɪntɹˈɪnsɪk/eigenleitend <adj>, Eigenleitungs… [electr.]intrinsic /ɪntɹˈɪnsɪk/innenliegend, innen gelegen <adj> [anat.]intrinsic /ɪntɹˈɪnsɪk/inner, immanent, inhärent, ureigen <adj>, Eigen…"an intrinsic part of sth."  - ein fester/untrennbarer Bestandteil/das Kernstück von etw.intrinsic /ɪntɹˈɪnsɪk/innerhalb eines Organs gelegen, innenliegend <adj> [anat.]  [med.]intrinsic /ɪntɹˈɪnsɪk/intrinsisch, inner, von innen her wirkend <adj> [med.]  [psych.]intrinsic /ɪntɹˈɪnsɪk/spezifisch, unbezogen, frei <adj> [math.]
 intrinsic accuracy	intrinsic accuracy /ɪntɹˈɪnsɪk ˈakjʊɹəsi/Eigengenauigkeit <fem>
 intrinsic angular momentum	intrinsic angular momentum /ɪntɹˈɪnsɪk ˈaŋɡjʊlə məʊmˈɛntəm/Eigendrehmoment <neut>, Spin <masc> [phys.]
 intrinsic attenuation	intrinsic attenuation /ɪntɹˈɪnsɪk ɐtˌɛnjuːˈeɪʃən/Eigendämpfung <fem>
@@ -10049,14 +10049,14 @@ introduce oneself	introduce oneself /ˌɪntɹədjˈuːs wɒnsˈɛlf/sich vorste
 introduce sb	introduce sb. /ˌɪntɹədjˈuːs ˌɛsbˈiː/jdn. (in etw.) einführen, einweisen <v, trans>to sth."introduce sb. to the business"  - jdn. in den Betrieb einführen
 introduce sbsth	introduce sb./sth. /ˌɪntɹədjˈuːs ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. ansagen <v, trans>
 introduce sth	introduce sth. /ˌɪntɹədjˈuːs ˌɛstˌiːˈeɪtʃ/etw. einführen <v, trans>Neuerung"introduce sth. onto the market"  - etw. auf den Markt bringen, etw. auf dem Markt einführenintroduce sth. /ˌɪntɹədjˈuːs ˌɛstˌiːˈeɪtʃ/etw. (in etw.) einführen, zuführen, einleitenFlüssigkeit, einsetzen <v, trans> [constr.]  [techn.]introduce sth. /ˌɪntɹədjˈuːs ˌɛstˌiːˈeɪtʃ/etw. einführenTier, Pflanze, einbringenintroduce sth. /ˌɪntɹədjˈuːs ˌɛstˌiːˈeɪtʃ/etw. einleiten <v, trans>, am Anfang von etw. stehen <v>Sache
-introduced	introduced /ˌɪntɹədjˈuːst/angeschnitten, aufgeworfenintroduced /ˌɪntɹədjˈuːst/schnitt an, warf aufintroduced /ˌɪntɹədjˈuːst/eingeführt, eingewiesenintroduced /ˌɪntɹədjˈuːst/führte ein, wies einintroduced /ˌɪntɹədjˈuːst/eingeführt
+introduced	introduced /ˌɪntɹədjˈuːst/angeschnitten, aufgeworfenintroduced /ˌɪntɹədjˈuːst/schnitt an, warf aufintroduced /ˌɪntɹədjˈuːst/eingeführt, eingewiesenintroduced /ˌɪntɹədjˈuːst/führte ein, wies einintroduced /ˌɪntɹədjˈuːst/eingeführtintroduced /ˌɪntɹədjˈuːst/eingeführt, zugeführt, eingeleitet, eingesetztintroduced /ˌɪntɹədjˈuːst/eingeführt, eingebracht, eingeschlepptintroduced /ˌɪntɹədjˈuːst/eingeleitet, am Anfang gestandenintroduced /ˌɪntɹədjˈuːst/vorgestellt, bekannt gemacht
 introduced infection	introduced infection /ˌɪntɹədjˈuːst ɪnfˈɛkʃən/ekdemische Infektionskrankheit, eingeschleppte Infektionskrankheit
 introducer	introducer /ˌɪntɹədjˈuːsə/Vorstellende <masc, fem>, Vorstellender
 introducer set	introducer set /ˌɪntɹədjˈuːsə sˈɛt/Einführbesteck <neut>
 introduces	introduces /ˌɪntɹədjˈuːsɪz/schneidet an, wirft aufintroduces /ˌɪntɹədjˈuːsɪz/führt ein, weist ein
-introducing	introducing /ˌɪntɹədjˈuːsɪŋ/anschneidend, aufwerfendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, einweisendintroducing /ˌɪntɹədjˈuːsɪŋ/einführendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, zuführend, einleitend, einsetzendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, einbringend, einschleppend
+introducing	introducing /ˌɪntɹədjˈuːsɪŋ/anschneidend, aufwerfendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, einweisendintroducing /ˌɪntɹədjˈuːsɪŋ/einführendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, zuführend, einleitend, einsetzendintroducing /ˌɪntɹədjˈuːsɪŋ/einführend, einbringend, einschleppendintroducing /ˌɪntɹədjˈuːsɪŋ/einleitend, am Anfang stehendintroducing /ˌɪntɹədjˈuːsɪŋ/vorstellend, bekannt machend
 introducing ourselves	Introducing ourselves … /ˌɪntɹədjˈuːsɪŋ aʊəsˈɛlvz/Wir stellen uns vor …
-introduction	introduction /ˌɪntɹədˈʌkʃən/Anmoderation <fem>TV, Radio, Veranstaltungenintroduction /ˌɪntɹədˈʌkʃən/Einbringung <fem> [pol.]von etw. ins Parlament"introduction of a bill"  - Einbringung eines Gesetzesentwurfsintroduction /ˌɪntɹədˈʌkʃən/Einführung <fem>, Einleitung <fem>"introduction of measures"  - Einleitung von Maßnahmenintroduction /ˌɪntɹədˈʌkʃən/Einführung <fem> [sci.]  [school]  [stud.]in ein Fachgebietintroduction /ˌɪntɹədˈʌkʃən/Einschleppung <fem> [biol.]von etw. in ein Land"introduction of a disease"  - Einschleppung einer Krankheit
+introduction	introduction /ˌɪntɹədˈʌkʃən/Anmoderation <fem>TV, Radio, Veranstaltungenintroduction /ˌɪntɹədˈʌkʃən/Einbringung <fem> [pol.]von etw. ins Parlament"introduction of a bill"  - Einbringung eines Gesetzesentwurfsintroduction /ˌɪntɹədˈʌkʃən/Einführung <fem>, Einleitung <fem>"introduction of measures"  - Einleitung von Maßnahmenintroduction /ˌɪntɹədˈʌkʃən/Einführung <fem> [sci.]  [school]  [stud.]in ein Fachgebietintroduction /ˌɪntɹədˈʌkʃən/Einschleppung <fem> [biol.]von etw. in ein Landintroduction /ˌɪntɹədˈʌkʃən/Einweisung <fem>in neue Tätigkeitintroduction /ˌɪntɹədˈʌkʃən/Etablierung <fem> [ling.]  [soc.]von Bräuchen, Fremdwörternintroduction /ˌɪntɹədˈʌkʃən/Vorstellung <fem>, Vorstellen <neut>, Bekanntmachen <neut> [soc.]
 introduction class	introduction class /ˌɪntɹədˈʌkʃən klˈas/Einführungskurs <masc>
 introduction classes	introduction classes /ˌɪntɹədˈʌkʃən klˈasɪz/Einführungskurse <pl>
 introduction of products	introduction of products /ˌɪntɹədˈʌkʃən ɒv pɹˈɒdʌkts/Produktvorstellung <fem>
@@ -10235,7 +10235,7 @@ invaders	invaders /ɪnvˈeɪdəz/eindringende Artinvaders /ɪnvˈeɪdəz/Ei
 invades	invades /ɪnvˈeɪdz/dringt ein
 invading	invading /ɪnvˈeɪdɪŋ/eindringend
 invagination	invagination /ɪnvˌadʒɪnˈeɪʃən/Einstülpung <fem>, Invagination <fem> [biol.]  [med.]
-invalid	invalid /ɪnvˈalɪd/Invalide <masc, fem>, Kranke <masc, fem>, Kranker, Gebrechliche <masc, fem>, Gebrechlicher, Pflegefall <masc>invalid /ɪnvˈalɪd/ <v>zum Invaliden macheninvalid /ɪnvˈalɪd/Kranken…invalid /ɪnvˈalɪd/invalid, erwerbsunfähig, kriegsbeschädigt <adj> [adm.]  [med.]Personinvalid /ɪnvˈalɪd/ungültig <adj>
+invalid	invalid /ɪnvˈalɪd/Invalide <masc, fem>, Kranke <masc, fem>, Kranker, Gebrechliche <masc, fem>, Gebrechlicher, Pflegefall <masc>invalid /ɪnvˈalɪd/ <v>zum Invaliden macheninvalid /ɪnvˈalɪd/Kranken…invalid /ɪnvˈalɪd/invalid, erwerbsunfähig, kriegsbeschädigt <adj> [adm.]  [med.]Personinvalid /ɪnvˈalɪd/ungültig <adj>invalid /ɪnvˈalɪd/ungültig, unzulässig <adj> [comp.]
 invalid argument	invalid argument /ɪnvˈalɪd ˈɑːɡjuːmənt/unzulässiges Argument
 invalid compiler directive	Invalid compiler directive. /ɪnvˈalɪd kəmpˈaɪlə daɪɹˈɛktɪv/Ungültiger Compilerbefehl. [comp.]Fehlermeldung
 invalid file name	Invalid file name. /ɪnvˈalɪd fˈaɪl nˈeɪm/Ungültiger Dateiname. [comp.]Fehlermeldung
@@ -10312,7 +10312,7 @@ inventorize sth	inventorize sth. /ɪnvˈɛntəɹˌaɪz ˌɛstˌiːˈeɪtʃ/
 inventorized	inventorized /ɪnvˈɛntəɹˌaɪzd/inventarisiert, in einem Verzeichnis erfasst, ein Verzeichnis/Inventar angelegt
 inventorizing	inventorizing /ɪnvˈɛntəɹˌaɪzɪŋ/inventarisierend, in einem Verzeichnis erfassend, ein Verzeichnis/Inventar anlegend
 inventors	inventors /ɪnvˈɛntəz/Erfinder <pl>, Erfinderinnen <pl>
-inventory	inventory /ˈɪnvəntɹi/Inventar <neut>inventory /ˈɪnvəntɹi/Inventarisierung <fem>inventory /ˈɪnvəntɹi/Inventarverzeichnis <neut> [adm.]"keep an inventory"  - ein Inventarverzeichnis führeninventory /ˈɪnvəntɹi/"in the inventory"  - bei der Inventurinventory /ˈɪnvəntɹi/"average inventory on hand"  - mittlerer Lagerbestand
+inventory	inventory /ˈɪnvəntɹi/Inventar <neut>inventory /ˈɪnvəntɹi/Inventarisierung <fem>inventory /ˈɪnvəntɹi/Inventarverzeichnis <neut> [adm.]"keep an inventory"  - ein Inventarverzeichnis führeninventory /ˈɪnvəntɹi/"in the inventory"  - bei der Inventurinventory /ˈɪnvəntɹi/inventory /ˈɪnvəntɹi/Bestandsverzeichnis <neut>
 inventory account	inventory account /ˈɪnvəntɹi ɐkˈaʊnt/Sachkonto <neut>
 inventory adjustments	inventory adjustments /ˈɪnvəntɹi ɐdʒˈʌstmənts/
 inventory card	inventory card /ˈɪnvəntɹi kˈɑːd/
@@ -10355,7 +10355,7 @@ inventorytaking	inventory-taking /ˈɪnvəntɹi tˈeɪkɪŋ/
 inveracities	inveracities /ɪnvəɹˈasɪtiz/Unwahrheiten <pl>
 inveracity	inveracity /ɪnvəɹˈasɪti/Unwahrheit <fem>
 invermination	invermination /ɪnvˌɜːmɪnˈeɪʃən/
-inverse	inverse /ɪnvˈɜːs/Inverse <fem> [math.]inverse /ɪnvˈɜːs/Umkehrfunktion <fem>, inverse Funktion <fem> [math.]inverse /ɪnvˈɜːs/invers <adj>inverse /ɪnvˈɜːs/invertiert <adj>inverse /ɪnvˈɜːs/umgekehrt <adj>
+inverse	inverse /ɪnvˈɜːs/Inverse <fem> [math.]inverse /ɪnvˈɜːs/Umkehrfunktion <fem>, inverse Funktion <fem> [math.]inverse /ɪnvˈɜːs/invers <adj>inverse /ɪnvˈɜːs/invertiert <adj>inverse /ɪnvˈɜːs/umgekehrt <adj>inverse /ɪnvˈɜːs/überkippt <adj> [geol.]
 inverse current	inverse current /ɪnvˈɜːs kˈʌɹənt/Gegenströmung <fem>, Gegenstrom <masc>Wasserbau
 inverse filter	inverse filter /ɪnvˈɜːs fˈɪltə/inverser Filter
 inverse flow	inverse flow /ɪnvˈɜːs flˈəʊ/Gegenströmung <fem>, Gegenstrom <masc>Wasserbau
@@ -10677,7 +10677,7 @@ invoicing machines	invoicing machines /ˈɪnvɔɪsɪŋ məʃˈiːnz/Fakturierma
 invoicing parties	invoicing parties /ˈɪnvɔɪsɪŋ pˈɑːtiz/Rechnungssteller <pl>
 invoicing party	invoicing party /ˈɪnvɔɪsɪŋ pˈɑːti/Rechnungssteller <masc> [fin.]
 invoke	invoke /ɪnvˈəʊk/ <v>anführen, zitieren <v, trans>invoke /ɪnvˈəʊk/ <v>anrufen <v, trans>, anflehen <v, trans>, flehen <v, intr>zu; um, erflehen <v, trans>invoke /ɪnvˈəʊk/ <v>sich berufen <v, refl>auf etw.invoke /ɪnvˈəʊk/ <v>beschwören <v, trans>Geister
-invoked	invoked /ɪnvˈəʊkt/angeführt, zitiertinvoked /ɪnvˈəʊkt/angerufen, angefleht, gefleht, erflehtinvoked /ɪnvˈəʊkt/rief an, flehte an, flehte, erflehteinvoked /ɪnvˈəʊkt/sich berufeninvoked /ɪnvˈəʊkt/beschworen
+invoked	invoked /ɪnvˈəʊkt/angeführt, zitiertinvoked /ɪnvˈəʊkt/angerufen, angefleht, gefleht, erflehtinvoked /ɪnvˈəʊkt/rief an, flehte an, flehte, erflehteinvoked /ɪnvˈəʊkt/sich berufeninvoked /ɪnvˈəʊkt/beschworeninvoked /ɪnvˈəʊkt/beschwor
 invokes	invokes /ɪnvˈəʊks/ruft an, fleht an, fleht, erflehtinvokes /ɪnvˈəʊks/beschwört
 invoking	invoking /ɪnvˈəʊkɪŋ/Aufruf <masc>invoking /ɪnvˈəʊkɪŋ/anführend, zitierendinvoking /ɪnvˈəʊkɪŋ/anrufend, anflehend, flehend, erflehendinvoking /ɪnvˈəʊkɪŋ/sich berufendinvoking /ɪnvˈəʊkɪŋ/beschwörend
 involucre	involucre /ɪnvˈɒlʌkə/Fruchthülle <fem>
@@ -10694,14 +10694,14 @@ involution	involution /ɪnvəlˈuːʃən/Involution <fem>, Rückbildungsprozess
 involve sb	involve sb. /ɪnvˈɒlv ˌɛsbˈiː/jdn. (zu etw.) hinzuziehen, beiziehen <v, trans> [Bayr.]  [Ös.]  [Schw.]  [adm.]
 involve sbsth	involve sb./sth. /ɪnvˈɒlv ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. betreffen, angehen <v, trans>Sache
 involve sth	involve sth. /ɪnvˈɒlv ˌɛstˌiːˈeɪtʃ/etw. voraussetzen, etw. (gleichzeitig) bedeuten <v, trans>, etw. notwendig machen <v, intr>require as a partinvolve sth. /ɪnvˈɒlv ˌɛstˌiːˈeɪtʃ/etw. nach sich ziehen, zur Folge haben, mit sich bringen, mit einschließen, mit etw. verbunden sein, dabei mitspielen/eine Rolle spielen <v, trans>Sache
-involved	involved /ɪnvˈɒlvd/betroffen, angegangeninvolved /ɪnvˈɒlvd/betraf, ging aninvolved /ɪnvˈɒlvd/einbezogen, eingebunden, beteiligt, eingeschaltet"We must get them more involved in the work."  - Wir müssen sie stärker in die Arbeit einbinden.involved /ɪnvˈɒlvd/hineingezogen, verwickelt, verstrickt, involviert"be involved in sth."  - in etw. verwickelt/verhängt seininvolved /ɪnvˈɒlvd/hinzugezogen, beigezogen
+involved	involved /ɪnvˈɒlvd/betroffen, angegangeninvolved /ɪnvˈɒlvd/betraf, ging aninvolved /ɪnvˈɒlvd/einbezogen, eingebunden, beteiligt, eingeschaltet"We must get them more involved in the work."  - Wir müssen sie stärker in die Arbeit einbinden.involved /ɪnvˈɒlvd/hineingezogen, verwickelt, verstrickt, involviert"be involved in sth."  - in etw. verwickelt/verhängt seininvolved /ɪnvˈɒlvd/hinzugezogen, beigezogeninvolved /ɪnvˈɒlvd/verwickelt, verworren, unübersichtlich, schwer verdaulich [ugs.] , verschwurbelt <adj> [ugs.]involved /ɪnvˈɒlvd/vorausgesetzt, bedeutet, notwendig gemachtinvolved /ɪnvˈɒlvd/nach sich gezogen, zur Folge gehabt, mit sich gebracht, mit eingeschlossen, verbunden gewesen, dabei mitgespielt/eine Rolle gespielt
 involved formulation	involved formulation /ɪnvˈɒlvd fˌɔːmjʊlˈeɪʃən/Verklausulierung <fem>
 involved period	involved period /ɪnvˈɒlvd pˈiəɹɪəd/Schachtelsatz <masc> [ling.]
 involved periods	involved periods /ɪnvˈɒlvd pˈiəɹɪədz/Schachtelsätze <pl>
 involved yourself	involved yourself /ɪnvˈɒlvd jɔːsˈɛlf/sich eingebracht, sich aktiv beteiligt
-involvement	involvement /ɪnvˈɒlvmənt/Beschäftigung <fem>, Auseinandersetzung <fem>mit jdm./etw., Sich-Einlassen <neut>"engagement / involvement with a foreign culture"  - Sich-Einlassen auf eine fremde Kulturinvolvement /ɪnvˈɒlvmənt/Beteiligung <fem>, Mitwirkung <fem> [soc.]von jdm. an etw."the active involvement of the citizens in the planning process"  - die aktive Mitwirkung der Bürger am Planungsprozessinvolvement /ɪnvˈɒlvmənt/Beteiligung <fem>an etw., Betätigung <fem>, Engagement <neut>, Sich-Einbringen <neut>"engagement / involvement in democratic processes"  - Beteiligung an den demokratischen Abläufeninvolvement /ɪnvˈɒlvmənt/Einbindung <fem>, Einbeziehung <fem>, Einbeziehen <neut>, Einbezug <masc> [Schw.]von jdm./etw. in etw."involvement in international tasks"  - Einbindung in internationale Verpflichtungeninvolvement /ɪnvˈɒlvmənt/Engagement <neut>, persönlicher Einsatz <masc>, persönliche Hingabe <fem>
+involvement	involvement /ɪnvˈɒlvmənt/Beschäftigung <fem>, Auseinandersetzung <fem>mit jdm./etw., Sich-Einlassen <neut>"engagement / involvement with a foreign culture"  - Sich-Einlassen auf eine fremde Kulturinvolvement /ɪnvˈɒlvmənt/Beteiligung <fem>, Mitwirkung <fem> [soc.]von jdm. an etw."the active involvement of the citizens in the planning process"  - die aktive Mitwirkung der Bürger am Planungsprozessinvolvement /ɪnvˈɒlvmənt/Beteiligung <fem>an etw., Betätigung <fem>, Engagement <neut>, Sich-Einbringen <neut>"engagement / involvement in democratic processes"  - Beteiligung an den demokratischen Abläufeninvolvement /ɪnvˈɒlvmənt/Einbindung <fem>, Einbeziehung <fem>, Einbeziehen <neut>, Einbezug <masc> [Schw.]von jdm./etw. in etw."involvement in international tasks"  - Einbindung in internationale Verpflichtungeninvolvement /ɪnvˈɒlvmənt/Engagement <neut>, persönlicher Einsatz <masc>, persönliche Hingabe <fem>involvement /ɪnvˈɒlvmənt/Hinzuziehung <fem>, Beiziehung <fem> [Bayr.]  [Ös.] , Beizug <masc> [Schw.]  [adm.]von jdm.involvement /ɪnvˈɒlvmənt/Zutun <neut> [geh.]
 involves	involves /ɪnvˈɒlvz/betrifft, geht an
-involving	involving /ɪnvˈɒlvɪŋ/betreffend, angehend"an incident involving a group of youths"  - ein Vorfall mit einer Gruppe Jugendlicherinvolving /ɪnvˈɒlvɪŋ/einbeziehend, einbindend, beteiligend, einschaltendinvolving /ɪnvˈɒlvɪŋ/hineinziehend, verwickelnd, verstrickend, involvierendinvolving /ɪnvˈɒlvɪŋ/hinzuziehend, beiziehendinvolving /ɪnvˈɒlvɪŋ/voraussetzend, bedeutend, notwendig machend
+involving	involving /ɪnvˈɒlvɪŋ/betreffend, angehend"an incident involving a group of youths"  - ein Vorfall mit einer Gruppe Jugendlicherinvolving /ɪnvˈɒlvɪŋ/einbeziehend, einbindend, beteiligend, einschaltendinvolving /ɪnvˈɒlvɪŋ/hineinziehend, verwickelnd, verstrickend, involvierendinvolving /ɪnvˈɒlvɪŋ/hinzuziehend, beiziehendinvolving /ɪnvˈɒlvɪŋ/voraussetzend, bedeutend, notwendig machendinvolving /ɪnvˈɒlvɪŋ/nach sich ziehend, zur Folge habend, mit sich bringend, mit einschließend, verbunden seiend, dabei mitspielen/eine Rolle spielend
 involving group dynamics	involving group dynamics /ɪnvˈɒlvɪŋ ɡɹˈuːp daɪnˈamɪks/gruppendynamisch <adj> [soc.]
 involving heavy losses	involving heavy losses /ɪnvˈɒlvɪŋ hˈɛvi lˈɒsɪz/verlustreich <adj>
 involving loss	involving loss /ɪnvˈɒlvɪŋ lˈɒs/verlustbringend <adj>
@@ -11222,7 +11222,7 @@ irrefutability	irrefutability /ɪɹɪfjˌuːtəbˈɪlɪti/Unwiderlegbarkeit <fe
 irrefutable	irrefutable /ɪɹɪfjˈuːtəbəl/stichhaltig, stichhältig [Ös.] , hieb- und stichfest, schlüssig, zwingend, unbestreitbar, unabweisbar <adj>"an irrefutable fact"  - eine unbestreitbare Tatsacheirrefutable /ɪɹɪfjˈuːtəbəl/unwiderlegbar <adj>
 irrefutable evidence	irrefutable evidence /ɪɹɪfjˈuːtəbəl ˈɛvɪdəns/unwiderlegbare Beweiseirrefutable evidence /ɪɹɪfjˈuːtəbəl ˈɛvɪdəns/unwiderlegbarer Beweis <masc>, unwiderlegbare Beweise <pl>
 irrefutably	irrefutably /ɪɹɪfjˈuːtəbli/schlüssig, zwingend, unwiderlegbar, unwiderleglich <adv>"irrefutably assume sth."  - etw. unwiderleglich vermuten
-irregular	irregular /ɪɹˈɛɡjʊlə/irregulär, nicht vorgesehen <adj>contrary to normal procedureirregular /ɪɹˈɛɡjʊlə/regelwidrig, unregelmäßig <adj>irregular /ɪɹˈɛɡjʊlə/uneinheitlich <adj>Börseirregular /ɪɹˈɛɡjʊlə/unregelmäßig <adj>in ungleichen zeitlichen Abständen"irregular working hours"  - unregelmäßige Arbeitszeitenirregular /ɪɹˈɛɡjʊlə/unregelmäßiggeformt/angeordnet, ungleichmäßig"the irregular arrangement of atoms"  - die unregelmäßige Anordnung von Atomen
+irregular	irregular /ɪɹˈɛɡjʊlə/irregulär, nicht vorgesehen <adj>contrary to normal procedureirregular /ɪɹˈɛɡjʊlə/regelwidrig, unregelmäßig <adj>irregular /ɪɹˈɛɡjʊlə/uneinheitlich <adj>Börseirregular /ɪɹˈɛɡjʊlə/unregelmäßig <adj>in ungleichen zeitlichen Abständen"irregular working hours"  - unregelmäßige Arbeitszeitenirregular /ɪɹˈɛɡjʊlə/unregelmäßiggeformt/angeordnet, ungleichmäßigirregular /ɪɹˈɛɡjʊlə/unregelmäßig <adj> [ling.]gebildetirregular /ɪɹˈɛɡjʊlə/Freischärler <masc> [mil.]
 irregular articular surface	irregular articular surface /ɪɹˈɛɡjʊləɹ ɑːtˈɪkjʊlə sˈɜːfɪs/Gelenkstufe <fem> [med.]
 irregular breathing	irregular breathing /ɪɹˈɛɡjʊlə bɹˈiːðɪŋ/eine unregelmäßige Atmung
 irregular fold	irregular fold /ɪɹˈɛɡjʊlə fˈəʊld/Fließfalte <fem> [geol.]
@@ -11588,7 +11588,7 @@ isolating transformer	isolating transformer /ˈaɪsəlˌeɪtɪŋ tɹansfˈɔːm�
 isolating transformers	isolating transformers /ˈaɪsəlˌeɪtɪŋ tɹansfˈɔːməz/Trennwandler <pl>
 isolating valve	isolating valve /ˈaɪsəlˌeɪtɪŋ vˈalv/Abschnittsventil <neut>, Absperrventil <neut> [techn.]zwischen Systemkomponenten oder nach außen
 isolating valves	isolating valves /ˈaɪsəlˌeɪtɪŋ vˈalvz/Abschnittsventile <pl>, Absperrventile <pl>
-isolation	isolation /ˌaɪsəlˈeɪʃən/Abgelegenheit <fem>, Einsamkeit <fem>isolation /ˌaɪsəlˈeɪʃən/Absonderung <fem>isolation /ˌaɪsəlˈeɪʃən/Absonderung <fem>, Isolierung <fem> [med.]von Infektionspatientenisolation /ˌaɪsəlˈeɪʃən/Entkopplung <fem>isolation /ˌaɪsəlˈeɪʃən/Isolation <fem>, Isolierung <fem>"self-isolation"  - freiwillige Isolation, selbstgewählte Isolation, Selbstisolation, Selbstisolierung
+isolation	isolation /ˌaɪsəlˈeɪʃən/Abgelegenheit <fem>, Einsamkeit <fem>isolation /ˌaɪsəlˈeɪʃən/Absonderung <fem>isolation /ˌaɪsəlˈeɪʃən/Absonderung <fem>, Isolierung <fem> [med.]von Infektionspatientenisolation /ˌaɪsəlˈeɪʃən/Entkopplung <fem>isolation /ˌaɪsəlˈeɪʃən/Isolation <fem>, Isolierung <fem>isolation /ˌaɪsəlˈeɪʃən/Vereinsamung <fem>
 isolation hospital	isolation hospital /ˌaɪsəlˈeɪʃən hˈɒspɪtəl/Isolierspital <neut> [med.]
 isolation measures	isolation measures /ˌaɪsəlˈeɪʃən mˈɛʒəz/Absonderungsmaßnahmen <pl>, Isolationsmaßnahmen <pl> [med.]Epidemiologie
 isolation period	isolation period /ˌaɪsəlˈeɪʃən pˈiəɹɪəd/Absonderungszeit <fem> [med.]Infektionsbekämpfung
@@ -11732,7 +11732,7 @@ issuance of stocks	issuance of stocks /ˈɪsjuːəns ɒv stˈɒks/Börse
 issuance structure	issuance structure /ˈɪsjuːəns stɹˈʌktʃə/Begebungssstruktur <fem>, Emissionsstruktur <fem> [fin.]Börse
 issuance structures	issuance structures /ˈɪsjuːəns stɹˈʌktʃəz/Begebungssstrukturen <pl>, Emissionsstrukturen <pl>
 issuances of stocks	issuances of stocks /ˈɪsjuːənsɪz ɒv stˈɒks/Aktienausgaben <pl>, Aktienemissionen <pl>, Effektenemissionen <pl>
-issue	issue /ˈɪʃuː/Ausgabe <fem>, Heft <neut>, Nummer <fem> [print]Buch, Zeitschrift"starting with the issue of July 1"  - beginnend mit der Ausgabe vom 1. Juliissue /ˈɪʃuː/Ausgabe <fem>Banknoten, Emission <fem>issue /ˈɪʃuː/Ausleihe <fem>, Ausleihung <fem>issue /ˈɪʃuː/Ergebnis <neut>, Ausgang <masc>, Abschluss <masc>outcome"carry sth. to a successful issue"  - etw. zu einem erfolgreichen Abschluss bringenissue /ˈɪʃuː/Fragestellung <fem>, Sachfrage <fem>, Frage <fem>, Thema <neut>"the big/key issue"  - die zentrale Frage
+issue	issue /ˈɪʃuː/Ausgabe <fem>, Heft <neut>, Nummer <fem> [print]Buch, Zeitschrift"starting with the issue of July 1"  - beginnend mit der Ausgabe vom 1. Juliissue /ˈɪʃuː/Ausgabe <fem>Banknoten, Emission <fem>issue /ˈɪʃuː/Ausleihe <fem>, Ausleihung <fem>issue /ˈɪʃuː/Ergebnis <neut>, Ausgang <masc>, Abschluss <masc>outcome"carry sth. to a successful issue"  - etw. zu einem erfolgreichen Abschluss bringenissue /ˈɪʃuː/Fragestellung <fem>, Sachfrage <fem>, Frage <fem>, Thema <neut>issue /ˈɪʃuː/Fragestellung <fem>issue /ˈɪʃuː/Herausgabe <fem>, Veröffentlichung <fem>Druckwerkeissue /ˈɪʃuː/Nachkommenschaft <fem>, Nachkommen <pl> [jur.]children of your ownissue /ˈɪʃuː/Problem <neut>problemissue /ˈɪʃuː/ausgegebenes Wertpapier <neut>, ausgegebene Aktie <fem>, Emission <fem> [fin.]issue /ˈɪʃuː/ <v>ausgeben, aushändigen, liefern, ausrüsten, verteilen, zuteilen <v, trans>issue /ˈɪʃuː/ <v>ausgeben, erteilen <v, trans>Befehleissue /ˈɪʃuː/ <v>ausgebenBanknoten, in Umlauf setzen, auflegen, ausstellen <v, trans>issue /ˈɪʃuː/ <v>etw. ausstellen, ausfertigen [adm.] , ausschreiben <v, trans> [ugs.]issue /ˈɪʃuː/ <v>etw. ergehen lassen <v, trans> [adm.]  [jur.]issue /ˈɪʃuː/ <v>herausgeben, publizieren <v, trans>Bücherissue /ˈɪʃuː/Problematik <fem>
 issue a statement	issue a statement /ˈɪʃuː ɐ stˈeɪtmənt/eine Erklärung (zu etw.) abgeben <v, trans>on sth.
 issue area	issue area /ˈɪʃuː ˈeəɹiə/Themenfeld <neut> [pol.]  [soc.]
 issue areas	issue areas /ˈɪʃuː ˈeəɹiəz/Themenfelder <pl>
@@ -11760,7 +11760,7 @@ issue structures	issue structures /ˈɪʃuː stɹˈʌktʃəz/Begebungssstruktur
 issue surcharge	issue surcharge /ˈɪʃuː sˈɜːtʃɑːdʒ/Ausgabeaufschlag <masc> [fin.]
 issue tracking system	issue tracking system /ˈɪʃuː tɹˈakɪŋ sˈɪstəm/Fallbearbeitungssystem <neut> [comp.]für Kundendienstanfragen"issue tracking systems"  - Fallbearbeitungssysteme
 issue volume	issue volume /ˈɪʃuː vˈɒljuːm/Emissionsvolumen <neut> [fin.]
-issued	issued /ˈɪʃuːd/aufgelegt, begeben, emittiertissued /ˈɪʃuːd/ausgegeben, ausgehändigt, geliefert, ausgerüstet, verteilt, zugeteiltissued /ˈɪʃuːd/ausgegeben, erteiltissued /ˈɪʃuːd/ausgeben, in Umlauf gesetzt, aufgelegt, ausgestellt"issued in three originals"  - ausgestellt in drei Originalenissued /ˈɪʃuːd/ausgestellt, ausgefertigt, ausgeschrieben
+issued	issued /ˈɪʃuːd/aufgelegt, begeben, emittiertissued /ˈɪʃuːd/ausgegeben, ausgehändigt, geliefert, ausgerüstet, verteilt, zugeteiltissued /ˈɪʃuːd/ausgegeben, erteiltissued /ˈɪʃuːd/ausgeben, in Umlauf gesetzt, aufgelegt, ausgestellt"issued in three originals"  - ausgestellt in drei Originalenissued /ˈɪʃuːd/ausgestellt, ausgefertigt, ausgeschriebenissued /ˈɪʃuːd/ergehen lassenissued /ˈɪʃuːd/herausgegeben, publiziert
 issued capital	issued capital /ˈɪʃuːd kˈapɪtəl/
 issued forth from	issued forth from /ˈɪʃuːd fˈɔːθ fɹɒm/gedrungen, herausgebracht, hervorgebracht
 issued from	issued from /ˈɪʃuːd fɹɒm/gedrungen, herausgebracht, hervorgebracht"Smoke issued from the flat."  - Rauch drang aus der Wohnung.issued from /ˈɪʃuːd fɹɒm/entsprungen, hergerührt
@@ -11774,7 +11774,7 @@ issuers	issuers /ˈɪʃuːəz/Ausgeber <pl>, Emittenten <pl>issuers /ˈɪʃu
 issues	issues /ˈɪʃuːz/Auflageziffern <pl>, Ausgaben <pl>issues /ˈɪʃuːz/Ausgaben <pl>, Hefte <pl>, Nummern <pl>issues /ˈɪʃuːz/Probleme <pl>"the health issues associated with ageing"  - die gesundheitlichen Probleme im Zusammenhang mit dem Älterwerdenissues /ˈɪʃuːz/gibt ausissues /ˈɪʃuːz/Problematik <fem>
 issues of blood	issues of blood /ˈɪʃuːz ɒv blˈʌd/Blutabgänge <pl>
 issues of pus	issues of pus /ˈɪʃuːz ɒv pˈʌs/Eiterabsonderungen <pl>
-issuing	issuing /ˈɪʃuːɪŋ/Erteilung <fem>issuing /ˈɪʃuːɪŋ/auflegend, begebend, emittierendissuing /ˈɪʃuːɪŋ/ausgebend, aushändigend, liefernd, ausrüstend, verteilend, zuteilendissuing /ˈɪʃuːɪŋ/ausgebend, erteilend"issuing authority/body"  - erteilende Stelleissuing /ˈɪʃuːɪŋ/ausgebend, in Umlauf setzend, auflegend, ausstellend
+issuing	issuing /ˈɪʃuːɪŋ/Erteilung <fem>issuing /ˈɪʃuːɪŋ/auflegend, begebend, emittierendissuing /ˈɪʃuːɪŋ/ausgebend, aushändigend, liefernd, ausrüstend, verteilend, zuteilendissuing /ˈɪʃuːɪŋ/ausgebend, erteilend"issuing authority/body"  - erteilende Stelleissuing /ˈɪʃuːɪŋ/ausgebend, in Umlauf setzend, auflegend, ausstellendissuing /ˈɪʃuːɪŋ/ausstellend, ausfertigend, ausschreibendissuing /ˈɪʃuːɪŋ/ergehen lassendissuing /ˈɪʃuːɪŋ/herausgebend, publizierend
 issuing agency	issuing agency /ˈɪʃuːɪŋ ˈeɪdʒənsi/ausstellende Behörde, Ausstellungsbehörde <fem>
 issuing authority	issuing authority /ˈɪʃuːɪŋ ɐθˈɒɹɪti/ausstellende Behörde, Ausstellungsbehörde <fem>
 issuing bank	issuing bank /ˈɪʃuːɪŋ bˈaŋk/Notenbank <fem>

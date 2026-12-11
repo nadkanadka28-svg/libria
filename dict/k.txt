@@ -304,7 +304,7 @@ keening	keening /kˈiːnɪŋ/Totenklage <fem>
 keenly	keenly /kˈiːnli/scharf <adv>keenly /kˈiːnli/ <adv>Preise
 keenness	keenness /kˈiːnnəs/Schärfe <fem>, Sinnesschärfe <fem>Verstand
 keensighted	keen-sighted /kˈiːn sˈaɪtɪd/scharfsichtig, scharfäugig <adj>
-keep	keep /kˈiːp/Bergfried <masc> [hist.]Turm einer mittelalterlichen Burgkeep /kˈiːp/für eine Person"work for your keep"  - für Kost und Logis arbeitenkeep /kˈiːp/ <v>aushalten <v, trans>Unterhalt bezahlen"He gets his girlfriend to keep him."  - Er lässt sich von seiner Freundin aushalten.keep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>behalten, nicht weggeben <v, trans>"he/she keeps"  - er/sie behältkeep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>bleiben, weitermachen, fortfahren <v, intr>"keep well and fit"  - gesund bleiben
+keep	keep /kˈiːp/Bergfried <masc> [hist.]Turm einer mittelalterlichen Burgkeep /kˈiːp/für eine Person"work for your keep"  - für Kost und Logis arbeitenkeep /kˈiːp/ <v>aushalten <v, trans>Unterhalt bezahlen"He gets his girlfriend to keep him."  - Er lässt sich von seiner Freundin aushalten.keep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>behalten, nicht weggeben <v, trans>"he/she keeps"  - er/sie behältkeep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>bleiben, weitermachen, fortfahren <v, intr>keep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>sich halten <v, refl>, haltbar seinLebensmittelkeep /kˈiːp/ <v>hüten <v, trans>keep /kˈiːp/ <v>jdm. etw. reservieren <v, trans>keep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>versorgen, unterhalten <v, trans>keep /kˈiːp/ <v>wahren <v, trans>
 keep a berth	keep a berth /kˈiːp ɐ bˈɜːθ/Abstand halten <v> [naut.]
 keep a lookout	keep a lookout /kˈiːp ɐ lˈʊkaʊt/Schmiere stehen <v, trans> [ugs.]
 keep afloat	keep afloat /kˈiːp ɐflˈəʊt/sich über Wasser haltennicht untergehenkeep afloat /kˈiːp ɐflˈəʊt/
@@ -396,7 +396,7 @@ keep yourself apart	keep yourself apart /kˈiːp jɔːsˈɛlf ɐpˈɑːt/sich v
 keeper	keeper /kˈiːpə/Aufseher <masc>keeper /kˈiːpə/Hilfselektrode <fem>Raumfahrtkeeper /kˈiːpə/Wärter <masc> [Tier-]
 keepers	keepers /kˈiːpəz/Wärter <pl>
 keepfit trail	keep-fit trail /kˈiːp fˈɪt tɹˈeɪl/Trimm-Dich-Pfad <masc> [Dt.] , Fitnessparcours <masc> [Ös.]  [Schw.]  [Lux.] , Vita-Parcours <masc> [Schw.]  [sport]
-keeping	keeping /kˈiːpɪŋ/aufbewahrendkeeping /kˈiːpɪŋ/aufhebend, aufbewahrendkeeping /kˈiːpɪŋ/behaltendkeeping /kˈiːpɪŋ/bleibend, weitermachend, fortfahrendkeeping /kˈiːpɪŋ/haltend"have trouble keeping your balance"  - Schwierigkeiten haben, das Gleichgewicht zu halten
+keeping	keeping /kˈiːpɪŋ/aufbewahrendkeeping /kˈiːpɪŋ/aufhebend, aufbewahrendkeeping /kˈiːpɪŋ/behaltendkeeping /kˈiːpɪŋ/bleibend, weitermachend, fortfahrendkeeping /kˈiːpɪŋ/haltendkeeping /kˈiːpɪŋ/sich haltendkeeping /kˈiːpɪŋ/hütendkeeping /kˈiːpɪŋ/reservierendkeeping /kˈiːpɪŋ/versorgend, unterhaltendkeeping /kˈiːpɪŋ/wahrend
 keeping accounts	keeping accounts /kˈiːpɪŋ ɐkˈaʊnts/Kontenführung <fem> [econ.]  [adm.]
 keeping alive	keeping alive /kˈiːpɪŋ ɐlˈaɪv/am Leben bleibend
 keeping apart	keeping apart /kˈiːpɪŋ ɐpˈɑːt/auseinanderhaltend, getrennt haltend
@@ -520,7 +520,7 @@ kenya violetbacked sunbird	kenya violet-backed sunbird /kˈɛnjə vˈaɪəlɪt b
 kenyan	Kenyan /kˈɛnjən/Kenianer <masc>, Kenianerin <fem>, Keniate <masc>, Keniatin <fem> [soc.]Kenyan /kˈɛnjən/kenianisch, keniatisch <adj> [geogr.]
 kenyans	Kenyans /kˈɛnjənz/Kenianer <pl>, Kenianerinnen <pl>, Keniaten <pl>, Keniatinnen <pl>
 kephir	kephir /kˈɛfiə/Kefir <masc> [cook.]vergorenes Milchgetränk
-kept	keep on /kˈiːp ˈɒn/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)anbehalten, anlassen <v, trans>kept /kˈɛpt/aufbewahrtkept /kˈɛpt/aufgehoben, aufbewahrtkeep an eye on /kˈiːp ɐn ˈaɪ ˈɒn/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)aufmerksam beobachten <v, trans>keep an eye on sb. /kˈiːp ɐn ˈaɪ ˌɒn ˌɛsbˈiː/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)auf jdn. aufpassen <v, intr>
+kept	keep on /kˈiːp ˈɒn/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)anbehalten, anlassen <v, trans>kept /kˈɛpt/aufbewahrtkept /kˈɛpt/aufgehoben, aufbewahrtkeep an eye on /kˈiːp ɐn ˈaɪ ˈɒn/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)aufmerksam beobachten <v, trans>keep an eye on sb. /kˈiːp ɐn ˈaɪ ˌɒn ˌɛsbˈiː/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)auf jdn. aufpassen <v, intr>keep a contact going /kˈiːp ɐ kˈɒntakt ɡˈəʊɪŋ/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)aufrechterhalten <v, trans>Kontaktkeep apart sth. /kˈiːp ɐpˈɑːt ˌɛstˌiːˈeɪtʃ/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)etw. etw. auseinanderhalten, etw. getrennt halten <v, trans>keep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>behalten, nicht weggeben <v, trans>kept /kˈɛpt/behaltenkeep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>bleiben, weitermachen, fortfahren <v, intr>kept /kˈɛpt/geblieben, weitergemacht, fortgefahrenkeep sth. /kˈiːp ˌɛstˌiːˈeɪtʃ/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>)etw. (in bestimmter Weise) halten <v, trans>in Zusammensetzungenkept /kˈɛpt/gehaltenkeep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>sich halten <v, refl>, haltbar seinLebensmittelkept /kˈɛpt/sich gehaltenkept /kˈɛpt/gehütetkept /kˈɛpt/reserviertkeep /kˈiːp/ (kept /kˈɛpt/ <>, kept /kˈɛpt/ <>) <v>versorgen, unterhalten <v, trans>kept /kˈɛpt/versorgt, unterhaltenkept /kˈɛpt/gewahrt
 kept alive	kept alive /kˈɛpt ɐlˈaɪv/am Leben geblieben
 kept apart	kept apart /kˈɛpt ɐpˈɑːt/auseinandergehalten, getrennt gehalten
 kept away	kept away /kˈɛpt ɐwˈeɪ/ferngehalten, abgehalten
@@ -615,7 +615,7 @@ kermesite	kermesite /kˈɜːmɪsˌaɪt/Rotspießglanz <masc> [min.]kermesite
 kermis	kermis /kˈɜːmiz/
 kern but	kern but /kˈɜːn bˌʌt/Bruchstufe <fem>morphologisch
 kernal	kernal /kˈɜːnəl/kernal <adj>
-kernel	kernel /kˈɜːnəl/Atomrumpf <masc> [phys.]Kern und Elektronenschale ohne Valenzschalekernel /kˈɜːnəl/Kern <masc>, Betriebssystemkern <masc>, Kernel <masc> [comp.]"real-time kernel"  - Echtzeitkernkernel /kˈɜːnəl/Kern <masc> [math.]kernel /kˈɜːnəl/Kern <masc>, Samenkern <masc>kernel /kˈɜːnəl/Kern <masc>, Nullraum <masc> [math.]einer Matrix
+kernel	kernel /kˈɜːnəl/Atomrumpf <masc> [phys.]Kern und Elektronenschale ohne Valenzschalekernel /kˈɜːnəl/Kern <masc>, Betriebssystemkern <masc>, Kernel <masc> [comp.]"real-time kernel"  - Echtzeitkernkernel /kˈɜːnəl/Kern <masc> [math.]kernel /kˈɜːnəl/Kern <masc>, Samenkern <masc>kernel /kˈɜːnəl/Kern <masc>, Nullraum <masc> [math.]einer Matrixkernel /kˈɜːnəl/einer Sache
 kernel estimator	kernel estimator /kˈɜːnəl ˈɛstɪmˌeɪtə/Kernschätzfunktion <fem>
 kernel oil	kernel oil /kˈɜːnəl ˈɔɪl/Kernöl <neut>from stone fruits
 kernel roasting	kernel roasting /kˈɜːnəl ɹˈəʊstɪŋ/Kernrösten <neut> [agr.]
@@ -645,7 +645,7 @@ ketoacidosis	ketoacidosis /kˌɛtəʊsɪdˈəʊsɪs/Ketoazidose <fem>
 ketone	ketone /kˈɛtəʊn/Keton <neut>
 ketosis	ketosis /kɛtˈəʊsɪs/Ketose <fem> [med.]
 kets	Kets /kˈɛts/Keten <pl> [soc.]
-kettle	kettle /kˈɛtəl/Kar <neut>, Bergkessel <masc> [geol.]kettle /kˈɛtəl/Kessel <masc> [cook.]  [techn.]kettle /kˈɛtəl/Kübel zum Wasserziehen [min.]kettle /kˈɛtəl/Söll <neut>, Soll <neut>, Toteisloch <neut>, Toteiskessel <neut> [geol.]kettle /kˈɛtəl/
+kettle	kettle /kˈɛtəl/Kar <neut>, Bergkessel <masc> [geol.]kettle /kˈɛtəl/Kessel <masc> [cook.]  [techn.]kettle /kˈɛtəl/Kübel zum Wasserziehen [min.]kettle /kˈɛtəl/Söll <neut>, Soll <neut>, Toteisloch <neut>, Toteiskessel <neut> [geol.]kettle /kˈɛtəl/kettle /kˈɛtəl/Wasserkocher <masc>
 kettle drum	kettle drum /kˈɛtəl dɹˈʌm/Kesselpauke <fem>, Orchesterpauke <fem> [mus.]
 kettle drums	kettle drums /kˈɛtəl dɹˈʌmz/Kesselpauken <pl>, Orchesterpauken <pl>
 kettle dyeing	kettle dyeing /kˈɛtəl dˈaɪɪŋ/Kesselfärben <neut>, Kesselfärbung <fem> [techn.]
@@ -669,7 +669,7 @@ kettling operation	kettling operation /kˈɛtəlɪŋ ˌɒpəɹˈeɪʃən/Einkes
 kettling tactics	kettling tactics /kˈɛtəlɪŋ tˈaktɪks/Einkesselungstaktik <fem>
 keuper	Keuper /kjˈuːpə/Keuper <masc> [geol.]stage
 kewel antelope	kewel antelope /kjˈuːəl ˈantɪlˌəʊp/Senegal-Schirrantilope <fem>Tragelaphus scriptus
-key	key /kˈiː/kleine Insel, Korallenriff <neut>, Korallenbank <fem>key /kˈiː/Keil <masc> [techn.]Verbindungselementkey /kˈiː/Klappe <fem> [mus.]Blasinstrumentkey /kˈiː/"the key to the mystery"  - des Rätsels Lösungkey /kˈiː/Passfeder <fem> [techn.]
+key	key /kˈiː/kleine Insel, Korallenriff <neut>, Korallenbank <fem>key /kˈiː/Keil <masc> [techn.]Verbindungselementkey /kˈiː/Klappe <fem> [mus.]Blasinstrumentkey /kˈiː/"the key to the mystery"  - des Rätsels Lösungkey /kˈiː/Passfeder <fem> [techn.]key /kˈiː/Schlüssel <masc>zu/für etw.key /kˈiː/Schlüssel…, Haupt…key /kˈiː/Schlussstein <masc> [constr.]key /kˈiː/Sortierschlüssel <masc>, Kennbegriff <masc> [comp.]eines Datensatzeskey /kˈiː/Taste <fem>key /kˈiː/Tonart <fem> [mus.]key /kˈiː/ <v>abstimmen <v, trans> [übtr.]key /kˈiː/entscheidend, ausschlaggebend, maßgeblich <adj>für etw.key /kˈiː/
 key account	key account /kˈiː ɐkˈaʊnt/Hauptkunde <masc>
 key account manager	key account manager /kˈiː ɐkˈaʊnt mˈanɪdʒə/Großkunden-Betreuer <masc>, Großkunden-Betreuerin <fem>"key account managers"  - Großkunden-Betreuer, Großkunden-Betreuerinnen
 key accounts	key accounts /kˈiː ɐkˈaʊnts/Hauptkunden <pl>
@@ -880,7 +880,7 @@ keypunches	keypunches /kˈiːpʌntʃɪz/Lochkartenlocher <pl>, Kartenlocher <pl
 keypunching	keypunching /kˈiːpʌntʃɪŋ/Handlochen von Lochkarten [comp.]  [hist.]
 keyring	keyring /kˈiːɹɪŋ/Schlüsselring <masc>
 keyrings	keyrings /kˈiːɹɪŋz/Schlüsselringe <pl>
-keys	keys /kˈiːz/Klappen <pl>keys /kˈiːz/Passfedern <pl>keys /kˈiːz/Schlüssel <pl>keys /kˈiːz/Schlusssteine <pl>keys /kˈiːz/Tastatur <fem>
+keys	keys /kˈiːz/Klappen <pl>keys /kˈiːz/Passfedern <pl>keys /kˈiːz/Schlüssel <pl>keys /kˈiːz/Schlusssteine <pl>keys /kˈiːz/Tastatur <fem>keys /kˈiːz/Tasten <pl>keys /kˈiːz/Tonarten <pl>
 keys for chucks	keys for chucks /kˈiːz fɔː tʃˈʌks/Futterschlüssel <pl>
 keys in	keys in /kˈiːz ˈɪn/tippt ein, tastet ein, gibt ein
 keys of payment	keys of payment /kˈiːz ɒv pˈeɪmənt/Kostenschlüssel <pl>
@@ -946,7 +946,7 @@ kiboshed	kiboshed /kˈɪbɒʃt/gestoppt, angehalten, verhindert
 kiboshing	kiboshing /kˈɪbɒʃɪŋ/stoppend, anhaltend, verhindernd
 kichwa indians	Kichwa Indians /kˈɪtʃwəɹ ˈɪndiənz/Quechua-Indianer, Quechuas, Kichwas
 kichwas	Kichwas /kˈɪtʃwəz/Quechua-Indianer, Quechuas, Kichwas
-kick	kick /kˈɪk/Fußtritt <masc>, Tritt <masc>"get a kick to/in/on the shin"  - einen Tritt gegen das/ins Schienbein bekommenkick /kˈɪk/Rückstoß <masc>einer Schusswaffekick /kˈɪk/Schuss <masc> [sport]mit dem Fußkick /kˈɪk/ <v>auskeilen <v, intr>Pferdkick /kˈɪk/ <v>ausschlagen <v, intr> [Pferd]
+kick	kick /kˈɪk/Fußtritt <masc>, Tritt <masc>"get a kick to/in/on the shin"  - einen Tritt gegen das/ins Schienbein bekommenkick /kˈɪk/Rückstoß <masc>einer Schusswaffekick /kˈɪk/Schuss <masc> [sport]mit dem Fußkick /kˈɪk/ <v>auskeilen <v, intr>Pferdkick /kˈɪk/ <v>ausschlagen <v, intr> [Pferd]kick /kˈɪk/ <v>stoßen <v, trans>mit Füßenkick /kˈɪk/ <v>strampeln, treten <v, intr> [um sich]kick /kˈɪk/tolles Gefühl <neut>, Kitzel <masc>, Kick <masc> [ugs.]kick /kˈɪk/ <v>treten, einen Fußtritt geben <v, trans>
 kick back	kick back /kˈɪk bˈak/
 kick boxing	kick boxing /kˈɪk bˈɒksɪŋ/Kickboxen <neut> [sport]
 kick in	kick in /kˈɪk ˈɪn/begin to take effect"The storm is expected to kick in in the evening."  - Der Sturm wird voraussichtlich am Abend einsetzen.
@@ -977,7 +977,7 @@ kickback pulse	kickback pulse /kˈɪkbak pˈʌls/Rückschlagimpuls <masc> [elec
 kickback pulses	kickback pulses /kˈɪkbak pˈʌlsɪz/Rückschlagimpulse <pl>
 kickbacks	kickbacks /kˈɪkbaks/Provisionen <pl>, Nebeneinnahmen <pl>, Schmiergelder <pl>
 kickball	kickball /kˈɪkbɔːl/Kickball <masc> [sport]
-kicked	kicked /kˈɪkt/ausgekeiltkicked /kˈɪkt/ausgeschlagenkicked /kˈɪkt/schlug auskicked /kˈɪkt/gestoßenkicked /kˈɪkt/stieß
+kicked	kicked /kˈɪkt/ausgekeiltkicked /kˈɪkt/ausgeschlagenkicked /kˈɪkt/schlug auskicked /kˈɪkt/gestoßenkicked /kˈɪkt/stießkicked /kˈɪkt/gestrampelt, um sich getretenkicked /kˈɪkt/strampeltekicked /kˈɪkt/getreten, einen Fußtritt gegeben
 kicked back	kicked back /kˈɪkt bˈak/sich entspannt zurückgelehnt, relaxt
 kicked in	kicked in /kˈɪkt ˈɪn/beigesteuert, sich beteiligt"They each chipped/kicked in a few dollars for her gift."  - Sie steuerten alle ein paar Dollar für ihr Geschenk bei.kicked in /kˈɪkt ˈɪn/eingesetzt, eingetreten, sich bemerkbar gemacht"My fatigue kicked in."  - Müdigkeit machte sich bei mir bemerkbar.kicked in /kˈɪkt ˈɪn/eingetreten
 kicked into touch	kicked into touch /kˈɪkt ˌɪntʊ tˈʌtʃ/zurückgestellt, auf Eis gelegt
@@ -986,7 +986,7 @@ kicked out	kicked out /kˈɪkt ˈaʊt/hinausgeworfen, ausgebootetkicked out 
 kicker	kicker /kˈɪkə/Fußballspieler <masc>, Fußballspielerin <fem>, Fußballer <masc>, Fußballerin <fem>, Kicker <masc> [ugs.] , Ballesterer <masc> [Ös.]  [ugs.] , Tschütteler <masc> [Schw.]  [ugs.]  [sport]
 kickers	kickers /kˈɪkəz/Fußballspieler <pl>, Fußballspielerinnen <pl>, Fußballer <pl>, Fußballerinnen <pl>, Kicker <pl>, Ballesterer <pl>, Tschütteler <pl>
 kickes out	kickes out /kˈɪks ˈaʊt/verscheuert, vercheckt
-kicking	kicking /kˈɪkɪŋ/Abreibung <fem>, Packung <fem>, Kloppe <fem> [Norddt.]  [Mitteldt.]"a sound kicking"  - eine ordentliche Abreibung, eine ordentliche Packungkicking /kˈɪkɪŋ/auskeilendkicking /kˈɪkɪŋ/ausschlagendkicking /kˈɪkɪŋ/stoßendkicking /kˈɪkɪŋ/strampelnd, um sich tretend
+kicking	kicking /kˈɪkɪŋ/Abreibung <fem>, Packung <fem>, Kloppe <fem> [Norddt.]  [Mitteldt.]"a sound kicking"  - eine ordentliche Abreibung, eine ordentliche Packungkicking /kˈɪkɪŋ/auskeilendkicking /kˈɪkɪŋ/ausschlagendkicking /kˈɪkɪŋ/stoßendkicking /kˈɪkɪŋ/strampelnd, um sich tretendkicking /kˈɪkɪŋ/tretend, einen Fußtritt gebend
 kicking and screaming	kicking and screaming /kˈɪkɪŋ and skɹˈiːmɪŋ/unter großem Protest
 kicking back	kicking back /kˈɪkɪŋ bˈak/sich entspannt zurücklehnend, relaxend
 kicking in	kicking in /kˈɪkɪŋ ˈɪn/beisteuernd, sich beteiligendkicking in /kˈɪkɪŋ ˈɪn/einsetzend, eintretend, sich bemerkbar machend"The medication was finally kicking in."  - Das Medikament begann endlich zu wirken.kicking in /kˈɪkɪŋ ˈɪn/eintretend
@@ -1250,7 +1250,7 @@ kinetic head	kinetic head /kɪnˈɛtɪk hˈɛd/kinetische Energiehöhe, Geschwi
 kinetics	kinetics /kɪnˈɛtɪks/Kinetik <fem>
 kinetosis	kinetosis /kaɪntˈəʊsɪs/Reisekrankheit <fem>, Bewegungskrankheit <fem>, Kinetose <fem> [med.]
 kinfolk	kinfolk /kˈɪnfəʊk/Verwandte <pl>, Verwandtschaft <fem>
-king	king /kˈɪŋ/Dame <fem>Doppelstein beim Damespielking /kˈɪŋ/König <masc>king /kˈɪŋ/König <masc>Schachfigurking /kˈɪŋ/König <masc>Spielkarte - französisches Blatt"king of hearts"  - Herzkönig, Herz-Königking /kˈɪŋ/König <masc>Spielkarte - deutsches Blatt"king of hearts"  - Herzkönig, Herz-König, Rotkönig, Rot-König
+king	king /kˈɪŋ/Dame <fem>Doppelstein beim Damespielking /kˈɪŋ/König <masc>king /kˈɪŋ/König <masc>Schachfigurking /kˈɪŋ/König <masc>Spielkarte - französisches Blatt"king of hearts"  - Herzkönig, Herz-Königking /kˈɪŋ/König <masc>Spielkarte - deutsches Blatt
 king birdofparadise	king bird-of-paradise /kˈɪŋ bˈɜːd ɒv pˈaɹədˌaɪs/Königsparadiesvogel <masc>Cicinnurus regius
 king boletes	King boletes /kˈɪŋ bˈəʊliːts/
 king closer	king closer /kˈɪŋ klˈəʊsə/Dreiviertelziegel <masc>
@@ -1311,7 +1311,7 @@ kingssqueens speech	Kings's/Queen's speech /kˈɪŋz ˈɛs kwˈiːn ˈɛs spˈi�
 kingston	Kingston /kˈɪŋstən/Kingston [geogr.]Hauptstadt von JamaikaKingston /kˈɪŋstən/Kingston [geogr.]Hauptstadt der Norfolkinsel
 kingwood	kingwood /kˈɪŋwʊd/Königsholz <neut>, Veilchenholz <neut>Dalbergia cearensiskingwood /kˈɪŋwʊd/Violettholz <neut>
 kinh	Kinh /kˈɪn/Vietnamesen <pl>, Vietnamesinnen <pl>, Kinh <pl>
-kink	kink /kˈɪŋk/Knick <masc>"kink of a curve"  - Kurvenknick, Knick in der Kurvekink /kˈɪŋk/ <v>einen Knick machen <v, intr>"The river kinks at this point."  - Der Fluss macht an dieser Stelle einen Knick.kink /kˈɪŋk/Knickstelle <fem>, Knick <masc>Beschädigung, z. B. in einem Schlauchkink /kˈɪŋk/Marotte <fem>, Macke <fem>, Schrulle <fem>, persönliche Eigenheit <fem>kink /kˈɪŋk/Verknotung <fem>, Kink <masc> [naut.]unerwünschter schlingenförmiger Knoten in einem Seil, Draht usw.
+kink	kink /kˈɪŋk/Knick <masc>"kink of a curve"  - Kurvenknick, Knick in der Kurvekink /kˈɪŋk/ <v>einen Knick machen <v, intr>"The river kinks at this point."  - Der Fluss macht an dieser Stelle einen Knick.kink /kˈɪŋk/Knickstelle <fem>, Knick <masc>Beschädigung, z. B. in einem Schlauchkink /kˈɪŋk/Marotte <fem>, Macke <fem>, Schrulle <fem>, persönliche Eigenheit <fem>kink /kˈɪŋk/Verknotung <fem>, Kink <masc> [naut.]unerwünschter schlingenförmiger Knoten in einem Seil, Draht usw.kink /kˈɪŋk/ <v>sich verknoten, sich zu einem Knoten schlingen, einen Kink bekommen <v, intr> [naut.]Seil, Draht usw.
 kinkajou	kinkajou /kˈɪŋkɐdʒˌuː/Wickelbär <masc>, Honigbär <masc> [zool.]Potos flavus
 kinked	kinked /kˈɪŋkt/sich verknotet, sich zu einem Knoten geschlungen, einen Kink bekommen
 kinkimavo	kinkimavo /kˌɪŋkɪmˈɑːvəʊ/Kinkimavo <masc> [ornith.]
@@ -1385,7 +1385,7 @@ kissing up	kissing up /kˈɪsɪŋ ˈʌp/sich einschmeichelnd, sich einschleimen
 kissmeonthemountain	kiss-me-on-the-mountain /kˈɪs mˌiː ɒnðə mˈaʊntɪn/Drüsenspringkraut, Indisches Springkraut, Himalaya-Balsamine, BauernorchideeImpatiens glandulifera
 kissproof	kiss-proof /kˈɪs pɹˈuːf/kussecht <adj>Lippenstift
 kissroll coating	kiss-roll coating /kˈɪs ɹˈəʊl kˈəʊtɪŋ/Walzenauftrag <masc>, Kiss-Coating <neut> [techn.]
-kit	kit /kˈɪt/einer Personkit /kˈɪt/Bastelsatz <masc>kit /kˈɪt/Habseligkeiten <pl>, Sachen <pl>, Siebensachen <pl> [veraltend]"have all one's kit together"  - seine Habseligkeiten/Siebensachen zusammen habenkit /kˈɪt/Sachen <pl>, Zeug <neut>kit /kˈɪt/Set <neut>
+kit	kit /kˈɪt/einer Personkit /kˈɪt/Bastelsatz <masc>kit /kˈɪt/Habseligkeiten <pl>, Sachen <pl>, Siebensachen <pl> [veraltend]"have all one's kit together"  - seine Habseligkeiten/Siebensachen zusammen habenkit /kˈɪt/Sachen <pl>, Zeug <neut>kit /kˈɪt/Set <neut>kit /kˈɪt/kit /kˈɪt/Taschengeige <fem> [mus.]Bye, bye, and keep in touch! /bˈaɪ bˈaɪ and kˈiːp ɪn tˈʌtʃ/ (KIT /kˈɪt/)Ciao, und melde sich wieder einmal!, Tschüss, und lass wieder von dir hören!
 kit bag	kit bag /kˈɪt bˈaɡ/Seesack <masc>, Trosssack <masc>
 kit bags	kit bags /kˈɪt bˈaɡz/Seesäcke <pl>, Trosssäcke <pl>
 kit man	kit man /kˈɪt mˈan/Zeugwart <masc> [sport]
@@ -1708,7 +1708,7 @@ knights	knights /nˈaɪts/Pferde <pl>, Springer <pl>knights /nˈaɪts/Ritte
 knights attendant	knight's attendant /nˈaɪt ˈɛs ɐtˈɛndənt/Knappe <masc> [hist.]eines Ritters"knight's attendants"  - Knappen
 knights castle	knight's castle /nˈaɪt ˈɛs kˈasəl/Ritterburg <fem> [hist.]"knight's castles"  - Ritterburgen
 knights hospitaller	Knights Hospitaller /nˈaɪts hˈɒspɪtˌɔːlə/Malteser Ritter- und Hospitalorden vom heiligen Johannes <masc>, Malteser Ritterorden <masc>, Malteserorden <masc>, Johanniterorden <masc>, Malteser <pl>, Johanniter <pl> [relig.]
-knit	knit /nˈɪt/gestrickt"knit a sweater"  - einen Pulloverknit /nˈɪt/strickte"knit a sweater"  - einen Pulloverknit (together) sb./sth. /nˈɪt təɡˌɛðəɹ ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (knit /nˈɪt/ <>, knit /nˈɪt/ <>)jdn./etw. (miteinander) verbinden, verknüpfen <v, trans>Menschen, Dingeknit /nˈɪt/verbunden, verknüpftknit /nˈɪt/ <v>zusammenwachsen, verheilen <v, intr>gebrochen Knochen
+knit	knit /nˈɪt/gestrickt"knit a sweater"  - einen Pulloverknit /nˈɪt/strickte"knit a sweater"  - einen Pulloverknit (together) sb./sth. /nˈɪt təɡˌɛðəɹ ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (knit /nˈɪt/ <>, knit /nˈɪt/ <>)jdn./etw. (miteinander) verbinden, verknüpfen <v, trans>Menschen, Dingeknit /nˈɪt/verbunden, verknüpftknit /nˈɪt/ <v>zusammenwachsen, verheilen <v, intr>gebrochen Knochenknit /nˈɪt/zusammengewachsen, verheilt
 knit cam	knit cam /nˈɪt kˈam/Strickheber <masc> [textil.]
 knit cams	knit cams /nˈɪt kˈamz/Strickheber <pl>
 knit cap	knit cap /nˈɪt kˈap/Strickmütze <fem>
@@ -1737,7 +1737,7 @@ knitted waistcoat	knitted waistcoat /nˈɪtɪd wˈeɪstkəʊt/Strickweste <fem>
 knitted waistcoats	knitted waistcoats /nˈɪtɪd wˈeɪstkəʊts/Strickwesten <pl>
 knitter	knitter /nˈɪtə/Stricker <masc>, Strickerin <fem>
 knitters	knitters /nˈɪtəz/Stricker <pl>, Strickerinnen <pl>
-knitting	knitting /nˈɪtɪŋ/Stricken <neut> [textil.]knitting /nˈɪtɪŋ/Strickarbeit <fem>, Strickerei <fem> [textil.]knitting /nˈɪtɪŋ/Strickzeug <neut> [textil.]knitting /nˈɪtɪŋ/strickendknitting /nˈɪtɪŋ/verbindend, verknüpfend
+knitting	knitting /nˈɪtɪŋ/Stricken <neut> [textil.]knitting /nˈɪtɪŋ/Strickarbeit <fem>, Strickerei <fem> [textil.]knitting /nˈɪtɪŋ/Strickzeug <neut> [textil.]knitting /nˈɪtɪŋ/strickendknitting /nˈɪtɪŋ/verbindend, verknüpfendknitting /nˈɪtɪŋ/zusammenwachsend, verheilend
 knitting head	knitting head /nˈɪtɪŋ hˈɛd/Fontur <fem> [textil.]Strumpferzeugung
 knitting loom	knitting loom /nˈɪtɪŋ lˈuːm/Strickstuhl <masc>knitting loom /nˈɪtɪŋ lˈuːm/Wirkmaschine <fem> [textil.]
 knitting looms	knitting looms /nˈɪtɪŋ lˈuːmz/Strickstühle <pl>knitting looms /nˈɪtɪŋ lˈuːmz/Wirkmaschinen <pl>
@@ -1758,7 +1758,7 @@ knitting yarns	knitting yarns /nˈɪtɪŋ jˈɑːnz/Strickgarne <pl>, Wirkgarne
 knitwear	knitwear /nˈɪtweə/Strickwaren <pl>, Wirkwaren <pl> [textil.]
 knitwear industry	knitwear industry /nˈɪtweəɹ ˈɪndʌstɹi/Strickindustrie <fem> [textil.]
 knives	knives /nˈaɪvz/Messer <pl>knives /nˈaɪvz/Schneidemesser <pl>, Messer <pl>, Klingen <pl>
-knob	knob /nˈɒb/Griff <masc>, Knauf <masc>, Drehknopf <masc>knob /nˈɒb/"a knob of butter"  - ein Klecks Butterknob /nˈɒb/Knopf <masc>knob /nˈɒb/Noppe <fem>, Gumminoppe <fem>knob /nˈɒb/Penis
+knob	knob /nˈɒb/Griff <masc>, Knauf <masc>, Drehknopf <masc>knob /nˈɒb/"a knob of butter"  - ein Klecks Butterknob /nˈɒb/Knopf <masc>knob /nˈɒb/Noppe <fem>, Gumminoppe <fem>knob /nˈɒb/Penisknob /nˈɒb/ <v>Mann
 knob celery	knob celery /nˈɒb sˈɛləɹi/Knollensellerie <masc>, Wurzelsellerie <masc>, Zeller <masc> [Ös.]Apium graveolens rapaceum
 knob sth	knob sth. /nˈɒb ˌɛstˌiːˈeɪtʃ/etw. ausnoppen, noppen <v, trans> [textil.]Knoten ausputzen/abzwicken
 knobbed	knobbed /nˈɒbd/astreich, ästig, knollig, voll Knorren <adj> [bot.]Holzknobbed /nˈɒbd/ausgenoppt, genopptknobbed /nˈɒbd/gefickt, gevögelt, gebumst, gepoppt, gepimpert, gerammelt, gepudert
@@ -1817,12 +1817,12 @@ knocked down	knocked down /nˈɒkt dˈaʊn/niedergeschlagenknocked down /nˈ
 knocked off	knocked off /nˈɒkt ˈɒf/abgeschlagen, abgeklopft, losgeschlagen, losgeklopftknocked off /nˈɒkt ˈɒf/im Preis heruntergesetztknocked off /nˈɒkt ˈɒf/geklaut, mitgehen lassen
 knocked open	knocked open /nˈɒkt ˈəʊpən/aufgeschlagen, aufgebrochen
 knocked out	knocked out /nˈɒkt ˈaʊt/k. o. geschlagen
-knocked over	knocked over /nˈɒkt ˈəʊvə/überfahren, umgefahren, über den Haufen gefahren, niedergefahren, niedergeführt, zusammengefahren, zusammengeführt, umgescheibtknocked over /nˈɒkt ˈəʊvə/umgekippt, umgestoßenknocked over /nˈɒkt ˈəʊvə/umgeschlagenknocked over /nˈɒkt ˈəʊvə/schlug umknocked over /nˈɒkt ˈəʊvə/umgeschüttet, umgeleert
+knocked over	knocked over /nˈɒkt ˈəʊvə/überfahren, umgefahren, über den Haufen gefahren, niedergefahren, niedergeführt, zusammengefahren, zusammengeführt, umgescheibtknocked over /nˈɒkt ˈəʊvə/umgekippt, umgestoßenknocked over /nˈɒkt ˈəʊvə/umgeschlagenknocked over /nˈɒkt ˈəʊvə/schlug umknocked over /nˈɒkt ˈəʊvə/umgeschüttet, umgeleertknocked over /nˈɒkt ˈəʊvə/umgestürzt
 knocked together	knocked together /nˈɒkt təɡˈɛðə/zusammengezimmert, zusammengeschustert
 knocked up	knocked up /nˈɒkt ˈʌp/hergezaubert, herbeigezaubertknocked up /nˈɒkt ˈʌp/zusammengezimmert, zusammengeschustert
 knocker	knocker /nˈɒkə/knocker /nˈɒkə/Türklopfer <masc>
 knockers	knockers /nˈɒkəz/Krittler <pl>, Kritikaster <pl>, Beckmesser <pl>, kleinliche Mäkler <pl>knockers /nˈɒkəz/knockers /nˈɒkəz/Türklopfer <pl>
-knocking	knocking /nˈɒkɪŋ/Klopfen <neut>, Klingeln <neut>Motorknocking /nˈɒkɪŋ/Nageln <neut>Dieselmotorknocking /nˈɒkɪŋ/Pochen <neut>knocking /nˈɒkɪŋ/klopfend, schlagend, stoßendknocking /nˈɒkɪŋ/klopfend, klingelnd
+knocking	knocking /nˈɒkɪŋ/Klopfen <neut>, Klingeln <neut>Motorknocking /nˈɒkɪŋ/Nageln <neut>Dieselmotorknocking /nˈɒkɪŋ/Pochen <neut>knocking /nˈɒkɪŋ/klopfend, schlagend, stoßendknocking /nˈɒkɪŋ/klopfend, klingelndknocking /nˈɒkɪŋ/schimpfend, meckernd, herziehend, losgehend
 knocking about	knocking about /nˈɒkɪŋ ɐbˈaʊt/rumhängend, herumhängend, rumgammelndknocking about /nˈɒkɪŋ ɐbˈaʊt/umherziehend, rumziehend
 knocking around	knocking around /nˈɒkɪŋ ɐɹˈaʊnd/rumhängend, herumhängend, rumgammelndknocking around /nˈɒkɪŋ ɐɹˈaʊnd/umherziehend, rumziehend
 knocking at	knocking at /nˈɒkɪŋ at/anklopfend
@@ -1831,7 +1831,7 @@ knocking board	knocking board /nˈɒkɪŋ bˈɔːd/Klopfbrett <neut>
 knocking down	knocking down /nˈɒkɪŋ dˈaʊn/niederschlagendknocking down /nˈɒkɪŋ dˈaʊn/überfahrend, umfahrend, über den Haufen fahrend, niederfahrend, niederführend, zusammenfahrend, zusammenführend, umscheibend
 knocking off	knocking off /nˈɒkɪŋ ˈɒf/abschlagend, abklopfend, losschlagend, losklopfendknocking off /nˈɒkɪŋ ˈɒf/im Preis heruntersetzendknocking off /nˈɒkɪŋ ˈɒf/klauend, mitgehen lassend
 knocking open	knocking open /nˈɒkɪŋ ˈəʊpən/aufschlagend, aufbrechend
-knocking over	knocking over /nˈɒkɪŋ ˈəʊvə/überfahrend, umfahrend, über den Haufen fahrend, niederfahrend, niederführend, zusammenfahrend, zusammenführend, umscheibendknocking over /nˈɒkɪŋ ˈəʊvə/umkippend, umstoßendknocking over /nˈɒkɪŋ ˈəʊvə/umschlagendknocking over /nˈɒkɪŋ ˈəʊvə/umschüttend, umleerendknocking over /nˈɒkɪŋ ˈəʊvə/umstoßend, umwerfend, umschmeißend
+knocking over	knocking over /nˈɒkɪŋ ˈəʊvə/überfahrend, umfahrend, über den Haufen fahrend, niederfahrend, niederführend, zusammenfahrend, zusammenführend, umscheibendknocking over /nˈɒkɪŋ ˈəʊvə/umkippend, umstoßendknocking over /nˈɒkɪŋ ˈəʊvə/umschlagendknocking over /nˈɒkɪŋ ˈəʊvə/umschüttend, umleerendknocking over /nˈɒkɪŋ ˈəʊvə/umstoßend, umwerfend, umschmeißendknocking over /nˈɒkɪŋ ˈəʊvə/umstürzend
 knocking together	knocking together /nˈɒkɪŋ təɡˈɛðə/zusammenzimmernd, zusammenschusternd
 knocking up	knocking up /nˈɒkɪŋ ˈʌp/herzaubernd, herbeizauberndknocking up /nˈɒkɪŋ ˈʌp/zusammenzimmernd, zusammenschusternd
 knockingoff time	knocking-off time /nˈɒkɪŋ ˈɒf tˈaɪm/
@@ -1867,7 +1867,7 @@ knop	knop /nˈɒp/Knopf <masc>, Knoten <masc>
 knop yarn	knop yarn /nˈɒp jˈɑːn/Noppengarn <neut> [textil.]
 knopper gall	knopper gall /nˈɒpə ɡˈɔːl/Knoppergalle <fem>
 knossos	Knossos /nˈɒsəʊz/Knossosantike Metropole auf Kreta
-knot	knot /nˈɒt/Ast <masc>im Holzknot /nˈɒt/Knorren <masc>, Verwachsung <fem>im Holzknot /nˈɒt/Knoten <masc>festgezogene Verschlingung von Fäden, Schnüren, Bändern, Seilen"figure-eight knot"  - Achtknotenknot /nˈɒt/ <v>einen Knoten machen"tie a knot in sth."  - in etw. einen Knoten machenknot /nˈɒt/Knoten <masc>, Stek <masc> [naut.]Geschwindigkeitsmaß"10 knots plus"  - über 10 Knoten
+knot	knot /nˈɒt/Ast <masc>im Holzknot /nˈɒt/Knorren <masc>, Verwachsung <fem>im Holzknot /nˈɒt/Knoten <masc>festgezogene Verschlingung von Fäden, Schnüren, Bändern, Seilen"figure-eight knot"  - Achtknotenknot /nˈɒt/ <v>einen Knoten machen"tie a knot in sth."  - in etw. einen Knoten machenknot /nˈɒt/Knoten <masc>, Stek <masc> [naut.]Geschwindigkeitsmaßknot /nˈɒt/ <v>knoten, verknoten, verschnüren <v, trans>knot /nˈɒt/ <v>sich verknoten, sich verwirren <v, refl>knot /nˈɒt/ <v>verknüpfen <v, trans> [miteinander]knot /nˈɒt/ <v>verkrampfen <v, intr>knot /nˈɒt/Knut <masc>, Isländischer Strandläufer <masc> [ornith.]knot /nˈɒt/Knollen <masc> [min.]
 knot garden	knot garden /nˈɒt ɡˈɑːdən/Irrgarten <masc>
 knot gardens	knot gardens /nˈɒt ɡˈɑːdənz/Irrgärten <pl>
 knot of people	knot of people /nˈɒt ɒv pˈiːpəl/Menschentraube <fem>
@@ -1881,7 +1881,7 @@ knotholes	knotholes /nˈɒthəʊlz/Astlöcher <pl>
 knotroot	knotroot /nˈɒtɹuːt/Knollenziest <masc>, Knollenkartoffel <fem>, Japanknolle <fem>, japanische Kartoffel <fem>, chinesische Artischocke <fem>, Stachys <fem>Stachys affinis/Stachys sieboldii/Stachys tuberifera
 knots	knots /nˈɒts/Äste <pl>knots /nˈɒts/Knoten <pl>knots /nˈɒts/knotet, verknotet, verschnürtknots /nˈɒts/verknüpftknots /nˈɒts/Knollen <pl>
 knots of people	knots of people /nˈɒts ɒv pˈiːpəl/Menschentrauben <pl>
-knotted	knotted /nˈɒtɪd/astreich, ästig, knollig, voll Knorren <adj> [bot.]Holzknotted /nˈɒtɪd/geknotet, verknotet, verschnürtknotted /nˈɒtɪd/knotete, verknotete, verschnürteknotted /nˈɒtɪd/geknüpft"a carpet that is knotted by hand"  - ein Teppich, der handgeknüpft istknotted /nˈɒtɪd/sich verknotet, sich verwirrt
+knotted	knotted /nˈɒtɪd/astreich, ästig, knollig, voll Knorren <adj> [bot.]Holzknotted /nˈɒtɪd/geknotet, verknotet, verschnürtknotted /nˈɒtɪd/knotete, verknotete, verschnürteknotted /nˈɒtɪd/geknüpft"a carpet that is knotted by hand"  - ein Teppich, der handgeknüpft istknotted /nˈɒtɪd/sich verknotet, sich verwirrtknotted /nˈɒtɪd/verknüpftknotted /nˈɒtɪd/verknüpfteknotted /nˈɒtɪd/verkrampft
 knotten sandstone	knotten sandstone /nˈɒtən sˈandstəʊn/Knottensandstein <masc> [geol.]
 knottenerz	knottenerz /nˈɒtənˌɜːz/Knottenerz <neut> [min.]
 knotter	knotter /nˈɒtə/Knüpfmaschine <fem>knotter /nˈɒtə/Zeugsicher <masc>, Knotenfänger <masc>Papierherstellung
@@ -1892,7 +1892,7 @@ knottiness	knottiness /nˈɒtɪnəs/Astigkeit <fem>, Ästigkeit <fem>knottin
 knotting	knotting /nˈɒtɪŋ/knotend, verknotend, verschnürendknotting /nˈɒtɪŋ/knüpfendknotting /nˈɒtɪŋ/sich verknotend, sich verwirrendknotting /nˈɒtɪŋ/verknüpfendknotting /nˈɒtɪŋ/verkrampfend
 knotting machine	knotting machine /nˈɒtɪŋ məʃˈiːn/Knotmaschine <fem> [textil.]
 knotting machines	knotting machines /nˈɒtɪŋ məʃˈiːnz/Knotmaschinen <pl>
-knotty	knotty /nˈɒti/astreich, ästig, knollig, voll Knorren <adj> [bot.]Holzknotty /nˈɒti/knorrig <adj>knotty /nˈɒti/knotig, knötchenförmig <adj>knotty /nˈɒti/verwickelt <adj>knotty /nˈɒti/ <adj>schwierig, verzwickt <adj>
+knotty	knotty /nˈɒti/astreich, ästig, knollig, voll Knorren <adj> [bot.]Holzknotty /nˈɒti/knorrig <adj>knotty /nˈɒti/knotig, knötchenförmig <adj>knotty /nˈɒti/verwickelt <adj>knotty /nˈɒti/ <adj>schwierig, verzwickt <adj>knotty /nˈɒti/ <adj>kompliziert <adj>
 knotweeds	knotweeds /nˈɒtwiːdz/Vogelknöteriche <pl> [bot.]Polygonum/Duravia
 knout	knout /nˈaʊt/Knute <fem>
 knoutberry	knoutberry /nˈaʊtbəɹi/Rubus chamaemorus
@@ -1953,7 +1953,7 @@ knowledgeability	knowledgeability /nˌɒlɪdʒəbˈɪlɪti/Klugheit <fem>
 knowledgeable	knowledgeable /nˈɒlɪdʒəbəl/fachkundig, sachkundig, kenntnisreich, bewandert <adj>Person"be knowledgeable about sth."  - über etw. viel wissen, sich bei etw. gut auskennen
 knowledgeably	knowledgeably /nˈɒlɪdʒəbli/verständig <adv>"inform sb. knowledgeably"  - jdm. kompetent Auskunft geben
 knowledgebased	knowledge-based /nˈɒlɪdʒ bˈeɪst/wissensbasiert <adj>"knowledge-based methods"  - wissensbasierte Methoden
-known	known /nˈəʊn/bekannt <adj>"come to be known"  - bekannt werdenknow sb./sth. /nˈəʊ ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (knew /njˈuː/ <>, known /nˈəʊn/ <>)jdn./etw. kennen <v, trans>known /nˈəʊn/gekannt"he/she has/had known"  - er/sie hat/hatte gekanntknown /nˈəʊn/gekannt, bekannt gewesen mitknow sth. /nˈəʊ ˌɛstˌiːˈeɪtʃ/ (knew /njˈuː/ <>, known /nˈəʊn/ <>)etw. wissen <v, trans>"know sth. about sth./sb."  - etw. über etw./jdn. wissen
+known	known /nˈəʊn/bekannt <adj>"come to be known"  - bekannt werdenknow sb./sth. /nˈəʊ ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (knew /njˈuː/ <>, known /nˈəʊn/ <>)jdn./etw. kennen <v, trans>known /nˈəʊn/gekannt"he/she has/had known"  - er/sie hat/hatte gekanntknown /nˈəʊn/gekannt, bekannt gewesen mitknow sth. /nˈəʊ ˌɛstˌiːˈeɪtʃ/ (knew /njˈuː/ <>, known /nˈəʊn/ <>)etw. wissen <v, trans>known /nˈəʊn/gewissenknow about sth. /nˈəʊ ɐbˌaʊt ˌɛstˌiːˈeɪtʃ/ (knew /njˈuː/ <>, known /nˈəʊn/ <>)von etw. wissen, von etw. Kenntnis haben <v, intr> [geh.]known /nˈəʊn/gewusst, Kenntnis gehabt
 known as	known as /nˈəʊn az/bekannt als
 known reserve	known reserve /nˈəʊn ɹɪzˈɜːv/sicherer Vorrat
 knowyourcustomer checks	know-your-customer checks /nˈəʊ jɔː kˈʌstəmə tʃˈɛks/Überprüfung der Kundenidentität bei Geldgeschäften [fin.]

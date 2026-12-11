@@ -1,7 +1,7 @@
 
 j	joule /dʒˈuːl/ (J /dʒˈeɪ/)Joule <neut> [phys.] J,  /dʒˈeɪ/
 ja river warbler	ja river warbler /jˈɑː ɹˈɪvə wˈɔːblə/Gabunbuschsänger <masc> [ornith.]
-jab	jab /dʒˈab/Führhand <fem> [sport]jab /dʒˈab/Gerade <fem> [sport]Boxenjab /dʒˈab/Vorgang"have an injection/a jab/a shot"  - eine Spritze bekommenjab /dʒˈab/jab /dʒˈab/Stich <masc>, Stoß <masc>
+jab	jab /dʒˈab/Führhand <fem> [sport]jab /dʒˈab/Gerade <fem> [sport]Boxenjab /dʒˈab/Vorgang"have an injection/a jab/a shot"  - eine Spritze bekommenjab /dʒˈab/jab /dʒˈab/Stich <masc>, Stoß <masc>jab /dʒˈab/ <v>stechen, stoßen <v, trans>
 jab campaign	jab campaign /dʒˈab kampˈeɪn/
 jab rate	jab rate /dʒˈab ɹˈeɪt/
 jabalpur	Jabalpur /dʒˈabɐlpˌʊə/Jabalpur [geogr.]Stadt in Indien
@@ -24,7 +24,7 @@ jabuticaba	jabuticaba /dʒˌabjuːtɪkˈɑːbə/Baumstammkirsche <fem>, Jabotic
 jacaranda	jacaranda /dʒˌakɐɹˈandə/Jacaranda <fem> [bot.]botanische Gattung
 jacaranda wood	jacaranda wood /dʒˌakɐɹˈandə wˈʊd/Jacarandaholz <neut>
 jacinth	jacinth /dʒˈasɪnθ/Hyacinth <masc> [min.]Zirkon
-jack	jack /dʒˈak/Anschlussbuchse <fem>, Steckerbuchse <fem>, Buchse <fem>, Buchsenstecker <masc>, Steckerhülse <fem>, Weibchen <neut> [ugs.] , Weiberl <neut> [Bayr.]  [Ös.]  [ugs.]  [electr.]Audio, Elektronik, TV"RCA-jack"  - Cinch-Buchsejack /dʒˈak/Bube <masc>, Bub <masc> [Ös.]Spielkarte - französisches Blatt"jack of hearts"  - Herzbube, Herz-Bubejack /dʒˈak/Docke <fem>, Springer <masc> [mus.]jack /dʒˈak/Gösch <fem>, Bugflagge <fem> [naut.]an Kriegsschiffenjack /dʒˈak/Heber <masc> [techn.]
+jack	jack /dʒˈak/Anschlussbuchse <fem>, Steckerbuchse <fem>, Buchse <fem>, Buchsenstecker <masc>, Steckerhülse <fem>, Weibchen <neut> [ugs.] , Weiberl <neut> [Bayr.]  [Ös.]  [ugs.]  [electr.]Audio, Elektronik, TV"RCA-jack"  - Cinch-Buchsejack /dʒˈak/Bube <masc>, Bub <masc> [Ös.]Spielkarte - französisches Blatt"jack of hearts"  - Herzbube, Herz-Bubejack /dʒˈak/Docke <fem>, Springer <masc> [mus.]jack /dʒˈak/Gösch <fem>, Bugflagge <fem> [naut.]an Kriegsschiffenjack /dʒˈak/Heber <masc> [techn.]jack /dʒˈak/Schaltklinke <fem>, Klinke <fem> [electr.]jack /dʒˈak/Unter <masc>Spielkarte - deutsches Blattjack /dʒˈak/Wagenheber <masc> [auto]
 jack action	jack action /dʒˈak ˈakʃən/Zupfmechanik <fem> [mus.]Cembalo
 jack bit	jack bit /dʒˈak bˈɪt/Bohrschneide <fem> [mach.]
 jack frost	Jack Frost /dʒˈak fɹˈɒst/Väterchen Frost
@@ -62,7 +62,7 @@ jackboots	jackboots /dʒˈakbuːts/Nagelstiefel <pl>, genagelte Stiefel <pl> [m
 jackdaw	jackdaw /dʒˈakdɔː/Dohle <fem> [ornith.]jackdaw /dʒˈakdɔː/Dohle <fem>Corvus monedula
 jackdaws	jackdaws /dʒˈakdɔːz/Dohlen <pl>
 jacked off	jacked off /dʒˈakt ˈɒf/gewichst, sich einen runtergeholt
-jacket	jacket /dʒˈakɪt/Buchumschlag <masc>, Schutzumschlag <masc>, Umschlag <masc>, Buchhülle <fem> [print]Buchjacket /dʒˈakɪt/Hülle <fem>jacket /dʒˈakɪt/Jacke <fem> [textil.]"all-weather jacket"  - wetterfeste Jackejacket /dʒˈakɪt/, Kittel <masc> [Schw.] , Veston <masc> [Schw.] , Rock <masc> [ugs.]  [hist.]  [textil.]jacket /dʒˈakɪt/Mantel <masc>
+jacket	jacket /dʒˈakɪt/Buchumschlag <masc>, Schutzumschlag <masc>, Umschlag <masc>, Buchhülle <fem> [print]Buchjacket /dʒˈakɪt/Hülle <fem>jacket /dʒˈakɪt/Jacke <fem> [textil.]"all-weather jacket"  - wetterfeste Jackejacket /dʒˈakɪt/, Kittel <masc> [Schw.] , Veston <masc> [Schw.] , Rock <masc> [ugs.]  [hist.]  [textil.]jacket /dʒˈakɪt/Mantel <masc>jacket /dʒˈakɪt/ <v>etw. einhüllen, umhüllen, umwickeln, ummanteln <v, trans>mit etw.jacket /dʒˈakɪt/ <v>einhüllen <v, trans>jacket /dʒˈakɪt/Hülse <fem>
 jacket flap	jacket flap /dʒˈakɪt flˈap/Buchumschlag <masc>, Schutzumschlag <masc>, Umschlag <masc>, Buchhülle <fem> [print]Buch
 jacket flaps	jacket flaps /dʒˈakɪt flˈaps/Buchumschläge <pl>, Schutzumschläge <pl>, Umschläge <pl>, Buchhüllen <pl>
 jacket lapel	jacket lapel /dʒˈakɪt lɐpˈɛl/Jackenaufschlag <masc>, Rockaufschlag <masc>
@@ -144,7 +144,7 @@ jade	jade /dʒˈeɪd/Jade <masc, fem> [min.]jade /dʒˈeɪd/ <v>ermatten <v
 jade bay	Jade Bay /dʒˈeɪd bˈeɪ/Jadebusen <masc> [geogr.]
 jade bight	Jade Bight /dʒˈeɪd bˈaɪt/Jadebusen <masc> [geogr.]
 jade plant	jade plant /dʒˈeɪd plˈant/Geldbaum <masc>, Pfennigbaum <masc>Crassula ovata
-jaded	jaded /dʒˈeɪdɪd/jaded /dʒˈeɪdɪd/ermattet, sich erschöpftjaded /dʒˈeɪdɪd/ermattete, erschöpfte sichjaded /dʒˈeɪdɪd/erschöpft <adj>jaded /dʒˈeɪdɪd/ <adj>abgestumpft <adj>
+jaded	jaded /dʒˈeɪdɪd/jaded /dʒˈeɪdɪd/ermattet, sich erschöpftjaded /dʒˈeɪdɪd/ermattete, erschöpfte sichjaded /dʒˈeɪdɪd/erschöpft <adj>jaded /dʒˈeɪdɪd/ <adj>abgestumpft <adj>jaded /dʒˈeɪdɪd/ <adj>übersättigt <adj>
 jadedly	jadedly /dʒˈeɪdɪdli/ermattet <adv>
 jadedness	jadedness /dʒˈeɪdɪdnəs/Ermattung <fem>
 jadegreen	jade-green /dʒˈeɪd ɡɹˈiːn/jadegrün <adj>
@@ -378,7 +378,7 @@ jape sbsth	jape sb./sth. /dʒˈeɪp ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/
 japes	japes /dʒˈeɪps/Gags <pl>, Späße <pl>, Witze <pl>
 japs	Japs /dʒˈaps/Japsen <pl>
 japurá	Japurá /dʒˌapjʊəɹˈɑː/Río Caquetá <masc>CO, Río Japurá <masc> [geogr.]
-jar	jar /dʒˈɑː/Gefäß <neut> [Ton-; Glas-]jar /dʒˈɑː/jar /dʒˈɑː/Krug <masc>, Steintopf <masc>jar /dʒˈɑː/Ruck <masc>, Erschütterung <fem>, Schlag <masc>jar /dʒˈɑː/ <v>knarren, kreischen, quietschen, schnarren, rasseln <v, intr>
+jar	jar /dʒˈɑː/Gefäß <neut> [Ton-; Glas-]jar /dʒˈɑː/jar /dʒˈɑː/Krug <masc>, Steintopf <masc>jar /dʒˈɑː/Ruck <masc>, Erschütterung <fem>, Schlag <masc>jar /dʒˈɑː/ <v>knarren, kreischen, quietschen, schnarren, rasseln <v, intr>jar /dʒˈɑː/ <v>zanken [sich] , widerstreiten <v>jar /dʒˈɑː/ <v>nicht zusammenpassen, nicht harmonisieren <v, intr>, sich beißen, sich schlagen <v, refl>mit etw.
 jar block	jar block /dʒˈɑː blˈɒk/Rammklotz <masc>
 jar blocks	jar blocks /dʒˈɑː blˈɒks/Rammklötze <pl>
 jar candle	jar candle /dʒˈɑː kˈandəl/Glaskerze <fem>
@@ -573,7 +573,7 @@ jellified	jellified /dʒˈɛlɪfˌaɪd/geliert
 jellify	jellify /dʒˈɛlɪfˌaɪ/ <v>gelieren <v, intr>
 jellifying	jellifying /dʒˈɛlɪfˌaɪɪŋ/gelierend
 jello	Jell-O /dʒˈɛl ˈəʊ/jello /dʒˈɛləʊ/Götterspeise <fem>, Wackelpudding <masc>, Wackelpeter <masc> [ugs.]  [cook.]
-jelly	jelly /dʒˈɛlɪ/Gallerte <fem>, Gallert <neut> [cook.]aus Säftenjelly /dʒˈɛlɪ/Gelee <neut> [cook.]süßer Aufstrich aus eingedicktem Fruchtsaftjelly /dʒˈɛlɪ/Götterspeise <fem>, Wackelpudding <masc>, Wackelpeter <masc> [ugs.]  [cook.]jelly /dʒˈɛlɪ/Qualle <fem>, Meduse <fem> [zool.]Medusajelly /dʒˈɛlɪ/
+jelly	jelly /dʒˈɛlɪ/Gallerte <fem>, Gallert <neut> [cook.]aus Säftenjelly /dʒˈɛlɪ/Gelee <neut> [cook.]süßer Aufstrich aus eingedicktem Fruchtsaftjelly /dʒˈɛlɪ/Götterspeise <fem>, Wackelpudding <masc>, Wackelpeter <masc> [ugs.]  [cook.]jelly /dʒˈɛlɪ/Qualle <fem>, Meduse <fem> [zool.]Medusajelly /dʒˈɛlɪ/jelly /dʒˈɛlɪ/farbige Vorsatzscheibe <fem>Filmjelly /dʒˈɛlɪ/ <v>gelieren <v, intr>
 jelly babies	jelly babies /dʒˈɛlɪ bˈeɪbiz/Gummibären <pl>, Gummibärchen <pl>
 jelly baby	jelly baby /dʒˈɛlɪ bˈeɪbi/Gummibär <masc>, Gummibärchen <neut> [cook.]
 jelly bean	jelly bean /dʒˈɛlɪ bˈiːn/Geleebohne <fem>
@@ -611,7 +611,7 @@ jerdons minivet	Jerdon's minivet /dʒˈɜːdən ˈɛs mˈɪnɪvɪt/Weißbauch-M
 jerdons starling	Jerdon's starling /dʒˈɜːdən ˈɛs stˈɑːlɪŋ/Burmastar <masc> [ornith.]
 jeremiad	jeremiad /dʒˈɛɹəmˌɪad/Klagelied <neut>, Jammerrede <fem> [lit.]jeremiad /dʒˈɛɹəmˌɪad/Jeremiade <fem>, biblisches Buch der Klagelieder [relig.]
 jeremiads	jeremiads /dʒˈɛɹəmˌɪadz/Klagelieder <pl>, Jammerreden <pl>
-jerk	jerk /dʒˈɜːk/Dummkopf <masc>, Schwachkopf <masc>, Schwachmat <masc>, Hohlkopf <masc>, Hohlbirne <fem>, Blödian <masc>, Esel <masc>, Hornochse <masc>, Dussel <masc> [Dt.] , Dämlack <masc> [Dt.] , Doofmann <masc> [Norddt.]  [Mittelwestdt.] , Döskopp <masc> [Norddt.]  [Mittelwestdt.] , Dösbattel <masc> [Norddt.]  [Mittelwestdt.] , Dämel <masc> [Norddt.]  [Mittelwestdt.] , Dämlack <masc> [Norddt.]  [Mittelostdt.] , Dummerjan <masc> [Norddt.]  [Mitteldt.] , Spacken <masc>, Dödel <neut> [Mitteldt.]  [BW] , Depp <masc> [Süddt.]  [Ös.]  [Schw.] , Dummian <masc> [Bayr.]  [Ös.] , Dodel <masc> [Ös.] , Dulle <masc> [Südostös.] , Wappler <masc> [Ös.] , Hiefler <masc> [Ös.] , Tubel <masc> [Schw.] , Dubel <masc> [Schw.] , Tschumpel <masc> [Schw.] , Lööli <masc> [Schw.] , Nullchecker <masc> [Jugendsprache] , Narr <masc> [geh.]  [veraltend] , Tor <masc> [poet.]  [obs.]  [pej.]jerk /dʒˈɜːk/Ruck <masc>, Sprung <masc>, Satz <masc>"with a jerk"  - mit einem Ruck, auf einmaljerk /dʒˈɜːk/Zuckung <fem> [med.]  [reflexartige]jerk /dʒˈɜːk/Zusammenzucken <neut>, Zusammenfahren <neut> [ugs.]  [med.]jerk /dʒˈɜːk/ <v>ruckeln, rucken, anrucken <v, intr>
+jerk	jerk /dʒˈɜːk/Dummkopf <masc>, Schwachkopf <masc>, Schwachmat <masc>, Hohlkopf <masc>, Hohlbirne <fem>, Blödian <masc>, Esel <masc>, Hornochse <masc>, Dussel <masc> [Dt.] , Dämlack <masc> [Dt.] , Doofmann <masc> [Norddt.]  [Mittelwestdt.] , Döskopp <masc> [Norddt.]  [Mittelwestdt.] , Dösbattel <masc> [Norddt.]  [Mittelwestdt.] , Dämel <masc> [Norddt.]  [Mittelwestdt.] , Dämlack <masc> [Norddt.]  [Mittelostdt.] , Dummerjan <masc> [Norddt.]  [Mitteldt.] , Spacken <masc>, Dödel <neut> [Mitteldt.]  [BW] , Depp <masc> [Süddt.]  [Ös.]  [Schw.] , Dummian <masc> [Bayr.]  [Ös.] , Dodel <masc> [Ös.] , Dulle <masc> [Südostös.] , Wappler <masc> [Ös.] , Hiefler <masc> [Ös.] , Tubel <masc> [Schw.] , Dubel <masc> [Schw.] , Tschumpel <masc> [Schw.] , Lööli <masc> [Schw.] , Nullchecker <masc> [Jugendsprache] , Narr <masc> [geh.]  [veraltend] , Tor <masc> [poet.]  [obs.]  [pej.]jerk /dʒˈɜːk/Ruck <masc>, Sprung <masc>, Satz <masc>"with a jerk"  - mit einem Ruck, auf einmaljerk /dʒˈɜːk/Zuckung <fem> [med.]  [reflexartige]jerk /dʒˈɜːk/Zusammenzucken <neut>, Zusammenfahren <neut> [ugs.]  [med.]jerk /dʒˈɜːk/ <v>ruckeln, rucken, anrucken <v, intr>jerk /dʒˈɜːk/ <v>ziehen [heftig] , stoßen, reißen, zerren <v, trans>jerk /dʒˈɜːk/ <v>zucken, zusammenzucken <v, intr>
 jerk load	jerk load /dʒˈɜːk lˈəʊd/Beschleunigungsänderung <fem>Raumfahrt
 jerk off	jerk off /dʒˈɜːk ˈɒf/als Mann masturbieren
 jerk sb around	jerk sb. around /dʒˈɜːk ˌɛsbˈiː ɐɹˈaʊnd/
@@ -672,7 +672,7 @@ jesus	Jesus! /dʒˈiːzəs/Mein Gott!
 jesus christ	Jesus Christ /dʒˈiːzəs kɹˈaɪst/ (JC /dʒˌeɪsˈiː/)Jesus Christus
 jesus christ lizard	Jesus Christ lizard /dʒˈiːzəs kɹˈaɪst lˈɪzəd/Stirnlappenbasilisk <masc>, JesusechseBasiliscus plumifrons
 jesus sandals	Jesus sandals /dʒˈiːzəs sˈandəlz/Jesuslatschen <pl>
-jet	jet /dʒˈɛt/Düse <fem> [aviat.]jet /dʒˈɛt/Gagat <masc, neut>, Gagatkohle <fem>, Jett <masc>, Schwarzer Bernstein [min.]jet /dʒˈɛt/Gusszapfen <masc>, Gießzapfen <masc>, Anguss <masc> [print]einer Letterjet /dʒˈɛt/schwarzer Marmorjet /dʒˈɛt/Strahl <masc>"jet of blood"  - Blutstrahl
+jet	jet /dʒˈɛt/Düse <fem> [aviat.]jet /dʒˈɛt/Gagat <masc, neut>, Gagatkohle <fem>, Jett <masc>, Schwarzer Bernstein [min.]jet /dʒˈɛt/Gusszapfen <masc>, Gießzapfen <masc>, Anguss <masc> [print]einer Letterjet /dʒˈɛt/schwarzer Marmorjet /dʒˈɛt/Strahl <masc>jet /dʒˈɛt/jet /dʒˈɛt/Strahlrohr <neut> [mach.]jet /dʒˈɛt/Strahltriebwerk <neut>jet /dʒˈɛt/ <v>ausstoßen <v, trans>jet /dʒˈɛt/ <v>jetten <v, intr>nach
 jet aircraft	jet aircraft /dʒˈɛt ˈeəkɹaft/Strahlflugzeug <neut>, Düsenflugzeug <neut>, Düsenflieger <masc> [ugs.] , Jet <masc> [ugs.]  [aviat.]jet aircraft /dʒˈɛt ˈeəkɹaft/Strahlflugzeuge <pl>, Düsenflugzeuge <pl>, Düsenflieger <pl>, Jeten <pl>
 jet antbird	jet antbird /dʒˈɛt ˈantbɜːd/Trauerameisenfänger <masc> [ornith.]
 jet barker	jet barker /dʒˈɛt bˈɑːkə/Gagatschäler <masc>, Strahlenrinder <masc>Papierherstellung
@@ -723,7 +723,7 @@ jetliner	jetliner /dʒˈɛtlaɪnə/Düsenverkehrsflugzeug <neut>jetliner /d�
 jeton	jeton /dʒˈɛtən/Spielmarke <fem>, Jeton <masc>
 jetons	jetons /dʒˈɛtənz/Spielmarken <pl>, Jetons <pl>
 jetpropelled	jet-propelled /dʒˈɛt pɹəpˈɛld/mit Düsenantrieb, düsengetrieben
-jets	jets /dʒˈɛts/Düsen <pl>jets /dʒˈɛts/Gusszapfen <pl>, Gießzapfen <pl>, Angüsse <pl>jets /dʒˈɛts/Strahlen <pl>jets /dʒˈɛts/Strahlflugzeuge <pl>, Düsenflugzeuge <pl>, Düsenflieger <pl>, Jeten <pl>jets /dʒˈɛts/Strahlrohre <pl>
+jets	jets /dʒˈɛts/Düsen <pl>jets /dʒˈɛts/Gusszapfen <pl>, Gießzapfen <pl>, Angüsse <pl>jets /dʒˈɛts/Strahlen <pl>jets /dʒˈɛts/Strahlflugzeuge <pl>, Düsenflugzeuge <pl>, Düsenflieger <pl>, Jeten <pl>jets /dʒˈɛts/Strahlrohre <pl>jets /dʒˈɛts/Strahltriebwerken <pl>
 jetsam	jetsam /dʒˈɛtsəm/Strandgut <neut>, Treibgut <neut> [naut.]von Schiffen, auf dem Meer"flotsam and jetsam"  - Ramsch, Krimskrams
 jetspray branch pipe	jet-spray branch pipe /dʒˈɛt spɹˈeɪ bɹˈantʃ pˈaɪp/Mehrzweckstrahlrohr <neut>Feuerwehr"jet-spray branch pipes"  - Mehrzweckstrahlrohre
 jetties	jetties /dʒˈɛtɪz/Anlegestege <pl>, Landungsstege <pl>jetties /dʒˈɛtɪz/Buhnen <pl>jetties /dʒˈɛtɪz/Fluggastbrücken <pl>, Passagierbrücken <pl>
@@ -810,7 +810,7 @@ jiffy bag	Jiffy bag /dʒˈɪfi bˈaɡ/
 jiffy reefing	jiffy reefing /dʒˈɪfi ɹˈiːfɪŋ/Patentreff <masc> [naut.]
 jiffy stand	jiffy stand /dʒˈɪfi stˈand/Motorrad; Fahrrad, Fahrradständer <masc>
 jiffy stands	jiffy stands /dʒˈɪfi stˈandz/Seitenständer <pl>, Kippständer <pl>, Fahrradständer <pl>
-jig	jig /dʒˈɪɡ/am Werkstück befestigte Aufspannvorrichtung <fem> [techn.]jig /dʒˈɪɡ/Breitfärbemaschine <fem>, Jigger <masc> [textil.]jig /dʒˈɪɡ/Einspannvorrichtung <fem> [techn.]jig /dʒˈɪɡ/Jig <masc>, lebhafter Volkstanzjig /dʒˈɪɡ/Montagegestell <neut> [techn.]
+jig	jig /dʒˈɪɡ/am Werkstück befestigte Aufspannvorrichtung <fem> [techn.]jig /dʒˈɪɡ/Breitfärbemaschine <fem>, Jigger <masc> [textil.]jig /dʒˈɪɡ/Einspannvorrichtung <fem> [techn.]jig /dʒˈɪɡ/Jig <masc>, lebhafter Volkstanzjig /dʒˈɪɡ/Montagegestell <neut> [techn.]jig /dʒˈɪɡ/ <v>herumhüpfen, wild tanzen <v, intr>jig /dʒˈɪɡ/Schüttelrutsche <fem>jig /dʒˈɪɡ/Setzkasten <masc> [min.]Aufbereitung
 jig boring	jig boring /dʒˈɪɡ bˈɔːɹɪŋ/Schablonenbohren <neut> [techn.]
 jig boring machine	jig boring machine /dʒˈɪɡ bˈɔːɹɪŋ məʃˈiːn/Koordinaten-Bohrmaschine <fem> [techn.]jig boring machine /dʒˈɪɡ bˈɔːɹɪŋ məʃˈiːn/Lehrenbohrwerk <neut> [techn.]"jig boring machines"  - Lehrenbohrwerkejig boring machine /dʒˈɪɡ bˈɔːɹɪŋ məʃˈiːn/Vorrichtungsbohrmaschine <fem> [techn.]"jig boring machines"  - Vorrichtungsbohrmaschinen
 jig brow	jig brow /dʒˈɪɡ bɹˈaʊ/Bremsberg <masc> [min.]
@@ -820,7 +820,7 @@ jig saws	jig saws /dʒˈɪɡ sˈɔːz/Dekupiersägen <pl>
 jig welding	jig welding /dʒˈɪɡ wˈɛldɪŋ/Einschweißen <neut> [techn.]in Folien zwischen Heizbacken
 jigback ropeway	jigback ropeway /dʒˈɪɡbak ɹˈəʊpweɪ/Pendelseilbahn <fem>, Pendelbahn <fem>
 jigged	jigged /dʒˈɪɡd/herumgehüpft, wild getanzt
-jigger	jigger /dʒˈɪɡə/jigger /dʒˈɪɡə/Aufsetzform <fem>Töpfereijigger /dʒˈɪɡə/Bock <masc>, Brücke <fem>Auflage für den Billiardstockjigger /dʒˈɪɡə/Breitfärbemaschine <fem>, Jigger <masc> [textil.]jigger /dʒˈɪɡə/Bahn
+jigger	jigger /dʒˈɪɡə/jigger /dʒˈɪɡə/Aufsetzform <fem>Töpfereijigger /dʒˈɪɡə/Bock <masc>, Brücke <fem>Auflage für den Billiardstockjigger /dʒˈɪɡə/Breitfärbemaschine <fem>, Jigger <masc> [textil.]jigger /dʒˈɪɡə/Bahnjigger /dʒˈɪɡə/Gläschen Schnaps <neut>, Schnapserl <neut> [Bayr.]  [Ös.] , Stamperl <neut> [Bayr.]  [Ös.]klein, Buderl <neut> [Ös.]jigger /dʒˈɪɡə/Schnapsglas <neut>, Stamperl <neut> [Bayr.]  [Ös.]klein, Buderl <neut> [Ös.]jigger /dʒˈɪɡə/Siebsetzmaschine <fem>, Setzapparat <masc> [min.]jigger /dʒˈɪɡə/Schüttelrutsche <fem>
 jigger flea	jigger flea /dʒˈɪɡə flˈiː/Sandfloh <masc> [zool.]Sarcopsylla penetrans
 jigger fleas	jigger fleas /dʒˈɪɡə flˈiːz/Sandflöhe <pl>
 jigger mast	jigger mast /dʒˈɪɡə mˈast/Besanmast <masc>, Besan <masc> [naut.]hinterster Mast bei einem Segelschiff
@@ -831,7 +831,7 @@ jigger sth	jigger sth. /dʒˈɪɡəɹ ˌɛstˌiːˈeɪtʃ/etw. hinbiegen, ummod
 jigger with sth	jigger with sth. /dʒˈɪɡə wɪð ˌɛstˌiːˈeɪtʃ/etw. hinbiegen, ummodeln, deichseln, drehen <v, trans> [ugs.]
 jiggered	jiggered /dʒˈɪɡəd/"be completely jiggered"  - fix und fertig seinjiggered /dʒˈɪɡəd/hingebogen, umgemodelt, gedeichselt, gedreht
 jiggering	jiggering /dʒˈɪɡəɹɪŋ/Drehen <neut>jiggering /dʒˈɪɡəɹɪŋ/hinbiegend, ummodelnd, deichselnd, drehend
-jiggers	jiggers /dʒˈɪɡəz/Ankopplungsspulen <pl>, Kopplungsspulen <pl>, Koppelspulen <pl>jiggers /dʒˈɪɡəz/Aufsetzformen <pl>jiggers /dʒˈɪɡəz/Böcke <pl>, Brücken <pl>jiggers /dʒˈɪɡəz/Breitfärbemaschinen <pl>, Jigger <pl>jiggers /dʒˈɪɡəz/
+jiggers	jiggers /dʒˈɪɡəz/Ankopplungsspulen <pl>, Kopplungsspulen <pl>, Koppelspulen <pl>jiggers /dʒˈɪɡəz/Aufsetzformen <pl>jiggers /dʒˈɪɡəz/Böcke <pl>, Brücken <pl>jiggers /dʒˈɪɡəz/Breitfärbemaschinen <pl>, Jigger <pl>jiggers /dʒˈɪɡəz/jiggers /dʒˈɪɡəz/Schnapsgläser <pl>, Stamperl <pl>, Buderl <pl>jiggers /dʒˈɪɡəz/Siebsetzmaschinen <pl>, Setzapparate <pl>
 jigging	jigging /dʒˈɪɡɪŋ/herumhüpfend, wild tanzendjigging /dʒˈɪɡɪŋ/hüpfend <adj>
 jigging chute	jigging chute /dʒˈɪɡɪŋ ʃˈuːt/Schüttelrutsche <fem>
 jigging conveyor	jigging conveyor /dʒˈɪɡɪŋ kənvˈeɪə/Schüttelrutsche <fem>
@@ -916,7 +916,7 @@ jnco	junior NCO /dʒˈuːnjəɹ ˌɛnsˌiːˈəʊ/ (JNCO /dʒˌeɪˌɛnsˌiːˈ�
 jnd	just noticeable difference /dʒˈʌst nˈəʊtɪsəbəl dˈɪfɹəns/ (JND /dʒˌeɪˌɛndˈiː/)Wahrnehmungsschwelle <fem> [phys.]
 jnr	junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr. /dʒˌeɪˌɛnˈɑː/, ) (Jr. /dʒˌeɪˈɑː/)der Jüngered. J.,  /dˈiː dʒˈeɪ/"He's four years my junior."  - Er ist vier Jahre jünger als ich.junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr /dʒˌeɪˌɛnˈɑː/, ) (Jr /dʒˌeɪˈɑː/)juniorjr.,  /dʒˌeɪˈɑː/ jun.,  /dʒˈʌn/
 joan of arc	Joan of Arc /dʒˈəʊn ɒv ˈɑːk/Jeanne d'Arc, die Jungfrau von Orléans [hist.]französische Nationalheldin
-job	job /dʒˈɒb/Arbeit <fem>, Beruf <masc>, Tätigkeit <fem>"a never-ending job"  - Arbeit ohne Endejob /dʒˈɒb/Arbeit <fem>, Auftrag <masc>, Aufgabe <fem>"an uphill job"  - eine schwierige Aufgabejob /dʒˈɒb/Arbeitsauftrag <masc>, Auftrag <masc> [comp.]item of work done by a computerjob /dʒˈɒb/Arbeitsstelle <fem>, Arbeitsplatz <masc>, Arbeit <fem>, Stelle <fem>, Posten <masc>, Anstellung <fem>, Stellung <fem> [veraltend]"accept a job"  - eine Stelle / Arbeit annehmenjob /dʒˈɒb/Einbruch, Überfall
+job	job /dʒˈɒb/Arbeit <fem>, Beruf <masc>, Tätigkeit <fem>"a never-ending job"  - Arbeit ohne Endejob /dʒˈɒb/Arbeit <fem>, Auftrag <masc>, Aufgabe <fem>"an uphill job"  - eine schwierige Aufgabejob /dʒˈɒb/Arbeitsauftrag <masc>, Auftrag <masc> [comp.]item of work done by a computerjob /dʒˈɒb/Arbeitsstelle <fem>, Arbeitsplatz <masc>, Arbeit <fem>, Stelle <fem>, Posten <masc>, Anstellung <fem>, Stellung <fem> [veraltend]"accept a job"  - eine Stelle / Arbeit annehmenjob /dʒˈɒb/Einbruch, Überfalljob /dʒˈɒb/Metier <neut>, Arbeitsgebiet <neut>, Arbeitsfeld <neut>, Betätigungsfeld <neut>, Tätigkeit <fem>, Profession <fem> [veraltend]
 job accounting	job accounting /dʒˈɒb ɐkˈaʊntɪŋ/Auftragsabrechnung <fem>
 job ad	job ad /dʒˈɒb ˈad/in einer Zeitung usw.
 job ads	job ads /dʒˈɒb ˈadz/Stellenanzeigen <pl>, Stellenannoncen <pl>
@@ -1105,7 +1105,7 @@ joe blow	Joe Blow /dʒˈəʊ blˈəʊ/PlatzhalternameJoe Blow /dʒˈəʊ bl�
 joe public	Joe Public /dʒˈəʊ pˈʌblɪk/Max MustermannPlatzhalternameJoe Public /dʒˈəʊ pˈʌblɪk/
 joe schmo	Joe Schmo /dʒˈəʊ ʃmˈəʊ/
 joey	joey /dʒˈəʊi/
-jog	jog /dʒˈɒɡ/Ausklinkung <fem>, Einschnitt <masc> [techn.]jog /dʒˈɒɡ/Rütteln <neut>, leichter Stoßjog /dʒˈɒɡ/Trab <masc>, Trott <masc>jog /dʒˈɒɡ/ <v>joggen, Dauerlauf machen <v, intr> [sport]jog /dʒˈɒɡ/ <v>rütteln, schubsen, stoßen <v, trans>
+jog	jog /dʒˈɒɡ/Ausklinkung <fem>, Einschnitt <masc> [techn.]jog /dʒˈɒɡ/Rütteln <neut>, leichter Stoßjog /dʒˈɒɡ/Trab <masc>, Trott <masc>jog /dʒˈɒɡ/ <v>joggen, Dauerlauf machen <v, intr> [sport]jog /dʒˈɒɡ/ <v>rütteln, schubsen, stoßen <v, trans>jog /dʒˈɒɡ/ <v>trotten, mühsam gehen <v, intr>
 jog on	jog on /dʒˈɒɡ ˈɒn/dahintrotten <v, intr>Jog on! /dʒˈɒɡ ˈɒn/
 jog trot	jog trot /dʒˈɒɡ tɹˈɒt/Schlendrian <masc>jog trot /dʒˈɒɡ tɹˈɒt/gleichmäßiger Trab
 jog trots	jog trots /dʒˈɒɡ tɹˈɒts/Schlendriane <pl>
@@ -1157,7 +1157,7 @@ johnson grass	Johnson grass /dʒˈɒnsən ɡɹˈas/Wilde MohrenhirseSorghum ha
 johnson noise	Johnson noise /dʒˈɒnsən nˈɔɪz/Wärmerauschen <neut>, Temperaturrauschen <neut>, thermisches Zufallsrauschen <neut>, thermisches Rauschen <neut>, Widerstandsrauschen <neut>, Nyquist-Rauschen <neut>
 johnstones lorikeet	Johnstone's lorikeet /dʒˈɒnstəʊn ˈɛs lˈɔːɹɪkˌiːt/Mindanaolori <masc> [ornith.]
 joie de vivre	joie de vivre /ʒwˈɑː də vˈiːvɹə/Lebensfreude <fem> [psych.]
-join	join /dʒˈɔɪn/Aggregat <neut> [phil.]Verbindung von Elementenjoin /dʒˈɔɪn/Verbindungsstelle <fem>, Verbindung <fem>, Übergang <masc> [constr.]  [techn.]"the join of lid and box"  - die Verbindung von Deckel und Behälterjoin /dʒˈɔɪn/Vereinigungsmenge <fem>, Vereinigung <fem> [math.]Mengenlehrejoin /dʒˈɔɪn/ <v>eintreten [in eine Organisation] , beitreten <v, intr> [einer Organisation]an organisation"join a party"  - einer Partei beitretenjoin /dʒˈɔɪn/ <v>etw. gemeinsam tun, sich zu etw. zusammenschließen <v, intr> [soc.]"join together in associations"  - sich zu Verbänden zusammenschließen
+join	join /dʒˈɔɪn/Aggregat <neut> [phil.]Verbindung von Elementenjoin /dʒˈɔɪn/Verbindungsstelle <fem>, Verbindung <fem>, Übergang <masc> [constr.]  [techn.]"the join of lid and box"  - die Verbindung von Deckel und Behälterjoin /dʒˈɔɪn/Vereinigungsmenge <fem>, Vereinigung <fem> [math.]Mengenlehrejoin /dʒˈɔɪn/ <v>eintreten [in eine Organisation] , beitreten <v, intr> [einer Organisation]an organisation"join a party"  - einer Partei beitretenjoin /dʒˈɔɪn/ <v>etw. gemeinsam tun, sich zu etw. zusammenschließen <v, intr> [soc.]join /dʒˈɔɪn/relationaler Verbund <masc> [comp.]in einer Datenbankjoin /dʒˈɔɪn/ <v>verbinden, zusammenführen, kombinieren <v, trans>mitjoin /dʒˈɔɪn/ <v>zusammenführen, zusammentreffen, aufeinandertreffen <v, intr> [geogr.]Dinge
 join forces	join forces /dʒˈɔɪn fˈɔːsɪz/gemeinsame Anstrengungen unternehmen, seine Kräfte bündelnum etw. zu tunjoin forces /dʒˈɔɪn fˈɔːsɪz/sich zusammenschließen <v, refl>"join forces with sb."  - sich mit jdm. zusammenschließen, sich mit jdm. verbündenjoin forces /dʒˈɔɪn fˈɔːsɪz/sich mit jdm. zusammentun, mit jdm. eine Kooperation eingehen <v, trans> [soc.]
 join in	join in /dʒˈɔɪn ˈɪn/dazustoßen <v, intr>, sich dazugesellen <v, refl>with the group etc.join in /dʒˈɔɪn ˈɪn/sich einschalten <v, refl>"join in (on) a conversation"  - sich in ein Gespräch einschalten
 join in sth	join in sth. /dʒˈɔɪn ɪn ˌɛstˌiːˈeɪtʃ/sich an etw. beteiligen, an etw. (aktiv) teilnehmen, bei etw. mitmachen <v, intr> [soc.]
@@ -1172,7 +1172,7 @@ join two elements	join two elements /dʒˈɔɪn tˈuː ˈɛlɪmənts/zwei Eleme
 join up	join up /dʒˈɔɪn ˈʌp/aufschließen <v, intr> [aviat.]  [mil.]zum Verbandjoin up /dʒˈɔɪn ˈʌp/eingezogen werden, einrücken <v, intr> [mil.]join up /dʒˈɔɪn ˈʌp/zusammenführen, zusammentreffen, aufeinandertreffen <v, intr> [geogr.]Dinge"The two paths eventually join up (with each other)."  - Die zwei Wege führen schließlich zusammen.join up /dʒˈɔɪn ˈʌp/sich (mit jdm.) zusammentun, zusammenarbeiten [mit jdm.] , zusammenspannen <v, intr> [Schw.]  [soc.]
 joinder of actions	joinder of actions /dʒˈɔɪndəɹ ɒv ˈakʃənz/Klageverbindung <fem>, Klagehäufung <fem>, Klagsverbindung <fem> [Ös.] , Klagshäufung <fem> [Ös.]  [jur.]
 joinder of parties	joinder of parties /dʒˈɔɪndəɹ ɒv pˈɑːtiz/subjektive Klagehäufung"misjoinder of parties"  - unzulässige subjektive Klagehäufung
-joined	joined /dʒˈɔɪnd/sich angeschlossen, sich gesellt, gegangen, sich gesetzt"I joined my sister in the kitchen."  - Ich ging zu meiner Schwester in die Küche.joined /dʒˈɔɪnd/sich beteiligt, teilgenommen, mitgemachtjoined /dʒˈɔɪnd/beteiligte sich, nahm teil, machte mitjoined /dʒˈɔɪnd/eingetreten, beigetretenjoined /dʒˈɔɪnd/trat ein, trat bei
+joined	joined /dʒˈɔɪnd/sich angeschlossen, sich gesellt, gegangen, sich gesetzt"I joined my sister in the kitchen."  - Ich ging zu meiner Schwester in die Küche.joined /dʒˈɔɪnd/sich beteiligt, teilgenommen, mitgemachtjoined /dʒˈɔɪnd/beteiligte sich, nahm teil, machte mitjoined /dʒˈɔɪnd/eingetreten, beigetretenjoined /dʒˈɔɪnd/trat ein, trat beijoined /dʒˈɔɪnd/gemeinsam getan, sich zu zusammengeschlossenjoined /dʒˈɔɪnd/gekoppelt, verkoppeltjoined /dʒˈɔɪnd/koppelte, verkoppeltejoined /dʒˈɔɪnd/verbunden, zusammengeführt, kombiniertjoined /dʒˈɔɪnd/verband, führte zusammen, kombiniertejoined /dʒˈɔɪnd/zusammengeführt, zusammengetroffen, aufeinandergetroffenjoined /dʒˈɔɪnd/zusammengesetzt, zusammengefügt, aneinandergefügt, aneinander befestigt, miteinander verbunden
 joined forces	joined forces /dʒˈɔɪnd fˈɔːsɪz/sich zusammengeschlossenjoined forces /dʒˈɔɪnd fˈɔːsɪz/schloss sich zusammenjoined forces /dʒˈɔɪnd fˈɔːsɪz/zusammengetan, mit eine Kooperation eingegangen
 joined in	joined in /dʒˈɔɪnd ˈɪn/dazugestoßen, sich dazugeselltjoined in /dʒˈɔɪnd ˈɪn/sich eingeschaltet
 joined in marriage	joined in marriage /dʒˈɔɪnd ɪn mˈaɹɪdʒ/getraut
@@ -1185,7 +1185,7 @@ joineries	joineries /dʒˈɔɪnəɹiz/Tischlerarbeiten <pl>
 joiners	joiners /dʒˈɔɪnəz/Bautischler <pl>, Bauschreiner <pl>, Zimmerleute <pl>, Zimmerer <pl>, Holzarbeiter <pl>joiners /dʒˈɔɪnəz/Möbeltischler <pl>, Möbeltischlerinnen <pl>, Möbelschreiner <pl>, Möbelschreinerinnen <pl>, Möbelbauer <pl>
 joiners bench	joiner's bench /dʒˈɔɪnəɹ ˈɛs bˈɛntʃ/Hobelbank <fem>Tischlerei"joiner's benches"  - Hobelbänke
 joinery	joinery /dʒˈɔɪnəɹi/am Bau
-joining	joining /dʒˈɔɪnɪŋ/Beitritt <masc>joining /dʒˈɔɪnɪŋ/Fügen <neut>joining /dʒˈɔɪnɪŋ/Verbindungsstelle <fem>, Übertritt <masc>joining /dʒˈɔɪnɪŋ/sich anschließend, sich gesellend, gehend, sich setzendjoining /dʒˈɔɪnɪŋ/sich beteiligend, teilnehmend, mitmachend
+joining	joining /dʒˈɔɪnɪŋ/Beitritt <masc>joining /dʒˈɔɪnɪŋ/Fügen <neut>joining /dʒˈɔɪnɪŋ/Verbindungsstelle <fem>, Übertritt <masc>joining /dʒˈɔɪnɪŋ/sich anschließend, sich gesellend, gehend, sich setzendjoining /dʒˈɔɪnɪŋ/sich beteiligend, teilnehmend, mitmachendjoining /dʒˈɔɪnɪŋ/eintretend, beitretendjoining /dʒˈɔɪnɪŋ/gemeinsam tuend, sich zu zusammenschließendjoining /dʒˈɔɪnɪŋ/koppelnd, verkoppelndjoining /dʒˈɔɪnɪŋ/verbindend, zusammenführend, kombinierendjoining /dʒˈɔɪnɪŋ/zusammenführend, zusammentreffend, aufeinandertreffendjoining /dʒˈɔɪnɪŋ/zusammensetzend, zusammenfügend, aneinanderfügend, aneinander befestigend, miteinander verbindend
 joining forces	joining forces /dʒˈɔɪnɪŋ fˈɔːsɪz/sich zusammenschließendjoining forces /dʒˈɔɪnɪŋ fˈɔːsɪz/zusammentuend, mit eine Kooperation eingehend
 joining in	joining in /dʒˈɔɪnɪŋ ˈɪn/dazustoßend, sich dazugesellendjoining in /dʒˈɔɪnɪŋ ˈɪn/sich einschaltend
 joining in marriage	joining in marriage /dʒˈɔɪnɪŋ ɪn mˈaɹɪdʒ/trauend
@@ -1200,10 +1200,10 @@ joining technology	joining technology /dʒˈɔɪnɪŋ tɛknˈɒlədʒi/Fügetec
 joining together	joining together /dʒˈɔɪnɪŋ təɡˈɛðə/gemeinsam tuend, sich zu zusammenschließendjoining together /dʒˈɔɪnɪŋ təɡˈɛðə/zusammenführend, zusammentreffend, aufeinandertreffendjoining together /dʒˈɔɪnɪŋ təɡˈɛðə/sich zusammenschließend
 joining up	joining up /dʒˈɔɪnɪŋ ˈʌp/zusammenführend, zusammentreffend, aufeinandertreffendjoining up /dʒˈɔɪnɪŋ ˈʌp/sich zusammentuend, zusammenarbeitend, zusammenspannend
 joinings	joinings /dʒˈɔɪnɪŋz/Verbindungsstellen <pl>, Übertritte <pl>
-joins	joins /dʒˈɔɪnz/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>joins /dʒˈɔɪnz/Vereinigungsmengen <pl>, Vereinigungen <pl>joins /dʒˈɔɪnz/beteiligt sich, nimmt teil, macht mitjoins /dʒˈɔɪnz/tritt ein, tritt beijoins /dʒˈɔɪnz/koppelt, verkoppelt
+joins	joins /dʒˈɔɪnz/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>joins /dʒˈɔɪnz/Vereinigungsmengen <pl>, Vereinigungen <pl>joins /dʒˈɔɪnz/beteiligt sich, nimmt teil, macht mitjoins /dʒˈɔɪnz/tritt ein, tritt beijoins /dʒˈɔɪnz/koppelt, verkoppeltjoins /dʒˈɔɪnz/verbindet, führt zusammen, kombiniert
 joins forces	joins forces /dʒˈɔɪnz fˈɔːsɪz/schließt sich zusammen
 joins together	joins together /dʒˈɔɪnz təɡˈɛðə/schließt sich zusammen
-joint	joint /dʒˈɔɪnt/Fuge <fem>, Spalt <masc> [constr.]zwischen zwei Bauteilen"gap at the joint"  - Stoßfugejoint /dʒˈɔɪnt/Gelenk <neut> [techn.]joint /dʒˈɔɪnt/Gelenk <neut> [anat.]joint /dʒˈɔɪnt/Joint <masc> [slang]Haschischzigarettejoint /dʒˈɔɪnt/
+joint	joint /dʒˈɔɪnt/Fuge <fem>, Spalt <masc> [constr.]zwischen zwei Bauteilen"gap at the joint"  - Stoßfugejoint /dʒˈɔɪnt/Gelenk <neut> [techn.]joint /dʒˈɔɪnt/Gelenk <neut> [anat.]joint /dʒˈɔɪnt/Joint <masc> [slang]Haschischzigarettejoint /dʒˈɔɪnt/joint /dʒˈɔɪnt/Kluft <fem>, Spalte <fem> [geol.]joint /dʒˈɔɪnt/Laden <masc>, Bude <fem> [ugs.]Speise- oder Vergnügungslokaljoint /dʒˈɔɪnt/Mit-…, Neben-…, zur gesamten Hand [jur.]joint /dʒˈɔɪnt/Trennstelle <fem>, Trennfuge <fem>, Stoßstelle <fem>joint /dʒˈɔɪnt/Verbindung <fem> [techn.]joint /dʒˈɔɪnt/Verbindungsstelle <fem>, Verbindung <fem>, Übergang <masc> [constr.]  [techn.]joint /dʒˈɔɪnt/Verbindungsstoß <masc>joint /dʒˈɔɪnt/ <v>abrichten <v, trans>Brettkantejoint /dʒˈɔɪnt/ <v>ausfugen <v, trans>joint /dʒˈɔɪnt/gemeinsam, gemeinschaftlich <adj>joint /dʒˈɔɪnt/zusammenhängend, verbunden <adj> [techn.]
 joint account	joint account /dʒˈɔɪnt ɐkˈaʊnt/Gemeinschaftskonto <neut> [fin.]joint account /dʒˈɔɪnt ɐkˈaʊnt/A-metà-Konto <neut>, Konto a metàoft fälschlich: Metakonto
 joint account holder	joint account holder /dʒˈɔɪnt ɐkˈaʊnt hˈəʊldə/Kontomitinhaber <masc>, Kontomitinhaberin <fem> [fin.]"joint account holders"  - Kontomitinhaber, Kontomitinhaberinnen
 joint accounts	joint accounts /dʒˈɔɪnt ɐkˈaʊnts/Gemeinschaftskonten <pl>
@@ -1351,7 +1351,7 @@ jointly owned property	jointly owned property /dʒˈɔɪntli ˈəʊnd pɹˈɒpə
 jointly responsible	jointly responsible /dʒˈɔɪntli ɹɪspˈɒnsɪbəl/mitverantwortlich <adj>
 jointly with	jointly with /dʒˈɔɪntli wɪð/in Gemeinschaft mit, im Verein mit
 jointpine	joint-pine /dʒˈɔɪnt pˈaɪn/Meerträubel <neut>, Meerwegetritt <masc> [bot.]Ephedra
-joints	joints /dʒˈɔɪnts/Fugen <pl>, Spalten <pl>"the joints of the pipes"  - die Fugen der Rohrejoints /dʒˈɔɪnts/Gelenke <pl>joints /dʒˈɔɪnts/Kaschemmen <pl>joints /dʒˈɔɪnts/Klüfte <pl>, Spalten <pl>joints /dʒˈɔɪnts/Trennstellen <pl>, Trennfugen <pl>, Stoßstellen <pl>
+joints	joints /dʒˈɔɪnts/Fugen <pl>, Spalten <pl>"the joints of the pipes"  - die Fugen der Rohrejoints /dʒˈɔɪnts/Gelenke <pl>joints /dʒˈɔɪnts/Kaschemmen <pl>joints /dʒˈɔɪnts/Klüfte <pl>, Spalten <pl>joints /dʒˈɔɪnts/Trennstellen <pl>, Trennfugen <pl>, Stoßstellen <pl>joints /dʒˈɔɪnts/Verbindungen <pl>joints /dʒˈɔɪnts/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>joints /dʒˈɔɪnts/Verbindungsstöße <pl>joints /dʒˈɔɪnts/fugt aus
 joints and fastenings	joints and fastenings /dʒˈɔɪnts and fˈasənɪŋz/Verbindungsmittel <pl> [techn.]
 jointservice	joint-service /dʒˈɔɪnt sˈɜːvɪs/ (JS /dʒˌeɪˈɛs/)teilstreitkräftegemeinsam <adj> [mil.]
 jointstock companies	joint-stock companies /dʒˈɔɪnt stˈɒk kˈʌmpəniz/Aktiengesellschaften <pl>
@@ -1457,7 +1457,7 @@ jounced	jounced /dʒˈaʊnst/gerütteltjounced /dʒˈaʊnst/rüttelte
 jounces	jounces /dʒˈaʊnsɪz/rüttelt
 jouncing	jouncing /dʒˈaʊnsɪŋ/rüttelnd
 jour	journal /dʒˈɜːnəl/ (jour. /ʒˈʊə/)Zeitschrift <fem>, Magazin <neut>
-journal	journal /dʒˈɜːnəl/Journal <neut>journal /dʒˈɜːnəl/Lagerzapfen <masc>, Tragezapfen <masc>, Antriebszapfen <masc> [techn.]"journal of an axle"  - Achszapfenjournal /dʒˈɜːnəl/Lagerzapfen <masc> [techn.]journal /dʒˈɜːnəl/Protokoll <neut> [comp.]journal /dʒˈɜːnəl/Tageblatt <neut>, Zeitschrift <fem>, Tagebuch <neut>
+journal	journal /dʒˈɜːnəl/Journal <neut>journal /dʒˈɜːnəl/Lagerzapfen <masc>, Tragezapfen <masc>, Antriebszapfen <masc> [techn.]"journal of an axle"  - Achszapfenjournal /dʒˈɜːnəl/Lagerzapfen <masc> [techn.]journal /dʒˈɜːnəl/Protokoll <neut> [comp.]journal /dʒˈɜːnəl/Tageblatt <neut>, Zeitschrift <fem>, Tagebuch <neut>journal /dʒˈɜːnəl/Tagebuch <neut>, Logbuch <neut>, Bordbuch <neut>journal /dʒˈɜːnəl/ (jour. /ʒˈʊə/)Zeitschrift <fem>, Magazin <neut>
 journal bearing	journal bearing /dʒˈɜːnəl bˈeəɹɪŋ/Zapfenlager <neut>, Traglager <neut>, Antriebslager <neut> [techn.]
 journal bearings	journal bearings /dʒˈɜːnəl bˈeəɹɪŋz/Zapfenlager <pl>, Traglager <pl>, Antriebslager <pl>
 journal of	journal of … /dʒˈɜːnəl ɒv/Verbandszeitschrift <fem>, Vereinsmagazin <neut>
@@ -1474,7 +1474,7 @@ journalistic writing	journalistic writing /dʒˌɜːnəlˈɪstɪk ɹˈaɪtɪŋ/
 journalistically	journalistically /dʒˌɜːnəlˈɪstɪkli/journalistisch <adv>journalistically /dʒˌɜːnəlˈɪstɪkli/publizistisch <adv>
 journalists	journalists /dʒˈɜːnəlˌɪsts/Journalisten <pl>, Journalistinnen <pl>
 journalize	journalize /dʒˈɜːnəlˌaɪz/ <v>
-journals	journals /dʒˈɜːnəlz/Journale <pl>journals /dʒˈɜːnəlz/Lagerzapfen <pl>, Tragezapfen <pl>, Antriebszapfen <pl>journals /dʒˈɜːnəlz/Lagerzapfen <pl>journals /dʒˈɜːnəlz/Protokolle <pl>journals /dʒˈɜːnəlz/Tageblätter <pl>, Zeitschriften <pl>, Tagebücher <pl>
+journals	journals /dʒˈɜːnəlz/Journale <pl>journals /dʒˈɜːnəlz/Lagerzapfen <pl>, Tragezapfen <pl>, Antriebszapfen <pl>journals /dʒˈɜːnəlz/Lagerzapfen <pl>journals /dʒˈɜːnəlz/Protokolle <pl>journals /dʒˈɜːnəlz/Tageblätter <pl>, Zeitschriften <pl>, Tagebücher <pl>journals /dʒˈɜːnəlz/Tagebücher <pl>, Logbücher <pl>, Bordbücher <pl>journals /dʒˈɜːnəlz/Zeitschriften <pl>, Magazine <pl>
 journals of	journals of … /dʒˈɜːnəlz ɒv/Verbandszeitschriften <pl>, Vereinsmagazine <pl>
 journey	journey /dʒˈɜːni/"on the journey to and from work"  - auf der Fahrt von und zur Arbeitjourney /dʒˈɜːni/Anreise <fem>, Reise <fem>in eine Richtung bzw. als Reisegeschehen"our first journey to China"  - unsere erste Chinareise, unsere erste Reise nach Chinajourney /dʒˈɜːni/ <v>reisen <v, trans>
 journey back	journey back /dʒˈɜːni bˈak/Rückreise <fem>, Heimreise <fem> [transp.]"on the journey back"  - auf der Rückreise, auf der Heimreise
@@ -1761,7 +1761,7 @@ jumbo shrimp	jumbo shrimp /dʒˈʌmbəʊ ʃɹˈɪmp/große Krabbe
 jumbos	jumbos /dʒˈʌmbəʊz/Großraumflugzeuge <pl>, Jumbojets <pl>
 jumbotron	jumbotron /dʒˈʌmbətɹˌɒn/bei Veranstaltungen
 jumbotrons	jumbotrons /dʒˈʌmbətɹˌɒnz/Großbildleinwände <pl>, Großleinwände <pl>, Großbildschirme <pl>
-jump	jump /dʒˈʌmp/Absprung <masc>jump /dʒˈʌmp/Fallschirmabsprung <masc>, Absprung <masc> [aviat.]jump /dʒˈʌmp/Sprung <masc>"do a small jump"  - einen kleinen Sprung machenjump /dʒˈʌmp/ <v>einen Sprung machen"do a small jump"  - einen kleinen Sprung machenjump /dʒˈʌmp/Sprung <masc> [comp.]
+jump	jump /dʒˈʌmp/Absprung <masc>jump /dʒˈʌmp/Fallschirmabsprung <masc>, Absprung <masc> [aviat.]jump /dʒˈʌmp/Sprung <masc>"do a small jump"  - einen kleinen Sprung machenjump /dʒˈʌmp/ <v>einen Sprung machen"do a small jump"  - einen kleinen Sprung machenjump /dʒˈʌmp/Sprung <masc> [comp.]jump /dʒˈʌmp/Sprung <masc> [sport]Fechtenjump /dʒˈʌmp/Starthilfe <fem> [auto]mittels Starthilfekabel oder Anschiebenjump /dʒˈʌmp/Verzweigung <fem> [comp.]jump /dʒˈʌmp/Zuckung <fem> [med.]  [reflexartige]jump /dʒˈʌmp/ <v>hopsen <v, intr>jump /dʒˈʌmp/ <v>springen <v, intr> [sport]jump /dʒˈʌmp/ <v>zusammenzucken <v, intr>
 jump address	jump address /dʒˈʌmp ɐdɹˈɛs/Sprungadresse <fem> [comp.]
 jump addresses	jump addresses /dʒˈʌmp ɐdɹˈɛsɪz/Sprungadressen <pl>
 jump bail	jump bail /dʒˈʌmp bˈeɪl/die Kaution verfallen lassen
@@ -1828,13 +1828,13 @@ jumped round	jumped round /dʒˈʌmpt ɹˈaʊnd/umgesprungenjumped round /d�
 jumped the queue	jumped the queue /dʒˈʌmpt ðə kjˈuː/sich vorgedrängelt
 jumped the rails	jumped the rails /dʒˈʌmpt ðə ɹˈeɪlz/entgleist"jumped the rails"  - entgleiste
 jumped up	jumped up /dʒˈʌmpt ˈʌp/aufgesprungen, hochgesprungenjumped up /dʒˈʌmpt ˈʌp/sprang auf, sprang hochjumped up /dʒˈʌmpt ˈʌp/hochgeschnelltjumped up /dʒˈʌmpt ˈʌp/schnellte hoch
-jumper	jumper /dʒˈʌmpə/Atlantischer Weißseitendelfin <masc>, Nordischer Delfin <masc>, Springer <masc> [zool.]Lagenorhynchus acutusjumper /dʒˈʌmpə/Bohreisen <neut>, Stoßbohrer <masc>, Bohrer <masc> [constr.]  [min.]jumper /dʒˈʌmpə/Dübellochbohrer <masc> [techn.]drill bit for dowel holesjumper /dʒˈʌmpə/Kurzschlussbrücke <fem> [electr.]jumper /dʒˈʌmpə/"roll-neck(ed) jumper"  - Rollkragenpullover, Rollkragenpulli, Rolli
+jumper	jumper /dʒˈʌmpə/Atlantischer Weißseitendelfin <masc>, Nordischer Delfin <masc>, Springer <masc> [zool.]Lagenorhynchus acutusjumper /dʒˈʌmpə/Bohreisen <neut>, Stoßbohrer <masc>, Bohrer <masc> [constr.]  [min.]jumper /dʒˈʌmpə/Dübellochbohrer <masc> [techn.]drill bit for dowel holesjumper /dʒˈʌmpə/Kurzschlussbrücke <fem> [electr.]jumper /dʒˈʌmpə/jumper /dʒˈʌmpə/Springer <masc>, Springerin <fem>jumper /dʒˈʌmpə/Springpferd <neut>jumper /dʒˈʌmpə/Starthilfekabel <neut>, Überbrückungskabel <neut> [auto]jumper /dʒˈʌmpə/Steckbrücke <fem>, Drahtbrücke <fem>, Jumper <masc> [comp.]  [electr.]jumper /dʒˈʌmpə/Überbrückungsdraht <masc>, Überbrückungsleiter <masc>, Überbrückung <fem>, Überbrücker <masc> [ugs.]  [electr.]wirejumper /dʒˈʌmpə/Verbindungskabel zwischen TriebwagenBahn
 jumper bar	jumper bar /dʒˈʌmpə bˈɑː/Bohreisen <neut>, Stoßbohrer <masc>, Bohrer <masc> [constr.]  [min.]
 jumper bars	jumper bars /dʒˈʌmpə bˈɑːz/Bohreisen <pl>, Stoßbohrer <pl>, Bohrer <pl>
 jumper cable	jumper cable /dʒˈʌmpə kˈeɪbəl/
 jumper cables	jumper cables /dʒˈʌmpə kˈeɪbəlz/Starthilfekabel <pl>, Überbrückungskabel <pl>
 jumpered	jumpered /dʒˈʌmpəd/gebrückt, gejumpert <adj> [electr.]  [comp.]
-jumpers	jumpers /dʒˈʌmpəz/Bohreisen <pl>, Stoßbohrer <pl>, Bohrer <pl>jumpers /dʒˈʌmpəz/Dübellochbohrer <pl>jumpers /dʒˈʌmpəz/Kurzschlussbrücken <pl>jumpers /dʒˈʌmpəz/Pullover <pl>, Pullis <pl>jumpers /dʒˈʌmpəz/Springer <pl>, Springerinnen <pl>
+jumpers	jumpers /dʒˈʌmpəz/Bohreisen <pl>, Stoßbohrer <pl>, Bohrer <pl>jumpers /dʒˈʌmpəz/Dübellochbohrer <pl>jumpers /dʒˈʌmpəz/Kurzschlussbrücken <pl>jumpers /dʒˈʌmpəz/Pullover <pl>, Pullis <pl>jumpers /dʒˈʌmpəz/Springer <pl>, Springerinnen <pl>jumpers /dʒˈʌmpəz/Starthilfekabel <pl>, Überbrückungskabel <pl>jumpers /dʒˈʌmpəz/Steckbrücken <pl>, Drahtbrücken <pl>, Jumper <pl>jumpers /dʒˈʌmpəz/Überbrückungsdrähte <pl>, Überbrückungsleiter <pl>, Überbrückungen <pl>, Überbrücker <pl>jumpers /dʒˈʌmpəz/Verbindungskabel zwischen Triebwagen
 jumpily	jumpily /dʒˈʌmpili/nervös <adv>
 jumpiness	jumpiness /dʒˈʌmpinəs/Nervosität <fem>jumpiness /dʒˈʌmpinəs/Schreckhaftigkeit <fem>
 jumping	jumping /dʒˈʌmpɪŋ/Springeneines Delfins oder Schweinswalsjumping /dʒˈʌmpɪŋ/Tanzeffekt <masc>, senkrechte Lageschwankung <fem> [techn.]TVjumping /dʒˈʌmpɪŋ/hopsendjumping /dʒˈʌmpɪŋ/springend
@@ -1880,7 +1880,7 @@ jumpsuit	jumpsuit /dʒˈʌmpsuːt/Damenoverall <masc>, Overall <masc> [textil.]
 jumpsuit for infants	jumpsuit for infants /dʒˈʌmpsuːt fɔːɹ ˈɪnfənts/Strampelanzug <masc>, Strampler <masc> [textil.]
 jumpy	jumpy /dʒˈʌmpi/nervös <adj>jumpy /dʒˈʌmpi/rappelig, rapplig <adj> [ugs.]jumpy /dʒˈʌmpi/sprunghaft <adj>
 jun	junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr. /dʒˌeɪˌɛnˈɑː/, ) (Jr. /dʒˌeɪˈɑː/)der Jüngered. J.,  /dˈiː dʒˈeɪ/"He's four years my junior."  - Er ist vier Jahre jünger als ich.junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr /dʒˌeɪˌɛnˈɑː/, ) (Jr /dʒˌeɪˈɑː/)juniorjr.,  /dʒˌeɪˈɑː/ jun.,  /dʒˈʌn/
-junction	junction /dʒˈʌŋkʃən/Abzweig <masc>, Abzweigung <fem>junction /dʒˈʌŋkʃən/Abzweigstelle <fem>junction /dʒˈʌŋkʃən/Knotenpunkt <masc>, Anschluss <masc>Verkehrjunction /dʒˈʌŋkʃən/Straßenkreuzung <fem>, Kreuzung <fem> [auto]"at road junctions"  - an Kreuzungenjunction /dʒˈʌŋkʃən/Verbindung <fem>"in conjunction with"  - in Verbindung mit, im Verein mit
+junction	junction /dʒˈʌŋkʃən/Abzweig <masc>, Abzweigung <fem>junction /dʒˈʌŋkʃən/Abzweigstelle <fem>junction /dʒˈʌŋkʃən/Knotenpunkt <masc>, Anschluss <masc>Verkehrjunction /dʒˈʌŋkʃən/Straßenkreuzung <fem>, Kreuzung <fem> [auto]"at road junctions"  - an Kreuzungenjunction /dʒˈʌŋkʃən/Verbindung <fem>junction /dʒˈʌŋkʃən/Verbindungsstelle <fem>, Verbindung <fem>, Übergang <masc> [constr.]  [techn.]junction /dʒˈʌŋkʃən/Verzweigungsstelle <fem>junction /dʒˈʌŋkʃən/Wiederkehr <fem> [constr.]Dachjunction /dʒˈʌŋkʃən/Zusammenstoß <masc> [geol.]of plates
 junction box	junction box /dʒˈʌŋkʃən bˈɒks/Abzweigdose <fem>, Verteilerdose <fem>, Verbindungsdose <fem> [electr.]in der Wand"surface-mounted junction box"  - Aufputzverteilerdosejunction box /dʒˈʌŋkʃən bˈɒks/Abzweigkasten <masc>, Stromkasten <masc> [ugs.]junction box /dʒˈʌŋkʃən bˈɒks/Verteilerkasten <masc>, Verteilertafel <masc>, Verteiler <masc> [ugs.] , Anschlusskasten <masc>, Klemmenkasten <masc>, Sicherungskasten <masc> [electr.]junction box /dʒˈʌŋkʃən bˈɒks/Verbindungsdose <fem> [techn.]
 junction boxes	junction boxes /dʒˈʌŋkʃən bˈɒksɪz/Abzweigdosen <pl>, Verteilerdosen <pl>, Verbindungsdosen <pl>junction boxes /dʒˈʌŋkʃən bˈɒksɪz/Abzweigkästen <pl>, Stromkästen <pl>junction boxes /dʒˈʌŋkʃən bˈɒksɪz/Verteilerkästen <pl>, Verteilertafeln <pl>, Verteiler <pl>, Anschlusskästen <pl>, Klemmenkästen <pl>, Sicherungskästen <pl>
 junction cable	junction cable /dʒˈʌŋkʃən kˈeɪbəl/Verbindungskabel im Ortsverkehr [telco.]
@@ -1899,7 +1899,7 @@ junction surfaces	junction surfaces /dʒˈʌŋkʃən sˈɜːfɪsɪz/Kontaktbere
 junction switch	junction switch /dʒˈʌŋkʃən swˈɪtʃ/
 junction transistor	junction transistor /dʒˈʌŋkʃən tɹanzˈɪstə/Flächentransistor <masc> [electr.]
 junction transistors	junction transistors /dʒˈʌŋkʃən tɹanzˈɪstəz/Flächentransistoren <pl>
-junctions	junctions /dʒˈʌŋkʃənz/Abzweige <pl>, Abzweigungen <pl>junctions /dʒˈʌŋkʃənz/Straßenkreuzungen <pl>, Kreuzungen <pl>"at road junctions"  - an Kreuzungenjunctions /dʒˈʌŋkʃənz/Verbindungen <pl>junctions /dʒˈʌŋkʃənz/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>junctions /dʒˈʌŋkʃənz/Verzweigungsstellen <pl>
+junctions	junctions /dʒˈʌŋkʃənz/Abzweige <pl>, Abzweigungen <pl>junctions /dʒˈʌŋkʃənz/Straßenkreuzungen <pl>, Kreuzungen <pl>"at road junctions"  - an Kreuzungenjunctions /dʒˈʌŋkʃənz/Verbindungen <pl>junctions /dʒˈʌŋkʃənz/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>junctions /dʒˈʌŋkʃənz/Verzweigungsstellen <pl>junctions /dʒˈʌŋkʃənz/Zusammenflüsse <pl>, Einmündungen <pl>
 juncture	juncture /dʒˈʌŋktʃə/Verbindungsstelle <fem>, Verbindung <fem>, Übergang <masc> [constr.]  [techn.]juncture /dʒˈʌŋktʃə/bestimmter Zeitpunkt <masc>, Punkt <masc>im Verlauf eines Vorgangs"It is difficult to say at this juncture whether …"  - Zum jetzigen Zeitpunkt lässt sich schwer vorhersagen, ob …juncture /dʒˈʌŋktʃə/Zusammentreffen von zwei Punkten, Kreuzungspunkt <masc>"the juncture of two rivers"  - das Zusammentreffen zweier Flüsse
 junctures	junctures /dʒˈʌŋktʃəz/Verbindungsstellen <pl>, Verbindungen <pl>, Übergänge <pl>
 june	June /dʒˈuːn/Juni <masc>, Juno <masc>, Brachmonat <masc> [obs.] , Brachet <masc> [obs.]
@@ -1921,7 +1921,7 @@ jungle owlet	jungle owlet /dʒˈʌŋɡəl ˈaʊlɪt/Dschungelkauz <masc> [ornit
 jungle prinia	jungle prinia /dʒˈʌŋɡəl pɹˈɪniə/Dschungelprinie <fem> [ornith.]
 jungle toads	jungle toads /dʒˈʌŋɡəl tˈəʊdz/Barbourfrösche <pl> [zool.]Barbourula
 junin canastero	junin canastero /dʒˈuːnɪn kˌanastˈeəɹəʊ/Juninschlüpfer <masc> [ornith.]
-junior	junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr. /dʒˌeɪˌɛnˈɑː/, ) (Jr. /dʒˌeɪˈɑː/)der Jüngered. J.,  /dˈiː dʒˈeɪ/"He's four years my junior."  - Er ist vier Jahre jünger als ich.junior /dʒˈuːnjə/Junior <masc>, Juniorin <fem> [sport]junior /dʒˈuːnjə/Junioren…, Jugend… [sport]junior /dʒˈuːnjə/Nachwuchs…junior /dʒˈuːnjə/USA
+junior	junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr. /dʒˌeɪˌɛnˈɑː/, ) (Jr. /dʒˌeɪˈɑː/)der Jüngered. J.,  /dˈiː dʒˈeɪ/"He's four years my junior."  - Er ist vier Jahre jünger als ich.junior /dʒˈuːnjə/Junior <masc>, Juniorin <fem> [sport]junior /dʒˈuːnjə/Junioren…, Jugend… [sport]junior /dʒˈuːnjə/Nachwuchs…junior /dʒˈuːnjə/USAjunior /dʒˈuːnjə/untergeordnet <adj>junior /dʒˈuːnjə/Sohnemann <masc>junior /dʒˈuːnjə/ (Jun. /dʒˈʌn/, ) (jun. /dʒˈʌn/, ) (Jnr /dʒˌeɪˌɛnˈɑː/, ) (Jr /dʒˌeɪˈɑː/)juniorjr.,  /dʒˌeɪˈɑː/ jun.,  /dʒˈʌn/
 junior bantamweight	junior bantamweight /dʒˈuːnjə bˈantɐmwˌeɪt/Juniorbantamgewicht <neut> [sport]Boxen
 junior barrister	junior barrister /dʒˈuːnjə bˈaɹɪstə/Anwaltsassessor <masc>
 junior barristers	junior barristers /dʒˈuːnjə bˈaɹɪstəz/Anwaltsassessoren <pl>
@@ -1965,7 +1965,7 @@ juniper tar	juniper tar /dʒˈuːnɪpə tˈɑː/
 juniper tree	juniper tree /dʒˈuːnɪpə tɹˈiː/Wacholderstrauch <masc> [bot.]
 juniper wine	juniper wine /dʒˈuːnɪpə wˈaɪn/Wacholderwein <masc>
 junipers	junipers /dʒˈuːnɪpəz/Wacholder <pl> [bot.]Juniperus
-junk	junk /dʒˈʌŋk/Dschunke <fem>junk /dʒˈʌŋk/Kram <masc> [Dt.]  [Schw.] , Krams <masc> [Norddt.] , Krempel <masc>, Dreck <masc>, Schrott <masc>, Plunder <masc> [Dt.] , Glumpert <neut> [Bayr.]  [Ös.] , Glump <neut> [Bayr.]  [Ös.] , Graffel <neut> [Bayr.]  [Ös.]überflüssige, wertlose Sachenjunk /dʒˈʌŋk/Mist <masc>, Dreck <masc>, Schrott <masc>, Glumpert <neut> [Bayr.]  [Ös.] , Glump <neut> [Bayr.]  [Ös.] , Graffel <neut> [Bayr.]  [Ös.]  [pej.]schlecht funktionierende Sache"This thing is junk."  - Das ist ein Mist/ein Dreck., Das ist Schrott., Das ist ein Glumpert.junk /dʒˈʌŋk/Mist <masc>, Schrott <masc>, Schund <masc> [übtr.]minderwertige Produktion"There's nothing but junk on TV tonight."  - Heute ist nur Schrott im Fernsehen.junk /dʒˈʌŋk/Ramsch <masc>, Ramschware <fem>, Klimbim <masc>, Tinnef <masc> [ugs.]
+junk	junk /dʒˈʌŋk/Dschunke <fem>junk /dʒˈʌŋk/Kram <masc> [Dt.]  [Schw.] , Krams <masc> [Norddt.] , Krempel <masc>, Dreck <masc>, Schrott <masc>, Plunder <masc> [Dt.] , Glumpert <neut> [Bayr.]  [Ös.] , Glump <neut> [Bayr.]  [Ös.] , Graffel <neut> [Bayr.]  [Ös.]überflüssige, wertlose Sachenjunk /dʒˈʌŋk/Mist <masc>, Dreck <masc>, Schrott <masc>, Glumpert <neut> [Bayr.]  [Ös.] , Glump <neut> [Bayr.]  [Ös.] , Graffel <neut> [Bayr.]  [Ös.]  [pej.]schlecht funktionierende Sache"This thing is junk."  - Das ist ein Mist/ein Dreck., Das ist Schrott., Das ist ein Glumpert.junk /dʒˈʌŋk/Mist <masc>, Schrott <masc>, Schund <masc> [übtr.]minderwertige Produktion"There's nothing but junk on TV tonight."  - Heute ist nur Schrott im Fernsehen.junk /dʒˈʌŋk/Ramsch <masc>, Ramschware <fem>, Klimbim <masc>, Tinnef <masc> [ugs.]junk /dʒˈʌŋk/wertloses Zeug, Krempel <masc>junk /dʒˈʌŋk/ <v>wegschmeißen [ugs.] , wegwerfen <v, trans>
 junk bond	junk bond /dʒˈʌŋk bˈɒnd/Schrottanleihe <fem>, Junk-Bond <masc>, schlecht bewertete Anleihe [fin.]
 junk bonds	junk bonds /dʒˈʌŋk bˈɒndz/Schrottanleihen <pl>, Junk-Bonds <pl>, schlecht bewertete Anleihe
 junk car disposal	junk car disposal /dʒˈʌŋk kˈɑː dɪspˈəʊzəl/Altautoentsorgung <fem> [auto]
@@ -2010,7 +2010,7 @@ juridically	juridically /dʒʊəɹˈɪdɪkli/gerichtlich <adv>
 juries	juries /dʒˈʊəɹiz/Jurys <pl>, Preisrichterausschüsse <pl>
 jurisconsult	jurisconsult /dʒˈʊəɹɪskˌɒnsʌlt/
 jurisconsults	jurisconsults /dʒˈʊəɹɪskˌɒnsʌlts/Rechtsgelehrte <pl>, Rechtswissenschaftler <pl>
-jurisdiction	jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Anordnungsbefugnis <fem>to be in chargejurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Gerichtsbarkeit <fem> [jur.]jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Hoheitsgewalt <fem>, Hoheitsbefugnisse <pl> [pol.]  [nationale]jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Zuständigkeitsbereich <masc>, Zuständigkeit <fem>für etw., Wirkungsbereich <masc> [adm.]"lack/want of jurisdiction"  - mangelnde Zuständigkeitjurisdiction /dʒˌʊəɹɪsdˈɪkʃən/behördlich/juristisch zuständiger Staat <masc> [pol.]  [jur.]"in the home jurisdiction"  - im Heimatland (Person), im Mutterland (Firma)
+jurisdiction	jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Anordnungsbefugnis <fem>to be in chargejurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Gerichtsbarkeit <fem> [jur.]jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Hoheitsgewalt <fem>, Hoheitsbefugnisse <pl> [pol.]  [nationale]jurisdiction /dʒˌʊəɹɪsdˈɪkʃən/Zuständigkeitsbereich <masc>, Zuständigkeit <fem>für etw., Wirkungsbereich <masc> [adm.]"lack/want of jurisdiction"  - mangelnde Zuständigkeitjurisdiction /dʒˌʊəɹɪsdˈɪkʃən/behördlich/juristisch zuständiger Staat <masc> [pol.]  [jur.]
 jurisdiction over fisheries	jurisdiction over fisheries /dʒˌʊəɹɪsdˈɪkʃən ˌəʊvə fˈɪʃəɹiz/Fischereihoheit <fem> [jur.]
 jurisdictionally	jurisdictionally /dʒˌʊəɹɪsdˈɪkʃənəli/gerichtlich <adv>
 jurisprudence	jurisprudence /dʒˈʊəɹɪspɹˌuːdəns/Rechtswissenschaft <fem>, Jurisprudenz <fem>, Jura <fem>, Jus <neut> [Ös.]  [Schw.]  [jur.]
@@ -2038,7 +2038,7 @@ juryrigging	jury-rigging /dʒˈʊəɹi ɹˈɪɡɪŋ/zusammenbastelnd
 jus gentium	jus gentium /dʒˈʌs dʒˈɛntiəm/Völkerrecht <neut>, zwischenstaatliches Recht <neut>, Zwischenstaatenrecht <neut> [jur.]
 jus patronatus	jus patronatus /dʒˈʌs pˈatɹənˌatəs/Kirchenpatronat <neut> [jur.]
 jussive	jussive /dʒˈʌsɪv/Befehls…jussive /dʒˈʌsɪv/imperativisch <adj>, Imperativ… [ling.]
-just	just /dʒˈʌst/ausgerechnet, gerade <adv>"Did she have to sneeze just then?"  - Musste sie auch ausgerechnet dann niesen?just /dʒˈʌst/eben, halt <adv> [Süddt.]mit einem Wort"The wine is full-bodied, gently textured, just irresistible."  - Der Wein ist vollmundig, fein strukturiert, unwiderstehlich eben/halt.just /dʒˈʌst/gerade eben, gerade, eben, soeben <adv> [geh.]"My glasses were there just a minute ago."  - Eben / Gerade war meine Brille doch noch da.just /dʒˈʌst/gerade noch, gerade <adv>barely"just enough to …"  - gerade soviel, dass …just /dʒˈʌst/gerade, schon, eben <adv> [geh.]at the very moment"He was just about to lock up when …"  - Er wollte gerade / schon abschließen, als …
+just	just /dʒˈʌst/ausgerechnet, gerade <adv>"Did she have to sneeze just then?"  - Musste sie auch ausgerechnet dann niesen?just /dʒˈʌst/eben, halt <adv> [Süddt.]mit einem Wort"The wine is full-bodied, gently textured, just irresistible."  - Der Wein ist vollmundig, fein strukturiert, unwiderstehlich eben/halt.just /dʒˈʌst/gerade eben, gerade, eben, soeben <adv> [geh.]"My glasses were there just a minute ago."  - Eben / Gerade war meine Brille doch noch da.just /dʒˈʌst/gerade noch, gerade <adv>barely"just enough to …"  - gerade soviel, dass …just /dʒˈʌst/gerade, schon, eben <adv> [geh.]at the very momentjust /dʒˈʌst/gerade mal <adv> [ugs.]just /dʒˈʌst/gerecht <adj>just /dʒˈʌst/glattweg <adv> [ugs.]just /dʒˈʌst/noch, noch bevor <adv>rechtzeitig vor nachfolgendem Ereignisjust /dʒˈʌst/nun einmal, eben, halt <adv> [Süddt.]  [ugs.]just /dʒˈʌst/nun gerade, just [veraltet] , justament <adv> [Ös.]just /dʒˈʌst/nur, einzig <adv>just /dʒˈʌst/nur, lediglich, nicht mehr als <adv>vor Zahlen und Zeitangabenjust /dʒˈʌst/just /dʒˈʌst/nur noch, nur mehr [Ös.]just /dʒˈʌst/partout, nicht und nicht <adv>just /dʒˈʌst/schlichtweg <adv>just /dʒˈʌst/schön, hübsch <adv>wie es sein solljust /dʒˈʌst/sofort, gleich, in einer Minute <adv>
 just a trace	just a trace /dʒˈʌst ɐ tɹˈeɪs/eine MesserspitzeMsp.,  /ˌɛmˌɛspˈiː/kleine Menge
 just about everythinganything	just about everything/anything /dʒˈʌst ɐbˌaʊt ˈɛvɹɪθˌɪŋ ˈɛnɪθˌɪŋ/schlechterdings alles, schlechterdings jedes <adv>überhaupt
 just as	just as /dʒˈʌst az/ebenfalls <adv>just as /dʒˈʌst az/ebenso <adv>"just as well"  - ebenso gutjust as /dʒˈʌst az/ebenso, desgleichen <adv> [geh.]

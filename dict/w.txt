@@ -220,7 +220,7 @@ wailer	wailer /wˈeɪlə/Berufstrauergast <masc>, Klageweib <neut> [hist.]fema
 wailers	wailers /wˈeɪləz/Berufstrauergäste <pl>, Klageweiber <pl>wailers /wˈeɪləz/Wehklager <pl>
 wailful	wailful /wˈeɪlfəl/jammervoll, jammernd, klagend <adj>
 wailfully	wailfully /wˈeɪlfəli/klaghaft <adv>
-wailing	wailing /wˈeɪlɪŋ/Jammergeschrei <neut>wailing /wˈeɪlɪŋ/Wehklagen <neut>wailing /wˈeɪlɪŋ/beklagendwailing /wˈeɪlɪŋ/heulendwailing /wˈeɪlɪŋ/klagend, lamentierend, wehklagend
+wailing	wailing /wˈeɪlɪŋ/Jammergeschrei <neut>wailing /wˈeɪlɪŋ/Wehklagen <neut>wailing /wˈeɪlɪŋ/beklagendwailing /wˈeɪlɪŋ/heulendwailing /wˈeɪlɪŋ/klagend, lamentierend, wehklagendwailing /wˈeɪlɪŋ/wimmernd, schreiend
 wailing cisticola	wailing cisticola /wˈeɪlɪŋ sˌɪstɪkˈəʊlə/Trauercistensänger <masc> [ornith.]
 wailing wall	Wailing Wall /wˈeɪlɪŋ wˈɔːl/Klagemauer <fem> [relig.]in Jerusalem
 wailingly	wailingly /wˈeɪlɪŋli/jammernd <adv>
@@ -235,7 +235,7 @@ wainscoting	wainscoting /wˈeɪnskəʊtɪŋ/wainscoting /wˈeɪnskəʊtɪŋ/
 wainscotting	wainscotting /wˈeɪnskɒtɪŋ/wainscotting /wˈeɪnskɒtɪŋ/an einer Wand
 wainwright	wainwright /wˈeɪnɹaɪt/Wagner <masc>, Stellmacher <masc> [hist.]
 wainwrights	wainwrights /wˈeɪnɹaɪts/Wagner <pl>, Stellmacher <pl>
-waist	waist /wˈeɪst/Bauch <masc>Glaswaist /wˈeɪst/Gelenk <neut>Schuhwaist /wˈeɪst/Gürtellinie <fem>waist /wˈeɪst/Kuhl <fem> [naut.]  [hist.]Rahseglerwaist /wˈeɪst/
+waist	waist /wˈeɪst/Bauch <masc>Glaswaist /wˈeɪst/Gelenk <neut>Schuhwaist /wˈeɪst/Gürtellinie <fem>waist /wˈeɪst/Kuhl <fem> [naut.]  [hist.]Rahseglerwaist /wˈeɪst/waist /wˈeɪst/Mittelschiff <neut> [naut.]of a shipwaist /wˈeɪst/Mittelteil <masc>, Mittelstück <neut>waist /wˈeɪst/Schornsteineinschnürung <fem> [hist.]Bahnwaist /wˈeɪst/Taille <fem> [textil.]
 waist anchor	waist anchor /wˈeɪst ˈaŋkə/Rüstanker <masc>, Reserveanker <masc> [naut.]
 waist anchors	waist anchors /wˈeɪst ˈaŋkəz/Rüstanker <pl>, Reserveanker <pl>
 waist belt	waist belt /wˈeɪst bˈɛlt/Koppel <neut>, Ceinturon <masc> [Schw.]  [mil.]Ledergürtel einer Uniform
@@ -284,7 +284,7 @@ waited tables	waited tables /wˈeɪtɪd tˈeɪbəlz/gekellnert, als Kellner/Kel
 waiter	waiter /wˈeɪtə/Kellner <masc>, Ober <masc>, Bedienung <fem>, Servierer <masc>, Schani <masc> [Ös.] , Serviceangestellter <masc> [Schw.]  [cook.]"call a waiter/server"  - einem Kellner winken
 waiters	waiters /wˈeɪtəz/Kellner <pl>, Ober <pl>, Bedienungen <pl>, Servierer <pl>, Schani <pl>s, Serviceangestellte <pl>
 waiters purse	waiter's purse /wˈeɪtəɹ ˈɛs pˈɜːs/Kellnerbörse <fem>, Kellnertasche <fem>
-waiting	waiting /wˈeɪtɪŋ/Bedienen <neut>, Servieren <neut>waiting /wˈeɪtɪŋ/Kellnern <neut>, Bedienen <neut>in der Gastronomiewaiting /wˈeɪtɪŋ/Warten <neut>waiting /wˈeɪtɪŋ/Warterei <fem>waiting /wˈeɪtɪŋ/abwartend
+waiting	waiting /wˈeɪtɪŋ/Bedienen <neut>, Servieren <neut>waiting /wˈeɪtɪŋ/Kellnern <neut>, Bedienen <neut>in der Gastronomiewaiting /wˈeɪtɪŋ/Warten <neut>waiting /wˈeɪtɪŋ/Warterei <fem>waiting /wˈeɪtɪŋ/abwartendwaiting /wˈeɪtɪŋ/bedienendwaiting /wˈeɪtɪŋ/bedienend, aufwartendwaiting /wˈeɪtɪŋ/wartend
 waiting area	waiting area /wˈeɪtɪŋ ˈeəɹiə/Warteraum <masc>, Wartezimmer <neut>, Wartesaal <masc>, Wartehalle <fem>
 waiting areas	waiting areas /wˈeɪtɪŋ ˈeəɹiəz/Warteräume <pl>, Wartezimmer <pl>, Wartesäle <pl>, Wartehallen <pl>
 waiting for	waiting for /wˈeɪtɪŋ fɔː/abwartend, erwartend
@@ -369,7 +369,7 @@ waldwolfowitz runs test	Wald-Wolfowitz runs test /wˈɒld wˈʊlfəʊvˌɪts ɹ�
 waldwolfowitz test	Wald-Wolfowitz test /wˈɒld wˈʊlfəʊvˌɪts tˈɛst/Wald-Wolfowitz-Test
 wale	wale /wˈeɪl/Holm <masc>, Gurtholz <neut> [constr.]an einer Spundwandwale /wˈeɪl/Rippe <fem>, Grat <masc> [textil.]auf einem Stoffwale /wˈeɪl/fahl, blass, bleich <adj>
 wales	Wales /wˈeɪlz/Wales <neut> [geogr.]
-walk	walk /wˈɔːk/ <v>zu Fuß gehenwalk /wˈɔːk/Gehen <neut>, Geherwettkampf <masc> [sport]walk /wˈɔːk/Schritt <masc>walk /wˈɔːk/Promenade <fem>in compoundswalk /wˈɔːk/Spaziergang <masc>, Promenade <fem> [veraltend]"an evening walk"  - ein Abendspaziergang
+walk	walk /wˈɔːk/ <v>zu Fuß gehenwalk /wˈɔːk/Gehen <neut>, Geherwettkampf <masc> [sport]walk /wˈɔːk/Schritt <masc>walk /wˈɔːk/Promenade <fem>in compoundswalk /wˈɔːk/Spaziergang <masc>, Promenade <fem> [veraltend]walk /wˈɔːk/walk /wˈɔːk/Weg <masc>walk /wˈɔːk/ <v>gehen, laufen, spazieren gehen, spazierengehen <v, intr> [alt]walk /wˈɔːk/ <v>spuken, umgehen, herumspuken <v, intr>Gespenstwalk /wˈɔːk/ <v>tippeln <v, intr>walk /wˈɔːk/ <v>for recreationwalk /wˈɔːk/Spazierweg <masc>walk /wˈɔːk/ <v>abweichen <v, intr>
 walk a tightrope	walk a tightrope /wˈɔːk ɐ tˈaɪtɹəʊp/
 walk abreast	walk abreast /wˈɔːk ɐbɹˈɛst/nebeneinander gehen
 walk after sb	walk after sb. /wˈɔːk ˈaftəɹ ˌɛsbˈiː/jdm. nachgehen <v, intr>
@@ -407,7 +407,7 @@ walkabout	walkabout /wˈɔːkɐbˌaʊt/Bad in der Mengewalkabout /wˈɔːkɐ
 walkalator	walkalator /wˈɔːkɐlˌeɪtə/rollender Bürgersteig <masc>, rollender Gehsteig <masc> [Ös.] , Rollsteig <masc>, Fahrsteig <masc>, horizontale Rolltreppe <fem>, Laufband <neut> [ugs.]
 walkalong glider	walk-along glider /wˈɔːk ɐlˈɒŋ ɡlˈaɪdə/Luftwellengleiter <neut> [sport]Sportgerät"walk-along gliders"  - Luftwellengleiter
 walkalong gliding	walk-along gliding /wˈɔːk ɐlˈɒŋ ɡlˈaɪdɪŋ/Luftwellengleiten <neut>, Hanggleiten <neut> [sport]
-walked	walked /wˈɔːkt/gegangen, gelaufen, spaziertwalked /wˈɔːkt/ging, lief, spaziertewalked /wˈɔːkt/gespukt, umgegangen, herumgespuktwalked /wˈɔːkt/getippeltwalked /wˈɔːkt/gewandert"I/he/she walked/rambled/hiked"  - ich/er/sie wanderte
+walked	walked /wˈɔːkt/gegangen, gelaufen, spaziertwalked /wˈɔːkt/ging, lief, spaziertewalked /wˈɔːkt/gespukt, umgegangen, herumgespuktwalked /wˈɔːkt/getippeltwalked /wˈɔːkt/gewandert
 walked after	walked after /wˈɔːkt ˈaftə/nachgegangen
 walked along	walked along /wˈɔːkt ɐlˈɒŋ/abgelaufen, entlanggelaufen"I/he/she walked along"  - ich/er/sie lief abwalked along /wˈɔːkt ɐlˈɒŋ/hingelaufen
 walked around	walked around /wˈɔːkt ɐɹˈaʊnd/herumgegangen, gegangen um, herumgelaufen
@@ -423,7 +423,7 @@ walked round	walked round /wˈɔːkt ɹˈaʊnd/umrundetwalked round /wˈɔː
 walked there	walked there /wˈɔːkt ðˈeə/hingelaufen
 walked up	walked up /wˈɔːkt ˈʌp/hinaufgegangen, hinaufgestiegen
 walked way	walked way /wˈɔːkt wˈeɪ/fortgegangen
-walker	walker /wˈɔːkə/Geher <masc> [sport]"be a good walker"  - gut zu Fuß seinwalker /wˈɔːkə/Behelf für Gehbehindertewalker /wˈɔːkə/Gehhilfe <fem>, Gehbehelf <masc> [Ös.]  [med.]walker /wˈɔːkə/walker /wˈɔːkə/Spaziergänger <masc>
+walker	walker /wˈɔːkə/Geher <masc> [sport]"be a good walker"  - gut zu Fuß seinwalker /wˈɔːkə/Behelf für Gehbehindertewalker /wˈɔːkə/Gehhilfe <fem>, Gehbehelf <masc> [Ös.]  [med.]walker /wˈɔːkə/walker /wˈɔːkə/Spaziergänger <masc>walker /wˈɔːkə/Spaziergänger <pl>
 walker circulation	Walker circulation /wˈɔːkə sˌɜːkjʊlˈeɪʃən/Walker-Zirkulation <fem> [meteo.]über dem tropischen Pazifik
 walker rollator	walker rollator /wˈɔːkə ɹəʊlˈeɪtə/Rollator <masc>, Gehwagen <masc> [med.]mit Rollen
 walker rollators	walker rollators /wˈɔːkə ɹəʊlˈeɪtəz/Rollatoren <pl>, Gehwagen <pl>
@@ -437,7 +437,7 @@ walkin closet	walk-in closet /wˈɔːk ɪn klˈɒzɪt/
 walkin customers	walk-in customers /wˈɔːk ɪn kˈʌstəməz/Laufkundschaft <fem> [econ.]
 walkin freezer	walk-in freezer /wˈɔːk ɪn fɹˈiːzə/Kühlraum <masc>"walk-in freezers"  - Kühlräume
 walkin patient	walk-in patient /wˈɔːk ɪn pˈeɪʃənt/Ambulanzpatient <masc>, Ambulanzpatientin <fem> [med.]"walk-in patients"  - Ambulanzpatienten, Ambulanzpatientinnen
-walking	walking /wˈɔːkɪŋ/Gehen <neut>, Geherwettkampf <masc> [sport]walking /wˈɔːkɪŋ/for recreationwalking /wˈɔːkɪŋ/gehend, laufend, spazierendwalking /wˈɔːkɪŋ/spukend, umgehend, herumspukendwalking /wˈɔːkɪŋ/tippelnd
+walking	walking /wˈɔːkɪŋ/Gehen <neut>, Geherwettkampf <masc> [sport]walking /wˈɔːkɪŋ/for recreationwalking /wˈɔːkɪŋ/gehend, laufend, spazierendwalking /wˈɔːkɪŋ/spukend, umgehend, herumspukendwalking /wˈɔːkɪŋ/tippelndwalking /wˈɔːkɪŋ/wandernd
 walking after	walking after /wˈɔːkɪŋ ˈaftə/nachgehend
 walking aid	walking aid /wˈɔːkɪŋ ˈeɪd/Gehhilfe <fem>, Gehbehelf <masc> [Ös.]  [med.]
 walking along	walking along /wˈɔːkɪŋ ɐlˈɒŋ/ablaufend, entlanglaufendwalking along /wˈɔːkɪŋ ɐlˈɒŋ/hinlaufend
@@ -749,16 +749,16 @@ wampum	wampum /wˈampəm/Wampum <pl>Perlenketten aus Meeresschnecken und Musch
 wan	wide area network /wˈaɪd ˈeəɹiə nˈɛtwɜːk/ (WAN /wˈan/)Weitverkehrsnetzwerk <neut> [comp.]wan /wˈan/blass, bleich <adj> [med.]Personwide area network /wˈaɪd ˈeəɹiə nˈɛtwɜːk/ (WAN /wˈan/)weiträumiges Fernmeldenetz <neut> [telco.]wan /wˈan/ <adj>schwach <adj>, matt <adj>, fahl <adj>wan /wˈan/ <adv>schwach <adv>, matt <adv>, fahl <adv>
 wand	wand /wˈɒnd/Lesestift <masc>wand /wˈɒnd/Stab <masc>wand /wˈɒnd/
 wandel sea	Wandel Sea /wˈɒndəl sˈiː/Wandelsee <fem> [geogr.]
-wander	wander /wˈɒndə/Schwimmen über der Spurwander /wˈɒndə/ <v>irren, fehlen <v, intr> [obs.]wander /wˈɒndə/ <v>schlendern, bummeln <v, intr>wander /wˈɒndə/ <v>umherschweifen <v, intr>wander /wˈɒndə/ <v>wandern, umherziehen, herumlaufen <v, intr>
+wander	wander /wˈɒndə/Schwimmen über der Spurwander /wˈɒndə/ <v>irren, fehlen <v, intr> [obs.]wander /wˈɒndə/ <v>schlendern, bummeln <v, intr>wander /wˈɒndə/ <v>umherschweifen <v, intr>wander /wˈɒndə/ <v>wandern, umherziehen, herumlaufen <v, intr>wander /wˈɒndə/ <v>wandern, migrieren <v, intr> [med.]wander /wˈɒndə/ <v>umherwandern, umherlaufen <v, intr>aroundwander /wˈɒndə/ <v>abweichen <v, intr>
 wander about	wander about /wˈɒndəɹ ɐbˈaʊt/herumziehen <v, intr>wander about /wˈɒndəɹ ɐbˈaʊt/umherirren <v, intr>wander about /wˈɒndəɹ ɐbˈaʊt/herumirren <v, intr>
 wander around	wander around /wˈɒndəɹ ɐɹˈaʊnd/umherirren <v, intr>wander around /wˈɒndəɹ ɐɹˈaʊnd/herumirren <v, intr>
-wandered	wandered /wˈɒndəd/zog herumwandered /wˈɒndəd/geirrt, gefehltwandered /wˈɒndəd/geschlendert, gebummeltwandered /wˈɒndəd/umhergeschweiftwandered /wˈɒndəd/gewandert, umhergezogen, herumgelaufen
+wandered	wandered /wˈɒndəd/zog herumwandered /wˈɒndəd/geirrt, gefehltwandered /wˈɒndəd/geschlendert, gebummeltwandered /wˈɒndəd/umhergeschweiftwandered /wˈɒndəd/gewandert, umhergezogen, herumgelaufenwandered /wˈɒndəd/wanderte, zog umher, lief herumwandered /wˈɒndəd/gewandert, migriert
 wandered about	wandered about /wˈɒndəd ɐbˈaʊt/herumgezogenwandered about /wˈɒndəd ɐbˈaʊt/umhergeirrt
 wandered around	wandered around /wˈɒndəd ɐɹˈaʊnd/umhergeirrt
 wanderer	wanderer /wˈɒndəɹə/Monarchfalter <masc>, amerikanischer Monarch <masc> [zool.]Danaus plexippuswanderer /wˈɒndəɹə/Wandervogel <masc>, Nomade <masc>, Umherirrender <masc>
 wanderer fantasy	'Wanderer Fantasy' /wˈɒndəɹə fˈantəsi/'Wanderer-Fantasie' [mus.]von Schubert / Werktitel
 wanderers	wanderers /wˈɒndəɹəz/Wandervögel <pl>, Nomaden <pl>, Umherirrende <pl>
-wandering	wandering /wˈɒndəɹɪŋ/Irrfahrt <fem>, Odyssee <fem>wandering /wˈɒndəɹɪŋ/irrend, fehlendwandering /wˈɒndəɹɪŋ/schlendernd, bummelndwandering /wˈɒndəɹɪŋ/umherschweifendwandering /wˈɒndəɹɪŋ/wandernd, umherziehend, herumlaufend
+wandering	wandering /wˈɒndəɹɪŋ/Irrfahrt <fem>, Odyssee <fem>wandering /wˈɒndəɹɪŋ/irrend, fehlendwandering /wˈɒndəɹɪŋ/schlendernd, bummelndwandering /wˈɒndəɹɪŋ/umherschweifendwandering /wˈɒndəɹɪŋ/wandernd, umherziehend, herumlaufendwandering /wˈɒndəɹɪŋ/wandernd, migrierend
 wandering about	wandering about /wˈɒndəɹɪŋ ɐbˈaʊt/herumziehendwandering about /wˈɒndəɹɪŋ ɐbˈaʊt/umherirrend
 wandering albatros	wandering albatros /wˈɒndəɹɪŋ albˈatɹəʊz/Wanderalbatros <masc> [ornith.]
 wandering albatross	wandering albatross /wˈɒndəɹɪŋ ˈalbɐtɹˌɒs/Wanderalbatros <masc>Diomedea exulans
@@ -807,14 +807,14 @@ wanna	wanna /wˈɒnə/want a; want to
 wannabewannabe	wannabe/wanna-be … /wˈɒnɐbˌiː wˈɒnə bˈiː/r/s
 wanness	wanness /wˈannəs/Blässe <fem>
 wannsee conference	Wannsee Conference /wˈɒnsiː kˈɒnfɹəns/Wannsee-Konferenz <fem> [pol.]  [hist.]der Nazis
-want	want /wˈɒnt/"live in poverty/want"  - in Armut lebenwant /wˈɒnt/Bedarf <masc>, Bedürfnis <neut>"be in want of sth."  - etw. benötigen, etw. brauchenwant /wˈɒnt/an etw., Fehlen <neut>"for/from want of sth."  - aus Mangel an etw.want /wˈɒnt/ <v>benötigen, brauchen, müssen <v>want /wˈɒnt/ <v>mangeln, fehlen <v, intr>"sb. wants for nothing"  - jdm. fehlt es an nichts
+want	want /wˈɒnt/"live in poverty/want"  - in Armut lebenwant /wˈɒnt/Bedarf <masc>, Bedürfnis <neut>"be in want of sth."  - etw. benötigen, etw. brauchenwant /wˈɒnt/an etw., Fehlen <neut>"for/from want of sth."  - aus Mangel an etw.want /wˈɒnt/ <v>benötigen, brauchen, müssen <v>want /wˈɒnt/ <v>mangeln, fehlen <v, intr>want /wˈɒnt/ <v>wollen <v, trans>want /wˈɒnt/ <v>wünschen, wollen <v, trans>
 want ads	want ads /wˈɒnt ˈadz/
 want of air	want of air /wˈɒnt ɒv ˈeə/Luftmangel <masc>
 want of discipline	want of discipline /wˈɒnt ɒv dˈɪsɪplˌɪn/Zuchtlosigkeit <fem>
 want out	want out /wˈɒnt ˈaʊt/örtlich, aus einer Situation heraus wollen <v, intr> [übtr.]  [ugs.]
 want sth	want sth. /wˈɒnt ˌɛstˌiːˈeɪtʃ/etw. haben wollen, sich etw. wünschen <v, trans>
 wantaway	want-away /wˈɒnt ɐwˈeɪ/abwanderungswillig <adj> [sport]Spieler
-wanted	wanted /wˈɒntɪd/Stellenangebot <neut>Aushangwanted /wˈɒntɪd/erwünscht <adj>"You are not wanted around here."  - Du bist hier nicht erwünscht.wanted /wˈɒntɪd/gemangelt, gefehltWanted! /wˈɒntɪd/Gesucht!auf einem Steckbriefplakatwanted /wˈɒntɪd/gewollt"I/he/she wanted"  - ich/er/sie wollte
+wanted	wanted /wˈɒntɪd/Stellenangebot <neut>Aushangwanted /wˈɒntɪd/erwünscht <adj>"You are not wanted around here."  - Du bist hier nicht erwünscht.wanted /wˈɒntɪd/gemangelt, gefehltWanted! /wˈɒntɪd/Gesucht!auf einem Steckbriefplakatwanted /wˈɒntɪd/gewolltwanted /wˈɒntɪd/gewünschtwanted /wˈɒntɪd/wünschte
 wanted ad	wanted ad /wˈɒntɪd ˈad/
 wanted ads	wanted ads /wˈɒntɪd ˈadz/
 wanted list	wanted list /wˈɒntɪd lˈɪst/Fahndungsliste <fem>
@@ -826,7 +826,7 @@ wanted photos	wanted photos /wˈɒntɪd fˈəʊtəʊz/Fahndungsfotos <pl>
 wanted poster	"wanted" poster /wˈɒntɪd pˈəʊstə/Steckbrief <masc>
 wanted signal	wanted signal /wˈɒntɪd sˈɪɡnəl/Nutzsignal <neut>
 wanting	wanting /wˈɒntɪŋ/mangelnd, fehlendwanting /wˈɒntɪŋ/wollendwanting /wˈɒntɪŋ/wünschend
-wanton	wanton /wˈɒntən/frivole/freizügige Frauwanton /wˈɒntən/anzüglich, schlüpfrig, unanständig <adj>wanton /wˈɒntən/mutwillig <adj> [jur.]wanton /wˈɒntən/leichtfertig, mutwillig <adj>wanton /wˈɒntən/übermütig, launenhaft <adj>
+wanton	wanton /wˈɒntən/frivole/freizügige Frauwanton /wˈɒntən/anzüglich, schlüpfrig, unanständig <adj>wanton /wˈɒntən/mutwillig <adj> [jur.]wanton /wˈɒntən/leichtfertig, mutwillig <adj>wanton /wˈɒntən/übermütig, launenhaft <adj>wanton /wˈɒntən/üppig <adj>wanton /wˈɒntən/ <v>wanton /wˈɒntən/Frauwanton /wˈɒntən/zügellos, entfesselt, gnadenlos, blindwütig <adj>
 wanton away sth	wanton away sth. /wˈɒntən ɐwˈeɪ ˌɛstˌiːˈeɪtʃ/
 wanton cruely	wanton cruely /wˈɒntən kɹˈuːli/entfesselte Grausamkeit, gnadenlose Grausamkeit
 wanton destruction	wanton destruction /wˈɒntən dɪstɹˈʌkʃən/mutwillige Zerstörung
@@ -941,7 +941,7 @@ warbling vireo	warbling vireo /wˈɔːblɪŋ vˈaɪəɹəʊ/Sängervireo <masc>
 warburton	Warburton /wˈɔːbɜːtən/Warburton Creek <masc>, Warburton <masc> [geogr.]Fluss
 warburton creek	Warburton Creek /wˈɔːbɜːtən kɹˈiːk/Warburton Creek <masc>, Warburton <masc> [geogr.]Fluss
 warcraft	warcraft /wˈɔːkɹaft/Kriegshandwerk <neut>, Kriegskunst <fem>
-ward	ward /wˈɔːd/Krankenhausabteilung <fem>, Spitalsabteilung <fem> [Ös.]  [Schw.] , Abteilung <fem>, Krankenstation <fem>, Station <fem> [med.]"ward for contagious patients"  - Infektionsabteilung, Infektionsstationward /wˈɔːd/Krankensaal <masc>ward /wˈɔːd/Mündel <neut>, Pflegling <masc>ward /wˈɔːd/ward /wˈɔːd/Wahlkreis <masc>, Wahlbezirk <masc> [pol.]
+ward	ward /wˈɔːd/Krankenhausabteilung <fem>, Spitalsabteilung <fem> [Ös.]  [Schw.] , Abteilung <fem>, Krankenstation <fem>, Station <fem> [med.]"ward for contagious patients"  - Infektionsabteilung, Infektionsstationward /wˈɔːd/Krankensaal <masc>ward /wˈɔːd/Mündel <neut>, Pflegling <masc>ward /wˈɔːd/ward /wˈɔːd/Wahlkreis <masc>, Wahlbezirk <masc> [pol.]ward /wˈɔːd/Zwinger <masc>einer Burgward /wˈɔːd/ <v>abhalten, abwehren <v, trans>
 ward child	ward child /wˈɔːd tʃˈaɪld/Minderjähriger unter gerichtlicher Vormundschaft [jur.]
 ward of court	ward of court /wˈɔːd ɒv kˈɔːt/
 ward off	ward off /wˈɔːd ˈɒf/abwehren [Schlag] , abwenden <v, trans> [Gefahr]
@@ -1016,7 +1016,7 @@ warlock	warlock /wˈɔːlɒk/Hexenmeister <masc>, Zauberer <masc>
 warlocks	warlocks /wˈɔːlɒks/Hexenmeister <pl>, Zauberer <pl>
 warlord	warlord /wˈɔːlɔːd/Kriegsherr <masc>, selbsternannter lokaler Machthaber
 warlords	warlords /wˈɔːlɔːdz/Kriegsherren <pl>
-warm	warm /wˈɔːm/Warmwerden <neut>warm /wˈɔːm/erhitzt <adj>warm /wˈɔːm/ <v>erwärmen, warm machen <v, trans>warm /wˈɔːm/ <v>sich erwärmen, sich begeistern <v, refl>, entflammenfürwarm /wˈɔːm/ <v>jdn./etw. wärmen, aufwärmen <v, trans>up"warm yourself up"  - sich wärmen
+warm	warm /wˈɔːm/Warmwerden <neut>warm /wˈɔːm/erhitzt <adj>warm /wˈɔːm/ <v>erwärmen, warm machen <v, trans>warm /wˈɔːm/ <v>sich erwärmen, sich begeistern <v, refl>, entflammenfürwarm /wˈɔːm/ <v>jdn./etw. wärmen, aufwärmen <v, trans>upwarm /wˈɔːm/wärmend <adj>warm /wˈɔːm/warm <adj>warm /wˈɔːm/ <v>warm werden <v, intr>
 warm advection	warm advection /wˈɔːm ɐdvˈɛkʃən/Warmluftadvektion <fem>
 warm age	warm age /wˈɔːm ˈeɪdʒ/Warmzeit <fem>, Heißzeit <fem> [meteo.]
 warm and cosy	warm and cosy /wˈɔːm and kˈəʊzi/mollig warm
@@ -1035,13 +1035,13 @@ warm sectors	warm sectors /wˈɔːm sˈɛktəz/Warmsektoren <pl>
 warm spell	warm spell /wˈɔːm spˈɛl/Hitzeperiode <fem>
 warm start	warm start /wˈɔːm stˈɑːt/Warmstart <masc> [auto]warm start /wˈɔːm stˈɑːt/Warmstart <masc> [comp.]
 warm startup	warm start-up /wˈɔːm stˈɑːt ˈʌp/warm anfahren
-warm up	warm up /wˈɔːm ˈʌp/aufbacken <v, trans> [cook.]  [Backware]warm up /wˈɔːm ˈʌp/Speisen aufwärmen, wieder erhitzen, neuerlich erhitzen <v, trans> [cook.]warm up /wˈɔːm ˈʌp/sich aufwärmen, sich warmlaufen, sich warmspielen <v, refl> [sport]warm up /wˈɔːm ˈʌp/sich einspielen <v, refl> [mus.]  [sport]warm up /wˈɔːm ˈʌp/erwärmen, warm machen <v, trans>
+warm up	warm up /wˈɔːm ˈʌp/aufbacken <v, trans> [cook.]  [Backware]warm up /wˈɔːm ˈʌp/Speisen aufwärmen, wieder erhitzen, neuerlich erhitzen <v, trans> [cook.]warm up /wˈɔːm ˈʌp/sich aufwärmen, sich warmlaufen, sich warmspielen <v, refl> [sport]warm up /wˈɔːm ˈʌp/sich einspielen <v, refl> [mus.]  [sport]warm up /wˈɔːm ˈʌp/erwärmen, warm machen <v, trans>warm up /wˈɔːm ˈʌp/sich (für etw.) aufwärmen <v, refl> [sport]for sth.
 warmblood	warmblood /wˈɔːmblʌd/Warmblutpferd <neut>, Warmblut <neut>aus Vollblut und Kaltblut gekreuzte Pferderasse
 warmblooded	warm-blooded /wˈɔːm blˈʌdɪd/warmblütig <adj> [biol.]
 warmblooded animal	warm-blooded animal /wˈɔːm blˈʌdɪd ˈanɪməl/Warmblüter <masc>, gleichwarmes Tier <neut>, endothermes Tier <neut>, homöothermes Tier <neut> [biol.]"warm-blooded animals"  - Warmblüter, gleichwarme Tiere, endotherme Tiere, homöotherme Tiere
 warmed	warmed /wˈɔːmd/sich erwärmt, sich begeistert, entflammtwarmed /wˈɔːmd/gewärmt, aufgewärmt"Pit warmed himself by the fire."  - Pit wärmte sich am Feuer.warmed /wˈɔːmd/warm geworden
 warmed by rubbing	warmed by rubbing /wˈɔːmd baɪ ɹˈʌbɪŋ/warmgerieben
-warmed up	warmed up /wˈɔːmd ˈʌp/aufgebackenwarmed up /wˈɔːmd ˈʌp/Speisen aufgewärmt, wieder erhitzt, neuerlich erhitztwarmed up /wˈɔːmd ˈʌp/wärmte auf, erhitzte wiederwarmed up /wˈɔːmd ˈʌp/sich aufgewärmt, sich warmgelaufen, sich warmgespieltwarmed up /wˈɔːmd ˈʌp/sich eingespielt
+warmed up	warmed up /wˈɔːmd ˈʌp/aufgebackenwarmed up /wˈɔːmd ˈʌp/Speisen aufgewärmt, wieder erhitzt, neuerlich erhitztwarmed up /wˈɔːmd ˈʌp/wärmte auf, erhitzte wiederwarmed up /wˈɔːmd ˈʌp/sich aufgewärmt, sich warmgelaufen, sich warmgespieltwarmed up /wˈɔːmd ˈʌp/sich eingespieltwarmed up /wˈɔːmd ˈʌp/erwärmt, warm gemachtwarmed up /wˈɔːmd ˈʌp/erwärmte, machte warmwarmed up /wˈɔːmd ˈʌp/sich aufgewärmt
 warmed up slightly	warmed up slightly /wˈɔːmd ˌʌp slˈaɪtli/angewärmt
 warmer	warmer /wˈɔːmə/wärmer
 warmers	warmers /wˈɔːməz/lange Unterhosen
@@ -1054,7 +1054,7 @@ warming by rubbing	warming by rubbing /wˈɔːmɪŋ baɪ ɹˈʌbɪŋ/warmreiben
 warming cupboard	warming cupboard /wˈɔːmɪŋ kˈʌbəd/Wärmeschrank <masc>
 warming cupboards	warming cupboards /wˈɔːmɪŋ kˈʌbədz/Wärmeschränke <pl>
 warming pan	warming pan /wˈɔːmɪŋ pˈan/Bettwärmer <masc>
-warming up	warming up /wˈɔːmɪŋ ˈʌp/aufbackendwarming up /wˈɔːmɪŋ ˈʌp/Speisen aufwärmend, wieder erhitzend, neuerlich erhitzendwarming up /wˈɔːmɪŋ ˈʌp/sich aufwärmend, sich warmlaufend, sich warmspielendwarming up /wˈɔːmɪŋ ˈʌp/sich einspielendwarming up /wˈɔːmɪŋ ˈʌp/erwärmend, warm machend
+warming up	warming up /wˈɔːmɪŋ ˈʌp/aufbackendwarming up /wˈɔːmɪŋ ˈʌp/Speisen aufwärmend, wieder erhitzend, neuerlich erhitzendwarming up /wˈɔːmɪŋ ˈʌp/sich aufwärmend, sich warmlaufend, sich warmspielendwarming up /wˈɔːmɪŋ ˈʌp/sich einspielendwarming up /wˈɔːmɪŋ ˈʌp/erwärmend, warm machendwarming up /wˈɔːmɪŋ ˈʌp/sich aufwärmend
 warming up slightly	warming up slightly /wˈɔːmɪŋ ˌʌp slˈaɪtli/anwärmend
 warminghot cabinet	warming/hot cabinet /wˈɔːmɪŋ hˈɒt kˈabɪnət/Wärmeschrank <masc>"warming/hot cabinets"  - Wärmeschränke
 warmingup area	warming-up area /wˈɔːmɪŋ ˌʌp ˈeəɹiə/Abreiteplatz <masc>"warming-up areas"  - Abreiteplätze
@@ -1081,7 +1081,7 @@ warn	warn /wˈɔːn/ <v>jdn. abmahnen <v, trans>"issuing a warning"  - abmahn
 warned	warned /wˈɔːnd/abgemahntwarned /wˈɔːnd/alarmiert, gewarntwarned /wˈɔːnd/gewarnt"I/he/she warned"  - ich/er/sie warnte
 warned against	warned against /wˈɔːnd ɐɡˈɛnst/abgeraten
 warnemünde	Warnemünde /wˈɔːnɪmˌuːnd/Warnemünde [geogr.]  [Seebad]Stadtteil von Rostock
-warning	warning /wˈɔːnɪŋ/Mahnung <fem>, Warnung <fem>vorwarning /wˈɔːnɪŋ/Verwarnung <fem>warning /wˈɔːnɪŋ/mit Warnfärbung, aposematisch <adj>, Warn… [zool.]warning /wˈɔːnɪŋ/Warnhinweis <masc>warning /wˈɔːnɪŋ/Warnung <fem>"a stern warning"  - eine eindringliche Warnung
+warning	warning /wˈɔːnɪŋ/Mahnung <fem>, Warnung <fem>vorwarning /wˈɔːnɪŋ/Verwarnung <fem>warning /wˈɔːnɪŋ/mit Warnfärbung, aposematisch <adj>, Warn… [zool.]warning /wˈɔːnɪŋ/Warnhinweis <masc>warning /wˈɔːnɪŋ/Warnung <fem>warning /wˈɔːnɪŋ/abmahnendwarning /wˈɔːnɪŋ/alarmierend, warnendwarning /wˈɔːnɪŋ/warnend
 warning against	warning against /wˈɔːnɪŋ ɐɡˈɛnst/abratend
 warning beacon	warning beacon /wˈɔːnɪŋ bˈiːkən/Rundumleuchte <fem>
 warning beacons	warning beacons /wˈɔːnɪŋ bˈiːkənz/Rundumleuchten <pl>
@@ -1131,7 +1131,7 @@ warning triangles	warning triangles /wˈɔːnɪŋ tɹˈaɪaŋɡəlz/Warndreieck
 warningly	warningly /wˈɔːnɪŋli/warnend <adv>
 warnings	warnings /wˈɔːnɪŋz/Mahnungen <pl>, Warnungen <pl>warnings /wˈɔːnɪŋz/Verwarnungen <pl>warnings /wˈɔːnɪŋz/Warnhinweise <pl>warnings /wˈɔːnɪŋz/Warnungen <pl>
 warnings to troublemakers	warnings to troublemakers /wˈɔːnɪŋz tə tɹˈʌbəlmˌeɪkəz/Gefährderansprachen <pl>
-warp	warp /wˈɔːp/Kettfäden <pl>, Webkette <fem>, Kette <fem>, Zettel <masc> [textil.]Weben"sett of the warp"  - Kettdichtewarp /wˈɔːp/Neigung <fem>warp /wˈɔːp/Schlamm <masc>, Schlammablagerung <fem>, Schlick <masc>warp /wˈɔːp/Verholleine <fem>, Verholtrosse <fem>, Verholtau <neut> [naut.]warp /wˈɔːp/Verwerfung <fem>, Verkrümmung <fem>, Krümmung <fem>, Verdrehung <fem>, Verziehen <neut>von Holz
+warp	warp /wˈɔːp/Kettfäden <pl>, Webkette <fem>, Kette <fem>, Zettel <masc> [textil.]Weben"sett of the warp"  - Kettdichtewarp /wˈɔːp/Neigung <fem>warp /wˈɔːp/Schlamm <masc>, Schlammablagerung <fem>, Schlick <masc>warp /wˈɔːp/Verholleine <fem>, Verholtrosse <fem>, Verholtau <neut> [naut.]warp /wˈɔːp/Verwerfung <fem>, Verkrümmung <fem>, Krümmung <fem>, Verdrehung <fem>, Verziehen <neut>von Holzwarp /wˈɔːp/ <v>krümmen [sich] , verziehen, werfen <v, intr>Holzwarp /wˈɔːp/ <v>krumm werden, beulen <v, intr>warp /wˈɔːp/ <v>verdreht werden, entstellt werden <v, intr>warp /wˈɔːp/ <v>etw. verdrehen, verwinden <v, trans>warp /wˈɔːp/ <v>verschlammen <v, intr>warp /wˈɔːp/ <v>abweichen <v, intr>warp /wˈɔːp/Anschwemmung <fem> [geol.]
 warp and woof	warp and woof /wˈɔːp and wˈuːf/Kette und Schuss [textil.]
 warp brush	warp brush /wˈɔːp bɹˈʌʃ/Verzerrungswerkzeug <neut> [comp.]Bildbearbeitung
 warp downward	warp downward /wˈɔːp dˈaʊnwəd/abbiegen <v, intr>z. B. Fluss
@@ -1161,12 +1161,12 @@ warp yarn	warp yarn /wˈɔːp jˈɑːn/Kettgarn <neut>für den Webstuhl
 warpage	warpage /wˈɔːpeɪdʒ/Verwerfung <fem>, Verzug <masc> [techn.]z. B. von Blechen
 warpath	warpath /wˈɔːpaθ/Kriegspfad <masc>"be on the warpath"  - in kriegerischer Laune sein, auf dem Kriegspfad sein
 warpaths	warpaths /wˈɔːpaθs/Kriegspfade <pl>
-warped	warped /wˈɔːpt/geknickt"This has warped him for life."  - Es hat dadurch einen Knacks fürs Leben bekommen.warped /wˈɔːpt/gefältelt <adj>warped /wˈɔːpt/gekrümmt, verzogen, geworfenwarped /wˈɔːpt/krumm geworden, gebeultwarped /wˈɔːpt/pervers <adj>
+warped	warped /wˈɔːpt/geknickt"This has warped him for life."  - Es hat dadurch einen Knacks fürs Leben bekommen.warped /wˈɔːpt/gefältelt <adj>warped /wˈɔːpt/gekrümmt, verzogen, geworfenwarped /wˈɔːpt/krumm geworden, gebeultwarped /wˈɔːpt/pervers <adj>warped /wˈɔːpt/schräg, abartig <adj>warped /wˈɔːpt/verdreht, verzerrt, verfälscht, verfremdetwarped /wˈɔːpt/verdrehte, verzerrte, verfälschte, verfremdetewarped /wˈɔːpt/verdreht, verwundenwarped /wˈɔːpt/verschlammtwarped /wˈɔːpt/verzerrt <adj>warped /wˈɔːpt/verzogen, wellig, krumm, windschief, verkrümmt, gekrümmt <adj>
 warped up	warped up /wˈɔːpt ˈʌp/sich aufgewölbtward
 warped wood	warped wood /wˈɔːpt wˈʊd/verzogenes Holz
 warper	warper /wˈɔːpə/Kettenschärer <masc>, Schärer <masc> [textil.]Weben
 warpers	warpers /wˈɔːpəz/Kettenschärer <pl>, Schärer <pl>
-warping	warping /wˈɔːpɪŋ/Verwölbung <fem>warping /wˈɔːpɪŋ/Werfen <neut>, Verziehen <neut>Platte; Fliesewarping /wˈɔːpɪŋ/knickendwarping /wˈɔːpɪŋ/krümmend, verziehend, werfendwarping /wˈɔːpɪŋ/krumm werdend, beulend
+warping	warping /wˈɔːpɪŋ/Verwölbung <fem>warping /wˈɔːpɪŋ/Werfen <neut>, Verziehen <neut>Platte; Fliesewarping /wˈɔːpɪŋ/knickendwarping /wˈɔːpɪŋ/krümmend, verziehend, werfendwarping /wˈɔːpɪŋ/krumm werdend, beulendwarping /wˈɔːpɪŋ/verdrehend, verzerrend, verfälschend, verfremdendwarping /wˈɔːpɪŋ/verdrehend, verwindendwarping /wˈɔːpɪŋ/verschlammendwarping /wˈɔːpɪŋ/Aufbeulung <fem>warping /wˈɔːpɪŋ/weitspannige Aufwölbungtectonics
 warping chock	warping chock /wˈɔːpɪŋ tʃˈɒk/Verholklampe <fem>, Führungsklampe <fem> [naut.]
 warping chocks	warping chocks /wˈɔːpɪŋ tʃˈɒks/Verholklampen <pl>, Führungsklampen <pl>
 warping mill	warping mill /wˈɔːpɪŋ mˈɪl/Schärbaum <masc> [textil.]Weben
@@ -1176,7 +1176,7 @@ warping up	warping up /wˈɔːpɪŋ ˈʌp/sich aufwölbendward
 warping winch	warping winch /wˈɔːpɪŋ wˈɪntʃ/Verholspill <neut> [naut.]
 warplanes	warplanes /wˈɔːpleɪnz/Kampfflugzeuge <pl>, bewaffnete Militärflugzeuge <pl> [mil.]
 warps	warps /wˈɔːps/Verholleinen <pl>, Verholtrossen <pl>, Verholtaue <pl>warps /wˈɔːps/verdreht, verzerrt, verfälscht, verfremdet
-warrant	warrant /wˈɒɹənt/Bezugsrechtsschein <masc>, Berechtigungsschein <masc>, Optionsschein <masc> [fin.]Börse"stock purchase warrants"  - Bezugsrechtsscheine, Berechtigungsscheine, Optionsscheinewarrant /wˈɒɹənt/Ermächtigung <fem>, besondere Prozessvollmacht <fem> [jur.]"This shall be sufficient warrant for doing."  - Diese Urkunde ermächtigt zur Vornahme der Handlung.warrant /wˈɒɹənt/für etw."There is no justification/warrant for this assumption."  - Diese Annahme entbehrt jeder Grundlage.warrant /wˈɒɹənt/"bearer of the warrant"  - Inhaber des Lagerscheinswarrant /wˈɒɹənt/gerichtlicher Vollziehungsbefehl <masc>, Vollstreckungsbefehl <masc> [jur.]"warrant under his hand and seal"  - von ihm unterzeichneter und gesiegelter Vollziehungsbefehl
+warrant	warrant /wˈɒɹənt/Bezugsrechtsschein <masc>, Berechtigungsschein <masc>, Optionsschein <masc> [fin.]Börse"stock purchase warrants"  - Bezugsrechtsscheine, Berechtigungsscheine, Optionsscheinewarrant /wˈɒɹənt/Ermächtigung <fem>, besondere Prozessvollmacht <fem> [jur.]"This shall be sufficient warrant for doing."  - Diese Urkunde ermächtigt zur Vornahme der Handlung.warrant /wˈɒɹənt/für etw."There is no justification/warrant for this assumption."  - Diese Annahme entbehrt jeder Grundlage.warrant /wˈɒɹənt/"bearer of the warrant"  - Inhaber des Lagerscheinswarrant /wˈɒɹənt/gerichtlicher Vollziehungsbefehl <masc>, Vollstreckungsbefehl <masc> [jur.]
 warrant bond	warrant bond /wˈɒɹənt bˈɒnd/Emission von Bezugsrechtsscheinen, Optionsanleihe <fem>, Optionsschuldverschreibung <fem> [fin.]
 warrant exercise price	warrant exercise price /wˈɒɹənt ˈɛksəsˌaɪz pɹˈaɪs/Optionspreis <masc> [fin.]Kurs zu dem Optionsscheininhaber Aktien erwerben können"warrant exercise prices"  - Optionspreise
 warrant issue	warrant issue /wˈɒɹənt ˈɪʃuː/Emission von Bezugsrechtsscheinen, Optionsanleihe <fem>, Optionsschuldverschreibung <fem> [fin.]
@@ -1286,7 +1286,7 @@ was terminated	was terminated /wɒz tˈɜːmɪnˌeɪtɪd/erlosch
 was tight	was tight /wɒz tˈaɪt/knauserte
 wasabi	wasabi /wɐsˈɑːbi/Japanischer Meerrettich <masc>, Wassermeerrettich <masc>, Wasabi <masc> [bot.]Eutrema japonica
 wasfelt ashamed	was/felt ashamed /wɒz fˈɛlt ɐʃˈeɪmd/schämte sich
-wash	wash /wˈɒʃ/Wassererosion <fem>, aquatische Erosion, Auswaschung durch Fließgewässerwash /wˈɒʃ/Gärlösung <fem>, Gärflüssigkeit <fem> [chem.]wash /wˈɒʃ/Kalkfarbe <fem>, Kalkanstrich <masc>, Tünche <fem> [constr.]wash /wˈɒʃ/Lavieren <neut>, Lavierung <fem>, Lavur <fem> [art]Maltechnikwash /wˈɒʃ/Wäsche <fem> [zu waschende oder frisch gewaschene] , Waschgut <neut> [geh.]"freshly washed laundry"  - frisch gewaschene Wäsche, gewaschene Wäsche
+wash	wash /wˈɒʃ/Wassererosion <fem>, aquatische Erosion, Auswaschung durch Fließgewässerwash /wˈɒʃ/Gärlösung <fem>, Gärflüssigkeit <fem> [chem.]wash /wˈɒʃ/Kalkfarbe <fem>, Kalkanstrich <masc>, Tünche <fem> [constr.]wash /wˈɒʃ/Lavieren <neut>, Lavierung <fem>, Lavur <fem> [art]Maltechnikwash /wˈɒʃ/Wäsche <fem> [zu waschende oder frisch gewaschene] , Waschgut <neut> [geh.]wash /wˈɒʃ/Waschen <neut>wash /wˈɒʃ/ <v>auswaschen, ausspülen <v, trans>wash /wˈɒʃ/ <v>branden [Meer] , schlagen <v, intr>gegenwash /wˈɒʃ/ <v>schwemmen <v, trans>wash /wˈɒʃ/ <v>separieren <v, trans> [techn.]wash /wˈɒʃ/ <v>waschen <v, trans>wash /wˈɒʃ/ <v>läutern <v, trans>Erzwash /wˈɒʃ/ <v>schlämmen <v, trans> [min.]down
 wash ashore sth	wash ashore sth. /wˈɒʃ ɐʃˈɔːɹ ˌɛstˌiːˈeɪtʃ/etw. anschwemmen, etw. anspülen, etw. an Land spülen <v, trans>
 wash away	wash away /wˈɒʃ ɐwˈeɪ/abschwemmen <v, trans>
 wash away sth	wash away sth. /wˈɒʃ ɐwˈeɪ ˌɛstˌiːˈeɪtʃ/etw. wegschwemmen, wegspülen, fortspülen <v, trans>
@@ -1353,7 +1353,7 @@ washdown closet	wash-down closet /wˈɒʃ dˌaʊn klˈɒzɪt/Tiefspültoilette 
 washdown pan	washdown pan /wˈɒʃdaʊn pˈan/Tiefspüler <masc>, Tiefspülklosettbecken <neut> [constr.]Toilettenbeckenform
 washdown pans	washdown pans /wˈɒʃdaʊn pˈanz/Tiefspüler <pl>, Tiefspülklosettbecken <pl>
 washdown wc pan	washdown WC pan /wˈɒʃdaʊn dˌʌbəljˌuːsˈiː pˈan/Tiefspüler <masc>, Tiefspülklosettbecken <neut> [constr.]Toilettenbeckenform"washdown WC pans"  - Tiefspüler, Tiefspülklosettbecken
-washed	washed /wˈɒʃt/ausgewaschen, ausgespültwashed /wˈɒʃt/wusch aus:, spülte auswashed /wˈɒʃt/gebrandet, geschlagenwashed /wˈɒʃt/geschlämmt, abgeschlämmt, ausgeschlämmtwashed /wˈɒʃt/geschwemmt
+washed	washed /wˈɒʃt/ausgewaschen, ausgespültwashed /wˈɒʃt/wusch aus:, spülte auswashed /wˈɒʃt/gebrandet, geschlagenwashed /wˈɒʃt/geschlämmt, abgeschlämmt, ausgeschlämmtwashed /wˈɒʃt/geschwemmtwashed /wˈɒʃt/separiertwashed /wˈɒʃt/weiß getüncht, geweißt, geweißeltwashed /wˈɒʃt/tünchte weiß, weißte, weißeltewashed /wˈɒʃt/gewaschenwashed /wˈɒʃt/wusch sichwashed /wˈɒʃt/geläutertwashed /wˈɒʃt/geschlämmt
 washed and ironed	washed and ironed /wˈɒʃt and ˈaɪənd/Wäsche gewaschen und gebügelt
 washed ashore	washed ashore /wˈɒʃt ɐʃˈɔː/angeschwemmt, angespült, an Land gespült
 washed away	washed away /wˈɒʃt ɐwˈeɪ/abgeschwemmtwashed away /wˈɒʃt ɐwˈeɪ/weggeschwemmt, weggespült, fortgespültwashed away /wˈɒʃt ɐwˈeɪ/schwemmte weg, spülte weg, spülte fort
@@ -1364,7 +1364,7 @@ washed out	washed out /wˈɒʃt ˈaʊt/unterspült, unterwaschen, ausgewaschen,
 washed round	washed round /wˈɒʃt ɹˈaʊnd/umspült
 washed the dishes	washed the dishes /wˈɒʃt ðə dˈɪʃɪz/Geschirr gespült, gespült, abgespült, abgewaschen, den Abwasch gemacht
 washed up	washed up /wˈɒʃt ˈʌp/abgespültwashed up /wˈɒʃt ˈʌp/angeschwemmt, angespült, an Land gespültwashed up /wˈɒʃt ˈʌp/Geschirr gespült, gespült, abgespült, abgewaschen, den Abwasch gemacht
-washer	washer /wˈɒʃə/Abstandsteil <neut>washer /wˈɒʃə/Dichtungsring <masc>, Dichtring <masc>, Dichtung <fem>, Dichtungsscheibe <fem>, Unterlegscheibe <fem> [techn.]Ventilwasher /wˈɒʃə/Halbstoffholländer <masc>, Halbzeugholländer <masc>Papierherstellungwasher /wˈɒʃə/Mutterscheibe <fem>washer /wˈɒʃə/Scheibe <fem>mit mittiger Bohrung, Ring <masc> [techn.]"hard rubber washer"  - Hartgummischeibe
+washer	washer /wˈɒʃə/Abstandsteil <neut>washer /wˈɒʃə/Dichtungsring <masc>, Dichtring <masc>, Dichtung <fem>, Dichtungsscheibe <fem>, Unterlegscheibe <fem> [techn.]Ventilwasher /wˈɒʃə/Halbstoffholländer <masc>, Halbzeugholländer <masc>Papierherstellungwasher /wˈɒʃə/Mutterscheibe <fem>washer /wˈɒʃə/Scheibe <fem>mit mittiger Bohrung, Ring <masc> [techn.]washer /wˈɒʃə/Wäscher <masc>washer /wˈɒʃə/washer /wˈɒʃə/Wäsche <fem>Erzwäschewasher /wˈɒʃə/Wäscher <masc> [min.]"Digger"
 washer dryer	washer dryer /wˈɒʃə dɹˈaɪə/Waschtrockner <masc>Waschmaschine und Trockner"washer dryer combination laundry machines"  - Waschtrockner
 washer dryers	washer dryers /wˈɒʃə dɹˈaɪəz/Waschtrockner <pl>
 washer jet	washer jet /wˈɒʃə dʒˈɛt/Scheibenwaschdüse <fem> [auto]"windscreen washer jets"  - Scheibenwaschdüsen
@@ -1375,7 +1375,7 @@ washerdryer combination	washer/dryer combination /wˈɒʃə dɹˈaɪə kˌɒmbɪ
 washerdryer combo	washer/dryer combo /wˈɒʃə dɹˈaɪə kˈɒmbəʊ/Waschtrockner <masc>Waschmaschine und Trockner"washer/dryer combo machines"  - Waschtrockner
 washerdryer combo machine	washer/dryer combo machine /wˈɒʃə dɹˈaɪə kˈɒmbəʊ məʃˈiːn/Waschtrockner <masc>Waschmaschine und Trockner"washer/dryer combo machines"  - Waschtrockner
 washeries	washeries /wˈɒʃəɹiz/Wäschen <pl>
-washers	washers /wˈɒʃəz/Abstandsteile <pl>washers /wˈɒʃəz/Dichtungsringe <pl>, Dichtringe <pl>, Dichtungen <pl>, Dichtungsscheiben <pl>, Unterlegscheiben <pl>washers /wˈɒʃəz/Scheiben <pl>, Ringe <pl>washers /wˈɒʃəz/Wäscher <pl>washers /wˈɒʃəz/Waschmaschinen <pl>, Waschautomaten <pl>
+washers	washers /wˈɒʃəz/Abstandsteile <pl>washers /wˈɒʃəz/Dichtungsringe <pl>, Dichtringe <pl>, Dichtungen <pl>, Dichtungsscheiben <pl>, Unterlegscheiben <pl>washers /wˈɒʃəz/Scheiben <pl>, Ringe <pl>washers /wˈɒʃəz/Wäscher <pl>washers /wˈɒʃəz/Waschmaschinen <pl>, Waschautomaten <pl>washers /wˈɒʃəz/Wäschen <pl>
 washerspinner	washer-spinner /wˈɒʃə spˈɪnə/Waschschleuder <fem>, Miniwaschmaschine <fem>, Wasch- und Schleudermaschine <fem>"washer-spinners"  - Waschschleudern, Miniwaschmaschinen, Wasch- und Schleudermaschinen
 washerwoman	washerwoman /wˈɒʃəwˌʊmən/Waschweib <neut> [hist.]
 washerwomen	washerwomen /wˈɒʃəwˌɪmɪn/Waschweiber <pl>
@@ -1390,7 +1390,7 @@ washier	washier /wˈɒʃiə/wässeriger, wässriger
 washiest	washiest /wˈɒʃiɪst/am wässerigsten, am wässrigsten
 washily	washily /wˈɒʃili/wässerig <adv>
 washiness	washiness /wˈɒʃinəs/Wässrigkeit <fem>, Wässerigkeit <fem>
-washing	washing /wˈɒʃɪŋ/Kalkfarbe <fem>, Kalkanstrich <masc>, Tünche <fem> [constr.]washing /wˈɒʃɪŋ/Spülung <fem>washing /wˈɒʃɪŋ/Wäsche <fem> [zu waschende oder frisch gewaschene] , Waschgut <neut> [geh.]"multi-coloured/multi-colored washing"  - bunte Wäsche, Buntwäschewashing /wˈɒʃɪŋ/schmutzige Wäsche, Schmutzwäsche <fem>"multi-coloured/multi-colored washing"  - bunte Wäsche, Buntwäschewashing /wˈɒʃɪŋ/Waschzeug <neut>
+washing	washing /wˈɒʃɪŋ/Kalkfarbe <fem>, Kalkanstrich <masc>, Tünche <fem> [constr.]washing /wˈɒʃɪŋ/Spülung <fem>washing /wˈɒʃɪŋ/Wäsche <fem> [zu waschende oder frisch gewaschene] , Waschgut <neut> [geh.]"multi-coloured/multi-colored washing"  - bunte Wäsche, Buntwäschewashing /wˈɒʃɪŋ/schmutzige Wäsche, Schmutzwäsche <fem>"multi-coloured/multi-colored washing"  - bunte Wäsche, Buntwäschewashing /wˈɒʃɪŋ/Waschzeug <neut>washing /wˈɒʃɪŋ/auswaschend, ausspülendwashing /wˈɒʃɪŋ/brandend, schlagendwashing /wˈɒʃɪŋ/schlämmend, abschlämmend, ausschlämmendwashing /wˈɒʃɪŋ/schwemmendwashing /wˈɒʃɪŋ/separierendwashing /wˈɒʃɪŋ/weiß tünchend, weißend, weißelndwashing /wˈɒʃɪŋ/waschendwashing /wˈɒʃɪŋ/läuterndwashing /wˈɒʃɪŋ/schlämmendwashing /wˈɒʃɪŋ/Schlämmung <fem> [min.]of ore
 washing and ironing	washing and ironing /wˈɒʃɪŋ and ˈaɪənɪŋ/Wäsche waschend und bügelnd
 washing ashore	washing ashore /wˈɒʃɪŋ ɐʃˈɔː/anschwemmend, anspülend, an Land spülend
 washing away	washing away /wˈɒʃɪŋ ɐwˈeɪ/abschwemmendwashing away /wˈɒʃɪŋ ɐwˈeɪ/wegschwemmend, wegspülend, fortspülend
@@ -1443,7 +1443,7 @@ washingup	washing-up /wˈɒʃɪŋ ˈʌp/Abwaschen <neut>, Abwasch <masc> [Dt.] 
 washingup liquid	washing-up liquid /wˈɒʃɪŋ ˌʌp lˈɪkwɪd/
 washnut	washnut /wˈɒʃnʌt/Seifennuss <fem>, Waschnuss <fem> [cook.]Frucht
 washnuts	washnuts /wˈɒʃnʌts/Seifennüsse <pl>, Waschnüsse <pl>
-washout	washout /wˈɒʃaʊt/Auswaschung <fem> [min.]wash-out /wˈɒʃ ˈaʊt/an incompetent person"wash-outs"  - Nieten, Versager, unfähige Menschen, Nichtskönnerwashout /wˈɒʃaʊt/Reinfall <masc>, Pleite <fem>, Flop <masc>, Luftnummer <fem> [ugs.]Produkt, Veranstaltungwash-out /wˈɒʃ ˈaʊt/Unterspülung <fem>, Unterwaschung <fem>, Auswaschung <fem>, Auskolkung <fem>, Ausstrudeln <neut> [geol.]des Geländeswashout /wˈɒʃaʊt/Vermurung <fem>, Straßenüberflutung <fem>, Streckenüberflutung <fem>
+washout	washout /wˈɒʃaʊt/Auswaschung <fem> [min.]wash-out /wˈɒʃ ˈaʊt/an incompetent person"wash-outs"  - Nieten, Versager, unfähige Menschen, Nichtskönnerwashout /wˈɒʃaʊt/Reinfall <masc>, Pleite <fem>, Flop <masc>, Luftnummer <fem> [ugs.]Produkt, Veranstaltungwash-out /wˈɒʃ ˈaʊt/Unterspülung <fem>, Unterwaschung <fem>, Auswaschung <fem>, Auskolkung <fem>, Ausstrudeln <neut> [geol.]des Geländeswashout /wˈɒʃaʊt/Vermurung <fem>, Straßenüberflutung <fem>, Streckenüberflutung <fem>washout /wˈɒʃaʊt/event or period that is spoiled by constant/heavy rain
 washout pan	washout pan /wˈɒʃaʊt pˈan/Flachspüler <masc> [constr.]Toilettenbeckenform
 washout pans	washout pans /wˈɒʃaʊt pˈanz/Flachspüler <pl>
 washout period	washout period /wˈɒʃaʊt pˈiəɹɪəd/Zeitraum, in dem ein Patient die bisher eingenommenen Medikamente vollständig ausscheidet [med.]
@@ -1476,7 +1476,7 @@ wastage	wastage /wˈeɪstɪdʒ/Abfall <masc>, Ausschuss <masc>, Verschnitt <mas
 wastage rate	wastage rate /wˈeɪstɪdʒ ɹˈeɪt/Abgangsrate <fem>
 wastage rates	wastage rates /wˈeɪstɪdʒ ɹˈeɪts/Abgangsraten <pl>
 wastages	wastages /wˈeɪstɪdʒɪz/Verluste <pl>, Materialverluste <pl>
-waste	waste /wˈeɪst/Abfall <masc>, Müll <masc> [envir.]"construction site waste"  - Baustellenabfallwaste /wˈeɪst/Abfälle <pl>"construction site waste"  - Baustellenabfallwaste /wˈeɪst/Abfall…waste /wˈeɪst/Verschnitt <masc>Abfall beim Schneiden/Sägenwaste /wˈeɪst/Verschwendung <fem>, Vergeudung <fem>"waste of paper"  - Papierverschwendung
+waste	waste /wˈeɪst/Abfall <masc>, Müll <masc> [envir.]"construction site waste"  - Baustellenabfallwaste /wˈeɪst/Abfälle <pl>"construction site waste"  - Baustellenabfallwaste /wˈeɪst/Abfall…waste /wˈeɪst/Verschnitt <masc>Abfall beim Schneiden/Sägenwaste /wˈeɪst/Verschwendung <fem>, Vergeudung <fem>waste /wˈeɪst/Wildnis <fem>waste /wˈeɪst/Wrackguss <masc>, Fehlguss <masc>, Kaltguss <masc> [techn.]Gießereiwaste /wˈeɪst/Wüstenei <fem>, Wüste <fem>waste /wˈeɪst/überflüssig <adj>waste /wˈeɪst/überschüssig <adj>waste /wˈeɪst/ <v>umkommen [Nahrung] , verderben <v, intr>waste /wˈeɪst/ungenutzt <adj>waste /wˈeɪst/wüst, öde, unbrauchbar, überflüssig <adj>
 waste acceptance requirements	waste acceptance requirements /wˈeɪst ɐksˈɛptəns ɹɪkwˈaɪəmənts/Endlagerungsbedingungen <pl>Atommüll
 waste air	waste air /wˈeɪst ˈeə/Grubenabluft <fem>, Abwetter <neut> [min.]
 waste analyses	waste analyses /wˈeɪst ˈanɐlˌaɪzɪz/Abfallanalysen <pl>
@@ -1668,7 +1668,7 @@ waste water system	waste water system /wˈeɪst wˈɔːtə sˈɪstəm/Abwassern
 waste wood	waste wood /wˈeɪst wˈʊd/Abfallholz <neut>, Holzabfall <masc>waste wood /wˈeɪst wˈʊd/Holzabfälle <pl>
 waste wool	waste wool /wˈeɪst wˈʊl/Ausschusswolle <fem>, Abfallwolle <fem>, Klunkerwolle <fem> [textil.]
 wastebasket	waste-basket /wˈeɪst bˈaskɪt/Papierkorb <masc> [comp.]  [elektronischer]
-wasted	wasted /wˈeɪstɪd/"Rick was tanked up / totally loaded / wasted."  - Rick war stockbetrunken / völlig zu.wasted /wˈeɪstɪd/überflüssig <adj>wasted /wˈeɪstɪd/umgebracht, ums Leben gebracht, um die Ecke gebracht, abgemurkst, kaltgemacht, allegemachtwasted /wˈeɪstɪd/umgekommen, verdorbenwasted /wˈeɪstɪd/verbraucht, verzehrt, geschwächt
+wasted	wasted /wˈeɪstɪd/"Rick was tanked up / totally loaded / wasted."  - Rick war stockbetrunken / völlig zu.wasted /wˈeɪstɪd/überflüssig <adj>wasted /wˈeɪstɪd/umgebracht, ums Leben gebracht, um die Ecke gebracht, abgemurkst, kaltgemacht, allegemachtwasted /wˈeɪstɪd/umgekommen, verdorbenwasted /wˈeɪstɪd/verbraucht, verzehrt, geschwächtwasted /wˈeɪstɪd/verbrauchte, verzehrte, schwächtewasted /wˈeɪstɪd/verschwendet, vergeudet
 wasted away	wasted away /wˈeɪstɪd ɐwˈeɪ/dahingeschwunden, hingeschwundenwasted away /wˈeɪstɪd ɐwˈeɪ/dahingesiecht, verkümmert, verfallenwasted away /wˈeɪstɪd ɐwˈeɪ/siechte dahin, verkümmerte, verfiel
 wasted efforts	wasted efforts /wˈeɪstɪd ˈɛfəts/unnötiger Aufwand, unnütze Mühe, vergebliche Mühe, leere Kilometer [Ös.]  [ugs.]
 wasted on drink	wasted on drink /wˈeɪstɪd ˌɒn dɹˈɪŋk/versoff
@@ -1723,7 +1723,7 @@ wasting	wasting /wˈeɪstɪŋ/umbringend, ums Leben bringend, um die Ecke bring
 wasting away	wasting away /wˈeɪstɪŋ ɐwˈeɪ/dahinschwindend, hinschwindendwasting away /wˈeɪstɪŋ ɐwˈeɪ/dahinsiechend, verkümmernd, verfallend"His body was visibly wasting away."  - Sein Körper verfiel zusehends.
 wastrel	wastrel /wˈastɹəl/wastrel /wˈastɹəl/Tagedieb <masc>, Tagediebin <fem>
 watanabei angel	watanabei angel /wˈatɐnˌabeɪ ˈeɪndʒəl/Gelbstrich-Lyrakaiserfisch <masc>, Schwarzsaum-Lyrakaiserfisch <masc> [zool.]Genicanthus watanabei
-watch	watch /wˈɒtʃ/Beobachten <neut>, Beobachtung <fem>watch /wˈɒtʃ/Taschenuhr <fem>watch /wˈɒtʃ/Uhr <fem> [tragbare] , Tick-Tack <fem> [Kindersprache]"wind up a watch/clock"  - eine Uhr aufziehenwatch /wˈɒtʃ/Wachdienst <masc>, Wache <fem> [naut.]Schiffwatch /wˈɒtʃ/ <v>überwachen <v, trans>
+watch	watch /wˈɒtʃ/Beobachten <neut>, Beobachtung <fem>watch /wˈɒtʃ/Taschenuhr <fem>watch /wˈɒtʃ/Uhr <fem> [tragbare] , Tick-Tack <fem> [Kindersprache]"wind up a watch/clock"  - eine Uhr aufziehenwatch /wˈɒtʃ/Wachdienst <masc>, Wache <fem> [naut.]Schiffwatch /wˈɒtʃ/ <v>überwachen <v, trans>watch /wˈɒtʃ/ <v>wachen <v, intr>, Wache haltenüberwatch /wˈɒtʃ/ <v>zusehen, zuschauenbes., zugucken <v, intr> [Dt.]  [ugs.]
 watch a chance	watch a chance /wˈɒtʃ ɐ tʃˈans/auf eine günstige Gelegenheit warten
 watch band	watch band /wˈɒtʃ bˈand/Uhrarmband <neut>
 watch bands	watch bands /wˈɒtʃ bˈandz/Uhrarmbänder <pl>
@@ -2489,7 +2489,7 @@ waul	waul /wˈɔːl/ <v>laut weinen
 wauled	wauled /wˈɔːld/geheult, geflennt, geplärrt, gegreint, geröhrt, gebrüllt, getränztwauled /wˈɔːld/heulte, flennte, plärrte, greinte, röhrte, brüllte, tränzte
 wauling	wauling /wˈɔːlɪŋ/heulend, flennend, plärrend, greinend, röhrend, brüllend, tränzend
 wauls	wauls /wˈɔːlz/heult, flennt, plärrt, greint, röhrt, brüllt, tränzt
-wave	wave /wˈeɪv/Haarwelle <fem>, Welle <fem>wave /wˈeɪv/Schwall ([+ gen]) <masc> [phys.]of sth."a wave of hot air"  - ein Schwall heißer Luft, ein Hitzeschwallwave /wˈeɪv/Welle <fem> [phys.]  [telco.]wave /wˈeɪv/of sth."wave of diseases"  - Krankheitswellewave /wˈeɪv/ <v>flattern, wehen, wogen, sich hin und her bewegen <v, intr>
+wave	wave /wˈeɪv/Haarwelle <fem>, Welle <fem>wave /wˈeɪv/Schwall ([+ gen]) <masc> [phys.]of sth."a wave of hot air"  - ein Schwall heißer Luft, ein Hitzeschwallwave /wˈeɪv/Welle <fem> [phys.]  [telco.]wave /wˈeɪv/of sth."wave of diseases"  - Krankheitswellewave /wˈeɪv/ <v>flattern, wehen, wogen, sich hin und her bewegen <v, intr>wave /wˈeɪv/ <v>wellen <v, trans>Haarwave /wˈeɪv/ <v>winken mit <v, intr>
 wave abrasion	wave abrasion /wˈeɪv ɐbɹˈeɪʒən/Meeresabrasion <fem>, marine Erosion, limnische Erosion, Abtragung durch Meeresbrandung, Korrasion durch Meeresbrandung
 wave absorber	wave absorber /wˈeɪv ɐbsˈɔːbə/Wellenabsorber <masc>
 wave absorbers	wave absorbers /wˈeɪv ɐbsˈɔːbəz/Wellenabsorber <pl>
@@ -2705,7 +2705,7 @@ waxy distillate	waxy distillate /wˈaksi dˈɪstɪlˌeɪt/paraffinhaltiges Dest
 waxy kidney	waxy kidney /wˈaksi kˈɪdni/Wachsniere <fem>, Speckniere <fem>, Amyloidschrumpfniere <fem>, Amyloidniere <fem>, Nierenamyloidose <fem> [med.]
 waxy mineral	waxy mineral /wˈaksi mˈɪnəɹəl/wachsartiges Mineral
 waxy potatoes	waxy potatoes /wˈaksi pətˈeɪtəʊz/festkochende/speckige Kartoffeln
-way	way /wˈeɪ/Art und Weise <fem>, Art <fem>, Weise <fem>"a strange / an odd way"  - eine merkwürdige Artway /wˈeɪ/Bahn <fem>"Make way!"  - Bahn frei!way /wˈeɪ/Hinsicht <fem>, Beziehung <fem>way /wˈeɪ/Manie <fem>of doing sth.way /wˈeɪ/Möglichkeit <fem>, Gelegenheit <fem>
+way	way /wˈeɪ/Art und Weise <fem>, Art <fem>, Weise <fem>"a strange / an odd way"  - eine merkwürdige Artway /wˈeɪ/Bahn <fem>"Make way!"  - Bahn frei!way /wˈeɪ/Hinsicht <fem>, Beziehung <fem>way /wˈeɪ/Manie <fem>of doing sth.way /wˈeɪ/Möglichkeit <fem>, Gelegenheit <fem>way /wˈeɪ/Weg <masc>, Strecke <fem>, Wegstrecke <fem>…way /wˈeɪ/…polig [electr.]way /wˈeɪ/weit <adv>
 way above	way above /wˈeɪ əbˈʌv/weit über
 way back	way back /wˈeɪ bˈak/weit zurück, vor langer Zeit
 way before	way before /wˈeɪ bɪfˈɔː/weit vorher
@@ -2945,7 +2945,7 @@ wearied	wearied /wˈiəɹid/ermüdet <adj>
 wearily	wearily /wˈiəɹili/müde <adv>
 weariness	weariness /wˈiəɹinəs/Lassitudo <neut>, Erschöpfung <fem> [med.]weariness /wˈiəɹinəs/Müdigkeit <fem>, Schlappheit <fem>, Überdruss <masc>
 weariness of life	weariness of life /wˈiəɹinəs ɒv lˈaɪf/Lebensüberdruss <masc> [psych.]
-wearing	wearing /wˈeəɹɪŋ/Abnutzung <fem>, Verschleiß <masc>wearing /wˈeəɹɪŋ/Verschleiß durch Reibungwearing /wˈeəɹɪŋ/abnutzend, abnützend, verschleißend, abtragendwearing /wˈeəɹɪŋ/strapaziös <adj>wearing /wˈeəɹɪŋ/tragend, anhabend, aufhabend, umhabend"Did you notice she is wearing a new dress / she has on a new dress?"  - Hast du gesehen, sie trägt ein neues Kleid.
+wearing	wearing /wˈeəɹɪŋ/Abnutzung <fem>, Verschleiß <masc>wearing /wˈeəɹɪŋ/Verschleiß durch Reibungwearing /wˈeəɹɪŋ/abnutzend, abnützend, verschleißend, abtragendwearing /wˈeəɹɪŋ/strapaziös <adj>wearing /wˈeəɹɪŋ/tragend, anhabend, aufhabend, umhabend
 wearing away	wearing away /wˈeəɹɪŋ ɐwˈeɪ/abnutzendwearing away /wˈeəɹɪŋ ɐwˈeɪ/abnutzend, abnützend, verschleißend, abtragendwearing away /wˈeəɹɪŋ ɐwˈeɪ/abwetzend
 wearing by handling	wearing by handling /wˈeəɹɪŋ baɪ hˈandlɪŋ/abgreifend
 wearing comfort	wearing comfort /wˈeəɹɪŋ kˈʌmfət/Tragekomfort <masc>
@@ -3078,8 +3078,8 @@ weatherboard	weatherboard /wˈɛðəbˌɔːd/Schülpschalungsbrett <neut>, Deck
 weatherboarding	weatherboarding /wˈɛðəbˌɔːdɪŋ/Wetterkeilschalung <fem>, Stülpschalung <fem> [constr.]Wetterschutz an Hauswänden
 weatherboards	weatherboards /wˈɛðəbˌɔːdz/Schülpschalungsbretter <pl>, Deckbretter <pl>weatherboards /wˈɛðəbˌɔːdz/Wetterkeilschalung <fem>, Stülpschalung <fem> [constr.]Wetterschutz an Hauswänden
 weathercock	weathercock /wˈɛðəkˌɒk/Wetterhahn <masc>
-weathered	weathered /wˈɛðəd/dem Wetter ausgesetztweathered /wˈɛðəd/setzte dem Wetter ausweathered /wˈɛðəd/getrocknet, ausgetrocknet, ablagern lassenweathered /wˈɛðəd/trocknete, trocknete aus, ließ ablagernweathered /wˈɛðəd/gut überstanden, durchgestanden
-weathering	weathering /wˈɛðəɹɪŋ/Bewitterung <fem>, Bewetterung <fem>, Wetterexposition <fem> [constr.]  [textil.]von Werkstoffen/Oberflächenweathering /wˈɛðəɹɪŋ/Verwitterung <fem> [geol.]weathering /wˈɛðəɹɪŋ/dem Wetter aussetzendweathering /wˈɛðəɹɪŋ/trocknend, austrocknend, ablagern lassendweathering /wˈɛðəɹɪŋ/gut überstehend, durchstehend
+weathered	weathered /wˈɛðəd/dem Wetter ausgesetztweathered /wˈɛðəd/setzte dem Wetter ausweathered /wˈɛðəd/getrocknet, ausgetrocknet, ablagern lassenweathered /wˈɛðəd/trocknete, trocknete aus, ließ ablagernweathered /wˈɛðəd/gut überstanden, durchgestandenweathered /wˈɛðəd/verwittert, ausgewittertweathered /wˈɛðəd/verwitterte, witterte ausweathered /wˈɛðəd/verwittert <adj>
+weathering	weathering /wˈɛðəɹɪŋ/Bewitterung <fem>, Bewetterung <fem>, Wetterexposition <fem> [constr.]  [textil.]von Werkstoffen/Oberflächenweathering /wˈɛðəɹɪŋ/Verwitterung <fem> [geol.]weathering /wˈɛðəɹɪŋ/dem Wetter aussetzendweathering /wˈɛðəɹɪŋ/trocknend, austrocknend, ablagern lassendweathering /wˈɛðəɹɪŋ/gut überstehend, durchstehendweathering /wˈɛðəɹɪŋ/verwitternd, auswitterndweathering /wˈɛðəɹɪŋ/Auswitterung <fem>
 weathering crust	weathering crust /wˈɛðəɹɪŋ kɹˈʌst/Verwitterungskruste <fem> [geol.]weathering crust /wˈɛðəɹɪŋ kɹˈʌst/Verwitterungsrinde <fem> [geol.]
 weathering layer	weathering layer /wˈɛðəɹɪŋ lˈeɪə/Verwitterungszone <fem>, Langsamschicht <fem> [phys.]  [geogr.]Geoseismik
 weathering layers	weathering layers /wˈɛðəɹɪŋ lˈeɪəz/Verwitterungszonen <pl>, Langsamschichten <pl>
@@ -3107,7 +3107,7 @@ weatherstrip	weatherstrip /wˈɛðəstɹˌɪp/Fenster, Türweatherstrip /wˈ
 weatherstrips	weatherstrips /wˈɛðəstɹˌɪps/Abdichtstreifen <pl>, Dichtungsleisten <pl>
 weathertight	weathertight /wˈɛðətˌaɪt/wetterfest, wetterdicht, wetterhart, wetterbeständig, witterungsbeständig <adj>of a building
 weatherware	weatherware /wˈɛðəwˌeə/Wetterschutzkleidung <fem> [textil.]
-weave	weave /wˈiːv/Fadenlauf <masc> [textil.]weave /wˈiːv/ <v>in Schlangenlinien fahren <v, intr> [auto]from side to side on the roadwayweave /wˈiːv/Webart <fem>, Bindungsart <fem>, Bindung <fem> [textil.]"reclining twill weave"  - Flachkörperbindungweave /wˈiːv/Wedeln <neut>weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>ersinnen, erfinden, ausspinnen <v, trans> [ugs.]
+weave	weave /wˈiːv/Fadenlauf <masc> [textil.]weave /wˈiːv/ <v>in Schlangenlinien fahren <v, intr> [auto]from side to side on the roadwayweave /wˈiːv/Webart <fem>, Bindungsart <fem>, Bindung <fem> [textil.]"reclining twill weave"  - Flachkörperbindungweave /wˈiːv/Wedeln <neut>weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>ersinnen, erfinden, ausspinnen <v, trans> [ugs.]weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>weben, wirken <v, trans> [textil.]weave /wˈiːv/ <v>weben <v, intr> [agr.]mit der Kopf-Hals-Partie hin und herpendelnweave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>zusammenweben, flechten, einflechten <v, trans>inweave /wˈiːv/sich (durch etw.) schlängelnthrough sth.weave /wˈiːv/sich durchschlängelnthrough sth.
 weave flaw	weave flaw /wˈiːv flˈɔː/Webfehler <masc> [textil.]
 weave sth	weave sth. /wˈiːv ˌɛstˌiːˈeɪtʃ/etw. verflechten, verweben <v, trans>mit; zu
 weavein	weave-in /wˈiːv ˈɪn/Wedeln <neut>
@@ -3117,7 +3117,7 @@ weaver bird	weaver bird /wˈiːvə bˈɜːd/Webervogel <masc> [ornith.]
 weavers	weavers /wˈiːvəz/Weber <pl>, Weberinnen <pl>weavers /wˈiːvəz/Webervögel <pl>, Widahfinken <pl> [ornith.]Ploceidae
 weavers broom	weaver's broom /wˈiːvəɹ ˈɛs bɹˈuːm/Spanischer Binsenginster <masc>, Spanischer Ginster <masc>, Bindenginster <masc>, Pfriemenginster <masc> [bot.]Spartium junceum
 weavers hitch	weaver's hitch /wˈiːvəɹ ˈɛs hˈɪtʃ/Schotstek <masc> [naut.]
-weaving	weaving /wˈiːvɪŋ/weaving /wˈiːvɪŋ/Weben <neut>, Weberei <fem> [textil.]Tätigkeitweaving /wˈiːvɪŋ/Weben <neut> [agr.]Verhaltensstörung bei Pferden in Stallhaltungweaving /wˈiːvɪŋ/ersinnend, erfindend, ausspinnendweaving /wˈiːvɪŋ/verflechtend, verwebend
+weaving	weaving /wˈiːvɪŋ/weaving /wˈiːvɪŋ/Weben <neut>, Weberei <fem> [textil.]Tätigkeitweaving /wˈiːvɪŋ/Weben <neut> [agr.]Verhaltensstörung bei Pferden in Stallhaltungweaving /wˈiːvɪŋ/ersinnend, erfindend, ausspinnendweaving /wˈiːvɪŋ/verflechtend, verwebendweaving /wˈiːvɪŋ/webend, wirkendweaving /wˈiːvɪŋ/zusammenwebend, flechtend, einflechtend
 weaving comb	weaving comb /wˈiːvɪŋ kˈəʊm/Webkamm <masc>
 weaving loom	weaving loom /wˈiːvɪŋ lˈuːm/Webstuhl <masc>, Webmaschine <fem>, Webautomat <masc> [textil.]
 weaving looms	weaving looms /wˈiːvɪŋ lˈuːmz/Webstühle <pl>, Webmaschinen <pl>, Webautomaten <pl>
@@ -3126,7 +3126,7 @@ weaving mills	weaving mills /wˈiːvɪŋ mˈɪlz/Webereien <pl>
 weaving sword	weaving sword /wˈiːvɪŋ sˈɔːd/Webschwert <neut>
 weazen	weazen /wˈiːzən/
 weazenly	weazenly /wˈiːzənli/verhutzelt <adv>
-web	web /wˈɛb/Bahn <fem>, Papierrolle <fem>web /wˈɛb/Gespinst <neut>web /wˈɛb/Gewebe <neut>Web /wˈɛb/Internet <neut>, Netz <neut> [comp.]  [telco.]"on the Web"  - im Internet, im Netzweb /wˈɛb/Schwimmhaut <fem> [anat.]
+web	web /wˈɛb/Bahn <fem>, Papierrolle <fem>web /wˈɛb/Gespinst <neut>web /wˈɛb/Gewebe <neut>Web /wˈɛb/Internet <neut>, Netz <neut> [comp.]  [telco.]"on the Web"  - im Internet, im Netzweb /wˈɛb/Schwimmhaut <fem> [anat.]web /wˈɛb/Steg <masc> [constr.]an Hohlziegeln, Schienen, Profilstahlweb /wˈɛb/Steg <masc> [techn.]zwischen Löchernweb /wˈɛb/Webstoff <masc> [textil.]web /wˈɛb/textile Bahn, Bahn <fem> [textil.]Web … /wˈɛb/online, Internet…, Netz… [ugs.] , Online…, im/über das Internet (nachgestellt), im Netz <adj> [ugs.]  [comp.]nachgestellt
 web accessibility	Web accessibility /wˈɛb aksˌɛsəbˈɪlɪti/Barrierefreiheit im WWW
 web address	web address /wˈɛb ɐdɹˈɛs/WWW-Adresse <fem>
 web addresses	web addresses /wˈɛb ɐdɹˈɛsɪz/WWW-Adressen <pl>
@@ -3208,9 +3208,9 @@ website page	website page /wˈɛbsaɪt pˈeɪdʒ/Internetseite <fem>, Webseite 
 website source code	website source code /wˈɛbsaɪt sˈɔːs kˈəʊd/Seitenquelltext einer Webseite [comp.]
 website visitor	website visitor /wˈɛbsaɪt vˈɪzɪtə/Besucher einer Internetseite/Homepage, Webseitenbesucher <masc> [comp.]
 website visitors	website visitors /wˈɛbsaɪt vˈɪzɪtəz/Besucher einer Internetseite/Homepage, Webseitenbesucher <pl>
-wed	Wednesday /wˈɛnzdeɪ/ (Wed /wˈɛd/)Mittwoch <masc>Mi,  /mˈaɪ/wed /wˈɛd/geehelicht, sich vermähltwed /wˈɛd/ehelichte, vermählte sichwed /wˈɛd/ <v>mit etw., miteinander verbinden <v, trans> [übtr.]  [zwei Dinge]"wed images to music"  - Bilder und/mit Musik verbindenwed /wˈɛd/miteinander verbunden"wed images to music"  - Bilder und/mit Musik verbinden
+wed	Wednesday /wˈɛnzdeɪ/ (Wed /wˈɛd/)Mittwoch <masc>Mi,  /mˈaɪ/wed /wˈɛd/geehelicht, sich vermähltwed /wˈɛd/ehelichte, vermählte sichwed /wˈɛd/ <v>mit etw., miteinander verbinden <v, trans> [übtr.]  [zwei Dinge]"wed images to music"  - Bilder und/mit Musik verbindenwed /wˈɛd/miteinander verbunden
 wed sb	wed sb. /wˈɛd ˌɛsbˈiː/
-wedded	wedded /wˈɛdɪd/geehelicht, sich vermähltwedded /wˈɛdɪd/ehelichte, vermählte sichwedded /wˈɛdɪd/miteinander verbundenwedded /wˈɛdɪd/verheiratet, vermählt <adj>verh.,  /vˈɜː/wedded /wˈɛdɪd/ <adj>"He is wedded to his job."  - Er ist mit seinem Job verheiratet.
+wedded	wedded /wˈɛdɪd/geehelicht, sich vermähltwedded /wˈɛdɪd/ehelichte, vermählte sichwedded /wˈɛdɪd/miteinander verbundenwedded /wˈɛdɪd/verheiratet, vermählt <adj>verh.,  /vˈɜː/wedded /wˈɛdɪd/ <adj>
 wedded bliss	wedded bliss /wˈɛdɪd blˈɪs/Eheglück <neut>
 weddell sea	Weddell Sea /wˈɛdɛl sˈiː/Weddel-Meer <neut> [geogr.]
 weddell seal	Weddell seal /wˈɛdɛl sˈiːl/Weddellrobbe <masc> [zool.]Leptonychotes weddellii
@@ -3260,7 +3260,7 @@ wedding toastmaster	wedding toastmaster /wˈɛdɪŋ tˈəʊstmastə/Hochzeitsmo
 wedding vow	wedding vow /wˈɛdɪŋ vˈaʊ/Ehegelübde <neut>, Jawort <neut>
 weddingeve party	wedding-eve party /wˈɛdɪŋ ˈiːv pˈɑːti/Polterabend <masc>
 wedel	wedel /wˈɛdəl/Kurzschwingen <neut>, Wedeln <neut> [sport]Skifahrenwedel /wˈɛdəl/ <v>Kurzschwünge fahren, kurzschwingen, wedeln <v, intr> [sport]Skifahren
-wedge	wedge /wˈɛdʒ/Keil <masc>zum Verspannen oder Spaltenwedge /wˈɛdʒ/Keil <masc>, Keilformation <fem>wedge /wˈɛdʒ/Klemme <fem>wedge /wˈɛdʒ/Klemmkonus <masc>wedge /wˈɛdʒ/keilförmiges Schriftzeichen, Keilschriftzeichen <neut>
+wedge	wedge /wˈɛdʒ/Keil <masc>zum Verspannen oder Spaltenwedge /wˈɛdʒ/Keil <masc>, Keilformation <fem>wedge /wˈɛdʒ/Klemme <fem>wedge /wˈɛdʒ/Klemmkonus <masc>wedge /wˈɛdʒ/keilförmiges Schriftzeichen, Keilschriftzeichen <neut>wedge /wˈɛdʒ/Spalte <fem> [cook.]  [abgeschnittene]keilförmiges Stückwedge /wˈɛdʒ/Treibkeil <masc>wedge /wˈɛdʒ/ <v>einkeilen, keilen, einzwängen, zwängen <v, trans>inwedge /wˈɛdʒ/ <v>festklemmen, verkeilen <v, trans>
 wedge anchor	wedge anchor /wˈɛdʒ ˈaŋkə/Keilhülsenanker <masc>
 wedge bolt	wedge bolt /wˈɛdʒ bˈəʊlt/Keilbolzen <masc>
 wedge bolts	wedge bolts /wˈɛdʒ bˈəʊlts/Keilbolzen <pl>
@@ -3329,7 +3329,7 @@ weds	weds /wˈɛdz/ehelicht, vermählt sich
 wee	wee /wˈiː/Urinwee /wˈiː/ <v>urinieren"go wee-wee"  - pinkeln/pieseln/pullern gehen, Pipi/Lulu machen gehen, mal für kleine Jungs/Mädchen gehenwee /wˈiː/
 weebill	weebill /wˈiːbɪl/Stutzschnabel <masc> [ornith.]
 weeble	weeble /wˈiːbəl/Spielzeug
-weed	weed /wˈiːd/weed /wˈiːd/Glimmstängel <masc>, Lulle <fem> [Dt.] , Ziggi <fem> [Dt.] , Zichte <fem> [Berlin]  [Jugendsprache] , Fluppe <fem> [Norddt.]  [Mitteldt.] , Tschick <masc> [Ös.] , Zigi <fem> [Schw.]  [ugs.]weed /wˈiːd/Kraut <neut>Tabakweed /wˈiːd/Unkraut <neut>, Unkräuter <pl>, Beikraut <neut> [bot.]  [agr.]"herbicide resistant weeds"  - herbizidresistente Unkräuter, Superunkräuterweed /wˈiːd/ <v>etw. aussortieren, aussondern <v, trans>
+weed	weed /wˈiːd/weed /wˈiːd/Glimmstängel <masc>, Lulle <fem> [Dt.] , Ziggi <fem> [Dt.] , Zichte <fem> [Berlin]  [Jugendsprache] , Fluppe <fem> [Norddt.]  [Mitteldt.] , Tschick <masc> [Ös.] , Zigi <fem> [Schw.]  [ugs.]weed /wˈiːd/Kraut <neut>Tabakweed /wˈiːd/Unkraut <neut>, Unkräuter <pl>, Beikraut <neut> [bot.]  [agr.]"herbicide resistant weeds"  - herbizidresistente Unkräuter, Superunkräuterweed /wˈiːd/ <v>etw. aussortieren, aussondern <v, trans>weed /wˈiːd/ <v>jäten, Unkraut jäten, Unkraut rupfen, ausgrasen <v, trans>weed /wˈiːd/gepinkelt, geschifft, gepullert, gestrullt, gestrunzt, gepieselt, gebieselt, geseicht, gepischt, gewiescherlt, mal für kleine Jungs/Mädchen gemusst, klein gemacht, Pipi gemacht, Lulu gemacht, abgelitert, gepisst, gebrunzt
 weed control	weed control /wˈiːd kəntɹˈəʊl/Unkrautbekämpfung <fem> [agr.]
 weed extractor	weed extractor /wˈiːd ˈɛkstɹaktə/Unkrautstecher <masc>, Distelstecher <masc>Gartengerät
 weed extractors	weed extractors /wˈiːd ˈɛkstɹaktəz/Unkrautstecher <pl>, Distelstecher <pl>
@@ -3480,7 +3480,7 @@ weighedin	weighed-in /wˈeɪd ˈɪn/eingewogen
 weigher	weigher /wˈeɪə/Wäger <masc>, Wägerin <fem>
 weighers	weighers /wˈeɪəz/Wäger <pl>, Wägerinnen <pl>
 weighin sth	weigh-in sth. /wˈeɪ ɪn ˌɛstˌiːˈeɪtʃ/etw. einwiegen <v, trans> [chem.]
-weighing	weighing /wˈeɪɪŋ/Abwägung <fem>"weighing to the respective interests of"  - gerechte Abwägung der Interessen vonweighing /wˈeɪɪŋ/Bewertung <fem>weighing /wˈeɪɪŋ/Wägemethode <fem>weighing /wˈeɪɪŋ/Wägung <fem>weighing /wˈeɪɪŋ/lastend
+weighing	weighing /wˈeɪɪŋ/Abwägung <fem>"weighing to the respective interests of"  - gerechte Abwägung der Interessen vonweighing /wˈeɪɪŋ/Bewertung <fem>weighing /wˈeɪɪŋ/Wägemethode <fem>weighing /wˈeɪɪŋ/Wägung <fem>weighing /wˈeɪɪŋ/lastendweighing /wˈeɪɪŋ/wiegend, wägend, abwiegen
 weighing a ton	weighing a ton /wˈeɪɪŋ ɐ tˈʌn/tonnenschwer <adj>
 weighing bottle	weighing bottle /wˈeɪɪŋ bˈɒtəl/Wägeglas <neut>, Wägegläschen <neut> [chem.]Labor
 weighing bottles	weighing bottles /wˈeɪɪŋ bˈɒtəlz/Wägegläser <pl>, Wägegläschen <pl>
@@ -3497,7 +3497,7 @@ weighing up	weighing up /wˈeɪɪŋ ˈʌp/abwägend
 weighingin	weighing-in /wˈeɪɪŋ ˈɪn/einwiegend
 weighingin spoon	weighing-in spoon /wˈeɪɪŋ ɪn spˈuːn/Einwaagelöffel <masc> [chem.]"weighing-in spoons"  - Einwaagelöffelweighing-in spoon /wˈeɪɪŋ ɪn spˈuːn/Einwägelöffel <masc> [chem.]"weighing-in spoons"  - Einwägelöffel
 weighs heavy	weighs heavy /wˈeɪz hˈɛvi/wuchtet
-weight	weight /wˈeɪt/ (w. /dˈʌbəljˌuː/, ) (wt /dˌʌbəljˌuːtˈiː/)Gewicht <neut>Gew.,  /dʒjˈuː/"weight per …"  - Gewicht pro …weight /wˈeɪt/Gewicht <neut>, Bedeutung <fem>, Wichtigkeit <fem>"carry no weight"  - nicht ins Gewicht fallenweight /wˈeɪt/Gewichtung <fem>, Wichtung <fem> [selten]  [statist.]bei der Mittelwertbildungweight /wˈeɪt/Körpergewicht <neut>, Gewicht <neut> [med.]"Losing weight is not as hard as keeping it off."  - Abnehmen ist nicht so schwer wie sein Gewicht halten.weight /wˈeɪt/"I felt a great weight of responsibility roll off my shoulders."  - Ich merkte, wie die Last der Verantwortung von mir abgefallen war.
+weight	weight /wˈeɪt/ (w. /dˈʌbəljˌuː/, ) (wt /dˌʌbəljˌuːtˈiː/)Gewicht <neut>Gew.,  /dʒjˈuː/"weight per …"  - Gewicht pro …weight /wˈeɪt/Gewicht <neut>, Bedeutung <fem>, Wichtigkeit <fem>"carry no weight"  - nicht ins Gewicht fallenweight /wˈeɪt/Gewichtung <fem>, Wichtung <fem> [selten]  [statist.]bei der Mittelwertbildungweight /wˈeɪt/Körpergewicht <neut>, Gewicht <neut> [med.]"Losing weight is not as hard as keeping it off."  - Abnehmen ist nicht so schwer wie sein Gewicht halten.weight /wˈeɪt/weight /wˈeɪt/ <v>beschweren <v, trans> [durch Gewichte]weight /wˈeɪt/Gewichtskraft <fem> [phys.]
 weight bar	weight bar /wˈeɪt bˈɑː/Hantelstange <fem> [sport]
 weight bars	weight bars /wˈeɪt bˈɑːz/Hantelstangen <pl>
 weight bench	weight bench /wˈeɪt bˈɛntʃ/Hantelbank <fem> [sport]
@@ -3594,7 +3594,7 @@ weka rail	weka rail /wˈɛkə ɹˈeɪl/Wekaralle <fem> [ornith.]
 welch	welch /wˈɛltʃ/ <v>sich ums Bezahlen (von Schulden usw.) drücken <v, refl> [fin.]avoid payment of debts etc."a bookmaker welching on a bet"  - ein Buchmacher, der die Wettgewinne nicht auszahlt
 welcher	welcher /wˈɛltʃə/Drückeberger <masc>, jd., der sich ums Bezahlen drückt [fin.]welcher /wˈɛltʃə/
 welchs test	Welch's test /wˈɛltʃ ˈɛs tˈɛst/Welch-Test
-welcome	welcome /wˈɛlkʌm/Begrüßung <fem>Tagesordnungspunktwelcome /wˈɛlkʌm/Willkommen <neut>, Empfang <masc>"Thank you for the warm welcome!"  - Danke für den herzlichen Empfang!welcome /wˈɛlkʌm/ <v>begrüßen <v, trans>welcome /wˈɛlkʌm/begrüßenswert <adj>"… is very welcome"  - es ist begrüßenswert, dass …Welcome! /wˈɛlkʌm/
+welcome	welcome /wˈɛlkʌm/Begrüßung <fem>Tagesordnungspunktwelcome /wˈɛlkʌm/Willkommen <neut>, Empfang <masc>"Thank you for the warm welcome!"  - Danke für den herzlichen Empfang!welcome /wˈɛlkʌm/ <v>begrüßen <v, trans>welcome /wˈɛlkʌm/begrüßenswert <adj>"… is very welcome"  - es ist begrüßenswert, dass …Welcome! /wˈɛlkʌm/welcome /wˈɛlkʌm/erwünscht <adj>welcome /wˈɛlkʌm/ <v>jdn. willkommen heißen, jdn. begrüßen <v, trans>welcome /wˈɛlkʌm/willkommen geheißen, begrüßtwelcome /wˈɛlkʌm/willkommen, gern gesehen, erwünscht <adj>Welcome! /wˈɛlkʌm/Herzlich willkommen!
 welcome home	Welcome home! /wˈɛlkʌm hˈəʊm/Willkommen zu Hause!, Willkommen in der Heimat!
 welcome money	welcome money /wˈɛlkʌm mˈʌni/Begrüßungsgeld <neut>
 welcome page	welcome page /wˈɛlkʌm pˈeɪdʒ/Anfangsseite <fem>
@@ -3612,7 +3612,7 @@ welcoming drink	welcoming drink /wˈɛlkʌmɪŋ dɹˈɪŋk/Begrüßungsgetränk
 welcoming remarks	welcoming remarks /wˈɛlkʌmɪŋ ɹɪmˈɑːks/Begrüßungsworte <pl>bei einer förmlichen Zusammenkunft
 welcoming speech	welcoming speech /wˈɛlkʌmɪŋ spˈiːtʃ/Begrüßungsrede <fem>, Begrüßungsansprache <fem>
 welcoming the guests	welcoming the guests /wˈɛlkʌmɪŋ ðə ɡˈɛsts/Begrüßung <fem>Tagesordnungspunkt
-weld	weld /wˈɛld/Anschweißstelle <fem>, Schweißung <fem> [techn.]"bridge spot weld"  - Laschenpunktschweißungweld /wˈɛld/Färber-Wau <masc>, Färber-Resede, Echter Wau <masc>, Gelbkraut <neut>, Gilbkraut <neut>Reseda luteolaweld /wˈɛld/Schweißnaht <fem>, Naht <fem> [techn.]"all welding seams"  - sämtliche Schweißnähteweld /wˈɛld/Schweißnaht <fem>Felgeweld /wˈɛld/Schweißstelle <fem>
+weld	weld /wˈɛld/Anschweißstelle <fem>, Schweißung <fem> [techn.]"bridge spot weld"  - Laschenpunktschweißungweld /wˈɛld/Färber-Wau <masc>, Färber-Resede, Echter Wau <masc>, Gelbkraut <neut>, Gilbkraut <neut>Reseda luteolaweld /wˈɛld/Schweißnaht <fem>, Naht <fem> [techn.]"all welding seams"  - sämtliche Schweißnähteweld /wˈɛld/Schweißnaht <fem>Felgeweld /wˈɛld/Schweißstelle <fem>weld /wˈɛld/ <v>schweißen <v, intr> [techn.]
 weld bead	weld bead /wˈɛld bˈiːd/Schweißraupe <fem> [techn.]
 weld bead support	weld bead support /wˈɛld bˈiːd səpˈɔːt/Schmelzbadsicherung <fem>, Badstütze <fem> [mach.]
 weld beads	weld beads /wˈɛld bˈiːdz/Schweißraupen <pl>
@@ -3755,7 +3755,7 @@ welfare recipients	welfare recipients /wˈɛlfeə ɹɪsˈɪpiənts/Sozialhilfeb
 welfare state	welfare state /wˈɛlfeə stˈeɪt/Sozialstaat <masc>, Wohlfahrtsstaat <masc>
 welfare states	welfare states /wˈɛlfeə stˈeɪts/Sozialstaaten <pl>, Wohlfahrtsstaaten <pl>
 welfare work	welfare work /wˈɛlfeə wˈɜːk/soziale Fürsorge <fem>welfare work /wˈɛlfeə wˈɜːk/Wohlfahrtspflege <fem>
-well	well /wˈɛl/Absturzschacht <masc>eines Wasserbauwerkswell /wˈɛl/aus dem Vollenwell /wˈɛl/Brunnen <masc>, Brunnenschacht <masc>, Quelle <fem>"sink a well"  - einen Brunnen anlegen, einen Brunnen bohrenwell /wˈɛl/Gestell <neut>, oberer Teil <masc> [techn.]eines Hochofenswell /wˈɛl/Näpfchen <neut>, Glaseinsatz <masc> [biol.]  [med.]einer Titerplatte
+well	well /wˈɛl/Absturzschacht <masc>eines Wasserbauwerkswell /wˈɛl/aus dem Vollenwell /wˈɛl/Brunnen <masc>, Brunnenschacht <masc>, Quelle <fem>"sink a well"  - einen Brunnen anlegen, einen Brunnen bohrenwell /wˈɛl/Gestell <neut>, oberer Teil <masc> [techn.]eines Hochofenswell /wˈɛl/Näpfchen <neut>, Glaseinsatz <masc> [biol.]  [med.]einer Titerplattewell /wˈɛl/Quelle <fem>well /wˈɛl/Rasternäpfchen <neut>, Näpfchen <neut> [print]auf einem Tiefdruckzylinderwell /wˈɛl/Schacht <masc> [arch.]well /wˈɛl/Tiefbett <neut> [auto]Felgewell /wˈɛl/well /wˈɛl/Vertiefung <fem>zur Aufnahme von Flüssigkeitenwell /wˈɛl/gesund, gut, wohl <adj, adv>well /wˈɛl/gut <adv>well /wˈɛl/naja, also <int>well /wˈɛl/nun <adv>, nun jawell /wˈɛl/ <v>quellen, sprudeln <v, intr>auswell /wˈɛl/schon <adv>betontwell? /wˈɛl/und?Nachfrage auf eine unbeantwortete Fragewe'll /wiː ˌɛlˈɛl/wir werdenwell /wˈɛl/wohlauf <adv>well /wˈɛl/Nun!
 well abandonment	well abandonment /wˈɛl ɐbˈandənmənt/Brunnenauflassung <fem>
 well and truly	well and truly /wˈɛl and tɹˈuːli/gehörig, ordentlich <adv>in hohem Maße"get well and truly shaken up"  - gehörig / ordentlich durchgeschüttelt werdenwell and truly /wˈɛl and tɹˈuːli/regelrecht <adv>"She's well and truly obsessed with nail art."  - Sie ist vom Nägelbemalen regelrecht besessen.well and truly /wˈɛl and tɹˈuːli/unwiderruflich, endgültig <adv>"These days are irreversibly / well and truly over."  - Diese Zeiten sind unwiderruflich / endgültig vorbei.
 well angle	well angle /wˈɛl ˈaŋɡəl/Tiefbettflankenwinkel <masc>
@@ -3899,7 +3899,7 @@ wellpreserved	well-preserved /wˈɛl pɹɪzˈɜːvd/gut erhalten <adj>
 wellread	well-read /wˈɛl ɹˈiːd/belesen, gebildet <adj>
 wellrehearsed	well-rehearsed /wˈɛl ɹɪhˈɜːst/ <adj>eingespielt <adj>"a well-rehearsed team"  - ein eingespieltes Team
 wellrounded	well-rounded /wˈɛl ɹˈaʊndɪd/drall <adj>well-rounded /wˈɛl ɹˈaʊndɪd/vielseitig <adj>well-rounded /wˈɛl ɹˈaʊndɪd/ <adj>abgerundet <adj>
-wells	wells /wˈɛlz/Absturzschächte <pl>wells /wˈɛlz/Bohrlöcher <pl>, Bohrungen <pl>, Löcher <pl>wells /wˈɛlz/Brunnen <pl>, Brunnenschächte <pl>, Quellen <pl>wells /wˈɛlz/Näpfchen <pl>, Glaseinsätze <pl>wells /wˈɛlz/Quellen <pl>
+wells	wells /wˈɛlz/Absturzschächte <pl>wells /wˈɛlz/Bohrlöcher <pl>, Bohrungen <pl>, Löcher <pl>wells /wˈɛlz/Brunnen <pl>, Brunnenschächte <pl>, Quellen <pl>wells /wˈɛlz/Näpfchen <pl>, Glaseinsätze <pl>wells /wˈɛlz/Quellen <pl>wells /wˈɛlz/Rasternäpfchen <pl>, Näpfchen <pl>wells /wˈɛlz/Schächte <pl>wells /wˈɛlz/quillt, sprudelt
 wellseasoned	well-seasoned /wˈɛl sˈiːzənd/pikant gewürzt <adj> [cook.]
 wellshaped	well-shaped /wˈɛl ʃˈeɪpt/formschön, wohlgestaltet <adj>
 wellspoken	well-spoken /wˈɛl spˈəʊkən/gepflegt sprechend, sprachlich gewandt <adj>"be well-spoken"  - sich gepflegt ausdrückend
@@ -3926,7 +3926,7 @@ welsh onions	Welsh onions /wˈɛlʃ ˈʌniənz/Lauchzwiebeln <pl>, Frühlingszw
 welsher	welsher /wˈɛlʃə/Drückeberger <masc>, jd., der sich ums Bezahlen drückt [fin.]welsher /wˈɛlʃə/Person ohne Handschlagqualität, jemand, der nicht zu einem Wort/zu seinen Verpflichtungen steht
 welshman	Welshman /wˈɛlʃmən/Waliser <masc> [geogr.]
 welshwoman	Welshwoman /wˈɛlʃwʊmən/Waliserin <fem>
-welt	welt /wˈɛlt/Abdeckband <masc> [textil.]bei einer Nähmaschinewelt /wˈɛlt/Einfassung <fem> [erhöhte] , Borte <fem>, Keder <masc> [textil.]welt /wˈɛlt/Fugendeckleiste <fem>, Fugenabdeckung <fem> [constr.]welt /wˈɛlt/Oberrand <masc> [textil.]Strickenwelt /wˈɛlt/Rollrand <masc>einer Blechdose
+welt	welt /wˈɛlt/Abdeckband <masc> [textil.]bei einer Nähmaschinewelt /wˈɛlt/Einfassung <fem> [erhöhte] , Borte <fem>, Keder <masc> [textil.]welt /wˈɛlt/Fugendeckleiste <fem>, Fugenabdeckung <fem> [constr.]welt /wˈɛlt/Oberrand <masc> [textil.]Strickenwelt /wˈɛlt/Rollrand <masc>einer Blechdosewelt /wˈɛlt/Striemen <masc>, Strieme <fem> [med.]welt /wˈɛlt/Wulstrahmen <masc>, Rahmen <masc>eines Schuhswelt /wˈɛlt/Brach.
 welt cam	welt cam /wˈɛlt kˈam/Doppelrandschloss <neut>
 welt guide	welt guide /wˈɛlt ɡˈaɪd/Bordenführer <masc> [textil.]bei einer Nähmaschine
 welt splicing	welt splicing /wˈɛlt splˈaɪsɪŋ/Oberrandverstärkung <fem> [textil.]bei einer Wirkmaschine
@@ -3951,7 +3951,7 @@ welting foot	welting foot /wˈɛltɪŋ fˈʊt/Biesenfuß <masc>, Paspelfuß <ma
 welting leather	welting leather /wˈɛltɪŋ lˈɛðə/Rahmenleder <neut>Schuhmacherei
 welting machine	welting machine /wˈɛltɪŋ məʃˈiːn/Paspelmaschine <fem> [textil.]
 welting machines	welting machines /wˈɛltɪŋ məʃˈiːnz/Paspelmaschinen <pl>
-welts	welts /wˈɛlts/Abdeckbänder <pl>welts /wˈɛlts/Einfassungen <pl>, Borten <pl>, Keder <pl>welts /wˈɛlts/Fugendeckleisten <pl>, Fugenabdeckungen <pl>welts /wˈɛlts/Oberränder <pl>welts /wˈɛlts/Rollränder <pl>
+welts	welts /wˈɛlts/Abdeckbänder <pl>welts /wˈɛlts/Einfassungen <pl>, Borten <pl>, Keder <pl>welts /wˈɛlts/Fugendeckleisten <pl>, Fugenabdeckungen <pl>welts /wˈɛlts/Oberränder <pl>welts /wˈɛlts/Rollränder <pl>welts /wˈɛlts/Striemen <pl>welts /wˈɛlts/Wulstrahmen <pl>, Rahmen <pl>welts /wˈɛlts/säumt
 weltschmerz	weltschmerz /wˈɛltʃmɜːz/Weltschmerz <masc> [psych.]
 weltsewn	welt-sewn /wˈɛlt sˈəʊn/echt rahmengenäht <adj>Schuh
 weltslashing machine	welt-slashing machine /wˈɛlt slˈaʃɪŋ məʃˈiːn/Wulstrahmen-Schlitzmaschine <fem>für Schuhe"welt-slashing machines"  - Wulstrahmen-Schlitzmaschinen
@@ -4182,7 +4182,7 @@ westward	westward /wˈɛstwəd/westwärts <adv>
 westwards	westwards /wˈɛstwədz/westwärts <adv>
 westwood rim	Westwood rim /wˈɛstwʊd ɹˈɪm/Westwood-Felge <fem> [hist.]Fahrrad
 westwork	westwork /wˈɛstwɜːk/Westwerk <neut>bei Kirchen
-wet	wet /wˈɛt/"He's a wet blanket."  - Er ist ein Schlappschwanz.wet /wˈɛt/ <v>anfeuchten, befeuchten, nass machen <v, trans>wet /wˈɛt/ <v>befeuchten, anfeuchten, benetzen, netzen <v, trans>wet /wˈɛt/ <v>benetzen, netzen <v, trans>"he/she wets"  - er/sie benetztwet /wˈɛt/nass, naß <adj> [alt]"a wet day"  - ein nasser Tag
+wet	wet /wˈɛt/"He's a wet blanket."  - Er ist ein Schlappschwanz.wet /wˈɛt/ <v>anfeuchten, befeuchten, nass machen <v, trans>wet /wˈɛt/ <v>befeuchten, anfeuchten, benetzen, netzen <v, trans>wet /wˈɛt/ <v>benetzen, netzen <v, trans>"he/she wets"  - er/sie benetztwet /wˈɛt/nass, naß <adj> [alt]wet /wˈɛt/regnerisch, verregnet <adj>wet /wˈɛt/vernässt <adj>
 wet blanket	wet blanket /wˈɛt blˈaŋkɪt/Spielverderber <masc>, Spielverderberin <fem>, Spaßverderber <masc>, Spaßverderberin <fem>wet blanket /wˈɛt blˈaŋkɪt/Trauerkloß <masc> [ugs.]
 wet blankets	wet blankets /wˈɛt blˈaŋkɪts/Spielverderber <pl>, Spielverderberinnen <pl>, Spaßverderber <pl>, Spaßverderberinnen <pl>
 wet broke	wet broke /wˈɛt bɹˈəʊk/Gautschbruch <masc>, Nassausschuss <masc> [techn.]
@@ -4310,11 +4310,11 @@ weyouthey aint	we/you/they ain't /wiː juː ðeɪ ˈeɪn tˈiː/wir haben nicht
 wfr	with further references /wɪð fˈɜːðə ɹˈɛfɹənsɪz/ (w.f.r. /dˈʌbəljˌuː ˈɛf ˈɑː/)mit weiteren Nachweisenm. w. N.,  /ˈɛm dˈʌbəljˌuː ˈɛn/Zusatz bei einer Literaturangabe
 wg	wicked (winked) grin /wˈɪkɪd wˈɪŋkt ɡɹˈɪn/ (WG /dˌʌbəljˌuːdʒˈiː/)gemeines (zuzwinkerndes) Grinsen
 wgs	whole genome sequencing /hˈəʊl dʒˈiːnəʊm sˈiːkwənsɪŋ/ (WGS /dˌʌbəljˌuːdʒˌiːˈɛs/)Gesamtgenomsequenzierung <fem>
-whack	whack /wˈak/Schlag <masc>"give sb. a whack"  - jdn. einen Schlag versetzenwhack /wˈak/Anteil"You need to pay your fair whack of the bill."  - Du musst deinen Teil der Rechnung zahlen.whack /wˈak/mit etw."Expectations are out of whack with reality."  - Die Erwartungen stimmen nicht mit der Realität überein.whack /wˈak/Versuch <masc>whack /wˈak/ <v>durchprügeln, verhauen <v, trans>
+whack	whack /wˈak/Schlag <masc>"give sb. a whack"  - jdn. einen Schlag versetzenwhack /wˈak/Anteil"You need to pay your fair whack of the bill."  - Du musst deinen Teil der Rechnung zahlen.whack /wˈak/mit etw."Expectations are out of whack with reality."  - Die Erwartungen stimmen nicht mit der Realität überein.whack /wˈak/Versuch <masc>whack /wˈak/ <v>durchprügeln, verhauen <v, trans>whack /wˈak/ <v>schlagen, hauen <v, trans>
 whack off	whack off /wˈak ˈɒf/wichsen, sich einen runterholen <v> [vulg.]als Mann masturbieren
 whack sb	whack sb. /wˈak ˌɛsbˈiː/
 whackamole	whack-a-mole /wˈak ɐ mˈəʊl/Hau-den-MaulwurfSpiel
-whacked	whacked /wˈakt/durchgeprügelt, verhauenwhacked /wˈakt/prügelte durch, verhautewhacked /wˈakt/whacked /wˈakt/geschlagen, gehauenwhacked /wˈakt/schlug, haute
+whacked	whacked /wˈakt/durchgeprügelt, verhauenwhacked /wˈakt/prügelte durch, verhautewhacked /wˈakt/whacked /wˈakt/geschlagen, gehauenwhacked /wˈakt/schlug, hautewhacked /wˈakt/umgebracht, ums Leben gebracht, um die Ecke gebracht, abgemurkst, kaltgemacht, allegemacht
 whacked off	whacked off /wˈakt ˈɒf/gewichst, sich einen runtergeholt
 whacking	whacking /wˈakɪŋ/durchprügelnd, verhauendwhacking /wˈakɪŋ/"a whopping/whacking great hole in the roof"  - ein Riesenloch im Dachwhacking /wˈakɪŋ/schlagend, hauendwhacking /wˈakɪŋ/umbringend, ums Leben bringend, um die Ecke bringend, abmurksend, kaltmachend, allemachend
 whacking great	whacking great /wˈakɪŋ ɡɹˈeɪt/"a whopping/whacking great hole in the roof"  - ein Riesenloch im Dach
@@ -4417,7 +4417,7 @@ what the heck	what the heck /wˌɒt ðə hˈɛk/ (WTH /dˌʌbəljˌuːtˌiːˈe�
 what to	what … to? /wˈɒt tuː/wozu <adv>
 what with	what … with /wˈɒt wɪð/womit <pron>Frage
 whatchamacallit	whatchamacallit /wˈɒttʃɐmˌakɐlˌɪt/Zeug <neut>, Dingsbums <neut>, Dingsda <neut> [ugs.]
-whatever	Whatever! /wɒtˈɛvə/Soll sein!, Von mir aus! <int>"'Fungi are not plants.' 'Whatever!'"  - „Pilze sind keine Pflanzen.“ „Soll sein!“whatever /wɒtˈɛvə/irgendein <pron>prepositive"For whatever reason, she refused to speak to us."  - Aus irgendeinem Grund wollte sie nicht mit uns reden.whatever /wɒtˈɛvə/was … denn [ling.]Verstärkung des Fragewortswhatever /wɒtˈɛvə/alles was, was"whatever you want"  - alles, was du willstwhatever /wɒtˈɛvə/egal was, was … auch, was auch immer"whatever you do"  - was du auch tust
+whatever	Whatever! /wɒtˈɛvə/Soll sein!, Von mir aus! <int>"'Fungi are not plants.' 'Whatever!'"  - „Pilze sind keine Pflanzen.“ „Soll sein!“whatever /wɒtˈɛvə/irgendein <pron>prepositive"For whatever reason, she refused to speak to us."  - Aus irgendeinem Grund wollte sie nicht mit uns reden.whatever /wɒtˈɛvə/was … denn [ling.]Verstärkung des Fragewortswhatever /wɒtˈɛvə/alles was, was"whatever you want"  - alles, was du willstwhatever /wɒtˈɛvə/egal was, was … auch, was auch immer
 whatever happens	whatever happens /wɒtˈɛvə hˈapənz/unter allen Umständen
 whats cracking	What's cracking? /wˌɒt ˈɛs kɹˈakɪŋ/saloppe Begrüßung in der Jugendsprache
 whats going on	What's going on? /wˌɒt ˈɛs ɡˌəʊɪŋ ˈɒn/Was tut sich (so)?Einleitung eines Gesprächs
@@ -4485,7 +4485,7 @@ wheedled out	wheedled out /wˈiːdəld ˈaʊt/abgebettelt, abgeschwatzt, abgesc
 wheedling	wheedling /wˈiːdlɪŋ/schmeichelnd, lockend
 wheedling out	wheedling out /wˈiːdlɪŋ ˈaʊt/abbettelnd, abschwatzend, abschwätzend
 wheedlingly	wheedlingly /wˈiːdlɪŋli/schmeichlerisch <adv>
-wheel	wheel /wˈiːl/"power-wheel"  - elektrisch angetriebene Drehscheibewheel /wˈiːl/Lenkrad <neut>, Steuer <neut> [auto]"adjustable steering wheel"  - verstellbares Lenkradwheel /wˈiːl/Rad <neut>"reinvent the wheel"  - das Rad neu erfinden, das Rad noch einmal erfindenwheel /wˈiːl/ <v>karren <v, trans>wheel /wˈiːl/ <v>kehrtmachen <v, intr>
+wheel	wheel /wˈiːl/"power-wheel"  - elektrisch angetriebene Drehscheibewheel /wˈiːl/Lenkrad <neut>, Steuer <neut> [auto]"adjustable steering wheel"  - verstellbares Lenkradwheel /wˈiːl/Rad <neut>"reinvent the wheel"  - das Rad neu erfinden, das Rad noch einmal erfindenwheel /wˈiːl/ <v>karren <v, trans>wheel /wˈiːl/ <v>kehrtmachen <v, intr>wheel /wˈiːl/ <v>schwenken <v, intr> [mil.]wheel /wˈiːl/ <v>wenden, herumdrehen <v, trans>
 wheel alignment	wheel alignment /wˈiːl ɐlˈaɪnmənt/Radausrichtung <fem> [auto]wheel alignment /wˈiːl ɐlˈaɪnmənt/Radeinstellung <fem>wheel alignment /wˈiːl ɐlˈaɪnmənt/Spureinstellung <fem>
 wheel alignment gauge	wheel alignment gauge /wˈiːl ɐlˈaɪnmənt ɡˈeɪdʒ/Achsmessgerät <neut>"wheel alignment gauges"  - Achsmessgeräte
 wheel and deal	wheel and deal /wˈiːl and dˈiːl/mauscheln <v, intr> [ugs.]
@@ -4703,7 +4703,7 @@ whelp	whelp /wˈɛlp/Welpe <masc> [zool.]whelp /wˈɛlp/ <v>werfen <v, intr
 whelped	whelped /wˈɛlpt/geworfen, Welpen zur Welt gebracht
 whelping	whelping /wˈɛlpɪŋ/werfend, Welpen zur Welt bringend
 whelps	whelps /wˈɛlps/Welpen <pl>
-when	when /wˈɛn/als, da <conj> [poet.]Zeitpunkt"scarcely … when"  - kaum … alswhen /wˈɛn/da, wo, in/an/zu dem, in/an/zu der <adv>Zeitangabe"Friday is the day when …"  - Freitag ist der Tag, an dem …when /wˈɛn/wann <adv>"By when must it be finished/ready?"  - Bis wann muss es fertig sein?when /wˈɛn/wenn [dann] , sowie <conj>sobald"Tell me when you've finished."  - Sag Bescheid, wenn du fertig bist!when /wˈɛn/wenn <conj> [immer dann,]"He can smoke as much as he wants when in his room."  - Wenn er in seinem Zimmer ist, kann er rauchen so viel er will.
+when	when /wˈɛn/als, da <conj> [poet.]Zeitpunkt"scarcely … when"  - kaum … alswhen /wˈɛn/da, wo, in/an/zu dem, in/an/zu der <adv>Zeitangabe"Friday is the day when …"  - Freitag ist der Tag, an dem …when /wˈɛn/wann <adv>"By when must it be finished/ready?"  - Bis wann muss es fertig sein?when /wˈɛn/wenn [dann] , sowie <conj>sobald"Tell me when you've finished."  - Sag Bescheid, wenn du fertig bist!when /wˈɛn/wenn <conj> [immer dann,]when /wˈɛn/wo doch, obwohl <conj>although
 when biting	when biting /wˌɛn bˈaɪtɪŋ/beim Zubeißen, beim Beißen
 when due	when due /wˌɛn djˈuː/bei Fälligkeit
 when entering	when entering /wˌɛn ˈɛntəɹɪŋ/bei der Einreise
@@ -4785,7 +4785,7 @@ whiffletree	whiffletree /wˈɪfəltɹˌiː/Eggen-Zugbalken <masc> [agr.]
 whiffy	whiffy /wˈɪfi/
 whiffy socks	whiffy socks /wˈɪfi sˈɒks/stinkige Socken
 whig party	Whig Party /wˈɪɡ pˈɑːti/Whig-Partei <fem> [pol.]
-while	while /wˈaɪl/Weile <fem>"be away for a while"  - eine Weile weg seinwhile /wˈaɪl/auch wenn <conj>while /wˈaɪl/indem <conj>zeitlichwhile /wˈaɪl/indessen <conj>while /wˈaɪl/solange als, solange wie"while he still goes to school …"  - solange er noch zur Schule geht …
+while	while /wˈaɪl/Weile <fem>"be away for a while"  - eine Weile weg seinwhile /wˈaɪl/auch wenn <conj>while /wˈaɪl/indem <conj>zeitlichwhile /wˈaɪl/indessen <conj>while /wˈaɪl/solange als, solange wiewhile /wˈaɪl/während, währenddessen [geh.] , währenddem <conj> [ugs.]Zeitangabewhile /wˈaɪl/während, wohingegen <conj> [geh.]Ausdruck eines Gegensatzes
 while adding of	while adding of /wˌaɪl ˈadɪŋ ɒv/unter Zusatz von
 while alive	while alive /wˌaɪl ɐlˈaɪv/zu (jds.) Lebzeiten"while alive he was always …"  - zu seinen Lebzeiten war er immer …
 while at large	while at large /wˌaɪl at lˈɑːdʒ/auf freiem Fuß
@@ -4817,7 +4817,7 @@ whimsicalness	whimsicalness /wˈɪmzɪkəlnəs/Grillenhaftigkeit <fem>
 whimsy	whimsy /wˈɪmzi/Kinderei <fem>, Narretei <fem>, Albernheit <fem>, Kalberei <fem> [Schw.]whimsy /wˈɪmzi/Laune <fem>, Spleen <masc>
 whin	whin /wˈɪn/Dolerit der Whin-Sill-Formation [geol.]whin /wˈɪn/Stechginster <masc>, Ginster <masc> [ugs.]  [bot.]Ulex
 whinchat	whinchat /wˈɪntʃat/Braunkehlchen <neut> [ornith.]Saxicola rubetra
-whine	whine /wˈaɪn/Gejammer <neut>, Gewinsel <neut>, Gewimmer <neut>, Gejaule <neut>whine /wˈaɪn/Heulen <neut>whine /wˈaɪn/Schweben <neut>, Jaulen <neut> [electr.]Frequenzschwankungenwhine /wˈaɪn/ <v>whine /wˈaɪn/ <v>über etw. jammern, sudern <v, intr> [Ös.]
+whine	whine /wˈaɪn/Gejammer <neut>, Gewinsel <neut>, Gewimmer <neut>, Gejaule <neut>whine /wˈaɪn/Heulen <neut>whine /wˈaɪn/Schweben <neut>, Jaulen <neut> [electr.]Frequenzschwankungenwhine /wˈaɪn/ <v>whine /wˈaɪn/ <v>über etw. jammern, sudern <v, intr> [Ös.]whine /wˈaɪn/ <v>jammern [weinerlich] , nölen [Norddt.] , piensen <v, intr> [Norddt.]whine /wˈaɪn/ <v>wimmern, winseln <v, intr>
 whine at sb	whine at sb. /wˈaɪn at ˌɛsbˈiː/jdn. anjammern, ansudern [Ös.] , beelenden <v, trans> [Schw.]
 whined	whined /wˈaɪnd/gegreint, weinerlich geschimpftwhined /wˈaɪnd/gejammert, gesudertwhined /wˈaɪnd/gejammert, genölt, gepienstwhined /wˈaɪnd/gewimmert, gewinseltwhined /wˈaɪnd/wimmerte, winselte
 whined at	whined at /wˈaɪnd at/angejammert, angesudert, beelendet
@@ -4831,7 +4831,7 @@ whingeing	whingeing /wˈɪndʒɪŋ/
 whinger	whinger /wˈɪŋɡə/
 whingers	whingers /wˈɪŋɡəz/Jammerer <pl>, Quengler <pl>, Lamentierer <pl>, Raunzer <pl>, Suderer <pl>
 whinging	whinging /wˈɪndʒɪŋ/whinging /wˈɪndʒɪŋ/jammernd, nölend, piensend
-whining	whining /wˈaɪnɪŋ/Gejammer <neut>, Gewinsel <neut>, Gewimmer <neut>, Gejaule <neut>whining /wˈaɪnɪŋ/greinend, weinerlich schimpfendwhining /wˈaɪnɪŋ/jammernd, suderndwhining /wˈaɪnɪŋ/jammernd, nölend, piensendwhining /wˈaɪnɪŋ/weinerlich, weinerisch <adj>
+whining	whining /wˈaɪnɪŋ/Gejammer <neut>, Gewinsel <neut>, Gewimmer <neut>, Gejaule <neut>whining /wˈaɪnɪŋ/greinend, weinerlich schimpfendwhining /wˈaɪnɪŋ/jammernd, suderndwhining /wˈaɪnɪŋ/jammernd, nölend, piensendwhining /wˈaɪnɪŋ/weinerlich, weinerisch <adj>whining /wˈaɪnɪŋ/wimmernd, winselndwhining /wˈaɪnɪŋ/wimmernd, jaulend <adj>
 whining at	whining at /wˈaɪnɪŋ at/anjammernd, ansudernd, beelendend
 whiningly	whiningly /wˈaɪnɪŋli/weinerlich <adv>
 whinnied	whinnied /wˈɪnɪd/wieherte
@@ -4841,7 +4841,7 @@ whinnying	whinnying /wˈɪnɪɪŋ/wiehernd
 whinrock	whin-rock /wˈɪn ɹˈɒk/Dolerit <masc> [min.]whin-rock /wˈɪn ɹˈɒk/Grauwacke <fem>, Wacke <fem> [min.]  [geol.]
 whinstone	whinstone /wˈɪnstəʊn/Dolerit der Whin-Sill-Formation [geol.]whinstone /wˈɪnstəʊn/basaltisches Gestein <neut> [geol.]
 whiny	whiny /wˈaɪni/weinerlich, weinerisch <adj>
-whip	whip /wˈɪp/für Abstimmungen im Parlament"three-line whip"  - (schriftliche) Instruktionen für wichtige Abstimmungenwhip /wˈɪp/Geißel ([+ gen]) <fem> [übtr.]schlimmes Übelwhip /wˈɪp/Klappholz <neut>, Peitsche <fem> [mus.]Schlaginstrumentwhip /wˈɪp/Peitsche <fem>"drop lash whip"  - Bogenpeitschewhip /wˈɪp/parlamentarischer Geschäftsführer <masc> [Dt.]  [pol.]einer Parlamentsfraktion
+whip	whip /wˈɪp/für Abstimmungen im Parlament"three-line whip"  - (schriftliche) Instruktionen für wichtige Abstimmungenwhip /wˈɪp/Geißel ([+ gen]) <fem> [übtr.]schlimmes Übelwhip /wˈɪp/Klappholz <neut>, Peitsche <fem> [mus.]Schlaginstrumentwhip /wˈɪp/Peitsche <fem>"drop lash whip"  - Bogenpeitschewhip /wˈɪp/parlamentarischer Geschäftsführer <masc> [Dt.]  [pol.]einer Parlamentsfraktionwhip /wˈɪp/ <v>rennen, flitzen, rasen, sausen <v, intr>
 whip aerial	whip aerial /wˈɪp ˈeəɹɪəl/Rutenantenne <fem>, Peitschenantenne <fem>
 whip antenna	whip antenna /wˈɪp antˈɛnə/Rutenantenne <fem>, Peitschenantenne <fem>
 whip crack	whip crack /wˈɪp kɹˈak/Peitschenknall <masc>
@@ -4873,7 +4873,7 @@ whippersnapper	whippersnapper /wˈɪpəsnˌapə/
 whippersnipper	whipper-snipper /wˈɪpə snˈɪpə/Gartengerät"whipper-snippers"  - Rasentrimmer, Freischneider
 whippet	whippet /wˈɪpɪt/kleiner Rennhund <masc>
 whippets	whippets /wˈɪpɪts/kleine Rennhunde
-whipping	whipping /wˈɪpɪŋ/Auspeitschen <neut>whipping /wˈɪpɪŋ/"suffer a whipping"  - eine Niederlage erleidenwhipping /wˈɪpɪŋ/Tracht Prügelwhipping /wˈɪpɪŋ/auspeitschendwhipping /wˈɪpɪŋ/peitschend
+whipping	whipping /wˈɪpɪŋ/Auspeitschen <neut>whipping /wˈɪpɪŋ/"suffer a whipping"  - eine Niederlage erleidenwhipping /wˈɪpɪŋ/Tracht Prügelwhipping /wˈɪpɪŋ/auspeitschendwhipping /wˈɪpɪŋ/peitschendwhipping /wˈɪpɪŋ/rennend, flitzend, rasend, sausend
 whipping boy	whipping boy /wˈɪpɪŋ bˈɔɪ/Prügelknabe <masc>"use sb. as a whipping boy"  - jdn. zum Prügelknaben machen
 whipping boys	whipping boys /wˈɪpɪŋ bˈɔɪz/Prügelknaben <pl>
 whipping cream	whipping cream /wˈɪpɪŋ kɹˈiːm/Schlagsahne <fem>, Schlagrahm <masc>, Schlagobers <neut> [Ös.]  [cook.]
@@ -4896,7 +4896,7 @@ whipstocks	whipstocks /wˈɪpstɒks/Peitschengriffe <pl>, Peitschenstöcke <pl>
 whipworm	whipworm /wˈɪpwɜːm/Peitschenwurm <masc> [zool.]Trichuris trichiura
 whir	whir /wˈɜː/ <v>surren, schwirren, flirren <v, intr>
 whiring	whiring /wˈaɪəɹɪŋ/surrend, schwirrend, flirrend
-whirl	whirl /wˈɜːl/Durcheinander <neut>, Trubel <masc>, Hin und Her <neut>whirl /wˈɜːl/Schwindelgefühl <neut>, Schwindel <masc>whirl /wˈɜːl/Wirbel <masc> [phys.]Luft, Wasser, Flüssigkeitwhirl /wˈɜːl/Wirbeln <neut>whirl /wˈɜːl/ <v>eilen, rasen, sausen <v, intr>"the whirling year"  - das rasch dahineilende Jahr
+whirl	whirl /wˈɜːl/Durcheinander <neut>, Trubel <masc>, Hin und Her <neut>whirl /wˈɜːl/Schwindelgefühl <neut>, Schwindel <masc>whirl /wˈɜːl/Wirbel <masc> [phys.]Luft, Wasser, Flüssigkeitwhirl /wˈɜːl/Wirbeln <neut>whirl /wˈɜːl/ <v>eilen, rasen, sausen <v, intr>whirl /wˈɜːl/ <v>taumeln, im Kreise drehen <v, intr>whirl /wˈɜːl/ <v>wirbeln, strudeln, sich schnell drehen, rotieren <v, intr>
 whirl away	whirl away /wˈɜːl ɐwˈeɪ/forteilen
 whirl sth	whirl sth. /wˈɜːl ˌɛstˌiːˈeɪtʃ/etw. durcheinanderwirbeln <v, trans>
 whirl up leavesfoliage	whirl up leaves/foliage /wˈɜːl ˌʌp lˈiːvz fˈəʊlɪɪdʒ/Blätter/Laub hochwirbeln
@@ -4953,15 +4953,15 @@ whisking awayoff	whisking away/off /wˈɪskɪŋ ɐwˈeɪ ˈɒf/scheuchend, jage
 whisks	whisks /wˈɪsks/Schneebesen <pl>, Rührbesen <pl>, Schaumschläger <pl>, Schneeruten <pl>, Schwingbesen <pl>
 whisky	whisky /wˈɪski/kleine, wendige Leichtkutschewhisky /wˈɪski/"chill-filtered whisky"  - kaltgefilterter / kühlgefilterter Whisky
 whisky nose	whisky nose /wˈɪski nˈəʊz/Säufernase <fem> [med.]
-whisper	whisper /wˈɪspə/Flüsterton <masc>"in hushed whispers"  - im gedämpften Flüstertonwhisper /wˈɪspə/Geflüster <neut>, Flüstern <neut>, Tuscheln <neut>whisper /wˈɪspə/Gerücht <neut>whisper /wˈɪspə/ <v>ausplaudern, weitererzählen <v, trans>whisper /wˈɪspə/ <v>flüstern, wispern <v, intr>
+whisper	whisper /wˈɪspə/Flüsterton <masc>"in hushed whispers"  - im gedämpften Flüstertonwhisper /wˈɪspə/Geflüster <neut>, Flüstern <neut>, Tuscheln <neut>whisper /wˈɪspə/Gerücht <neut>whisper /wˈɪspə/ <v>ausplaudern, weitererzählen <v, trans>whisper /wˈɪspə/ <v>flüstern, wispern <v, intr>whisper /wˈɪspə/ <v>rauschen <v, intr> [Wind]whisper /wˈɪspə/ <v>tuscheln <v, intr>whisper /wˈɪspə/ <v>säuseln, flüstern <v, intr>
 whisper song	whisper song /wˈɪspə sˈɒŋ/Plaudergesang <masc> [ornith.]leiser Vogelgesang
-whispered	whispered /wˈɪspəd/ausgeplaudert, weitererzähltwhispered /wˈɪspəd/plauderte aus, erzählte weiterwhispered /wˈɪspəd/geflüstert, gewispertwhispered /wˈɪspəd/flüsterte, wispertewhispered /wˈɪspəd/gerauscht
+whispered	whispered /wˈɪspəd/ausgeplaudert, weitererzähltwhispered /wˈɪspəd/plauderte aus, erzählte weiterwhispered /wˈɪspəd/geflüstert, gewispertwhispered /wˈɪspəd/flüsterte, wispertewhispered /wˈɪspəd/gerauschtwhispered /wˈɪspəd/rauschtewhispered /wˈɪspəd/getuscheltwhispered /wˈɪspəd/tuschelte
 whispered interpreting	whispered interpreting /wˈɪspəd ɪntˈɜːpɹɪtɪŋ/Flüsterdolmetschen <neut>
 whispered to	whispered to /wˈɪspəd tuː/zugeflüstert, eingeflüstert
 whisperedrevealed the answer	whispered/revealed the answer /wˈɪspəd ɹɪvˈiːld ðɪ ˈansə/vorgesagt, eingesagt
 whisperer	whisperer /wˈɪspəɹə/Flüsterer <masc>, jemand, der ganz leise sprichtwhisperer /wˈɪspəɹə/Gerüchteverbreiter <masc>, Gerüchtemacher <masc>
 whisperers	whisperers /wˈɪspəɹəz/Flüsterer <pl>, jemand, der ganz leise sprichtwhisperers /wˈɪspəɹəz/Gerüchteverbreiter <pl>, Gerüchtemacher <pl>
-whispering	whispering /wˈɪspəɹɪŋ/Flüstern <neut>, Wispern <neut>whispering /wˈɪspəɹɪŋ/Geflüster <neut>, Flüstern <neut>, Tuscheln <neut>whispering /wˈɪspəɹɪŋ/Gerede <neut>, Gemunkel <neut>, Getuschel <neut>whispering /wˈɪspəɹɪŋ/Raunen <neut>, Geraune <neut>whispering /wˈɪspəɹɪŋ/ausplaudernd, weitererzählend
+whispering	whispering /wˈɪspəɹɪŋ/Flüstern <neut>, Wispern <neut>whispering /wˈɪspəɹɪŋ/Geflüster <neut>, Flüstern <neut>, Tuscheln <neut>whispering /wˈɪspəɹɪŋ/Gerede <neut>, Gemunkel <neut>, Getuschel <neut>whispering /wˈɪspəɹɪŋ/Raunen <neut>, Geraune <neut>whispering /wˈɪspəɹɪŋ/ausplaudernd, weitererzählendwhispering /wˈɪspəɹɪŋ/flüsternd, wisperndwhispering /wˈɪspəɹɪŋ/rauschendwhispering /wˈɪspəɹɪŋ/tuschelnd
 whispering campaign	whispering campaign /wˈɪspəɹɪŋ kampˈeɪn/Verleumdungskampagne <fem>
 whispering interpreter	whispering interpreter /wˈɪspəɹɪŋ ɪntˈɜːpɹɪtə/Flüsterdolmetscher <masc>
 whispering propaganda	whispering propaganda /wˈɪspəɹɪŋ pɹˌɒpɐɡˈandə/Flüsterpropaganda <fem>
@@ -4971,7 +4971,7 @@ whisperingrevealing the answer	whispering/revealing the answer /wˈɪspəɹɪŋ 
 whisperreveal the answer	whisper/reveal the answer /wˈɪspə ɹɪvˈiːl ðɪ ˈansə/vorsagen [jdm.] , einsagen <v, intr> [Ös.]  [Süddt.]  [school]to sb."Please don't whisper/reveal the answer!"  - Bitte nicht vorsagen/einsagen!
 whispers	whispers /wˈɪspəz/Gerüchte <pl>whispers /wˈɪspəz/plaudert aus, erzählt weiterwhispers /wˈɪspəz/flüstert, wispertwhispers /wˈɪspəz/rauschtwhispers /wˈɪspəz/tuschelt
 whist	whist /wˈɪst/Whist <neut>KartenspielWhist! /wˈɪst/Aufforderung zum Stillsein
-whistle	whistle /wˈɪsəl/Pfeife <fem>, Trillerpfeife <fem>whistle /wˈɪsəl/Pfeife <fem> [mus.]Blasinstrumentwhistle /wˈɪsəl/Pfiff <masc>whistle /wˈɪsəl/ <v>orgeln <v, intr>Windwhistle /wˈɪsəl/ <v>pfeifen <v, intr>"he/she whistles"  - er/sie pfeift
+whistle	whistle /wˈɪsəl/Pfeife <fem>, Trillerpfeife <fem>whistle /wˈɪsəl/Pfeife <fem> [mus.]Blasinstrumentwhistle /wˈɪsəl/Pfiff <masc>whistle /wˈɪsəl/ <v>orgeln <v, intr>Windwhistle /wˈɪsəl/ <v>pfeifen <v, intr>
 whistle a melody	whistle a melody /wˈɪsəl ɐ mˈɛlədi/eine Melodie pfeifen
 whistle back	whistle back /wˈɪsəl bˈak/zurückpfeifen <v, trans> [mit einer Pfeife]"whistle back a dog"  - eine Hund zurückpfeifen
 whistle board	whistle board /wˈɪsəl bˈɔːd/Pfeiftafel <fem>Bahn
@@ -5806,7 +5806,7 @@ whizzed	whizzed /wˈɪzd/geflitztwhizzed /wˈɪzd/flitztewhizzed /wˈɪz
 whizzes	whizzes /wˈɪzɪz/flitztwhizzes /wˈɪzɪz/zischt
 whizzing	whizzing /wˈɪzɪŋ/flitzendwhizzing /wˈɪzɪŋ/schwirrendwhizzing /wˈɪzɪŋ/zischend
 whizzkid	whizz-kid /wˈɪz kˈɪd/
-who	World Health Organization /wˈɜːld hˈɛlθ ˌɔːɡɐnaɪzˈeɪʃən/ (WHO /hˈuː/)WeltgesundheitsorganisationWHO,  /hˈuː/who /hˈuː/der, die, das, welche/r/s <pron> [selten]Relativpronomen"the woman that / who owns the place"  - die Frau, der das Lokal gehörtwho /hˈuː/welche, welcher, der, die <pron>Menschwho /hˈuː/welchem, welchen, dem, den <pron>"the player whom I was to replace"  - der Spieler, den ich ersetzen solltewho /hˈuː/wem, wen <pron, inter>
+who	World Health Organization /wˈɜːld hˈɛlθ ˌɔːɡɐnaɪzˈeɪʃən/ (WHO /hˈuː/)WeltgesundheitsorganisationWHO,  /hˈuː/who /hˈuː/der, die, das, welche/r/s <pron> [selten]Relativpronomen"the woman that / who owns the place"  - die Frau, der das Lokal gehörtwho /hˈuː/welche, welcher, der, die <pron>Menschwho /hˈuː/welchem, welchen, dem, den <pron>"the player whom I was to replace"  - der Spieler, den ich ersetzen solltewho /hˈuː/wem, wen <pron, inter>who /hˈuː/wer <pron, inter>
 who are you	Who are you? /hˈuː ɑː juː/Wer bist du?, Wer sind Sie?
 who cares	Who cares? /hˌuː kˈeəz/Was soll's?, Wen kümmert's schon?, Nebbich! [geh.]
 who exactly	who exactly /hˌuː ɛɡzˈaktli/wann genau, wo genau, wer genau, was genau, wie genau
@@ -6044,7 +6044,7 @@ wideneck flask	wide-neck flask /wˈaɪd nˈɛk flˈask/Weithalskolben <masc>"
 widenecked	wide-necked /wˈaɪd nˈɛkt/weithalsig <adj>Flasche
 widened	widened /wˈaɪdənd/breiter/weiter gemacht, verbreitert, geweitet, aufgeweitetwidened /wˈaɪdənd/breiter geworden, sich verbreitert, sich geweitet, sich ausgeweitetwidened /wˈaɪdənd/erweitert, ausgeweitet, vergrößert
 wideness	wideness /wˈaɪdnəs/Weite <fem>
-widening	widening /wˈaɪdənɪŋ/Aufweitung <fem>widening /wˈaɪdənɪŋ/Ausbreiten <neut>, Erweitern <neut>widening /wˈaɪdənɪŋ/Verbreiterung <fem>, Zunahme <fem>widening /wˈaɪdənɪŋ/breiter/weiter machend, verbreiternd, weitend, aufweitendwidening /wˈaɪdənɪŋ/breiter werdend, sich verbreiternd, sich weitend, sich ausweitend
+widening	widening /wˈaɪdənɪŋ/Aufweitung <fem>widening /wˈaɪdənɪŋ/Ausbreiten <neut>, Erweitern <neut>widening /wˈaɪdənɪŋ/Verbreiterung <fem>, Zunahme <fem>widening /wˈaɪdənɪŋ/breiter/weiter machend, verbreiternd, weitend, aufweitendwidening /wˈaɪdənɪŋ/breiter werdend, sich verbreiternd, sich weitend, sich ausweitendwidening /wˈaɪdənɪŋ/erweiternd, ausweitend, vergrößerndwidening /wˈaɪdənɪŋ/Ausbauchung <fem> [min.]of a lode
 widening by blasting	widening by blasting /wˈaɪdənɪŋ baɪ blˈastɪŋ/Nachschießen <neut> [min.]
 widenings	widenings /wˈaɪdənɪŋz/Aufweitungen <pl>widenings /wˈaɪdənɪŋz/Ausbauchungen <pl>
 wideopen	wide-open /wˈaɪd ˈəʊpən/weitgeöffnet, ganz offen <adj>
@@ -6325,7 +6325,7 @@ wilily	wilily /wˈaɪlili/stur <adv>
 wiliness	wiliness /wˈaɪlinəs/Gerissenheit <fem>, Schläue <fem>, Raffinesse <fem>
 wilkins finch	Wilkin's finch /wˈɪlkɪn ˈɛs fˈɪntʃ/Wilkinsammerfink <masc> [ornith.]
 wilksrosenbaum test	Wilks-Rosenbaum test /wˈɪlks ɹˈəʊzənbˌaʊm tˈɛst/Wilks-Rosenbaum-Test
-will	will /wˈɪl/Wille <masc>"will of iron"  - eiserner Willewill /wˈɪl/ ([+ v])gewohnheitsmäßig, regelmäßig, mit schöner Regelmäßigkeit <adv>"The bus drivers will not stop when I'm running towards the stop."  - Die Busfahrer halten nie an, wenn ich auf die Haltestelle zulaufe.will /wˈɪl/werden <v, intr>Zukunft"he/she/it will"  - er/sie/es wirdwill /wˈɪl/werden <v, intr>modal verb expressing the future tense"We will leave tomorrow."  - Wir fahren morgen los.will /wˈɪl/wollen, mögen <v, intr>modal verb expressing desire"'Will you have another cup of coffee?' 'Yes, I will, thank you.'"  - „Möchten Sie noch einen Kaffee?“ „Ja, gern. / Gerne. / Ja, bitte.“
+will	will /wˈɪl/Wille <masc>"will of iron"  - eiserner Willewill /wˈɪl/ ([+ v])gewohnheitsmäßig, regelmäßig, mit schöner Regelmäßigkeit <adv>"The bus drivers will not stop when I'm running towards the stop."  - Die Busfahrer halten nie an, wenn ich auf die Haltestelle zulaufe.will /wˈɪl/werden <v, intr>Zukunft"he/she/it will"  - er/sie/es wirdwill /wˈɪl/werden <v, intr>modal verb expressing the future tense"We will leave tomorrow."  - Wir fahren morgen los.will /wˈɪl/wollen, mögen <v, intr>modal verb expressing desire
 will be	will be /wɪl bˈiː/geben <v, trans>"there will be …"  - es wird … geben
 will do	Will do! /wɪl dˈuː/Wird besorgt!
 will for peace	will for peace /wɪl fɔː pˈiːs/Friedenswille <masc> [pol.]
@@ -6455,7 +6455,7 @@ winches	winches /wˈɪntʃɪz/Deckwinden <pl>, Winden <pl>, Winsche <pl>winc
 winchester	Winchester /wˈɪntʃɛstə/Winchester [geogr.]Stadt in England, Großbritannien
 winching up	winching up /wˈɪntʃɪŋ ˈʌp/hochwindend
 wincing	wincing /wˈɪnsɪŋ/zusammenzuckend
-wind	wind /wˈɪnd/Darmgasbildung <fem>, Darmwind <masc>, Darmblähung <fem>, Blähung <fem>, Flatulenz <fem>, Flatus <masc> [med.]wind /wˈɪnd/Luft <fem>, Puste <fem> [Dt.] , Schnaufer <masc> [Mitteldt.] , Schnauf <masc> [Schw.]für das Atmen nötige Luft"be left with your wind knocked out"  - ganz außer Atem seinwind /wˈɪnd/Wind <masc> [meteo.]"against the wind"  - gegen den Windwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>aufziehen <v, trans>Uhrwind /wˈɪnd/ <v>haspeln [Garn] , weifen <v, trans> [textil.]yarn
+wind	wind /wˈɪnd/Darmgasbildung <fem>, Darmwind <masc>, Darmblähung <fem>, Blähung <fem>, Flatulenz <fem>, Flatus <masc> [med.]wind /wˈɪnd/Luft <fem>, Puste <fem> [Dt.] , Schnaufer <masc> [Mitteldt.] , Schnauf <masc> [Schw.]für das Atmen nötige Luft"be left with your wind knocked out"  - ganz außer Atem seinwind /wˈɪnd/Wind <masc> [meteo.]"against the wind"  - gegen den Windwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>aufziehen <v, trans>Uhrwind /wˈɪnd/ <v>haspeln [Garn] , weifen <v, trans> [textil.]yarnwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>wickeln <v, trans>umwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>winden [sich] , schlingen, schlängeln <v, intr>wind /wˈɪnd/Handwinde <fem>
 wind abrasion	wind abrasion /wˈɪnd ɐbɹˈeɪʒən/Windabrasion <fem>, Windschliff <masc>, Sandschliff <masc>Vorgang
 wind axes	wind axes /wˈɪnd ˈaksɪz/Flugwindachsen <pl> [aviat.]
 wind back sth	wind back sth. /wˈɪnd bˈak ˌɛstˌiːˈeɪtʃ/etw. zurückspulen <v, trans>Audio, Video
@@ -6631,7 +6631,7 @@ windhardy	wind-hardy /wˈɪnd hˈɑːdi/windhart <adj> [bot.]
 windhoek	Windhoek /wˈɪndhəʊk/Windhuk [geogr.]Hauptstadt von Namibia
 windily	windily /wˈɪndili/wortreich, weitschweifig, ausschweifend, lang und breit, in extenso <adv> [geh.]in Schrift oder Rede
 windiness	windiness /wˈɪndinəs/Windaktivität <fem> [meteo.]
-winding	winding /wˈaɪndɪŋ/Aufrollen <neut>winding /wˈaɪndɪŋ/Aufwicklung <fem>winding /wˈaɪndɪŋ/Schachtförderung <fem> [min.]winding /wˈaɪndɪŋ/Spulen <neut>winding /wˈaɪndɪŋ/Wicklung <fem>, Wickelung <fem> [electr.]"leading-out wire of a winding"  - Schaltende einer Wicklung
+winding	winding /wˈaɪndɪŋ/Aufrollen <neut>winding /wˈaɪndɪŋ/Aufwicklung <fem>winding /wˈaɪndɪŋ/Schachtförderung <fem> [min.]winding /wˈaɪndɪŋ/Spulen <neut>winding /wˈaɪndɪŋ/Wicklung <fem>, Wickelung <fem> [electr.]winding /wˈaɪndɪŋ/aufziehendupwinding /wˈaɪndɪŋ/drehend, kurbelnd, spulendwinding /wˈaɪndɪŋ/haspelnd, weifendwinding /wˈaɪndɪŋ/kurvenreich <adj> [auto]Straße; Bahnstreckewinding /wˈaɪndɪŋ/verschlungen, umständlich <adj>winding /wˈaɪndɪŋ/wickelndwinding /wˈaɪndɪŋ/windendwinding /wˈaɪndɪŋ/Wicklungsanordnung <fem> [electr.]  [techn.]
 winding back	winding back /wˈaɪndɪŋ bˈak/zurückspulend
 winding button	winding button /wˈaɪndɪŋ bˈʌtən/Kronenaufzug <masc>, Aufzugkrone <fem>, Krone <fem>Uhr
 winding cisticola	winding cisticola /wˈaɪndɪŋ sˌɪstɪkˈəʊlə/Schwarzrücken-Cistensänger <masc> [ornith.]
@@ -6931,7 +6931,7 @@ wineskins	wineskins /wˈaɪnskɪnz/Weinschläuche <pl>"new wine into old wine
 winetasting	winetasting /wˈaɪnteɪstɪŋ/Weinprobe <fem>
 winetastings	winetastings /wˈaɪnteɪstɪŋz/Weinproben <pl>
 winethroated hummingbird	wine-throated hummingbird /wˈaɪn θɹˈəʊtɪd hˈʌmɪŋbˌɜːd/Elliotelfe <fem> [ornith.]
-wing	wing /wˈɪŋ/Fittich <fem>"take sb. under one's wings"  - jdn. unter seine Fittiche nehmenwing /wˈɪŋ/Flanke <fem> [sport]Fußball"attack down the wings"  - über die Flanken angreifenwing /wˈɪŋ/Flügel <masc>"beat its wings"  - mit den Flügeln schlagen, flatternwing /wˈɪŋ/Flügel <masc>, Flügerl <neut> [Ös.]  [cook.]Teilstück vom Geflügelwing /wˈɪŋ/Flügelröhre <fem>, Oberstück <neut> [mus.]Blasinstrument
+wing	wing /wˈɪŋ/Fittich <fem>"take sb. under one's wings"  - jdn. unter seine Fittiche nehmenwing /wˈɪŋ/Flanke <fem> [sport]Fußball"attack down the wings"  - über die Flanken angreifenwing /wˈɪŋ/Flügel <masc>"beat its wings"  - mit den Flügeln schlagen, flatternwing /wˈɪŋ/Flügel <masc>, Flügerl <neut> [Ös.]  [cook.]Teilstück vom Geflügelwing /wˈɪŋ/Flügelröhre <fem>, Oberstück <neut> [mus.]Blasinstrumentwing /wˈɪŋ/wing /wˈɪŋ/Luftgeschwader <neut>, Geschwader <neut> [mil.]wing /wˈɪŋ/Seitenflügel <masc>eines Gebäudeswing /wˈɪŋ/Tragfläche <fem>, Tragflügel <masc>, Flügel <masc> [ugs.]  [aviat.]wing /wˈɪŋ/Trakt <masc>, Flügel <masc>Gebäudeteilwing /wˈɪŋ/ <v>fliegen <v, intr>wing /wˈɪŋ/Schenkel <masc>
 wing antenna	wing antenna /wˈɪŋ antˈɛnə/im Tragflügel verlegte Antenne [aviat.]
 wing area	wing area /wˈɪŋ ˈeəɹiə/Flügelfläche <fem> [aviat.]
 wing assemblies	wing assemblies /wˈɪŋ ɐsˈɛmblɪz/Tragwerke <pl>, Tragwerkzellen <pl>, Flügelzellen <pl>
@@ -6992,7 +6992,7 @@ winglike	wing-like /wˈɪŋ lˈaɪk/flügelartig <adj> [bot.]
 wingman	wingman /wˈɪŋmən/Flügelmann <masc> [mil.]wingman /wˈɪŋmən/Rottenflieger <masc>, Flügelmann <masc> [mil.]  [aviat.]
 wingnut	wingnut /wˈɪŋnʌt/
 wingnuts	wingnuts /wˈɪŋnʌts/Flügelnüsse <pl> [bot.]Pterocarya
-wings	wings /wˈɪŋz/Flanken <pl>"attack down the wings"  - über die Flanken angreifenwings /wˈɪŋz/Flügel <pl>"beat its wings"  - mit den Flügeln schlagen, flatternwings /wˈɪŋz/Flügel <pl>, Flügerl <pl>wings /wˈɪŋz/Flügelröhren <pl>, Oberstücke <pl>wings /wˈɪŋz/Kotflügel <pl>
+wings	wings /wˈɪŋz/Flanken <pl>"attack down the wings"  - über die Flanken angreifenwings /wˈɪŋz/Flügel <pl>"beat its wings"  - mit den Flügeln schlagen, flatternwings /wˈɪŋz/Flügel <pl>, Flügerl <pl>wings /wˈɪŋz/Flügelröhren <pl>, Oberstücke <pl>wings /wˈɪŋz/Kotflügel <pl>wings /wˈɪŋz/Luftgeschwader <pl>, Geschwader <pl>wings /wˈɪŋz/Seitenflügel <pl>wings /wˈɪŋz/Seitenkulisse <fem> [art]wings /wˈɪŋz/Tragflächen <pl>, Tragflügel <pl>, Flügel <pl>wings /wˈɪŋz/Trakte <pl>, Flügel <pl>
 wings of dam	wings of dam /wˈɪŋz ɒv dˈam/Sperrenflügel <pl>
 wingsnapping cisticola	wing-snapping cisticola /wˈɪŋ snˈapɪŋ sˌɪstɪkˈəʊlə/Zwergcistensänger <masc> [ornith.]
 wingspan	wingspan /wˈɪŋspan/Flügelspannweite <fem>, Spannweite <fem> [aviat.]  [ornith.]
@@ -7006,7 +7006,7 @@ wingtip shoe	wingtip shoe /wˈɪŋtɪp ʃˈuː/Brogue-Schuh <masc>, Budapester 
 wingtips	wingtips /wˈɪŋtɪps/Tragflächenspitzen <pl>, Flügelspitzen <pl>
 wining	wining /wˈaɪnɪŋ/Wein trinkendwining /wˈaɪnɪŋ/gewinnend, siegend
 wining support for	wining support for /wˈaɪnɪŋ səpˈɔːt fɔː/für eine Sache gewinnend/einnehmend
-wink	wink /wˈɪŋk/wink /wˈɪŋk/Quittungssignal <neut>, Quittungszeichen <neut>, Quittierungszeichen <neut>, Bestätigungszeichen <neut> [comp.]  [telco.]wink /wˈɪŋk/Zwinkern <neut>wink /wˈɪŋk/ <v>blinzeln <v, intr> [mit den Augen]wink /wˈɪŋk/ <v>zwinkern <v, intr> [mit einem Auge]"wink one's right eye"  - mit dem rechten Auge zwinkern
+wink	wink /wˈɪŋk/wink /wˈɪŋk/Quittungssignal <neut>, Quittungszeichen <neut>, Quittierungszeichen <neut>, Bestätigungszeichen <neut> [comp.]  [telco.]wink /wˈɪŋk/Zwinkern <neut>wink /wˈɪŋk/ <v>blinzeln <v, intr> [mit den Augen]wink /wˈɪŋk/ <v>zwinkern <v, intr> [mit einem Auge]
 wink at sb	wink at sb. /wˈɪŋk at ˌɛsbˈiː/jdm. zuzwinkern, jdm. zublinzeln <v, trans>
 wink pulse	wink pulse /wˈɪŋk pˈʌls/Quittungssignal <neut>, Quittungszeichen <neut>, Quittierungszeichen <neut>, Bestätigungszeichen <neut> [comp.]  [telco.]
 wink pulses	wink pulses /wˈɪŋk pˈʌlsɪz/Quittungssignäle <pl>, Quittungszeichen <pl>, Quittierungszeichen <pl>, Bestätigungszeichen <pl>
@@ -7026,7 +7026,7 @@ winners certificate	winner's certificate /wˈɪnəɹ ˈɛs sətˈɪfɪkət/Sieg
 winners podium	winner's podium /wˈɪnəɹ ˈɛs pˈəʊdiəm/Siegerpodest <neut>, Siegertreppchen <neut>, Treppchen <neut>, Stockerl <neut> [Bayr.]  [Ös.]  [sport]"winner's podiums"  - Siegerpodeste, Siegertreppchen, Treppchen, Stockerle
 winners rostrum	winner's rostrum /wˈɪnəɹ ˈɛs ɹˈɒstɹəm/"winner's rostrums"  - Siegerpodeste, Siegertreppchen, Treppchen, Stockerle
 winniethepooh	Winnie-the-Pooh /wˈɪni ðə pˈuː/Pu der BärKinderbuch, Figur
-winning	winning /wˈɪnɪŋ/Abbau <masc>, Gewinnung <fem>, Förderung <fem>, Ausbeutung <fem> [min.]von etw.winning /wˈɪnɪŋ/Bergwerksbetrieb <masc>, Verhieb <masc> [min.]winning /wˈɪnɪŋ/einnehmend, gewinnend <adj>"a winning smile"  - ein gewinnendes Lächelnwinning /wˈɪnɪŋ/erwerbend, bekommend, erlangendwinning /wˈɪnɪŋ/gewinnend, erringend
+winning	winning /wˈɪnɪŋ/Abbau <masc>, Gewinnung <fem>, Förderung <fem>, Ausbeutung <fem> [min.]von etw.winning /wˈɪnɪŋ/Bergwerksbetrieb <masc>, Verhieb <masc> [min.]winning /wˈɪnɪŋ/einnehmend, gewinnend <adj>"a winning smile"  - ein gewinnendes Lächelnwinning /wˈɪnɪŋ/erwerbend, bekommend, erlangendwinning /wˈɪnɪŋ/gewinnend, erringendwinning /wˈɪnɪŋ/siegend, siegreich <adj>winning /wˈɪnɪŋ/aufschließend
 winning back	winning back /wˈɪnɪŋ bˈak/wiedergewinnend, zurückgewinnend
 winning extraction	winning extraction /wˈɪnɪŋ ɛkstɹˈakʃən/Abbau <masc>, Gewinnung <fem>, Förderung <fem>, Ausbeutung <fem> [min.]von etw.
 winning free	winning free /wˈɪnɪŋ fɹˈiː/sich freikämpfend, sich befreiend
@@ -7191,7 +7191,7 @@ winwin	win-win /wˈɪn wˈɪn/für alle Beteiligten/Parteien vorteilhaft/befrie
 winwin strategy	win-win strategy /wˈɪn wˈɪn stɹˈatədʒi/Win-win-Strategie <fem>, Doppelsieg-Strategie <fem>
 winze	winze /wˈɪnz/Blindschacht <masc> [min.]
 wip	work in progress /wˈɜːk ɪn pɹˈəʊɡɹɛs/ (WIP /wˈɪp/)unfertige Erzeugnisse <pl>, halbfertige Erzeugnisse <pl>, Halbfertigerzeugnisse <pl>, Umlaufmaterial <neut> [econ.]  [adm.]Buchhaltungwork in process /wˈɜːk ɪn pɹˈəʊsɛs/ (WIP /wˈɪp/)unfertige Erzeugnisse <pl>, halbfertige Erzeugnisse <pl>, Halbfertigerzeugnisse <pl>, Umlaufmaterial <neut> [econ.]  [adm.]Buchhaltung
-wipe	wipe /wˈaɪp/die Tafel abwischen, wischen [Dt.] , löschen [Dt.]  [Ös.] , putzen [BW]  [Schw.]wipe /wˈaɪp/ <v>abstreifen, wischen <v, trans>wipe /wˈaɪp/ <v>abtrocknen, abwischen <v, trans>wipe /wˈaɪp/ <v>säubern, reinigen <v, trans>wipe /wˈaɪp/ <v>wischen <v, trans>"wipe the table with a cloth"  - mit einem Lappen über den Tisch wischen
+wipe	wipe /wˈaɪp/die Tafel abwischen, wischen [Dt.] , löschen [Dt.]  [Ös.] , putzen [BW]  [Schw.]wipe /wˈaɪp/ <v>abstreifen, wischen <v, trans>wipe /wˈaɪp/ <v>abtrocknen, abwischen <v, trans>wipe /wˈaɪp/ <v>säubern, reinigen <v, trans>wipe /wˈaɪp/ <v>wischen <v, trans>
 wipe a disgrace	wipe a disgrace /wˈaɪp ɐ dɪsɡɹˈeɪs/eine Scharte auswetzen [übtr.]
 wipe away sth	wipe away sth. /wˈaɪp ɐwˈeɪ ˌɛstˌiːˈeɪtʃ/etw. wegputzen <v, trans>
 wipe dry	wipe dry /wˈaɪp dɹˈaɪ/trockenwischen <v, trans>
@@ -7200,7 +7200,7 @@ wipe out	wipe out /wˈaɪp ˈaʊt/auswischen <v, trans>wipe out /wˈaɪp ˈa
 wipe out sth	wipe out sth. /wˈaɪp ˈaʊt ˌɛstˌiːˈeɪtʃ/etw. ausmerzen, aus der Welt schaffen, völlig vernichten <v, trans>
 wipe sth	wipe sth. /wˈaɪp ˌɛstˌiːˈeɪtʃ/etw. beseitigen, streichen, tilgen <v, trans>von/aus etw."wipe sth. from your mind"  - etw. aus dem Gedächtnis streichen
 wipe up	wipe up /wˈaɪp ˈʌp/aufwischen <v, trans> [eine Flüssigkeit]
-wiped	wiped /wˈaɪpt/abgestreift, gewischtwiped /wˈaɪpt/abgetrocknet, abgewischtwiped /wˈaɪpt/beseitigt, gestrichen, getilgtwiped /wˈaɪpt/beseitigte, strich, tilgtewiped /wˈaɪpt/gesäubert, gereinigt
+wiped	wiped /wˈaɪpt/abgestreift, gewischtwiped /wˈaɪpt/abgetrocknet, abgewischtwiped /wˈaɪpt/beseitigt, gestrichen, getilgtwiped /wˈaɪpt/beseitigte, strich, tilgtewiped /wˈaɪpt/gesäubert, gereinigtwiped /wˈaɪpt/gewischt
 wiped away	wiped away /wˈaɪpt ɐwˈeɪ/weggeputzt
 wiped dry	wiped dry /wˈaɪpt dɹˈaɪ/trockengewischt
 wiped off	wiped off /wˈaɪpt ˈɒf/abgestrichenwiped off /wˈaɪpt ˈɒf/abgewischtwiped off /wˈaɪpt ˈɒf/weggewischtwiped off /wˈaɪpt ˈɒf/wischte weg
@@ -7232,7 +7232,7 @@ wiping out	wiping out /wˈaɪpɪŋ ˈaʊt/ausmerzend, aus der Welt schaffend, v
 wiping seal	wiping seal /wˈaɪpɪŋ sˈiːl/Abstreifdichtung <fem>
 wiping up	wiping up /wˈaɪpɪŋ ˈʌp/Aufwischen <neut>, Wegwischen <neut>einer Flüssigkeitwiping up /wˈaɪpɪŋ ˈʌp/aufwischend
 wipo	World Intellectual Property Organization /wˈɜːld ˌɪntəlˈɛktʃuːəl pɹˈɒpəti ˌɔːɡɐnaɪzˈeɪʃən/ (WIPO /wˈiːpəʊ/)Weltorganisation für geistiges EigentumWIPO,  /wˈiːpəʊ/
-wire	wire /wˈaɪə/Ader <fem> [electr.]  [telco.]"A-wire"  - A-Aderwire /wˈaɪə/Leiter <masc>, Leitung <fem>, stromleitender Draht <masc> [electr.]in einem Kabelwire /wˈaɪə/Leitung <fem> [electr.]"wires with small insulation diameter"  - dünne Leitungenwire /wˈaɪə/Metalldraht <masc>, Draht <masc>"extra-fine wire"  - Feinstdrahtwire /wˈaɪə/
+wire	wire /wˈaɪə/Ader <fem> [electr.]  [telco.]"A-wire"  - A-Aderwire /wˈaɪə/Leiter <masc>, Leitung <fem>, stromleitender Draht <masc> [electr.]in einem Kabelwire /wˈaɪə/Leitung <fem> [electr.]"wires with small insulation diameter"  - dünne Leitungenwire /wˈaɪə/Metalldraht <masc>, Draht <masc>"extra-fine wire"  - Feinstdrahtwire /wˈaɪə/wire /wˈaɪə/ <v>verdrahten, verkabeln, wickeln, elektrische Leitung legen <v, trans>
 wire an animal	wire an animal /wˈaɪəɹ ɐn ˈanɪməl/ein Tier mit einer Schlinge fangen <v, trans>Jagd
 wire angle	wire angle /wˈaɪəɹ ˈaŋɡəl/Verseilwinkel bei Litzen
 wire armoring	wire armoring /wˈaɪəɹ ˈɑːməɹɪŋ/Drahtbewehrung <fem> [constr.]
@@ -7680,7 +7680,7 @@ withdraw sth	withdraw sth. /wɪθdɹˈɔː ˌɛstˌiːˈeɪtʃ/etw. zurückzieh
 withdrawable unit	withdrawable unit /wɪθdɹˈɔːəbəl jˈuːnɪt/Einschub <masc>
 withdrawable units	withdrawable units /wɪθdɹˈɔːəbəl jˈuːnɪts/Einschübe <pl>
 withdrawableunit design	withdrawable-unit design /wɪθdɹˈɔːəbəl jˈuːnɪt dɪzˈaɪn/Einschubtechnik <fem>
-withdrawal	withdrawal /wɪθdɹˈɔːl/Abhebung <fem>, Behebung <fem> [Ös.]  [fin.]eines Geldbetrags"withdrawal at cash points/cash machines/ATMs"  - Abhebung/Behebung vom Geldausgabeautomaten, Bankomatbehebungwithdrawal /wɪθdɹˈɔːl/Ausscheiden <neut> [adm.]von etw."withdrawal of a partner"  - Ausscheiden eines Gesellschafterswithdrawal /wɪθdɹˈɔːl/Ausspeisung <fem>withdrawal /wɪθdɹˈɔːl/Austritt <masc> [jur.]aus"withdrawal of a partner"  - Austritt eines Gesellschafterswithdrawal /wɪθdɹˈɔːl/Entzug <masc>, Entziehen <neut>, Vorenthalten <neut> [med.]von Nahrung / Suchtgift"withdrawal of food"  - Nahrungsentzug
+withdrawal	withdrawal /wɪθdɹˈɔːl/Abhebung <fem>, Behebung <fem> [Ös.]  [fin.]eines Geldbetrags"withdrawal at cash points/cash machines/ATMs"  - Abhebung/Behebung vom Geldausgabeautomaten, Bankomatbehebungwithdrawal /wɪθdɹˈɔːl/Ausscheiden <neut> [adm.]von etw."withdrawal of a partner"  - Ausscheiden eines Gesellschafterswithdrawal /wɪθdɹˈɔːl/Ausspeisung <fem>withdrawal /wɪθdɹˈɔːl/Austritt <masc> [jur.]aus"withdrawal of a partner"  - Austritt eines Gesellschafterswithdrawal /wɪθdɹˈɔːl/Entzug <masc>, Entziehen <neut>, Vorenthalten <neut> [med.]von Nahrung / Suchtgiftwithdrawal /wɪθdɹˈɔːl/Rücktritt <masc>von einem Vertragwithdrawal /wɪθdɹˈɔːl/Rückzug <masc>, Abzug <masc>withdrawal /wɪθdɹˈɔːl/Widerruf <masc>, Zurücknahme <fem>, Rücknahme <fem>, Aufhebung <fem>
 withdrawal bleeding	withdrawal bleeding /wɪθdɹˈɔːl blˈiːdɪŋ/Abbruchblutung <fem>, Entzugsblutung <fem> [med.]
 withdrawal bleedings	withdrawal bleedings /wɪθdɹˈɔːl blˈiːdɪŋz/Abbruchblutungen <pl>, Entzugsblutungen <pl>
 withdrawal clause	withdrawal clause /wɪθdɹˈɔːl klˈɔːz/Rücktrittsklausel <fem>
@@ -7726,11 +7726,11 @@ wither	wither /wˈɪðə/ <v>schwelken [Malz] , abschwelken, trocknen <v, trans
 wither away	wither away /wˈɪðəɹ ɐwˈeɪ/schwinden, entschwinden <v, intr> [humor.]Sachewither away /wˈɪðəɹ ɐwˈeɪ/
 wither goest thou	Wither goest thou? /wˈɪðə ɡˈəʊst ðˈaʊ/
 wither sb	wither sb. /wˈɪðəɹ ˌɛsbˈiː/jdm. seine Missbilligung spüren lassen, jdn. in die Schranken weisen, jdn. kleinlaut aussehen lassen <v, trans> [soc.]make feel stupid/ashamed"wither sb. with a look/glance"  - jdn. mit einem vorwurfsvollen Blick strafenwither sb. /wˈɪðəɹ ˌɛsbˈiː/jdn. deklassieren <v, trans>wither sb. /wˈɪðəɹ ˌɛsbˈiː/jdm. zusetzen <v, intr>, jdn. fertigmachen vi, jdn. zermürben viSache
-withered	withered /wˈɪðəd/deklassiertwithered /wˈɪðəd/geschwelkt, abgeschwelkt, getrocknetwithered /wˈɪðəd/verblüht, gewelkt, verwelkt, verdorrtwithered /wˈɪðəd/verblühte, welkte, verwelkte, verdorrtewithered /wˈɪðəd/verfallen, in Verfall geraten, einen Niedergang erlebt, dahingeschwunden, zugrunde gegangen, untergangen
+withered	withered /wˈɪðəd/deklassiertwithered /wˈɪðəd/geschwelkt, abgeschwelkt, getrocknetwithered /wˈɪðəd/verblüht, gewelkt, verwelkt, verdorrtwithered /wˈɪðəd/verblühte, welkte, verwelkte, verdorrtewithered /wˈɪðəd/verfallen, in Verfall geraten, einen Niedergang erlebt, dahingeschwunden, zugrunde gegangen, untergangenwithered /wˈɪðəd/welk, dürr, verdorrt, vertrocknet <adj> [envir.]  [bot.]withered /wˈɪðəd/zugesetzt, fertiggemacht, zermürbt
 withered away	withered away /wˈɪðəd ɐwˈeɪ/geschwunden, entschwunden"My hopes have withered away."  - Meine Hoffnung ist geschwunden.withered away /wˈɪðəd ɐwˈeɪ/verfallen, in Verfall geraten, einen Niedergang erlebt, dahingeschwunden, zugrunde gegangen, untergangen
 withered leaf	withered leaf /wˈɪðəd lˈiːf/Herbstgold <neut>, Welkgrün <neut>Farbewithered leaf /wˈɪðəd lˈiːf/herbstgold, welkgrün <adj>Farbe
 withered malt	withered malt /wˈɪðəd mˈɒlt/Schwelkmalz <neut>, Welkmalz <neut>Brauerei
-withering	withering /wˈɪðəɹɪŋ/Niedergang <masc>, Verfall <masc> [übtr.]"the withering of this branch of industry"  - der Niedergang dieses Industriezweigswithering /wˈɪðəɹɪŋ/Schwelken <neut>, Abschwelken <neut>, Trocknen <neut>Brauereiwithering /wˈɪðəɹɪŋ/deklassierendwithering /wˈɪðəɹɪŋ/glühendheiß, brütendwithering /wˈɪðəɹɪŋ/harsch, scharf, heftig <adj>Sache
+withering	withering /wˈɪðəɹɪŋ/Niedergang <masc>, Verfall <masc> [übtr.]"the withering of this branch of industry"  - der Niedergang dieses Industriezweigswithering /wˈɪðəɹɪŋ/Schwelken <neut>, Abschwelken <neut>, Trocknen <neut>Brauereiwithering /wˈɪðəɹɪŋ/deklassierendwithering /wˈɪðəɹɪŋ/glühendheiß, brütendwithering /wˈɪðəɹɪŋ/harsch, scharf, heftig <adj>Sachewithering /wˈɪðəɹɪŋ/schwelkend, abschwelkend, trocknendwithering /wˈɪðəɹɪŋ/streng, vorwurfsvoll <adj> [soc.]withering /wˈɪðəɹɪŋ/verblühend, welkend, verwelkend, verdorrendwithering /wˈɪðəɹɪŋ/verfallend, in Verfall geratend, einen Niedergang erlebend, dahinschwindend, zugrunde gehend, untergehendwithering /wˈɪðəɹɪŋ/zusetzend, fertigmachend, zermürbend
 withering away	withering away /wˈɪðəɹɪŋ ɐwˈeɪ/withering away /wˈɪðəɹɪŋ ɐwˈeɪ/schwindend, entschwindendwithering away /wˈɪðəɹɪŋ ɐwˈeɪ/verfallend, in Verfall geratend, einen Niedergang erlebend, dahinschwindend, zugrunde gehend, untergehend
 withering criticism	withering criticism /wˈɪðəɹɪŋ kɹˈɪtɪsˌɪzəm/harsche Kritik
 withering fire	withering fire /wˈɪðəɹɪŋ fˈaɪə/heftiger Beschuss [mil.]
@@ -7741,7 +7741,7 @@ withers height	withers height /wˈɪðəz hˈaɪt/Widerristhöhe <fem> [anat.] 
 withershins	withershins /wˈɪðəʃˌɪnz/andersherum, linksrum, entgegengesetzt <adv>, in entgegengesetzter Richtung
 withes	withes /wˈɪðz/Zweige <pl>
 withgrain properties	with-grain properties /wɪð ɡɹˈeɪn pɹˈɒpətiz/Eigenschaften in Walzrichtung [techn.]Metallurgie
-withheld	withheld /wɪðhˈɛld/verschwiegenwithhold sth. from sb. /wɪðhˈəʊld ˌɛstˌiːˈeɪtʃ fɹɒm ˌɛsbˈiː/ (withheld /wɪðhˈɛld/ <>, withheld /wɪðhˈɛld/ <>)jdm. etw. vorenthalten, jdm. etw. unterschlagen <v, trans>withheld /wɪðhˈɛld/vorenthalten, unterschlagenwithheld /wɪðhˈɛld/enthielt vor, unterschlugwithhold /wɪðhˈəʊld/ (withheld /wɪðhˈɛld/ <>, withheld /wɪðhˈɛld/ <>) <v>zurückhalten <v, trans>
+withheld	withheld /wɪðhˈɛld/verschwiegenwithhold sth. from sb. /wɪðhˈəʊld ˌɛstˌiːˈeɪtʃ fɹɒm ˌɛsbˈiː/ (withheld /wɪðhˈɛld/ <>, withheld /wɪðhˈɛld/ <>)jdm. etw. vorenthalten, jdm. etw. unterschlagen <v, trans>withheld /wɪðhˈɛld/vorenthalten, unterschlagenwithheld /wɪðhˈɛld/enthielt vor, unterschlugwithhold /wɪðhˈəʊld/ (withheld /wɪðhˈɛld/ <>, withheld /wɪðhˈɛld/ <>) <v>zurückhalten <v, trans>withheld /wɪðhˈɛld/zurückgehaltenwithheld /wɪðhˈɛld/hielt zurück
 withhold	withhold /wɪðhˈəʊld/ (withheld /wɪðhˈɛld/ <>, withheld /wɪðhˈɛld/ <>) <v>zurückhalten <v, trans>
 withhold a letterevidence	withhold a letter/evidence /wɪðhˈəʊld ɐ lˈɛtəɹ ˈɛvɪdəns/einen Brief/Beweise vorenthalten/unterschlagen
 withholding	withholding /wɪðhˈəʊldɪŋ/Vorenthaltung <fem>, Zurückbehaltung <fem>withholding /wɪðhˈəʊldɪŋ/verschweigendwithholding /wɪðhˈəʊldɪŋ/vorenthaltend, unterschlagendwithholding /wɪðhˈəʊldɪŋ/zurückhaltend
@@ -7974,11 +7974,11 @@ woad	woad /wˈəʊd/Blaufarbstoff <masc>
 woad ash	woad ash /wˈəʊd ˈaʃ/Waidasche <fem>
 woads	woads /wˈəʊdz/Waide <pl> [bot.]Isatis
 wobbegongs	wobbegongs /wˈɒbɪɡˌɒŋz/Teppichhaie <pl> [zool.]Orectolobidae
-wobble	wobble /wˈɒbəl/Flattern <neut>, Eiern <neut> [techn.]von etw.wobble /wˈɒbəl/Flattern <neut>wobble /wˈɒbəl/Wackeln <neut>, Schwanken <neut>von etw."wobbles in your voice"  - Stimmschwankungenwobble /wˈɒbəl/ <v>eiern, geigeln <v, intr> [Ös.]  [ugs.]ungleichmäßig rotieren, flattern"The wheel wobbles slightly."  - Das Rad eiert ein wenig.wobble /wˈɒbəl/ <v>eiern, geigeln <v, intr> [Ös.]  [ugs.]sich schwankend bewegen"She wobbled on her bike."  - Sie eierte/geigelte mit ihrem Rad.
+wobble	wobble /wˈɒbəl/Flattern <neut>, Eiern <neut> [techn.]von etw.wobble /wˈɒbəl/Flattern <neut>wobble /wˈɒbəl/Wackeln <neut>, Schwanken <neut>von etw."wobbles in your voice"  - Stimmschwankungenwobble /wˈɒbəl/ <v>eiern, geigeln <v, intr> [Ös.]  [ugs.]ungleichmäßig rotieren, flattern"The wheel wobbles slightly."  - Das Rad eiert ein wenig.wobble /wˈɒbəl/ <v>eiern, geigeln <v, intr> [Ös.]  [ugs.]sich schwankend bewegenwobble /wˈɒbəl/ <v>erschüttert werden, wanken <v, intr> [geh.]  [übtr.]in seiner Liebe/Loyalität usw.wobble /wˈɒbəl/ <v>flattern, schlagen <v, intr>Radwobble /wˈɒbəl/ <v>schwabbeln <v, intr> [ugs.]wobble /wˈɒbəl/ <v>schwanken, wackeln, schaukeln, taumeln <v, intr>wobble /wˈɒbəl/ <v>wobbeln <v, intr> [electr.]  [meteo.]
 wobble man	wobble man /wˈɒbəl mˈan/Stehaufmännchen <neut>Spielzeug
 wobble riveting	wobble riveting /wˈɒbəl ɹˈɪvɪtɪŋ/Taumelnieten <neut> [techn.]
 wobble toy	wobble toy /wˈɒbəl tˈɔɪ/Stehaufmännchen <neut>Spielzeug
-wobbled	wobbled /wˈɒbəld/geeiert, gegeigeltwobbled /wˈɒbəld/geflattert, geschlagenwobbled /wˈɒbəld/geschwabbeltwobbled /wˈɒbəld/schwabbeltewobbled /wˈɒbəld/geschwankt, gewackelt, geschaukelt, getaumelt"The vase wobbled but didn't fall over."  - Die Vase schwankte, fiel aber nicht um.
+wobbled	wobbled /wˈɒbəld/geeiert, gegeigeltwobbled /wˈɒbəld/geflattert, geschlagenwobbled /wˈɒbəld/geschwabbeltwobbled /wˈɒbəld/schwabbeltewobbled /wˈɒbəld/geschwankt, gewackelt, geschaukelt, getaumeltwobbled /wˈɒbəld/schwankte, wackelte, schaukelte, taumeltewobbled /wˈɒbəld/gewobbelt
 wobbler	wobbler /wˈɒblə/Kleeblattzapfen <masc>, Kupplungszapfen <masc> [techn.]wobbler /wˈɒblə/Wackelfigur <fem>wobbler /wˈɒblə/Wobbelgenerator <masc> [electr.]  [meteo.]wobbler /wˈɒblə/Wobbler <masc>harter Angelköder in Fischform
 wobbler disease	Wobbler disease /wˈɒblə dɪzˈiːz/Wobbler-Syndrom <neut> [zool.]  [med.]
 wobblers	wobblers /wˈɒbləz/Kleeblattzapfen <pl>, Kupplungszapfen <pl>wobblers /wˈɒbləz/Wackelfiguren <pl>wobblers /wˈɒbləz/Wobbelgeneratoren <pl>
@@ -8110,7 +8110,7 @@ womens suit	women's suit /wˈɪmɪn ˈɛs sˈuːt/Damenkostüm <neut>, Kostüm 
 womens voices	women's voices /wˈɪmɪn ˈɛs vˈɔɪsɪz/Frauenstimmen <pl>"ostinati in the female voices / in the women's voices"  - Ostinati in den Frauenstimmen
 womens wear	women's wear /wˈɪmɪn ˈɛs wˈeə/Damenkleidung <fem>, Damenbekleidung <fem>
 womp womp	Womp, womp! /wˈɒmp wˈɒmp/Trauermusikspiel! <int>Kurzwort für eine Tonfolge, die ein trauriges Ereignis kennzeichnet
-won	won /wˈʌn/erkämpft <adj>meist in Zusammensetzungen"hard-won liberties"  - hart erkämpfte Freiheitenwin /wˈɪn/ (won /wˈʌn/ <>, won /wˈʌn/ <>) <v>erwerben, bekommen, erlangen <v, trans>"win great fame"  - sich großen Ruhm erwerben, großen Ruhm erlangenwon /wˈʌn/erworben, bekommen, erlangtwin sth. /wˈɪn ˌɛstˌiːˈeɪtʃ/ (won /wˈʌn/ <>, won /wˈʌn/ <>)etw. gewinnen, erringen <v, trans>won /wˈʌn/gewonnen, errungen
+won	won /wˈʌn/erkämpft <adj>meist in Zusammensetzungen"hard-won liberties"  - hart erkämpfte Freiheitenwin /wˈɪn/ (won /wˈʌn/ <>, won /wˈʌn/ <>) <v>erwerben, bekommen, erlangen <v, trans>"win great fame"  - sich großen Ruhm erwerben, großen Ruhm erlangenwon /wˈʌn/erworben, bekommen, erlangtwin sth. /wˈɪn ˌɛstˌiːˈeɪtʃ/ (won /wˈʌn/ <>, won /wˈʌn/ <>)etw. gewinnen, erringen <v, trans>won /wˈʌn/gewonnen, errungenwin /wˈɪn/ (won /wˈʌn/ <>, won /wˈʌn/ <>) <v>gewinnen, siegen <v, intr>won /wˈʌn/gewonnen, gesiegtwon /wˈʌn/aufgeschlossen
 won back	won back /wˈʌn bˈak/wiedergewonnen, zurückgewonnen
 won free	won free /wˈʌn fɹˈiː/sich freigekämpft, sich befreit
 won overroundaround to	won over/round/around to /wˈʌn ˌəʊvə ɹˈaʊnd ɐɹˈaʊnd tuː/für eine Sache gewonnen/eingenommen
@@ -8727,7 +8727,7 @@ wordwraps	wordwraps /wˈɜːdɹaps/Textumbrüche <pl>wordwraps /wˈɜːdɹap
 wordy	wordy /wˈɜːdi/wortreich, weitschweifig, ausschweifend <adj>Schrift, Rede
 wore	wear /wˈeə/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>) <v>etw. abnutzen, abnützen, verschleißen, abtragen <v, trans>Kleidungwore /wˈɔː/nutzte ab, verschlisswear down /wˈeə dˈaʊn/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)ermatten <v, intr>wear sth. /wˈeəɹ ˌɛstˌiːˈeɪtʃ/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)etw. tragen, anhaben, aufhabenKopfbedeckung, umhaben <v, trans>wear out sb. /wˈeəɹ ˈaʊt ˌɛsbˈiː/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)jdm. ganz schön zusetzen, jdn. ganz schön mitnehmen, jdn. ganz schön hernehmen [Ös.] , jdn. schaffen, jdn. schlauchen <v> [ugs.]Sache
 wore down	wore down /wˈɔː dˈaʊn/ermattete
-work	work /wˈɜːk/Arbeit <fem>, Tätigkeit <fem>"in the works"  - in Arbeit, in Arbeit begriffenwork /wˈɜːk/Arbeit <fem> [phys.]"work consumed by friction"  - Reibungsarbeitwork /wˈɜːk/Aufgabe <fem>, Auftrag <masc>, Obliegenheit <fem>work /wˈɜːk/Metier <neut>, Arbeitsgebiet <neut>, Arbeitsfeld <neut>, Betätigungsfeld <neut>, Tätigkeit <fem>, Profession <fem> [veraltend]work /wˈɜːk/Oeuvre <neut>, Gesamtwerk <neut>, Schaffen <neut> [art]
+work	work /wˈɜːk/Arbeit <fem>, Tätigkeit <fem>"in the works"  - in Arbeit, in Arbeit begriffenwork /wˈɜːk/Arbeit <fem> [phys.]"work consumed by friction"  - Reibungsarbeitwork /wˈɜːk/Aufgabe <fem>, Auftrag <masc>, Obliegenheit <fem>work /wˈɜːk/Metier <neut>, Arbeitsgebiet <neut>, Arbeitsfeld <neut>, Betätigungsfeld <neut>, Tätigkeit <fem>, Profession <fem> [veraltend]work /wˈɜːk/Oeuvre <neut>, Gesamtwerk <neut>, Schaffen <neut> [art]work /wˈɜːk/Schaffen <neut>, Tätigsein <neut>work /wˈɜːk/Urheberrechtwork /wˈɜːk/Werkstück <neut>, Arbeitsstück <neut>, Stück <neut> [techn.]work /wˈɜːk/ <v>abbauen <v, trans> [min.]work /wˈɜːk/ (work /wˈɜːk/ <>,  [archaic]  wrought /ɹˈɔːt/ <>, worked /wˈɜːkt/ <>,  [archaic] wrought /ɹˈɔːt/ <>) <v>arbeiten <v, intr>work /wˈɜːk/ <v>berufstätig sein, Arbeit haben, arbeiten <v>work /wˈɜːk/ <v>klappen [ugs.] , funktionieren, gelingen, glücken <v, intr>work /wˈɜːk/ <v>werktätig sein
 work addiction	work addiction /wˈɜːk ɐdˈɪkʃən/Arbeitssucht <fem> [psych.]
 work against	work against /wˈɜːk ɐɡˈɛnst/entgegenwirken <v, intr>
 work agreement	work agreement /wˈɜːk ɐɡɹˈiːmənt/Arbeitsvereinbarung <fem>work agreement /wˈɜːk ɐɡɹˈiːmənt/Dienstvereinbarung <fem> [Dt.]zwischen Personalrat und öffentlichem Arbeitgeber
@@ -8840,7 +8840,7 @@ work option	work option /wˈɜːk ˈɒpʃən/Arbeitsmöglichkeit <fem>
 work options	work options /wˈɜːk ˈɒpʃənz/Arbeitsmöglichkeiten <pl>
 work order	work order /wˈɜːk ˈɔːdə/Arbeitsauftrag <masc> [adm.]Projektwork order /wˈɜːk ˈɔːdə/
 work orders	work orders /wˈɜːk ˈɔːdəz/Arbeitsaufträge <pl>
-work out	work out /wˈɜːk ˈaʊt/ein Konzept erstellen, erarbeiten, ausarbeiten, entwickelnwork out /wˈɜːk ˈaʊt/abbauen <v, trans> [min.]work out /wˈɜːk ˈaʊt/aufgehen <v, intr>Plan, mathematische Gleichungwork out /wˈɜːk ˈaʊt/gesammelte Informationen (schriftlich) ausarbeiten, zusammenschreiben <v, trans> [ugs.]work out /wˈɜːk ˈaʊt/klappen [ugs.] , funktionieren, gelingen, glücken <v, intr>"It won't work out."  - Das klappt nicht., Das wird nichts.
+work out	work out /wˈɜːk ˈaʊt/ein Konzept erstellen, erarbeiten, ausarbeiten, entwickelnwork out /wˈɜːk ˈaʊt/abbauen <v, trans> [min.]work out /wˈɜːk ˈaʊt/aufgehen <v, intr>Plan, mathematische Gleichungwork out /wˈɜːk ˈaʊt/gesammelte Informationen (schriftlich) ausarbeiten, zusammenschreiben <v, trans> [ugs.]work out /wˈɜːk ˈaʊt/klappen [ugs.] , funktionieren, gelingen, glücken <v, intr>work out /wˈɜːk ˈaʊt/trainieren, Sport treiben <v, intr> [sport]
 work out sth	work out sth. /wˈɜːk ˈaʊt ˌɛstˌiːˈeɪtʃ/etw. ausarbeiten <v, trans>work out sth. /wˈɜːk ˈaʊt ˌɛstˌiːˈeɪtʃ/etw. auskomponieren <v, trans> [mus.]work out sth. /wˈɜːk ˈaʊt ˌɛstˌiːˈeɪtʃ/etw. ausrechnen, berechnen <v, trans> [math.]work out sth. /wˈɜːk ˈaʊt ˌɛstˌiːˈeɪtʃ/
 work over sb	work over sb. /wˈɜːk ˌəʊvəɹ ˌɛsbˈiː/jdn. verprügeln, vermöbeln, verhauen, verklopfen, vertrimmen, verdreschen [veraltend] , frikassieren [Dt.]  [humor.] , verbüxen [Norddt.] , kloppen [Norddt.]  [Mitteldt.] , trischacken [Ös.] , abschlagen [Schw.] , jdm. den Hintern versohlen, jdm. die Fresse polieren <v, trans> [Dt.]  [slang]  [ugs.]
 work overtime	work overtime /wˈɜːk ˈəʊvətˌaɪm/Mehrarbeit leistenwork overtime /wˈɜːk ˈəʊvətˌaɪm/Überstunden machen, Überstunden leisten <v>
@@ -8975,7 +8975,7 @@ worked meticulously	worked meticulously /wˈɜːkt mɛtˈɪkjʊləsli/getüftel
 worked nonstop	worked nonstop /wˈɜːkt nˌɒnstˈɒp/durchgearbeitet, Tag und Nacht gearbeitet
 worked off	worked off /wˈɜːkt ˈɒf/abgearbeitetworked off /wˈɜːkt ˈɒf/abgebautworked off /wˈɜːkt ˈɒf/abgetragen, abgearbeitet
 worked on	worked on /wˈɜːkt ˈɒn/bearbeitet, behandelt
-worked out	worked out /wˈɜːkt ˈaʊt/abgebautworked out /wˈɜːkt ˈaʊt/abgebaut, erschöpft <adj> [min.]worked out /wˈɜːkt ˈaʊt/aufgegangenworked out /wˈɜːkt ˈaʊt/ausgearbeitetworked out /wˈɜːkt ˈaʊt/auskomponiert
+worked out	worked out /wˈɜːkt ˈaʊt/abgebautworked out /wˈɜːkt ˈaʊt/abgebaut, erschöpft <adj> [min.]worked out /wˈɜːkt ˈaʊt/aufgegangenworked out /wˈɜːkt ˈaʊt/ausgearbeitetworked out /wˈɜːkt ˈaʊt/auskomponiertworked out /wˈɜːkt ˈaʊt/ausgerechnet, berechnetworked out /wˈɜːkt ˈaʊt/herausgefunden, herausbekommen, rausgekriegt, auf/hinter gekommenworked out /wˈɜːkt ˈaʊt/geklappt, funktioniert, gelingt, klapptworked out /wˈɜːkt ˈaʊt/trainiert, Sport getrieben
 worked outup	worked out/up /wˈɜːkt ˈaʊt ˈʌp/ausgearbeitet
 worked over	worked over /wˈɜːkt ˈəʊvə/verprügelt, vermöbelt, verhaut, verklopft, vertrimmt, verdroschen, frikassiert, verbüxt, gekloppt, getrischackt, abgeschlagen, den Hintern versohlt, die Fresse poliert
 worked overtime	worked overtime /wˈɜːkt ˈəʊvətˌaɪm/Überstunden gemacht, Überstunden geleistet
@@ -9017,7 +9017,7 @@ workhorse	workhorse /wˈɜːkhɔːs/Arbeitspferd <neut> [übtr.]Sacheworkhor
 workhorses	workhorses /wˈɜːkhɔːsɪz/Arbeitspferde <pl>workhorses /wˈɜːkhɔːsɪz/Arbeitstiere <pl>, Malocher <pl>, Wühler <pl>
 workhouse	workhouse /wˈɜːkhaʊs/Arbeitshaus <neut> [hist.]
 workhouses	workhouses /wˈɜːkhaʊzɪz/Arbeitshäuser <pl>
-working	working /wˈɜːkɪŋ/Bergwerksbetrieb <masc>, Verhieb <masc> [min.]working /wˈɜːkɪŋ/arbeitend"be working on sth."  - an etw. arbeitenworking /wˈɜːkɪŋ/arbeitend, Arbeits…working /wˈɜːkɪŋ/berufstätig <adj>working /wˈɜːkɪŋ/funktionsfähig, instand <adj>
+working	working /wˈɜːkɪŋ/Bergwerksbetrieb <masc>, Verhieb <masc> [min.]working /wˈɜːkɪŋ/arbeitend"be working on sth."  - an etw. arbeitenworking /wˈɜːkɪŋ/arbeitend, Arbeits…working /wˈɜːkɪŋ/berufstätig <adj>working /wˈɜːkɪŋ/funktionsfähig, instand <adj>working /wˈɜːkɪŋ/klappend, funktionierend, gelingens, klappendworking /wˈɜːkɪŋ/werktätig <adj>working /wˈɜːkɪŋ/wirkend, funktionierend, verfangendworking /wˈɜːkɪŋ/Verhau <masc>
 working activity	working activity /wˈɜːkɪŋ aktˈɪvɪti/Arbeitstätigkeit <fem>
 working against	working against /wˈɜːkɪŋ ɐɡˈɛnst/entgegenwirkend
 working age	working age /wˈɜːkɪŋ ˈeɪdʒ/erwerbsfähiges Alter, Erwerbsalter <neut>
@@ -9107,7 +9107,7 @@ working mother	working mother /wˈɜːkɪŋ mˈʌðə/berufstätige Mutter
 working nonstop	working nonstop /wˈɜːkɪŋ nˌɒnstˈɒp/durcharbeitend, Tag und Nacht arbeitend
 working off	working off /wˈɜːkɪŋ ˈɒf/abarbeitendworking off /wˈɜːkɪŋ ˈɒf/abbauendworking off /wˈɜːkɪŋ ˈɒf/abtragend, abarbeitend
 working on	working on /wˈɜːkɪŋ ˈɒn/bearbeitend, behandelnd
-working out	working out /wˈɜːkɪŋ ˈaʊt/Ausarbeitung <fem>working out /wˈɜːkɪŋ ˈaʊt/Durchführung <fem> [mus.]working out /wˈɜːkɪŋ ˈaʊt/Erarbeitung <fem>working out /wˈɜːkɪŋ ˈaʊt/Rechenweg <masc>, Rechengang <masc> [Ös.]  [math.]working out /wˈɜːkɪŋ ˈaʊt/abbauend
+working out	working out /wˈɜːkɪŋ ˈaʊt/Ausarbeitung <fem>working out /wˈɜːkɪŋ ˈaʊt/Durchführung <fem> [mus.]working out /wˈɜːkɪŋ ˈaʊt/Erarbeitung <fem>working out /wˈɜːkɪŋ ˈaʊt/Rechenweg <masc>, Rechengang <masc> [Ös.]  [math.]working out /wˈɜːkɪŋ ˈaʊt/abbauendworking out /wˈɜːkɪŋ ˈaʊt/aufgehendworking out /wˈɜːkɪŋ ˈaʊt/ausarbeitendworking out /wˈɜːkɪŋ ˈaʊt/auskomponierendworking out /wˈɜːkɪŋ ˈaʊt/ausrechnend, berechnendworking out /wˈɜːkɪŋ ˈaʊt/herausfindend, herausbekommend, rauskriegend, auf/hinter kommendworking out /wˈɜːkɪŋ ˈaʊt/klappend, funktionierend, gelingens, klappendworking out /wˈɜːkɪŋ ˈaʊt/trainierend, Sport treibend
 working outup	working out/up /wˈɜːkɪŋ ˈaʊt ˈʌp/ausarbeitend
 working over	working over /wˈɜːkɪŋ ˈəʊvə/verprügelnd, vermöbelnd, verhauend, verklopfend, vertrimmend, verdreschend, frikassierend, verbüxend, kloppend, trischackend, abschlagend, den Hintern versohlend, die Fresse polierend
 working overtime	working overtime /wˈɜːkɪŋ ˈəʊvətˌaɪm/Überstunden machend, Überstunden leistend
@@ -9235,7 +9235,7 @@ workplace occupant	workplace occupant /wˈɜːkpleɪs ˈɒkjʊpənt/Arbeitsplat
 workplaces	workplaces /wˈɜːkpleɪsɪz/Arbeitsplätze <pl>, Arbeitsstätten <pl>
 workroom	workroom /wˈɜːkɹuːm/Werkraum <masc>, Arbeitsraum <masc>
 workrooms	workrooms /wˈɜːkɹuːmz/Werkräume <pl>, Arbeitsräume <pl>
-works	works /wˈɜːks/Arbeiten <pl>"in the works"  - in Arbeit, in Arbeit begriffenworks /wˈɜːks/Aufgaben <pl>, Aufträge <pl>, Obliegenheiten <pl>works /wˈɜːks/Gehwerk <neut>Uhrworks /wˈɜːks/Oeuvre <neut>, Gesamtwerk <neut>, Schaffen <neut> [art]works /wˈɜːks/Schaffen <neut>, Tätigsein <neut>
+works	works /wˈɜːks/Arbeiten <pl>"in the works"  - in Arbeit, in Arbeit begriffenworks /wˈɜːks/Aufgaben <pl>, Aufträge <pl>, Obliegenheiten <pl>works /wˈɜːks/Gehwerk <neut>Uhrworks /wˈɜːks/Oeuvre <neut>, Gesamtwerk <neut>, Schaffen <neut> [art]works /wˈɜːks/Schaffen <neut>, Tätigsein <neut>works /wˈɜːks/Produktionsstätteworks /wˈɜːks/Werkstücke <pl>, Arbeitsstücke <pl>, Stücke <pl>
 works agreement	works agreement /wˈɜːks ɐɡɹˈiːmənt/Betriebsvereinbarung <fem>zwischen Betriebsrat und Arbeitgeber
 works agreements	works agreements /wˈɜːks ɐɡɹˈiːmənts/Betriebsvereinbarungen <pl>
 works area	works area /wˈɜːks ˈeəɹiə/Untersuchungsgebiet <neut>
@@ -9459,7 +9459,7 @@ worldwide sales	worldwide sales /wˈɜːldwaɪd sˈeɪlz/Weltvertrieb <masc> [e
 worldwide significance	world-wide significance /wˈɜːld wˈaɪd sɪɡnˈɪfɪkəns/Weltbedeutung <fem>
 worldwide success	worldwide success /wˈɜːldwaɪd səksˈɛs/Welterfolg <masc>
 worldwide successes	worldwide successes /wˈɜːldwaɪd səksˈɛsɪz/Welterfolge <pl>
-worm	worm /wˈɜːm/Made <fem>worm /wˈɜːm/Schnecke <fem> [techn.]worm /wˈɜːm/Schneckengewinde <neut> [techn.]worm /wˈɜːm/Schraubengewinde <neut>worm /wˈɜːm/Wurm <masc>
+worm	worm /wˈɜːm/Made <fem>worm /wˈɜːm/Schnecke <fem> [techn.]worm /wˈɜːm/Schneckengewinde <neut> [techn.]worm /wˈɜːm/Schraubengewinde <neut>worm /wˈɜːm/Wurm <masc>worm /wˈɜːm/ <v>ein Tier entwurmen <v, trans> [med.]worm /wˈɜːm/ <v>sich winden <v, refl>worm /wˈɜːm/ <v>zwängen <v, trans>in
 worm an animal	worm an animal /wˈɜːm ɐn ˈanɪməl/ein Tier mit einem Wurmmittel behandeln
 worm attack	worm attack /wˈɜːm ɐtˈak/Wurmbefall <masc> [med.]
 worm auger	worm auger /wˈɜːm ˈɔːɡə/Schappe mit Schaufel [min.]worm auger /wˈɜːm ˈɔːɡə/Schneckenbohrer <masc>Holzbearbeitung
@@ -9528,7 +9528,7 @@ wormwheel generating machine	worm-wheel generating machine /wˈɜːm wˈiːl dʒ
 wormwheel hobbing machine	worm-wheel hobbing machine /wˈɜːm wˈiːl hˈɒbɪŋ məʃˈiːn/Schneckenrad-Abwälzfräsmaschine <fem>, Schneckenrad-Wälzfräsmaschine <fem> [techn.]"worm-wheel hobbing machines"  - Schneckenrad-Abwälzfräsmaschinen, Schneckenrad-Wälzfräsmaschinen
 wormwood	wormwood /wˈɜːmwʊd/Wermutkraut <neut>, Wermut <masc>, Bitterer Beifuß <masc>, AlsemArtemisia absinthiumwormwood /wˈɜːmwʊd/Wermut <masc> [bot.]
 wormy	wormy /wˈɜːmi/wurmig <adj>
-worn	worn /wˈɔːn/abgegriffen, abgenutzt, schadhaft <adj>wear /wˈeə/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>) <v>etw. abnutzen, abnützen, verschleißen, abtragen <v, trans>Kleidungworn /wˈɔːn/abgenutzt, abgenützt, verschlissen, abgetragenwear down /wˈeə dˈaʊn/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)ermatten <v, intr>wear sth. /wˈeəɹ ˌɛstˌiːˈeɪtʃ/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)etw. tragen, anhaben, aufhabenKopfbedeckung, umhaben <v, trans>
+worn	worn /wˈɔːn/abgegriffen, abgenutzt, schadhaft <adj>wear /wˈeə/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>) <v>etw. abnutzen, abnützen, verschleißen, abtragen <v, trans>Kleidungworn /wˈɔːn/abgenutzt, abgenützt, verschlissen, abgetragenwear down /wˈeə dˈaʊn/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)ermatten <v, intr>wear sth. /wˈeəɹ ˌɛstˌiːˈeɪtʃ/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)etw. tragen, anhaben, aufhabenKopfbedeckung, umhaben <v, trans>worn /wˈɔːn/getragen, angehabt, aufgehabt, umgehabtwear out sb. /wˈeəɹ ˈaʊt ˌɛsbˈiː/ (wore /wˈɔː/ <>, worn /wˈɔːn/ <>)jdm. ganz schön zusetzen, jdn. ganz schön mitnehmen, jdn. ganz schön hernehmen [Ös.] , jdn. schaffen, jdn. schlauchen <v> [ugs.]Sache
 worn away	worn away /wˈɔːn ɐwˈeɪ/abgenutztworn away /wˈɔːn ɐwˈeɪ/abgenutzt, abgenützt, verschlissen, abgetragenworn away /wˈɔːn ɐwˈeɪ/abgewetzt
 worn banknote	worn banknote /wˈɔːn bˈannəʊt/abgegriffene Banknote
 worn by handling	worn by handling /wˈɔːn baɪ hˈandlɪŋ/abgegriffen
@@ -9536,7 +9536,7 @@ worn coin	worn coin /wˈɔːn kˈɔɪn/abgegriffene Münze
 worn down	worn down /wˈɔːn dˈaʊn/abgenutzt, abgenützt, verschlissen, abgetragenworn down /wˈɔːn dˈaʊn/ermattetworn down /wˈɔːn dˈaʊn/zermürbt, aufgerieben, mürbe gemacht
 worn in	worn in /wˈɔːn ˈɪn/eingelaufen"The shoes need to be worn in."  - Die Schuhe müssen eingelaufen/eingetragen werden.
 worn off	worn off /wˈɔːn ˈɒf/abgenutzt
-worn out	worn out /wˈɔːn ˈaʊt/abgegriffen, abgenutzt, schadhaft <adj>worn out /wˈɔːn ˈaʊt/abgetakelt, heruntergekommen <adj>worn out /wˈɔːn ˈaʊt/abgenutztworn out /wˈɔːn ˈaʊt/abgenutzt, abgenützt, verschlissen, abgetragenworn out /wˈɔːn ˈaʊt/ausgeglüht
+worn out	worn out /wˈɔːn ˈaʊt/abgegriffen, abgenutzt, schadhaft <adj>worn out /wˈɔːn ˈaʊt/abgetakelt, heruntergekommen <adj>worn out /wˈɔːn ˈaʊt/abgenutztworn out /wˈɔːn ˈaʊt/abgenutzt, abgenützt, verschlissen, abgetragenworn out /wˈɔːn ˈaʊt/ausgeglühtworn out /wˈɔːn ˈaʊt/ausgeleiertworn out /wˈɔːn ˈaʊt/ganz schön zugesetzt, ganz schön mitgenommen, ganz schön hergenommen, geschafft, geschlaucht
 worn through	worn through /wˈɔːn θɹˈuː/durchgerieben, durchgescheuert
 worn tyre	worn tyre /wˈɔːn tˈaɪə/abgefahrener Reifen"recap worn tyres"  - abgefahrene Reifen runderneuern
 wornout	worn-out /wˈɔːn ˈaʊt/abgetragen <adj>
@@ -9632,7 +9632,7 @@ wouldbe	would-be /wʊd bˈiː/angeblich <adj>would-be /wʊd bˈiː/ <adj>ve
 wouldbe buyer	would-be buyer /wʊd biː bˈaɪə/Kaufinteressent <masc>, Kaufinteressentin <fem>, Interessent <masc>, möglicher Kunde [econ.]"would-be buyers"  - Kaufinteressenten, Kaufinteressentinnen, Interessenten, mögliche Kunden
 wouldbe casanova	would-be Casanova /wʊd biː kˌasɐnˈəʊvə/Möchtegern-Casanova
 wouldbe thief	would-be thief /wʊd biː θˈiːf/verhinderter Dieb
-wound	wound /wˈuːnd/wound /wˈuːnd/Kränkung <fem>wound /wˈuːnd/Wunde <fem> [med.]"dress a wound"  - eine Wunde verbindenwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>aufziehen <v, trans>Uhrwound /wˈuːnd/aufgezogenup
+wound	wound /wˈuːnd/wound /wˈuːnd/Kränkung <fem>wound /wˈuːnd/Wunde <fem> [med.]"dress a wound"  - eine Wunde verbindenwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>aufziehen <v, trans>Uhrwound /wˈuːnd/aufgezogenupwind sth. /wˈɪnd ˌɛstˌiːˈeɪtʃ/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>)etw. drehen, kurbeln, spulen <v, trans>wound /wˈuːnd/gedreht, gekurbelt, gespultwound /wˈuːnd/gehaspelt, geweiftwind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>wickeln <v, trans>umwound /wˈuːnd/gewickeltwound /wˈuːnd/wickeltewind /wˈɪnd/ (wound /wˈuːnd/ <>, wound /wˈuːnd/ <>) <v>winden [sich] , schlingen, schlängeln <v, intr>wound /wˈuːnd/gewunden
 wound armature	wound armature /wˈuːnd ˈɑːmətʃˌʊə/Ringanker <masc> [electr.]
 wound armatures	wound armatures /wˈuːnd ˈɑːmətʃˌʊəz/Ringanker <pl>
 wound back	wound back /wˈuːnd bˈak/zurückgespult
@@ -9662,7 +9662,7 @@ wounds	wounds /wˈuːndz/Wunden <pl>
 woundwort	woundwort /wˈuːndwɔːt/gewöhnliche Goldrute, gemeine GoldruteSolidago virgaurea
 woundworts	woundworts /wˈuːndwɔːts/Zieste <pl> [bot.]Stachys
 wove	weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>ersinnen, erfinden, ausspinnen <v, trans> [ugs.]weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>weben, wirken <v, trans> [textil.]"he/she weaves"  - er/sie webtweave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>zusammenweben, flechten, einflechten <v, trans>in
-woven	weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>ersinnen, erfinden, ausspinnen <v, trans> [ugs.]woven /wˈəʊvən/ersonnen, erfunden, ausgesponnenwoven /wˈəʊvən/verflochten, verwebtweave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>weben, wirken <v, trans> [textil.]"he/she weaves"  - er/sie webtwoven /wˈəʊvən/gewebt, gewoben, gewirkt"he/she has/had woven"  - er/sie hat/hatte gewebt, er/sie hat/hatte gewoben
+woven	weave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>ersinnen, erfinden, ausspinnen <v, trans> [ugs.]woven /wˈəʊvən/ersonnen, erfunden, ausgesponnenwoven /wˈəʊvən/verflochten, verwebtweave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>weben, wirken <v, trans> [textil.]"he/she weaves"  - er/sie webtwoven /wˈəʊvən/gewebt, gewoben, gewirktweave /wˈiːv/ (wove /wˈəʊv/ <>, woven /wˈəʊvən/ <>) <v>zusammenweben, flechten, einflechten <v, trans>inwoven /wˈəʊvən/zusammengewebt, geflochten, eingeflochten
 woven carpet	woven carpet /wˈəʊvən kˈɑːpɪt/gewebter Teppich, Webteppich
 woven fabric dyeing	woven fabric dyeing /wˈəʊvən fˈabɹɪk dˈaɪɪŋ/Webwarenfärbung <fem> [textil.]
 woven goods	woven goods /wˈəʊvən ɡˈʊdz/Webware <fem>
@@ -9691,7 +9691,7 @@ wrangler	wrangler /ɹˈaŋɡlə/Cambridge student placed in the first class of
 wranglers	wranglers /ɹˈaŋɡləz/Klugschwätzer <pl>, Kritikaster <pl>, Räsonneure <pl>
 wrangles	wrangles /ɹˈaŋɡəlz/streitet
 wrangling	wrangling /ɹˈaŋɡəlɪŋ/Hickhack <neut>wrangling /ɹˈaŋɡəlɪŋ/haderndwrangling /ɹˈaŋɡəlɪŋ/streitendwrangling /ɹˈaŋɡəlɪŋ/
-wrap	wrap /ɹˈap/Ende der Aufnahmen, Schluss <masc>in Zusammensetzungen"wrap of shoot"  - Drehschluss, Ende der Filmaufnahmen/Fernsehaufnahmenwrap /ɹˈap/Mantel <masc>wrap /ɹˈap/Stola <fem>wrap /ɹˈap/gerollter Teigfladen <masc> [cook.]mit Füllungwrap /ɹˈap/Umbruch <masc>
+wrap	wrap /ɹˈap/Ende der Aufnahmen, Schluss <masc>in Zusammensetzungen"wrap of shoot"  - Drehschluss, Ende der Filmaufnahmen/Fernsehaufnahmenwrap /ɹˈap/Mantel <masc>wrap /ɹˈap/Stola <fem>wrap /ɹˈap/gerollter Teigfladen <masc> [cook.]mit Füllungwrap /ɹˈap/Umbruch <masc>wrap /ɹˈap/Umwicklung <fem>wrap /ɹˈap/Wickeltuch <neut>, Umhangtuch <neut>wrap /ɹˈap/ <v>einpacken, verpacken, einwickeln, einhüllen, umhüllen <v, trans>wrap /ɹˈap/ <v>umbrechen <v, trans> [Zeilen]lines
 wrap chain	wrap chain /ɹˈap tʃˈeɪn/Umschlingungskette <fem> [techn.]
 wrap chains	wrap chains /ɹˈap tʃˈeɪnz/Umschlingungsketten <pl>
 wrap connection	wrap connection /ɹˈap kənˈɛkʃən/Drahtwickelverbindung <fem>, Wickelverbindung <fem>, Wickelkontakt <masc>, gewickelter Kontakt <masc> [electr.]"wire-wrap connections"  - Drahtwickelverbindungen, Wickelverbindungen, Wickelkontakte, gewickelte Kontaktewrap connection /ɹˈap kənˈɛkʃən/Steckkontakt <masc>
@@ -9705,7 +9705,7 @@ wrap up	wrap up /ɹˈap ˈʌp/den Mund haltenwrap up /ɹˈap ˈʌp/einpacke
 wrap up sb	wrap up sb. /ɹˈap ˌʌp ˌɛsbˈiː/jdn. einwickeln, einpacken, einmummeln <v, trans>
 wrap up sth	wrap up sth. /ɹˈap ˌʌp ˌɛstˌiːˈeɪtʃ/etw. abschließen, eine Sache zum Abschluss bringen <v, trans>wrap up sth. /ɹˈap ˌʌp ˌɛstˌiːˈeɪtʃ/etw. zusammenfassen <v, trans>
 wraparaound care	wraparaound care /ɹˈapɐɹˌeɪəɹˌʌnd kˈeə/Tagesschulheim <neut>, Tagesheim <neut>, schulergänzende Tagesstruktur <fem> [Schw.]  [school]
-wraparound	wraparound /ɹˈapɐɹˌaʊnd/Bildumlauf <masc>, Umlauf <masc>Anzeigegerätwraparound /ɹˈapɐɹˌaʊnd/Buchumschlag <masc>, Schutzumschlag <masc>, Umschlag <masc>, Buchhülle <fem> [print]Buchwraparound /ɹˈapɐɹˌaʊnd/Umgriff <masc> [mach.]wraparound /ɹˈapɐɹˌaʊnd/Wickelkleid <neut>wraparound /ɹˈapɐɹˌaʊnd/Wickeltuch <neut>, Umhangtuch <neut>
+wraparound	wraparound /ɹˈapɐɹˌaʊnd/Bildumlauf <masc>, Umlauf <masc>Anzeigegerätwraparound /ɹˈapɐɹˌaʊnd/Buchumschlag <masc>, Schutzumschlag <masc>, Umschlag <masc>, Buchhülle <fem> [print]Buchwraparound /ɹˈapɐɹˌaʊnd/Umgriff <masc> [mach.]wraparound /ɹˈapɐɹˌaʊnd/Wickelkleid <neut>wraparound /ɹˈapɐɹˌaʊnd/Wickeltuch <neut>, Umhangtuch <neut>wraparound /ɹˈapɐɹˌaʊnd/automatischer Zeilenumbruch [comp.]to the next linewraparound /ɹˈapɐɹˌaʊnd/umlaufend <adj> [constr.]rundherum verlaufendwraparound /ɹˈapɐɹˌaʊnd/zyklische Adressfolge <fem> [comp.]
 wraparound balcony	wraparound balcony /ɹˈapɐɹˌaʊnd bˈalkəni/umlaufender Balkon, Galerie
 wraparound band	wrap-around band /ɹˈap ɐɹˈaʊnd bˈand/Rundumetikette <fem>"wrap-around bands"  - Rundumetiketten
 wraparound childcare	wraparound childcare /ɹˈapɐɹˌaʊnd tʃˈaɪldkeə/Tagesschulheim <neut>, Tagesheim <neut>, schulergänzende Tagesstruktur <fem> [Schw.]  [school]
@@ -9784,7 +9784,7 @@ wrecker companies	wrecker companies /ɹˈɛkə kˈʌmpəniz/Abschleppfirmen <pl
 wrecker company	wrecker company /ɹˈɛkə kˈʌmpəni/
 wrecker tank	wrecker tank /ɹˈɛkə tˈaŋk/
 wrecker tanks	wrecker tanks /ɹˈɛkə tˈaŋks/Bergepanzer <pl>
-wreckers	wreckers /ɹˈɛkəz/Abbrucharbeiter <pl>wreckers /ɹˈɛkəz/Abbruchfirmen <pl>, Abbruchunternehmen <pl>wreckers /ɹˈɛkəz/Abschleppwagen <pl>wreckers /ɹˈɛkəz/Bergepanzer <pl>wreckers /ɹˈɛkəz/Bergefahrzeuge für Panzer, Abschleppwagen für Panzer
+wreckers	wreckers /ɹˈɛkəz/Abbrucharbeiter <pl>wreckers /ɹˈɛkəz/Abbruchfirmen <pl>, Abbruchunternehmen <pl>wreckers /ɹˈɛkəz/Abschleppwagen <pl>wreckers /ɹˈɛkəz/Bergepanzer <pl>wreckers /ɹˈɛkəz/Bergefahrzeuge für Panzer, Abschleppwagen für Panzerwreckers /ɹˈɛkəz/Saboteure <pl>, Störer <pl>
 wreckers yard	wrecker's yard /ɹˈɛkəɹ ˈɛs jˈɑːd/Autoschrottplatz <masc>, Autoverwertungsplatz <masc>, Autoverwertung <fem>in Eigennamen"wrecker's yards"  - Autoschrottplätze, Autoverwertungsplätze, Autoverwertungen
 wreckfishes	wreckfishes /ɹˈɛkfɪʃɪz/Wrackbarsche <pl> [zool.]Polyprionidae
 wrecking	wrecking /ɹˈɛkɪŋ/zerstörend, zerschlagend, zertrümmernd, demolierendwrecking /ɹˈɛkɪŋ/zu Grunde richtend, vernichtend, ruinierend, versauend
@@ -9853,7 +9853,7 @@ wringers	wringers /ɹˈɪŋəz/Wäschemangeln <pl>, Blockmangeln <pl>, Mangeln 
 wringing	wringing /ɹˈɪŋɪŋ/abringendwringing /ɹˈɪŋɪŋ/wringend
 wringing from	wringing from /ɹˈɪŋɪŋ fɹɒm/abnötigend
 wringing out	wringing out /ɹˈɪŋɪŋ ˈaʊt/auswringend
-wrinkle	wrinkle /ɹˈɪŋkəl/Fältchen <neut>wrinkle /ɹˈɪŋkəl/Falte <fem> [anat.]in der Hautwrinkle /ɹˈɪŋkəl/ <v>Falten werfen, knittern <v, intr>upwrinkle /ɹˈɪŋkəl/Knick <masc>, Kniff <masc>, Eselsohr <neut>, Quetschfalte <fem>Papierwrinkle /ɹˈɪŋkəl/Runzel <fem>
+wrinkle	wrinkle /ɹˈɪŋkəl/Fältchen <neut>wrinkle /ɹˈɪŋkəl/Falte <fem> [anat.]in der Hautwrinkle /ɹˈɪŋkəl/ <v>Falten werfen, knittern <v, intr>upwrinkle /ɹˈɪŋkəl/Knick <masc>, Kniff <masc>, Eselsohr <neut>, Quetschfalte <fem>Papierwrinkle /ɹˈɪŋkəl/Runzel <fem>wrinkle /ɹˈɪŋkəl/ <v>Runzeln bekommen <v, trans>, sich runzeln <v, refl>, runzlig (runzelig) werden <v, intr>upwrinkle /ɹˈɪŋkəl/Unebenheit <fem>, Vertiefung <fem>, Furche <fem>wrinkle /ɹˈɪŋkəl/ <v>runzelnStirn; Augenbrauen, rümpfen <v, trans>
 wrinkle formation	wrinkle formation /ɹˈɪŋkəl fɔːmˈeɪʃən/Faltenbildung <fem>
 wrinkle sth	wrinkle sth. /ɹˈɪŋkəl ˌɛstˌiːˈeɪtʃ/etw. in Falten legen <v, trans>Stoff, Haut
 wrinkle up	wrinkle up /ɹˈɪŋkəl ˈʌp/runzelnStirn; Augenbrauen, rümpfen <v, trans>
@@ -9932,7 +9932,7 @@ writeenable	write-enable /ɹˈaɪt ɛnˈeɪbəl/Schreibfreigabe <fem>
 writeoff	write-off /ɹˈaɪt ˈɒf/außerplanmäßige Vollabschreibung"write-off against available reserves"  - (außerplanmäßige) Abschreibung gegen vorhandene Rücklagenwriteoff /ɹˈaɪtɒf/außerplanmäßige Vollabschreibungwrite-off /ɹˈaɪt ˈɒf/Totalschaden <masc> [auto]
 writeprotect	write-protect /ɹˈaɪt pɹətˈɛkt/Schreibschutz <masc>
 writeprotected	write-protected /ɹˈaɪt pɹətˈɛktɪd/schreibgeschützt <adj> [comp.]
-writer	writer /ɹˈaɪtə/Brenner <masc>, Lese- und Schreibmedium <neut> [comp.]"Blu-Ray writer"  - Blu-Ray-Brennerwriter /ɹˈaɪtə/Literat <masc>, Literatin <fem>writer /ɹˈaɪtə/Schreiber <masc>, Schreiberin <fem>writer /ɹˈaɪtə/"travel book writer"  - Reiseschriftstellerwriter /ɹˈaɪtə/Verfasser <masc>, Schreiber <masc> [oft pej.] , Autor <masc>, Verfasserin <fem>, Schreiberin <fem>, Autorin <fem> [ling.]eines Textes"the writer of the article"  - der Artikelschreiber
+writer	writer /ɹˈaɪtə/Brenner <masc>, Lese- und Schreibmedium <neut> [comp.]"Blu-Ray writer"  - Blu-Ray-Brennerwriter /ɹˈaɪtə/Literat <masc>, Literatin <fem>writer /ɹˈaɪtə/Schreiber <masc>, Schreiberin <fem>writer /ɹˈaɪtə/"travel book writer"  - Reiseschriftstellerwriter /ɹˈaɪtə/Verfasser <masc>, Schreiber <masc> [oft pej.] , Autor <masc>, Verfasserin <fem>, Schreiberin <fem>, Autorin <fem> [ling.]eines Textes
 writer of books	writer of books /ɹˈaɪtəɹ ɒv bˈʊks/Buchautor <masc>, Buchautorin <fem>
 writeread head	write-read head /ɹˈaɪt ɹˈiːd hˈɛd/Schreiblesekopf <masc>"write-read heads"  - Schreibleseköpfe
 writers	writers /ɹˈaɪtəz/Literaten <pl>, Literatinnen <pl>writers /ɹˈaɪtəz/Schreiber <pl>, Schreiberinnen <pl>writers /ɹˈaɪtəz/Schriftsteller <pl>, Schriftstellerinnen <pl>, Autoren <pl>, Autorinnen <pl>, Literaten <pl>, Literatinnen <pl>writers /ɹˈaɪtəz/Verfasser <pl>, Schreiber <pl>, Autoren <pl>, Verfasserinnen <pl>, Schreiberinnen <pl>, Autorinnen <pl>
@@ -9947,7 +9947,7 @@ writhe	writhe /ɹˈaɪð/ <v>sich krümmen, sich winden <v, refl>"writhe in p
 writhed	writhed /ɹˈaɪðd/sich gekrümmt, sich gewundenwrithed /ɹˈaɪðd/krümmte sich, wand sich
 writhes	writhes /ɹˈaɪðz/krümmt sich, windet sich
 writhing	writhing /ɹˈaɪðɪŋ/sich krümmend, sich windend
-writing	writing /ɹˈaɪtɪŋ/Aufschrift <fem>writing /ɹˈaɪtɪŋ/Schreiben <neut>Verfassen von Textenwriting /ɹˈaɪtɪŋ/Schrift <fem>längerer Text"bodies of writing"  - Schriftenwriting /ɹˈaɪtɪŋ/Schriftstück <neut>, Dokument <neut> [adm.]"pieces of writing"  - Schriftstücke, Dokumentewriting /ɹˈaɪtɪŋ/Schriftsystem <neut>, Schrift <fem> [ling.]"pictographic writing system"  - Bildschrift
+writing	writing /ɹˈaɪtɪŋ/Aufschrift <fem>writing /ɹˈaɪtɪŋ/Schreiben <neut>Verfassen von Textenwriting /ɹˈaɪtɪŋ/Schrift <fem>längerer Text"bodies of writing"  - Schriftenwriting /ɹˈaɪtɪŋ/Schriftstück <neut>, Dokument <neut> [adm.]"pieces of writing"  - Schriftstücke, Dokumentewriting /ɹˈaɪtɪŋ/Schriftsystem <neut>, Schrift <fem> [ling.]writing /ɹˈaɪtɪŋ/aufschreibendwriting /ɹˈaɪtɪŋ/schreibendwriting /ɹˈaɪtɪŋ/textendwriting /ɹˈaɪtɪŋ/einen Text verfassend, abfassend
 writing back	writing back /ɹˈaɪtɪŋ bˈak/zurückbuchend, rückbuchendwriting back /ɹˈaɪtɪŋ bˈak/zurückschreibend
 writing case	writing case /ɹˈaɪtɪŋ kˈeɪs/Schreibmappe <fem>
 writing cases	writing cases /ɹˈaɪtɪŋ kˈeɪsɪz/Schreibmappen <pl>
@@ -9989,7 +9989,7 @@ writingreading speed	writing-reading speed /ɹˈaɪtɪŋ ɹˈiːdɪŋ spˈiːd/
 writings	writings /ɹˈaɪtɪŋz/Aufschriften <pl>writings /ɹˈaɪtɪŋz/Schreibereien <pl>writings /ɹˈaɪtɪŋz/Schriften <pl>writings /ɹˈaɪtɪŋz/Schriftstücke <pl>, Dokumente <pl>writings /ɹˈaɪtɪŋz/Schrifttum <neut>, Schriftgut <neut>, Schriften <pl>
 writs	writs /ɹˈɪts/Gerichtsverfügungen <pl>, gerichtliche Anordnungen <pl>, Befehle <pl>writs /ɹˈɪts/Schriften <pl>
 writs of attachment	writs of attachment /ɹˈɪts ɒv ɐtˈatʃmənt/Beschlagnahmeanordnungen <pl>, Beschlagnahmeverfügungen <pl>, Pfändungsbeschlüsse <pl>
-written	written /ɹˈɪtən/aufgeschriebenwrite sth. /ɹˈaɪt ˌɛstˌiːˈeɪtʃ/ (wrote /ɹˈəʊt/ <>, written /ɹˈɪtən/ <>)etw. schreiben <v, trans>"write sth. with chalk"  - etw. mit Kreide schreibenwritten /ɹˈɪtən/geschrieben"he/she has/had written"  - er/sie hat/hatte geschriebenwrite /ɹˈaɪt/ (wrote /ɹˈəʊt/ <>, written /ɹˈɪtən/ <>) <v>schreiben <v, intr>"write to sb."  - jdm. / an jdn. schreiben, sich schriftlich an jdn. wendenwritten /ɹˈɪtən/schriftlich <adj>"in written form"  - in schriftlicher Form
+written	written /ɹˈɪtən/aufgeschriebenwrite sth. /ɹˈaɪt ˌɛstˌiːˈeɪtʃ/ (wrote /ɹˈəʊt/ <>, written /ɹˈɪtən/ <>)etw. schreiben <v, trans>"write sth. with chalk"  - etw. mit Kreide schreibenwritten /ɹˈɪtən/geschrieben"he/she has/had written"  - er/sie hat/hatte geschriebenwrite /ɹˈaɪt/ (wrote /ɹˈəʊt/ <>, written /ɹˈɪtən/ <>) <v>schreiben <v, intr>"write to sb."  - jdm. / an jdn. schreiben, sich schriftlich an jdn. wendenwritten /ɹˈɪtən/schriftlich <adj>written /ɹˈɪtən/getextetwritten /ɹˈɪtən/einen Text verfasst, abgefasst
 written award statement	written award statement /ɹˈɪtən ɐwˈɔːd stˈeɪtmənt/schriftliche Auftragserteilung <fem>, Auftragsschreiben <neut> [econ.]
 written back	written back /ɹˈɪtən bˈak/zurückgebucht, rückgebuchtwritten back /ɹˈɪtən bˈak/zurückgeschrieben
 written brief	written brief /ɹˈɪtən bɹˈiːf/Anwaltsschreiben an das Gericht"file/submit a written pleading/written brief in the court"  - einen Schriftsatz bei Gericht einreichen
@@ -10030,7 +10030,7 @@ written university exam	written university exam /ɹˈɪtən jˌuːnɪvˈɜːsɪt
 written warning	written warning /ɹˈɪtən wˈɔːnɪŋ/Abmahnung <fem>written warning /ɹˈɪtən wˈɔːnɪŋ/schriftliche Verwarnung
 written warnings	written warnings /ɹˈɪtən wˈɔːnɪŋz/Abmahnungen <pl>
 wroclaw	Wroclaw /ɹˈɒklɔː/Breslau <neut> [geogr.]city in Poland
-wrong	wrong /ɹˈɒŋ/zivilrechtliches Delikt, zivilrechtlich unerlaubte Handlung [jur.]wrong /ɹˈɒŋ/Unrecht <neut> [jur.]  [phil.]"be morally/legally wrong"  - (moralisch/juristisch) im Unrecht seinwrong /ɹˈɒŋ/falsch <adj>"right or wrong"  - richtig oder falschwrong /ɹˈɒŋ/ <v>jdn. schädigen <v, trans> [jur.]"the wronged person/party"  - der/die Geschädigte, die geschädigte Partei, die beschwerte Parteiwrong /ɹˈɒŋ/ <v>ungerecht behandeln, benachteiligen <v, trans>
+wrong	wrong /ɹˈɒŋ/zivilrechtliches Delikt, zivilrechtlich unerlaubte Handlung [jur.]wrong /ɹˈɒŋ/Unrecht <neut> [jur.]  [phil.]"be morally/legally wrong"  - (moralisch/juristisch) im Unrecht seinwrong /ɹˈɒŋ/falsch <adj>"right or wrong"  - richtig oder falschwrong /ɹˈɒŋ/ <v>jdn. schädigen <v, trans> [jur.]"the wronged person/party"  - der/die Geschädigte, die geschädigte Partei, die beschwerte Parteiwrong /ɹˈɒŋ/ <v>ungerecht behandeln, benachteiligen <v, trans>wrong /ɹˈɒŋ/verkehrt <adj>Wrong! /ɹˈɒŋ/Fehlanzeige!
 wrong approach	wrong approach /ɹˈɒŋ ɐpɹˈəʊtʃ/falscher Denkansatz
 wrong booking	wrong booking /ɹˈɒŋ bˈʊkɪŋ/Fehlbuchung <fem>
 wrong choice	wrong choice /ɹˈɒŋ tʃˈɔɪs/Fehlbesetzung <fem>

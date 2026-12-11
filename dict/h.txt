@@ -90,7 +90,7 @@ habsburg	Habsburg /hˈabsbɜːɡ/Habsburger <masc>, Habsburgerin <fem> [hist.]
 hachisukas sunbird	Hachisuka's sunbird /hˌatʃɪsjˈuːkəɹ ˈɛs sˈʌnbɜːd/Graukehl-Nektarvogel <masc> [ornith.]
 hachures	hachures /hˈaʃjʊəz/Schraffen <pl>auf einer Landkartehachures /hˈaʃjʊəz/Schraffierung <fem>hachures /hˈaʃjʊəz/Schummerung <fem>
 hacienda	hacienda /hˌɑːsɪˈɛndə/Landgut im spanischsprachigen Mittel- und Südamerika, Hazienda <fem>manorial estate in Spanish-speaking Central and South America
-hack	hack /hˈak/Gaul <masc>, Klepper <masc>, Zosse <masc>, Zossen <masc>, Schindmähre <fem> [veraltet]  [pej.]hack /hˈak/Hacke <fem>, Hieb <masc>hack /hˈak/Platthacke <fem>, Platthaue <fem>, Hacke <fem> [agr.]hack /hˈak/Pressefritze <masc> [pej.]hack /hˈak/Schmierenschreiber <masc>, Schreiberling <masc>, Lohnschreiber <masc>, Schmock <masc> [pej.]
+hack	hack /hˈak/Gaul <masc>, Klepper <masc>, Zosse <masc>, Zossen <masc>, Schindmähre <fem> [veraltet]  [pej.]hack /hˈak/Hacke <fem>, Hieb <masc>hack /hˈak/Platthacke <fem>, Platthaue <fem>, Hacke <fem> [agr.]hack /hˈak/Pressefritze <masc> [pej.]hack /hˈak/Schmierenschreiber <masc>, Schreiberling <masc>, Lohnschreiber <masc>, Schmock <masc> [pej.]hack /hˈak/ <v>hack /hˈak/Tipp <masc>, Trick <masc>, Kniff <masc>kreative Lösunghack /hˈak/ <v>einen Vergnügungsritt machen, einen Übungsritt machen <v, trans>ride a horse for pleasure or exercisehack /hˈak/ <v>hacken <v, intr>hack /hˈak/Haue <fem> [min.]
 hack lawyer	hack lawyer /hˈak lˈɔɪə/Winkeladvokat <masc>
 hack licence	hack licence /hˈak lˈaɪsəns/
 hack sawing machine	hack sawing machine /hˈak sˈɔːɪŋ məʃˈiːn/Bügelsägemaschine <fem>, Hubsäge <fem> [mach.]"hack sawing machines"  - Bügelsägemaschinen, Hubsägen
@@ -142,7 +142,7 @@ hacky	hacky /hˈaki/
 hackysack	hacky-sack /hˈaki sˈak/Ball
 hacquetia	hacquetia /hakwˈiːʃə/Grüne Schaftdolde <fem>, Goldteller <masc> [bot.]Hacquetia epipactis
 hactivism	hactivism /hˈaktɪvˌɪzəm/Hackerangriffe zur Durchsetzung politischer Ziele, Durchsetzung politischer Ziele durch Hackerangriffe [pol.]  [comp.]
-had	have /hˈav/ (had /hˈad/ <>, had /hˈad/ <>) <v>besitzen, innehaben, haben <v, trans> [ugs.]"have and to hold (real property conveyance contracts)"  - besitzen, innehabenhad /hˈad/besitzt, innegehabt, gehabt"He's a lovely dog – how long have you had him?"  - Das ist ein lieber Hund – wie lange hast du ihn schon?have sth. /hav ˌɛstˌiːˈeɪtʃ/ (had /hˈad/ <>, had /hˈad/ <>)etw. haben <v, trans>"have sth. against sb./sth."  - etwas gegen jdn./etw. habenhad /hˈad/gehabt"I/he/she/it had"  - ich/er/sie/es hattehad /hˈad/hingenommen, geduldet, sich bieten/gefallen lassen
+had	have /hˈav/ (had /hˈad/ <>, had /hˈad/ <>) <v>besitzen, innehaben, haben <v, trans> [ugs.]"have and to hold (real property conveyance contracts)"  - besitzen, innehabenhad /hˈad/besitzt, innegehabt, gehabt"He's a lovely dog – how long have you had him?"  - Das ist ein lieber Hund – wie lange hast du ihn schon?have sth. /hav ˌɛstˌiːˈeɪtʃ/ (had /hˈad/ <>, had /hˈad/ <>)etw. haben <v, trans>"have sth. against sb./sth."  - etwas gegen jdn./etw. habenhad /hˈad/gehabt"I/he/she/it had"  - ich/er/sie/es hattehad /hˈad/hingenommen, geduldet, sich bieten/gefallen lassenhad /hˈad/verfügt, besitzt
 had a blitz	had a blitz /had ɐ blˈɪts/in Angriff genommen, eine Kampagne durchgeführt
 had a break	had a break /had ɐ bɹˈeɪk/gerastet
 had a go	had a go /had ɐ ɡˈəʊ/angeschnauzt, angefahren, angegangen, angepflaumt, angeblafft
@@ -317,7 +317,7 @@ hahnium	hahnium /hˈɑːniəm/Dubnium <neut> [chem.] Db,  /dˌiːbˈiː/Hahniu
 haida	Haida /hˈeɪdə/Haida <pl> [soc.]
 haig mount	Haig mount /hˈeɪɡ mˈaʊnt/schottische Montierung
 haiku	haiku /hˈaɪkuː/Haiku <neut>, kurzes japanisches Sinngedicht
-hail	hail /hˈeɪl/Hagel <masc> [meteo.]hail /hˈeɪl/ <v>ein Signal geben <v> [naut.]hail /hˈeɪl/ <v>begrüßen <v, trans>"hailed as winner"  - als Sieger begrüßthail /hˈeɪl/ <v>bejubeln, zujubeln, feiern <v, trans>"be hailed as a hero"  - als Held bejubelt werden, als Held gefeiert werdenhail /hˈeɪl/ <v>hageln <v, intr> [meteo.]"It is hailing."  - Es hagelt.
+hail	hail /hˈeɪl/Hagel <masc> [meteo.]hail /hˈeɪl/ <v>ein Signal geben <v> [naut.]hail /hˈeɪl/ <v>begrüßen <v, trans>"hailed as winner"  - als Sieger begrüßthail /hˈeɪl/ <v>bejubeln, zujubeln, feiern <v, trans>"be hailed as a hero"  - als Held bejubelt werden, als Held gefeiert werdenhail /hˈeɪl/ <v>hageln <v, intr> [meteo.]hail /hˈeɪl/Hagel <masc>
 hail disease	hail disease /hˈeɪl dɪzˈiːz/Weißfäule der Reben, Hagelkrankheit <fem> [agr.]
 hail down	hail down /hˈeɪl dˈaʊn/niederprasseln, niederhageln <v, intr>
 hail from	hail from /hˈeɪl fɹɒm/von; aus"Where do you hail from?"  - Woher stammen Sie?
@@ -663,7 +663,7 @@ halftimbered	half-timbered /hˈɑːf tˈɪmbəd/Fachwerk… [constr.]"half-ti
 halftimbered building	half-timbered building /hˈɑːf tˈɪmbəd bˈɪldɪŋ/Fachwerkbau <masc> [constr.]"half-timbered buildings"  - Fachwerkbauten
 halftimbered construction	half-timbered construction /hˈɑːf tˈɪmbəd kənstɹˈʌkʃən/Fachwerk <neut>, Fachwerkbauweise <fem> [constr.]
 halftimbered house	half-timbered house /hˈɑːf tˈɪmbəd hˈaʊs/Fachwerkhaus <neut>, Riegelhaus <neut> [Schw.] , Rieghaus <neut> [Schw.]  [arch.]"half-timbered houses"  - Fachwerkhäuser, Riegelhäuser, Rieghäuser
-halftime	half-time /hˈɑːf tˈaɪm/Halbwertzeit <fem>, Halbwertszeit <fem> [phys.]half-time /hˈɑːf tˈaɪm/Halbzeit <fem> [sport]"lead at half-time"  - zur Halbzeit führenhalftime /hˈɑːftaɪm/Halbzeit <fem> [sport]half-time /hˈɑːf tˈaɪm/Halbzeitpause <fem> [sport]"half-time breaks"  - Halbzeitpausenhalftime /hˈɑːftaɪm/Halbzeitpause <fem> [sport]
+halftime	half-time /hˈɑːf tˈaɪm/Halbwertzeit <fem>, Halbwertszeit <fem> [phys.]half-time /hˈɑːf tˈaɪm/Halbzeit <fem> [sport]"lead at half-time"  - zur Halbzeit führenhalftime /hˈɑːftaɪm/Halbzeit <fem> [sport]half-time /hˈɑːf tˈaɪm/Halbzeitpause <fem> [sport]"half-time breaks"  - Halbzeitpausenhalftime /hˈɑːftaɪm/Halbzeitpause <fem> [sport]half-time /hˈɑːf tˈaɪm/halbtags <adv>
 halftime break	half-time break /hˈɑːf tˈaɪm bɹˈeɪk/Halbzeitpause <fem> [sport]"half-time breaks"  - Halbzeitpausenhalftime break /hˈɑːftaɪm bɹˈeɪk/Halbzeitpause <fem> [sport]
 halftime breaks	halftime breaks /hˈɑːftaɪm bɹˈeɪks/Halbzeitpausen <pl>
 halftime score	half-time score /hˈɑːf tˈaɪm skˈɔː/Halbzeitstand <masc> [sport]"half-time scores"  - Halbzeitstände
@@ -837,7 +837,7 @@ halved	halved /hˈɑːvd/halbierthalved /hˈɑːvd/halbierte
 halves	halves /hˈɑːvz/Hälften <pl>halves /hˈɑːvz/halbiert
 halving	halving /hˈɑːvɪŋ/Anblattung <fem>halving /hˈɑːvɪŋ/halbierend
 halyard	halyard /hˈaljɑːd/Fall <neut>, Flaggleine <fem> [naut.]
-ham	ham /hˈam/Funkamateur <masc>, Funkamateurin <fem>High Frequency Amateurham /hˈam/Outrant <masc> [art]Schauspieler, der übertrieben spieltham /hˈam/Schinken <masc> [cook.]"ham and eggs"  - Ei mit Schinkenham /hˈam/Schmierenkomödiant <masc> [art]ham /hˈam/Prosciutto <masc> [Ital.] , Schinken <masc>
+ham	ham /hˈam/Funkamateur <masc>, Funkamateurin <fem>High Frequency Amateurham /hˈam/Outrant <masc> [art]Schauspieler, der übertrieben spieltham /hˈam/Schinken <masc> [cook.]"ham and eggs"  - Ei mit Schinkenham /hˈam/Schmierenkomödiant <masc> [art]ham /hˈam/Prosciutto <masc> [Ital.] , Schinken <masc>ham /hˈam/
 ham actor	ham actor /hˈam ˈaktə/Outrant <masc> [art]Schauspieler, der übertrieben spielt
 ham actors	ham actors /hˈam ˈaktəz/Outranten <pl>
 ham bread roll	ham bread roll /hˈam bɹˈɛd ɹˈəʊl/Schinkenbrötchen <neut> [Norddt.]  [Mitteldt.] , Schinkenschrippe <fem> [Nordostdt.] , Schinkensemmel <fem> [Nordwestdt.]  [Bayr.]  [Ös.] , Schinkenweckerl <neut> [Bayr.]  [Ös.] , Schinkenwecken <masc> [BW] , Schinkenbrötli <neut> [Schw.] , Schinkenbürli <neut> [Schw.] , Schinkenmutschli <neut> [Schw.]  [cook.]
@@ -954,7 +954,7 @@ hamstrung	hamstring sb./sth. /hˈamstɹɪŋ ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (ha
 hamulus	hamulus /hˈamjʊləs/Hakenfortsatz <masc>, Hamulus <masc> [med.]
 han	Han /hˈan/Han <masc>, Han Jiang <masc> [geogr.]Fluss
 han jiang	Han Jiang /hˈan dʒjˈaŋ/Han <masc>, Han Jiang <masc> [geogr.]Fluss
-hand	hand /hˈand/Blatt <neut>gezogene Spielkarten"have a good hand (of cards)"  - ein gutes Blatt habenhand /hˈand/Hand <fem> [anat.]"hold in the hand"  - in der Hand halten, in seiner Hand haltenhand /hˈand/Instrumentenzeiger <masc>, Zeigernadel <fem>, Zeiger <masc> [techn.]hand /hˈand/Uhrzeiger <masc>, Zeiger <masc>of a timepiecehand /hˈand/ <v>hinreichen, zureichen, hinlangen <v, trans> [ugs.]"hand/pass sth. to sb."  - jdm. etw. hinreichen/zureichen
+hand	hand /hˈand/Blatt <neut>gezogene Spielkarten"have a good hand (of cards)"  - ein gutes Blatt habenhand /hˈand/Hand <fem> [anat.]"hold in the hand"  - in der Hand halten, in seiner Hand haltenhand /hˈand/Instrumentenzeiger <masc>, Zeigernadel <fem>, Zeiger <masc> [techn.]hand /hˈand/Uhrzeiger <masc>, Zeiger <masc>of a timepiecehand /hˈand/ <v>hinreichen, zureichen, hinlangen <v, trans> [ugs.]hand /hˈand/ <v>reichen, herüberreichen, einhändigen <v, trans>hand /hˈand/ <v>sein, griffbereit
 hand alphabet	hand alphabet /hˈand ˈalfəbˌɛt/Fingeralphabet <neut>
 hand auger	hand auger /hˈand ˈɔːɡə/Handbohrer <masc> [mach.]
 hand augers	hand augers /hˈand ˈɔːɡəz/Handbohrer <pl>
@@ -1207,7 +1207,7 @@ handkerchiefs	handkerchiefs /hˈandkətʃˌiːfs/Taschentücher <pl>, Schnäuzt
 handknitted	hand-knitted /hˈand nˈɪtɪd/handgestrickt, von Hand gestrickt <adj>
 handknotted	hand-knotted /hˈand nˈɒtɪd/handgeknüpft <adj>"hand-knotted carpet"  - handgeknüpfter Teppich
 handlamp socket	handlamp socket /hˈandlamp sˈɒkɪt/Steckdose für Handlampe [auto]
-handle	handle /hˈandəl/Griff <masc>, Heft <masc> [geh.]einer Waffe/eines Werkzeugs mit Klingehandle /hˈandəl/Haltegriff <masc>, Griff <masc>, Handgriff <masc> [selten]handle /hˈandəl/Handhabe <fem>gegenhandle /hˈandəl/Hantel <fem>handle /hˈandəl/Henkel <masc>eines Gefäßes"strap-handle"  - seitlicher Henkel
+handle	handle /hˈandəl/Griff <masc>, Heft <masc> [geh.]einer Waffe/eines Werkzeugs mit Klingehandle /hˈandəl/Haltegriff <masc>, Griff <masc>, Handgriff <masc> [selten]handle /hˈandəl/Handhabe <fem>gegenhandle /hˈandəl/Hantel <fem>handle /hˈandəl/Henkel <masc>eines Gefäßeshandle /hˈandəl/Kurbel <fem>handle /hˈandəl/Stiel <masc>handle /hˈandəl/Vorwand <masc>, Gelegenheit <fem>handle /hˈandəl/Helm <masc>
 handle a problem	handle a problem /hˈandəl ɐ pɹˈɒbləm/mit einem Problem fertigwerden
 handle attachment	handle attachment /hˈandəl ɐtˈatʃmənt/Attasche <fem>handle attachment /hˈandəl ɐtˈatʃmənt/Henkelattasche <fem>, Griffattache <fem>, Attache <fem> [art]
 handle bar	handle bar /hˈandəl bˈɑː/Handgriff <masc>
@@ -1237,7 +1237,7 @@ handler	handler /hˈandlə/Bedienprogramm <neut> [comp.]operator control progr
 handlers	handlers /hˈandləz/Bedienprogramme <pl>
 handles	handles /hˈandəlz/Griffe <pl>, Hefte <pl>handles /hˈandəlz/Haltegriffe <pl>, Griffe <pl>, Handgriffe <pl>handles /hˈandəlz/Kurbeln <pl>handles /hˈandəlz/Stiele <pl>handles /hˈandəlz/fasst an, behandelt
 handlever press	hand-lever press /hˈand lˈiːvə pɹˈɛs/Handhebelpresse <fem> [techn.]"hand-lever presses"  - Handhebelpressen
-handling	handling /hˈandlɪŋ/Bearbeitung <fem>eines Vorgangeshandling /hˈandlɪŋ/Bedienung <fem>handling /hˈandlɪŋ/Behandlung <fem>, Bedienung <fem>, Handhabung <fem>handling /hˈandlɪŋ/Fahrverhalten <neut>handling /hˈandlɪŋ/Umgang <masc>mit, Handhabung <fem>"handling of technical systems"  - Umgang mit technischen Systemen
+handling	handling /hˈandlɪŋ/Bearbeitung <fem>eines Vorgangeshandling /hˈandlɪŋ/Bedienung <fem>handling /hˈandlɪŋ/Behandlung <fem>, Bedienung <fem>, Handhabung <fem>handling /hˈandlɪŋ/Fahrverhalten <neut>handling /hˈandlɪŋ/Umgang <masc>mit, Handhabung <fem>handling /hˈandlɪŋ/anfassend, handhabend, behandelndhandling /hˈandlɪŋ/bewältigend, regelndhandling /hˈandlɪŋ/handhabend, verfahrend, umgehend, es haltend
 handling charge	handling charge /hˈandlɪŋ tʃˈɑːdʒ/Bearbeitungsgebühr <fem>, Abwicklungspauschale <fem>
 handling charges	handling charges /hˈandlɪŋ tʃˈɑːdʒɪz/Abladegebühr <fem>handling charges /hˈandlɪŋ tʃˈɑːdʒɪz/Bearbeitungsgebühren <pl>, Abwicklungspauschalen <pl>handling charges /hˈandlɪŋ tʃˈɑːdʒɪz/Umschlagskosten <pl> [econ.]handling charges /hˈandlɪŋ tʃˈɑːdʒɪz/ <pl>Bearbeitungskosten <pl>
 handling codes	handling codes /hˈandlɪŋ kˈəʊdz/Verwendungsbeschränkungen <pl> [adm.]Datenschutz
@@ -1407,7 +1407,7 @@ hangerson	hangers-on /hˈaŋəz ˈɒn/Gefolge <neut>
 hangglider	hang-glider /hˈaŋ ɡlˈaɪdə/Drachenflieger <masc>, Drachenfliegerin <fem>
 hanggliding	hang-gliding /hˈaŋ ɡlˈaɪdɪŋ/Drachenfliegen <masc>
 hanghang	hanghang /hˈaŋhaŋ/Hanghang <pl>
-hanging	hanging /hˈaŋɪŋ/Erhängen <neut>Hinrichtungsarthanging /hˈaŋɪŋ/aufhängend, hängendhanging /hˈaŋɪŋ/hängend"Is the washing still hanging on the line?"  - Hängt die Wäsche noch an der Leine?hanging /hˈaŋɪŋ/hängend, henkend, erhängend, aufhängend, aufknüpfend, baumeln lassendhanging /hˈaŋɪŋ/hängend <adj> [in der Luft]
+hanging	hanging /hˈaŋɪŋ/Erhängen <neut>Hinrichtungsarthanging /hˈaŋɪŋ/aufhängend, hängendhanging /hˈaŋɪŋ/hängend"Is the washing still hanging on the line?"  - Hängt die Wäsche noch an der Leine?hanging /hˈaŋɪŋ/hängend, henkend, erhängend, aufhängend, aufknüpfend, baumeln lassendhanging /hˈaŋɪŋ/hängend <adj> [in der Luft]hanging /hˈaŋɪŋ/herunterhängen lassend, hängenlassend
 hanging about	hanging about /hˈaŋɪŋ ɐbˈaʊt/kurz wartend
 hanging aboutround	hanging about/round /hˈaŋɪŋ ɐbˌaʊt ɹˈaʊnd/sich herumtreibend, herumziehend, um die Häuser ziehend, herumgammelnd
 hanging aboutroundaround	hanging about/round/around /hˈaŋɪŋ ɐbˌaʊt ɹˈaʊnd ɐɹˈaʊnd/herumstehend, dastehend, herumlungernd
@@ -1530,7 +1530,7 @@ happen to sb	happen to sb. /hˈapən tʊ ˌɛsbˈiː/jdm. passieren, unterlaufe
 happen upon sbsth	happen upon sb./sth. /hˈapən əpˌɒn ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/zufällig auf jdn./etw. stoßen, zufällig treffen <v>
 happened	happened /hˈapənd/sich ereignet, geschehen, aufgetreten, eingetreten, erfolgt, sich vollzogen, sich zugetragen"it has/had happened"  - es hat/hatte sich ereignet, es ist/war aufgetreten, er/sie hat/hatte sich vollzogen, es ist/war erfolgthappened /hˈapənd/sich ereignet, stattgefunden, sich abgespielt, sich getanhappened /hˈapənd/geschehen, passiert, vorgekommen"it has/had happened"  - es ist/war geschehen, es ist/war passiert, es ist/war vorgekommenhappened /hˈapənd/passiert, unterlaufen"That's the first time this sort of thing has happened to me."  - Das passiert mir zum ersten Mal.happened /hˈapənd/stieß zu, widerfuhr, suchte heim, brach herein, kam
 happened to	happened to /hˈapənd tuː/zugestoßen, widerfahren, heimgesucht, hereingebrochen, gekommen
-happening	happening /hˈapənɪŋ/Ereignis <neut>happening /hˈapənɪŋ/Widerfahrnis <fem> [phil.]happening /hˈapənɪŋ/sich ereignend, geschehend, auftretend, eintretend, erfolgend, sich vollziehend, sich zutragendhappening /hˈapənɪŋ/sich ereignend, stattfindend, sich abspielend, sich tundhappening /hˈapənɪŋ/geschehend, passierend, vorkommend
+happening	happening /hˈapənɪŋ/Ereignis <neut>happening /hˈapənɪŋ/Widerfahrnis <fem> [phil.]happening /hˈapənɪŋ/sich ereignend, geschehend, auftretend, eintretend, erfolgend, sich vollziehend, sich zutragendhappening /hˈapənɪŋ/sich ereignend, stattfindend, sich abspielend, sich tundhappening /hˈapənɪŋ/geschehend, passierend, vorkommendhappening /hˈapənɪŋ/passierend, unterlaufend
 happening to	happening to /hˈapənɪŋ tuː/zustoßend, widerfahrend, heimsuchend, hereinbrechend, kommend
 happenings	happenings /hˈapənɪŋz/Ereignisse <pl>
 happens	happens /hˈapənz/westhappens /hˈapənz/stößt zu, widerfährt, sucht heim, bricht herein, kommt
@@ -1623,7 +1623,7 @@ harbourmasters	harbourmasters /hˈɑːbəmˌastəz/Hafenmeister <pl>
 harbours	harbours /hˈɑːbəz/Hafenbuchten <pl>, Häfen <pl>
 harbours of refuge	harbours of refuge /hˈɑːbəz ɒv ɹˈɛfjuːdʒ/Nothäfen <pl>
 harcourt	Harcourt /hˈɑːkɔːt/Harcourt [geogr.]Ortschaft in Frankreich
-hard	hard /hˈɑːd/anstrengend, mühsam <adj>hard /hˈɑːd/hart, schwer, heftig <adj>"a hard fight"  - ein schwerer Kampfhard /hˈɑːd/hart, sehr kalkhaltig, sehr kalkhältig <adj> [Ös.]Wasserhard /hˈɑːd/hart <adj> [cook.]Weingeschmackhard /hˈɑːd/schwierig, schwer <adj>"start with the hard part"  - das Schwierige zuerst tun
+hard	hard /hˈɑːd/anstrengend, mühsam <adj>hard /hˈɑːd/hart, schwer, heftig <adj>"a hard fight"  - ein schwerer Kampfhard /hˈɑːd/hart, sehr kalkhaltig, sehr kalkhältig <adj> [Ös.]Wasserhard /hˈɑːd/hart <adj> [cook.]Weingeschmackhard /hˈɑːd/schwierig, schwer <adj>hard /hˈɑːd/schwierig, verzwickt <adj>hard /hˈɑːd/stark, kraftvoll, heftig <adj>
 hard anodised	hard anodised /hˈɑːd ˈanədˌaɪzd/
 hard anodized	hard anodized /hˈɑːd ˈanədˌaɪzd/harteloxiert <adj> [techn.]
 hard as iron	hard as iron /hˈɑːd az ˈaɪən/eisenhart <adj>
@@ -1759,11 +1759,11 @@ harddiscfixeddisc storage	hard-disc/fixed-disc storage /hˈɑːd dˈɪsk fˈɪks
 harddiskfixeddisk memory	hard-disk/fixed-disk memory /hˈɑːd dˈɪsk fˈɪkst dˈɪsk mˈɛməɹi/
 harddiskfixeddisk storage	hard-disk/fixed-disk storage /hˈɑːd dˈɪsk fˈɪkst dˈɪsk stˈɔːɹɪdʒ/
 hardearned press freedom	hard-earned press freedom /hˈɑːd ˈɜːnd pɹˈɛs fɹˈiːdəm/die hart erkämpfte Pressefreiheit
-harden	harden /hˈɑːdən/ <v>abbindenBeton, aushärten <v, intr> [constr.]harden /hˈɑːdən/ <v>abhärten, verhärten <v, intr> [sich]harden /hˈɑːdən/ <v>erhärten, härten <v, intr>harden /hˈɑːdən/ <v>hart werden <v, intr>harden /hˈɑːdən/ <v>sich versteifen <v, refl>Gegensätze
+harden	harden /hˈɑːdən/ <v>abbindenBeton, aushärten <v, intr> [constr.]harden /hˈɑːdən/ <v>abhärten, verhärten <v, intr> [sich]harden /hˈɑːdən/ <v>erhärten, härten <v, intr>harden /hˈɑːdən/ <v>hart werden <v, intr>harden /hˈɑːdən/ <v>sich versteifen <v, refl>Gegensätzeharden /hˈɑːdən/ <v>erhärten <v, intr>
 harden prices	harden prices /hˈɑːdən pɹˈaɪsɪz/Preise anziehen <v, trans> [econ.]
 harden sth	harden sth. /hˈɑːdən ˌɛstˌiːˈeɪtʃ/etw. ertüchtigen, etw. stählen <v, trans> [geh.]harden sth. /hˈɑːdən ˌɛstˌiːˈeɪtʃ/etw. härten, etw. stählen <v, trans>
 harden your will	harden your will /hˈɑːdən jɔː wˈɪl/seinen Willen stählen
-hardened	hardened /hˈɑːdənd/abgebunden, ausgehärtethardened /hˈɑːdənd/abgehärtet, verhärtethardened /hˈɑːdənd/härtete ab, verhärtetehardened /hˈɑːdənd/erhärtet, gehärtethardened /hˈɑːdənd/ertüchtigt, gestählt
+hardened	hardened /hˈɑːdənd/abgebunden, ausgehärtethardened /hˈɑːdənd/abgehärtet, verhärtethardened /hˈɑːdənd/härtete ab, verhärtetehardened /hˈɑːdənd/erhärtet, gehärtethardened /hˈɑːdənd/ertüchtigt, gestählthardened /hˈɑːdənd/gehärtet <adj>hardened /hˈɑːdənd/gehärtet, gestählthardened /hˈɑːdənd/härtete, stähltehardened /hˈɑːdənd/hart gewordenhardened /hˈɑːdənd/sich versteifthardened /hˈɑːdənd/erhärtet
 hardened and tempered	hardened and tempered /hˈɑːdənd and tˈɛmpəd/vergütet, anlassgeglüht"hardened and tempered steel"  - vergüteter Stahl
 hardened criminal	hardened criminal /hˈɑːdənd kɹˈɪmɪnəl/hardened criminal /hˈɑːdənd kɹˈɪmɪnəl/Schwerverbrecher <masc>, schwerer Junge/Bursche [Ös.]
 hardened criminals	hardened criminals /hˈɑːdənd kɹˈɪmɪnəlz/Gewohnheitstäter <pl>, Hangtäter <pl>, Gewohnheitsverbrecher <pl>hardened criminals /hˈɑːdənd kɹˈɪmɪnəlz/Schwerverbrecher <pl>, schwere Jungs/Burschen
@@ -1771,7 +1771,7 @@ hardened shaft	hardened shaft /hˈɑːdənd ʃˈaft/gehärtete Welle <fem>
 hardened site	hardened site /hˈɑːdənd sˈaɪt/verbunkerte Stellung
 hardener	hardener /hˈɑːdənə/Härtemittel <neut>
 hardeners	hardeners /hˈɑːdənəz/Härtemittel <pl>
-hardening	hardening /hˈɑːdənɪŋ/Härten <neut>, Härtung <fem> [techn.]Metallurgie"case hardening by carburizing"  - Einsatzhärten, Einsatzhärtung, Härtung im Einsatzverfahren, Aufkohlungshärtenhardening /hˈɑːdənɪŋ/Härten <neut>, Aushärten <neut>, Aushärtung <fem>hardening /hˈɑːdənɪŋ/Sklerose <fem>, Verhärtung <fem>, Verkalkung <fem> [ugs.]  [med.]von Geweben/Organenhardening /hˈɑːdənɪŋ/abbindend, aushärtendhardening /hˈɑːdənɪŋ/abhärtend, verhärtend
+hardening	hardening /hˈɑːdənɪŋ/Härten <neut>, Härtung <fem> [techn.]Metallurgie"case hardening by carburizing"  - Einsatzhärten, Einsatzhärtung, Härtung im Einsatzverfahren, Aufkohlungshärtenhardening /hˈɑːdənɪŋ/Härten <neut>, Aushärten <neut>, Aushärtung <fem>hardening /hˈɑːdənɪŋ/Sklerose <fem>, Verhärtung <fem>, Verkalkung <fem> [ugs.]  [med.]von Geweben/Organenhardening /hˈɑːdənɪŋ/abbindend, aushärtendhardening /hˈɑːdənɪŋ/abhärtend, verhärtendhardening /hˈɑːdənɪŋ/erhärtend, härtendhardening /hˈɑːdənɪŋ/ertüchtigend, stählendhardening /hˈɑːdənɪŋ/härtend, stählendhardening /hˈɑːdənɪŋ/hart werdendhardening /hˈɑːdənɪŋ/sich versteifendhardening /hˈɑːdənɪŋ/erhärtendhardening /hˈɑːdənɪŋ/Erhärtung <fem>
 hardening acceleration	hardening acceleration /hˈɑːdənɪŋ ɐksˌɛləɹˈeɪʃən/Abbindebeschleunigung <fem> [constr.]Beton
 hardening furnace	hardening furnace /hˈɑːdənɪŋ fˈɜːnɪs/Härteofen <masc>Metallurgie
 hardening furnaces	hardening furnaces /hˈɑːdənɪŋ fˈɜːnɪsɪz/Härteöfen <pl>
@@ -1803,7 +1803,7 @@ harding fiddle	Harding fiddle /hˈɑːdɪŋ fˈɪdəl/Hardanger Fiedel <fem>
 hardleaved scrub	hard-leaved scrub /hˈɑːd lˈiːvd skɹˈʌb/Hartlaubgehölz <neut>, Hartlaubgebüsch <neut> [bot.]
 hardline	hard-line /hˈɑːd lˈaɪn/kompromisslos <adj>"hard-line posture"  - kompromisslose Haltung
 hardliner	hardliner /hˈɑːdlaɪnə/Hardliner <masc>, jemand, der einen harten Kurs verfolgt
-hardly	hardly /hˈɑːdli/kaum, kaum dass [selten]Einleitewort für einen Nebensatz, das eine unmittelbare Aufeinanderfolge ausdrückthardly /hˈɑːdli/kaum, fast nicht, fast gar nicht <adv>"This is hardly surprising."  - Das ist kaum verwunderlich.hardly /hˈɑːdli/kaum, gerade noch <adv>hardly /hˈɑːdli/wohl kaum, kaum <adv>wahrscheinlich nicht"She's hardly likely / rather unlikely to have the time."  - Sie wird (wohl) kaum Zeit haben.hardly /hˈɑːdli/wohl kaum, nicht gut, schlecht, schwerlich <adv> [geh.]nach üblichen Maßstäben nicht"This is hardly the (right) time."  - Das ist wohl kaum der richtige Zeitpunkt.
+hardly	hardly /hˈɑːdli/kaum, kaum dass [selten]Einleitewort für einen Nebensatz, das eine unmittelbare Aufeinanderfolge ausdrückthardly /hˈɑːdli/kaum, fast nicht, fast gar nicht <adv>"This is hardly surprising."  - Das ist kaum verwunderlich.hardly /hˈɑːdli/kaum, gerade noch <adv>hardly /hˈɑːdli/wohl kaum, kaum <adv>wahrscheinlich nicht"She's hardly likely / rather unlikely to have the time."  - Sie wird (wohl) kaum Zeit haben.hardly /hˈɑːdli/wohl kaum, nicht gut, schlecht, schwerlich <adv> [geh.]nach üblichen Maßstäben nicht
 hardly anybody	hardly anybody /hˈɑːdli ˈɛnɪbˌɒdi/
 hardly anyone	hardly anyone /hˈɑːdli ˈɛnɪwˌɒn/kaum jemand, kaum einer, fast niemand <adv>
 hardly anything	hardly anything /hˈɑːdli ˈɛnɪθˌɪŋ/kaum etwas, fast nichts, fast gar nichts <adv>"There was hardly anything left."  - Es war kaum noch etwas übrig.
@@ -1938,7 +1938,7 @@ harm to reputation	harm to reputation /hˈɑːm tə ɹˌɛpjuːtˈeɪʃən/Rufs
 harmal peganum	harmal peganum /hˈɑːməl pˈɛɡanəm/Syrische Steppenraute <fem>, Steppenraute <fem>, Syrische Raute <fem>, Harmelraute <fem>, Harmalstaude <fem> [bot.]Peganum harmala
 harmal shrub	harmal shrub /hˈɑːməl ʃɹˈʌb/Syrische Steppenraute <fem>, Steppenraute <fem>, Syrische Raute <fem>, Harmelraute <fem>, Harmalstaude <fem> [bot.]Peganum harmala
 harmattan	harmattan /hˈɑːmatən/Harmattan <masc> [meteo.]Windsystem in Nordafrika
-harmed	harmed /hˈɑːmd/gefleddertharmed /hˈɑːmd/geschadetharmed /hˈɑːmd/geschädigtharmed /hˈɑːmd/schädigteharmed /hˈɑːmd/verletzt
+harmed	harmed /hˈɑːmd/gefleddertharmed /hˈɑːmd/geschadetharmed /hˈɑːmd/geschädigtharmed /hˈɑːmd/schädigteharmed /hˈɑːmd/verletztharmed /hˈɑːmd/verletzte
 harmful	harmful /hˈɑːmfəl/schädlichfür etw., schadensstiftend [adm.] , Schadens…, Schad… <adj>"be damaging/harmful/injurious to sth."  - für etw. schädlich sein, einer Sache schaden
 harmful effect	harmful effect /hˈɑːmfəl ɪfˈɛkt/schädigende Einwirkung, schädliche Wirkung, Schadenswirkung
 harmful event	harmful event /hˈɑːmfəl ɪvˈɛnt/Schadensereignis <neut>, schädigendes Ereignis <neut> [jur.]
@@ -2147,7 +2147,7 @@ harvested grapes	harvested grapes /hˈɑːvɪstɪd ɡɹˈeɪps/Wein gelesen
 harvester	harvester /hˈɑːvɪstə/Erntehelfer <fem>, Erntehelferin <fem>, Erntearbeiter <masc>, Erntearbeiterin <fem>harvester /hˈɑːvɪstə/Erntemaschine <fem> [agr.]
 harvesters	harvesters /hˈɑːvɪstəz/Erntehelfer <pl>, Erntehelferinnen <pl>, Erntearbeiter <pl>, Erntearbeiterinnen <pl>harvesters /hˈɑːvɪstəz/Erntemaschinen <pl>
 harvesterthresher	harvester-thresher /hˈɑːvɪstə θɹˈɛʃə/Mähdrescher <masc> [agr.]"harvester-threshers"  - Mähdrescher
-harvesting	harvesting /hˈɑːvɪstɪŋ/Befischung <fem>fishharvesting /hˈɑːvɪstɪŋ/Einbringen der Ernteharvesting /hˈɑːvɪstɪŋ/Ernten <neut>, Ernte <fem> [agr.]harvesting /hˈɑːvɪstɪŋ/befischend, fangendharvesting /hˈɑːvɪstɪŋ/erntend, aberntend, lesend, einbringend
+harvesting	harvesting /hˈɑːvɪstɪŋ/Befischung <fem>fishharvesting /hˈɑːvɪstɪŋ/Einbringen der Ernteharvesting /hˈɑːvɪstɪŋ/Ernten <neut>, Ernte <fem> [agr.]harvesting /hˈɑːvɪstɪŋ/befischend, fangendharvesting /hˈɑːvɪstɪŋ/erntend, aberntend, lesend, einbringendharvesting /hˈɑːvɪstɪŋ/schlagend
 harvesting capacity	harvesting capacity /hˈɑːvɪstɪŋ kəpˈasɪti/Fangkapazität <fem> [zool.]  [econ.]
 harvesting grapes	harvesting grapes /hˈɑːvɪstɪŋ ɡɹˈeɪps/Wein lesend
 harvesting method	harvesting method /hˈɑːvɪstɪŋ mˈɛθəd/Erntemethode <fem> [agr.]
@@ -2161,7 +2161,7 @@ harzburgite	harzburgite /hˈɑːzbədʒˌaɪt/Harzburgit <masc> [min.]
 has	has /hˈaz/wurden, worden
 has a temperature	has a temperature /hɐz ɐ tˈɛmpɹɪtʃə/fiebert
 has in mind	has in mind /hɐz ɪn mˈaɪnd/hat im Auge, stellt sich vor, schwebt vor
-hash	hash /hˈaʃ/Cannabisharz <neut>, Haschisch <neut>, Hasch <neut> [ugs.]hash /hˈaʃ/Doppelkreuz-Zeichen <neut>, Rautezeichen <neut>, Raute <fem> [ugs.] , Lattenkreuz <neut> [humor.] , Gartenzaun <neut> [Süddt.]  [humor.] , Gartenhag <neut> [BW]  [Schw.]  [humor.]  [ling.]  [print]hash /hˈaʃ/Durcheinander <neut>, Kuddelmuddel <masc, neut>hash /hˈaʃ/Haschee <neut> [cook.]hash /hˈaʃ/Pfusch <masc>, Pfuscharbeit <fem>, Pfuscherei <fem>
+hash	hash /hˈaʃ/Cannabisharz <neut>, Haschisch <neut>, Hasch <neut> [ugs.]hash /hˈaʃ/Doppelkreuz-Zeichen <neut>, Rautezeichen <neut>, Raute <fem> [ugs.] , Lattenkreuz <neut> [humor.] , Gartenzaun <neut> [Süddt.]  [humor.] , Gartenhag <neut> [BW]  [Schw.]  [humor.]  [ling.]  [print]hash /hˈaʃ/Durcheinander <neut>, Kuddelmuddel <masc, neut>hash /hˈaʃ/Haschee <neut> [cook.]hash /hˈaʃ/Pfusch <masc>, Pfuscharbeit <fem>, Pfuscherei <fem>hash /hˈaʃ/Rautenzeichen <neut>, Rautensymbol <neut>hash /hˈaʃ/assoziatives Datenfeld <neut> [comp.]hash /hˈaʃ/hash /hˈaʃ/ <v>hacken [Fleisch] , zerkleinern, zerlegen <v, trans>beim Kochen
 hash browns	hash browns /hˈaʃ bɹˈaʊnz/Rösti <pl> [cook.]hash browns /hˈaʃ bɹˈaʊnz/Röstkartoffeln <pl>, Rösterdäpfel <pl> [Ös.] , Erdäpfelgröstl <neut> [Ös.] , Rösti <neut> [Schw.]  [cook.]
 hash cookie	hash cookie /hˈaʃ kˈʊki/Haschischkeks <masc>, Haschkeks <masc>
 hash key	hash key /hˈaʃ kˈiː/Doppelkreuz-Taste <fem>, Rautetaste <fem>am Telefonhash key /hˈaʃ kˈiː/# am Telefonhash key /hˈaʃ kˈiː/Rautetaste <fem>, Rautenzeichen <neut>Telefon
@@ -2260,7 +2260,7 @@ hatches	hatches /hˈatʃɪz/Lukentüren <pl>, Luken <pl>hatches /hˈatʃɪz/
 hatchet	hatchet /hˈatʃɪt/Beil <neut>Werkzeug
 hatchets	hatchets /hˈatʃɪts/Beile <pl>
 hatchetshaped	hatchet-shaped /hˈatʃɪt ʃˈeɪpt/beilförmig <adj>
-hatching	hatching /hˈatʃɪŋ/Ausbrüten <neut> [zool.]hatching /hˈatʃɪŋ/Schlüpfen <neut>, Ausschlüpfen <neut> [zool.]hatching /hˈatʃɪŋ/Schraffierung <fem>, Schraffur <fem>hatching /hˈatʃɪŋ/Schummerung <fem>hatching /hˈatʃɪŋ/ausheckend, ausbrütend, ausbaldowernd
+hatching	hatching /hˈatʃɪŋ/Ausbrüten <neut> [zool.]hatching /hˈatʃɪŋ/Schlüpfen <neut>, Ausschlüpfen <neut> [zool.]hatching /hˈatʃɪŋ/Schraffierung <fem>, Schraffur <fem>hatching /hˈatʃɪŋ/Schummerung <fem>hatching /hˈatʃɪŋ/ausheckend, ausbrütend, ausbaldowerndhatching /hˈatʃɪŋ/schlüpfend, ausschlüpfendhatching /hˈatʃɪŋ/schraffierend
 hatching an egg	hatching an egg /hˈatʃɪŋ ɐn ˈɛɡ/ein Ei ausbrütend, bebrütend
 hatching egg	hatching egg /hˈatʃɪŋ ˈɛɡ/Brutei <neut> [agr.]Geflügelhaltung
 hatching eggs	hatching eggs /hˈatʃɪŋ ˈɛɡz/Bruteier <pl>
@@ -2310,7 +2310,7 @@ haugh	haugh /hˈɔː/
 haughtily	haughtily /hˈɔːtili/hochmütig <adv>haughtily /hˈɔːtili/stolz <adv>haughtily /hˈɔːtili/ <adv>überheblich <adv>
 haughtiness	haughtiness /hˈɔːtinəs/Hoffart <fem> [obs.]haughtiness /hˈɔːtinəs/Überheblichkeit <fem>, Blasiertheit <fem>, Hochnäsigkeit <fem>, Hochmut <masc>, Versnobtheit <fem>, Aufgeblasenheit <fem>, Arroganz <fem>
 haughty	haughty /hˈɔːti/blasiert, überheblich, hochnäsig, versnobt, arrogant, aufgeblasen [ugs.] , dünkelhaft <adj> [veraltet]
-haul	haul /hˈɔːl/Beute <fem>, Diebesbeute <fem>haul /hˈɔːl/Fang <masc>, Beutezug <masc>, Fischzug <masc>haul /hˈɔːl/Lastbeförderung <fem>haul /hˈɔːl/ <v>fördern <v, trans> [min.]haul /hˈɔːl/ <v>treideln <v, trans> [naut.]  [ein Schiff]"haul a barge"  - einen Kahn treideln
+haul	haul /hˈɔːl/Beute <fem>, Diebesbeute <fem>haul /hˈɔːl/Fang <masc>, Beutezug <masc>, Fischzug <masc>haul /hˈɔːl/Lastbeförderung <fem>haul /hˈɔːl/ <v>fördern <v, trans> [min.]haul /hˈɔːl/ <v>treideln <v, trans> [naut.]  [ein Schiff]
 haul at sth	haul at sth. /hˈɔːl at ˌɛstˌiːˈeɪtʃ/an etw. ziehen, zerren <v, intr>
 haul bag	haul bag /hˈɔːl bˈaɡ/Materialsack <masc> [sport]Klettern
 haul bags	haul bags /hˈɔːl bˈaɡz/Materialsäcke <pl>
@@ -2344,7 +2344,7 @@ haulage plants	haulage plants /hˈɔːlɪdʒ plˈants/Fördereinrichtungen <pl>
 haulage service	haulage service /hˈɔːlɪdʒ sˈɜːvɪs/Transportdienst <masc>
 haulage services	haulage services /hˈɔːlɪdʒ sˈɜːvɪsɪz/Transportdienste <pl>
 haulage trade	haulage trade /hˈɔːlɪdʒ tɹˈeɪd/Transportgeschäft <neut>, Frachtgeschäft <neut>, Speditionsgeschäft <neut> [transp.]
-hauled	hauled /hˈɔːld/befördert, transportierthauled /hˈɔːld/geförderthauled /hˈɔːld/geschleppt, gezerrt, geschleifthauled /hˈɔːld/schleppte, zerrte, schleiftehauled /hˈɔːld/getreidelt
+hauled	hauled /hˈɔːld/befördert, transportierthauled /hˈɔːld/geförderthauled /hˈɔːld/geschleppt, gezerrt, geschleifthauled /hˈɔːld/schleppte, zerrte, schleiftehauled /hˈɔːld/getreidelthauled /hˈɔːld/treideltehauled /hˈɔːld/gezogen, gezerrt
 hauled along	hauled along /hˈɔːld ɐlˈɒŋ/mitgeschleppt, mitgerissen
 hauled down	hauled down /hˈɔːld dˈaʊn/eingeholt, eingezogen, niedergeholt
 hauled off	hauled off /hˈɔːld ˈɒf/abgedrehthauled off /hˈɔːld ˈɒf/abgeführthauled off /hˈɔːld ˈɒf/weggebracht, weggeführt, fortgeführt, abgeführthauled off /hˈɔːld ˈɒf/weggezerrt
@@ -2354,7 +2354,7 @@ hauler	hauler /hˈɔːlə/
 haulers	haulers /hˈɔːləz/Spediteure <pl>haulers /hˈɔːləz/Transportunternehmen <pl>, Transportunternehmer <pl>, Transportfirmen <pl>, Speditionsfirmen <pl>, Speditionen <pl>, Spediteure <pl>, Fuhrunternehmen <pl>
 haulier	haulier /hˈɔːliə/haul(i)er /hˈɔːl ˈaɪ ˈɜː/Schlepper <masc>
 hauliers	hauliers /hˈɔːliəz/Spediteure <pl>hauliers /hˈɔːliəz/Transportunternehmen <pl>, Transportunternehmer <pl>, Transportfirmen <pl>, Speditionsfirmen <pl>, Speditionen <pl>, Spediteure <pl>, Fuhrunternehmen <pl>
-hauling	hauling /hˈɔːlɪŋ/Beförderung <fem>, Transport <masc> [transp.]von etw.hauling /hˈɔːlɪŋ/befördernd, transportierendhauling /hˈɔːlɪŋ/förderndhauling /hˈɔːlɪŋ/schleppend, zerrend, schleifendhauling /hˈɔːlɪŋ/treidelnd
+hauling	hauling /hˈɔːlɪŋ/Beförderung <fem>, Transport <masc> [transp.]von etw.hauling /hˈɔːlɪŋ/befördernd, transportierendhauling /hˈɔːlɪŋ/förderndhauling /hˈɔːlɪŋ/schleppend, zerrend, schleifendhauling /hˈɔːlɪŋ/treidelndhauling /hˈɔːlɪŋ/ziehend, zerrend
 hauling along	hauling along /hˈɔːlɪŋ ɐlˈɒŋ/mitschleppend, mitreißend
 hauling down	hauling down /hˈɔːlɪŋ dˈaʊn/einholend, einziehend, niederholend
 hauling engine	hauling engine /hˈɔːlɪŋ ˈɛndʒɪn/Fördermaschine <fem>hauling engine /hˈɔːlɪŋ ˈɛndʒɪn/Förderhaspel <masc> [min.]
@@ -2383,14 +2383,14 @@ haunches of venison	haunches of venison /hˈɔːntʃɪz ɒv vˈɛnɪsən/Rehkeu
 haunt	haunt /hˈɔːnt/Lieblingsplatz <masc>haunt /hˈɔːnt/ <v>einen Ort ständig aufsuchen, heimsuchen <v, trans> [humor.]haunt /hˈɔːnt/ <v>spuken, umgehen, herumspuken <v, intr>Gespenst
 haunt sb	haunt sb. /hˈɔːnt ˌɛsbˈiː/jdn. heimsuchen, plagen <v, trans>"haunt sb.'s dreams"  - in jds. Träumen herumgeisternhaunt sb. /hˈɔːnt ˌɛsbˈiː/jdn. verfolgen <v, trans>damit immer wieder konfrontiert werden
 haunt sth	haunt sth. /hˈɔːnt ˌɛstˌiːˈeɪtʃ/etw. häufig besuchen, in etw. häufig verkehren <v>
-haunted	haunted /hˈɔːntɪd/einen Ort ständig aufgesucht, geheimsuchthaunted /hˈɔːntɪd/häufig besucht, häufig verkehrthaunted /hˈɔːntɪd/heimgesucht, geplagt"be haunted by sb./sth."  - von jdm./etw. heimgesucht werdenhaunted /hˈɔːntɪd/gespukt, umgegangen, herumgespukthaunted /hˈɔːntɪd/verfolgt
+haunted	haunted /hˈɔːntɪd/einen Ort ständig aufgesucht, geheimsuchthaunted /hˈɔːntɪd/häufig besucht, häufig verkehrthaunted /hˈɔːntɪd/heimgesucht, geplagt"be haunted by sb./sth."  - von jdm./etw. heimgesucht werdenhaunted /hˈɔːntɪd/gespukt, umgegangen, herumgespukthaunted /hˈɔːntɪd/verfolgthaunted /hˈɔːntɪd/verfolgte
 haunted castle	haunted castle /hˈɔːntɪd kˈasəl/Spukschloss <neut>
 haunted castles	haunted castles /hˈɔːntɪd kˈasəlz/Spukschlösser <pl>
 haunted house	haunted house /hˈɔːntɪd hˈaʊs/Spukhaus <neut>, Geisterhaus <neut>
 haunted houses	haunted houses /hˈɔːntɪd hˈaʊzɪz/Spukhäuser <pl>, Geisterhäuser <pl>
 haunter	haunter /hˈɔːntə/Verfolger <masc>
 haunters	haunters /hˈɔːntəz/Verfolger <pl>
-haunting	haunting /hˈɔːntɪŋ/einen Ort ständig aufsuchend, heimsuchendhaunting /hˈɔːntɪŋ/häufig besuchend, häufig verkehrendhaunting /hˈɔːntɪŋ/eindrucksvoll, tief bewegend, unvergesslich <adj>haunting /hˈɔːntɪŋ/heimsuchend, plagendhaunting /hˈɔːntɪŋ/spukend, umgehend, herumspukend
+haunting	haunting /hˈɔːntɪŋ/einen Ort ständig aufsuchend, heimsuchendhaunting /hˈɔːntɪŋ/häufig besuchend, häufig verkehrendhaunting /hˈɔːntɪŋ/eindrucksvoll, tief bewegend, unvergesslich <adj>haunting /hˈɔːntɪŋ/heimsuchend, plagendhaunting /hˈɔːntɪŋ/spukend, umgehend, herumspukendhaunting /hˈɔːntɪŋ/verfolgendhaunting /hˈɔːntɪŋ/ <adj>ergreifend <adj>
 hauntingly	hauntingly /hˈɔːntɪŋli/quälend <adv>
 haunts	haunts /hˈɔːnts/Lieblingsplätze <pl>haunts /hˈɔːnts/verfolgt
 hausa	Hausa /hˈɔːsə/Hausa <pl>, Haussa <pl>, Hausa Ajami <pl>, Hausa Fulani <pl>, Hausawa <pl>, Adarawa Hausa <pl>, Arawa <pl>, Arewa <pl>, Tazarawa <pl>, Kurfei <pl>, Maguzawa <pl>, Soudie <pl> [soc.]
@@ -2889,7 +2889,7 @@ hdg	heading /hˈɛdɪŋ/ (hdg. /ˌeɪtʃdˌiːdʒˈiː/)Steuerkurs <masc>, gest
 hdi	Human Development Index /hjˈuːmən dɪvˈɛləpmənt ˈɪndɛks/ (HDI /ˌeɪtʃdˌiːˈaɪ/)Index der menschlichen Entwicklung
 hdmi	High-Definition Multimedia Interface /hˈaɪ dˌɛfɪnˈɪʃən mˌʌltɪmˈiːdiːəɹ ˈɪntəfˌeɪs/ (HDMI /ˌeɪtʃdˌiːˌɛmˈaɪ/)Hochwertige Multimedia-Schnittstelle <fem>, High Definition Multimedia InterfaceHDMI,  /ˌeɪtʃdˌiːˌɛmˈaɪ/
 hdr technology	HDR technology /ˌeɪtʃdˌiːˈɑː tɛknˈɒlədʒi/Erdwärme-Mining <neut>, Hot-Dry-Rock-Technik <fem>
-he	His (Her) Eminence /hɪz hɜːɹ ˈɛmɪnəns/ (HE /hˈiː/)Seine (Ihre) EminenzHis Excellency /hɪz ˈɛksələnsi/ (H.E. /ˈeɪtʃ ˈiː/)Seine Exzellenzmännlicher AnredetitelHer Excellency /hɜːɹ ˈɛksələnsi/ (H.E. /ˈeɪtʃ ˈiː/)Ihre Exzellenzweiblicher Anredetitelhigh explosive /hˈaɪ ɛksplˈəʊsɪv/ (HE /hˈiː/)hochexplosiver Sprengstoffhe /hˈiː/er <pron, pers>seiner; ihm; ihn"he's"  - er ist
+he	His (Her) Eminence /hɪz hɜːɹ ˈɛmɪnəns/ (HE /hˈiː/)Seine (Ihre) EminenzHis Excellency /hɪz ˈɛksələnsi/ (H.E. /ˈeɪtʃ ˈiː/)Seine Exzellenzmännlicher AnredetitelHer Excellency /hɜːɹ ˈɛksələnsi/ (H.E. /ˈeɪtʃ ˈiː/)Ihre Exzellenzweiblicher Anredetitelhigh explosive /hˈaɪ ɛksplˈəʊsɪv/ (HE /hˈiː/)hochexplosiver Sprengstoffhe /hˈiː/er <pron, pers>seiner; ihm; ihnhighly explosive /hˈaɪli ɛksplˈəʊsɪv/ (HE /hˈiː/)hochexplosiv <adj>
 he denies himself	he denies himself /hiː dɪnˈaɪz hɪmsˈɛlf/er verkneift sich
 he goat	he goat /hiː ɡˈəʊt/Ziegenbock <masc> [zool.]
 he goats	he goats /hiː ɡˈəʊts/Ziegenböcke <pl>
@@ -2913,7 +2913,7 @@ he was flabbergasted	He was flabbergasted. /hiː wɒz flˈabəɡˌastɪd/Er hat
 he was openmouthed	He was open-mouthed. /hiː wɒz ˈəʊpən mˈaʊðd/Er sperrte Mund und Nase auf.
 he was wideeyed	He was wide-eyed. /hiː wɒz wˈaɪd ˈaɪd/Er machte große Augen.
 he who	he who /hiː hˈuː/derjenige, welcher
-head	head /hˈɛd/Ähre <fem>Grashead /hˈɛd/Bierschaum <masc> [cook.]head /hˈɛd/Fallhöhe <fem>, Höhe <fem>einer Flüssigkeit über einem Niveauhead /hˈɛd/Fuß <masc> [techn.]Ventilhead /hˈɛd/Kap <neut>, Landspitze <fem>, Vorgebirge <neut> [veraltet]  [geogr.]
+head	head /hˈɛd/Ähre <fem>Grashead /hˈɛd/Bierschaum <masc> [cook.]head /hˈɛd/Fallhöhe <fem>, Höhe <fem>einer Flüssigkeit über einem Niveauhead /hˈɛd/Fuß <masc> [techn.]Ventilhead /hˈɛd/Kap <neut>, Landspitze <fem>, Vorgebirge <neut> [veraltet]  [geogr.]head /hˈɛd/Kesselboden <masc>head /hˈɛd/Kopf <masc>, Haupt <neut> [poet.]head /hˈɛd/Kopf <masc>, Staude <fem> [Dt.] , Häuptel <masc> [Bayr.]  [Ös.]  [bot.]  [agr.]einer Gemüsepflanzehead /hˈɛd/Leiter <masc>, Oberhaupt <neut> [adm.]von etw.head /hˈɛd/Ober…, Haupt…, Spitzen…head /hˈɛd/Obmann <masc>, Obfrau <fem>, Obmännin <fem>head /hˈɛd/Spitze <fem>, Gipfel <masc>, oberes Ende, oberstes Teilhead /hˈɛd/Trommelfell <neut> [mus.]head /hˈɛd/ <v>sich bewegen <v, refl>, fahren <v, intr>in Richtunghead /hˈɛd/ <v>köpfen <v, trans> [sport]head /hˈɛd/Vorsteher <masc>, Vorsteherin <fem>head /hˈɛd/Kuppe <fem>Morphologiehead /hˈɛd/Mündung <fem>einer Quelle
 head adjusting race	head adjusting race /hˈɛd ɐdʒˈʌstɪŋ ɹˈeɪs/Kugellaufring <masc> [techn.]"head adjusting races"  - Kugellaufringe
 head angle	head angle /hˈɛd ˈaŋɡəl/Steuerwinkel <masc>
 head arm	head arm /hˈɛd ˈɑːm/Zugriffsarm <masc> [comp.]in einem Festplattenlaufwerk
@@ -3061,7 +3061,7 @@ headdown display	head-down display /hˈɛd dˌaʊn dɪsplˈeɪ/tiefliegende Sic
 headdown position	head-down position /hˈɛd dˌaʊn pəzˈɪʃən/Kopftieflagerung <fem>, Kopftieflage <fem>, Kopf-Oberkörper-Tieflage <fem>, Beckenhochlagerung <fem>, Beckenhochlage <fem>, Trendelenburg'sche Lagerung <fem> [med.]
 headdown tilt	head-down tilt /hˈɛd dˌaʊn tˈɪlt/Kopftieflagerung <fem>, Kopftieflage <fem>, Kopf-Oberkörper-Tieflage <fem>, Beckenhochlagerung <fem>, Beckenhochlage <fem>, Trendelenburg'sche Lagerung <fem> [med.]
 headdress	headdress /hˈɛddɹɛs/Haartracht <fem>, Kopfschmuck <masc>, Kopfputz <masc> [veraltet]headdress /hˈɛddɹɛs/Warbonnet <fem>, Federhaube der Indianerheaddress /hˈɛddɹɛs/Kopfbedeckung <fem> [textil.]
-headed	headed /hˈɛdɪd/angeführt, an der Spitze gegangen"The procession was led / headed by the bishop."  - Die Prozession wurde vom Bischof angeführt.headed /hˈɛdɪd/sich bewegt, gefahrenheaded /hˈɛdɪd/geköpftheaded /hˈɛdɪd/geleitet, der Leiter gewesen, die Leitung innegehabt, angeführtheaded /hˈɛdɪd/übertitelt"The book's chapters are headed by famous literary quotations."  - Die Kapitel des Buches sind mit berühmten Literaturzitaten übertitelt.
+headed	headed /hˈɛdɪd/angeführt, an der Spitze gegangen"The procession was led / headed by the bishop."  - Die Prozession wurde vom Bischof angeführt.headed /hˈɛdɪd/sich bewegt, gefahrenheaded /hˈɛdɪd/geköpftheaded /hˈɛdɪd/geleitet, der Leiter gewesen, die Leitung innegehabt, angeführtheaded /hˈɛdɪd/übertiteltheaded /hˈɛdɪd/vorgestanden, an der Spitze gestanden, die Leitung innegehabt
 headed back	headed back /hˈɛdɪd bˈak/zurückgekehrt
 headed by sb	headed by sb. /hˈɛdɪd baɪ ˌɛsbˈiː/unter der Leitung von jdm.
 headed chance	headed chance /hˈɛdɪd tʃˈans/Kopfballchance <fem>
@@ -3073,7 +3073,7 @@ headed home	headed home /hˈɛdɪd hˈəʊm/eingeköpft, eingeköpfelt
 headed in	headed in /hˈɛdɪd ˈɪn/eingeköpft, eingeköpfelt
 headed off	headed off /hˈɛdɪd ˈɒf/abgefangen, abgewendet
 headed up	headed up /hˈɛdɪd ˈʌp/geleitet, der Leiter gewesen, die Leitung innegehabt, angeführt
-header	header /hˈɛdə/Binderstein <masc>, Kopfstein <masc>im Mauerwerkheader /hˈɛdə/Dateianfangskennsatz <masc>, Dateianfangsetikett <neut>, Dateietikett <neut>, Dateivorsatz <masc> [comp.]header /hˈɛdə/Dateikopf <masc> [comp.]header /hˈɛdə/Kennsatz <masc>header /hˈɛdə/Kopfball <masc>, Kopfstoß <masc> [sport]
+header	header /hˈɛdə/Binderstein <masc>, Kopfstein <masc>im Mauerwerkheader /hˈɛdə/Dateianfangskennsatz <masc>, Dateianfangsetikett <neut>, Dateietikett <neut>, Dateivorsatz <masc> [comp.]header /hˈɛdə/Dateikopf <masc> [comp.]header /hˈɛdə/Kennsatz <masc>header /hˈɛdə/Kopfball <masc>, Kopfstoß <masc> [sport]header /hˈɛdə/Kopfstück <neut>, Scheinbinder <masc> [constr.]Mauerarbeitenheader /hˈɛdə/Sammler <masc>Kesselbauheader /hˈɛdə/Schneidwerk <neut> [agr.]Mähdrescherheader /hˈɛdə/Sockel <masc> [electr.]Relais; Transistorheader /hˈɛdə/Stiftleiste <fem> [techn.]header /hˈɛdə/Verteilerkopf <masc>, Verteiler <masc>, Sammler <masc> [techn.]Gießereiheader /hˈɛdə/Kopfleiste <fem> [comp.]header /hˈɛdə/Kopfdaten <pl>, Kopf <masc> [comp.]
 header bar	header bar /hˈɛdə bˈɑː/Kopfleiste <fem> [comp.]
 header bond	header bond /hˈɛdə bˈɒnd/Binderverband <masc> [constr.]
 header box	header box /hˈɛdə bˈɒks/Sammlerkasten <masc> [mach.]Wandvorbaukasten
@@ -3092,7 +3092,7 @@ header stubs	header stubs /hˈɛdə stˈʌbz/Sammlernippel <pl>, Sammlerstutzen
 header type boiler	header type boiler /hˈɛdə tˈaɪp bˈɔɪlə/Gliederkessel <masc> [mach.]
 header wall box	header wall box /hˈɛdə wˈɔːl bˈɒks/Sammlerkasten <masc> [mach.]Wandvorbaukasten"header wall boxes"  - Sammlerkästen
 header words	header words /hˈɛdə wˈɜːdz/Kopf der Titelaufnahme
-headers	headers /hˈɛdəz/Dateiköpfe <pl>headers /hˈɛdəz/Kopfbälle <pl>, Kopfstöße <pl>headers /hˈɛdəz/Sammler <pl>headers /hˈɛdəz/Schneidwerke <pl>headers /hˈɛdəz/Stiftleisten <pl>
+headers	headers /hˈɛdəz/Dateiköpfe <pl>headers /hˈɛdəz/Kopfbälle <pl>, Kopfstöße <pl>headers /hˈɛdəz/Sammler <pl>headers /hˈɛdəz/Schneidwerke <pl>headers /hˈɛdəz/Stiftleisten <pl>headers /hˈɛdəz/Verteilerköpfe <pl>, Verteiler <pl>, Sammler <pl>
 headfirst	headfirst /hɛdfˈɜːst/kopfüber, Kopf voran, koppheister <adv> [Norddt.]
 headfirst dive	headfirst dive /hɛdfˈɜːst dˈaɪv/Hechtsprung <masc>, Kopfsprung <masc>, Köpper <masc> [ugs.] , Köpfler <masc> [ugs.]  [sport]
 headfirst plunge	headfirst plunge /hɛdfˈɜːst plˈʌndʒ/Hechtsprung <masc>, Kopfsprung <masc>, Köpper <masc> [ugs.] , Köpfler <masc> [ugs.]  [sport]
@@ -3108,7 +3108,7 @@ headhunters	headhunters /hˈɛdhʌntəz/Kopfjäger <pl>headhunters /hˈɛdh�
 headhunting	headhunting /hˈɛdhʌntɪŋ/abwerbend
 headily	headily /hˈɛdili/voreilig <adv>
 headiness	headiness /hˈɛdinəs/Starrsinn <masc>
-heading	heading /hˈɛdɪŋ/Ansetzungsform <fem>heading /hˈɛdɪŋ/Bugrichtung <fem>heading /hˈɛdɪŋ/Kappen der Krone, Kronenkappung <fem> [agr.]bei Bäumenheading /hˈɛdɪŋ/Köpfen <neut> [sport]heading /hˈɛdɪŋ/Kopfballspiel <neut> [sport]
+heading	heading /hˈɛdɪŋ/Ansetzungsform <fem>heading /hˈɛdɪŋ/Bugrichtung <fem>heading /hˈɛdɪŋ/Kappen der Krone, Kronenkappung <fem> [agr.]bei Bäumenheading /hˈɛdɪŋ/Köpfen <neut> [sport]heading /hˈɛdɪŋ/Kopfballspiel <neut> [sport]heading /hˈɛdɪŋ/Kopfanstauchen <neut>heading /hˈɛdɪŋ/ (hdg. /ˌeɪtʃdˌiːdʒˈiː/)Steuerkurs <masc>, gesteuerter Kurs <masc>, Kompasskurs <masc> [aviat.]  [naut.]heading /hˈɛdɪŋ/Stichwort <neut>heading /hˈɛdɪŋ/Strecke <fem> [min.]heading /hˈɛdɪŋ/Überschrift <fem>, Titel <masc>, Kopf <masc> [print]einer Rubrikheading /hˈɛdɪŋ/anführend, an der Spitze gehendheading /hˈɛdɪŋ/sich bewegend, fahrendheading /hˈɛdɪŋ/köpfendheading /hˈɛdɪŋ/leitend, der Leiter seiend, die Leitung innehabend, anführendheading /hˈɛdɪŋ/übertitelndheading /hˈɛdɪŋ/vorstehend, an der Spitze stehend, die Leitung innehabend
 heading back	heading back /hˈɛdɪŋ bˈak/zurückkehrend
 heading bond	heading bond /hˈɛdɪŋ bˈɒnd/Binderverband <masc> [constr.]heading bond /hˈɛdɪŋ bˈɒnd/Streckerverband <masc> [constr.]
 heading cabbage	heading cabbage /hˈɛdɪŋ kˈabɪdʒ/Kopfkohl <masc>Brassica oleracea convar. capitata L.
@@ -3242,7 +3242,7 @@ headwater	headwater /hˈɛdwɔːtə/Oberwasser <neut>Gewässerabschnitt oberha
 headwater stream	headwater stream /hˈɛdwɔːtə stɹˈiːm/Quellfluss <masc> [geogr.]
 headwater streams	headwater streams /hˈɛdwɔːtə stɹˈiːmz/Quellflüsse <pl>
 headwaters	headwaters /hˈɛdwɔːtəz/Oberläufer <masc>headwaters /hˈɛdwɔːtəz/Oberlauf <masc> [geogr.]eines Flussesheadwaters /hˈɛdwɔːtəz/Oberläufe <pl>headwaters /hˈɛdwɔːtəz/Quellflüsse <pl>headwaters /hˈɛdwɔːtəz/Quellflüsse <pl>, Oberlauf <masc>eines Flusses
-headway	headway /hˈɛdweɪ/Durchgangshöhe <fem>Fußgänger, Durchfahrtshöhe <fem> [auto]headway /hˈɛdweɪ/Fortschritt <masc>headway /hˈɛdweɪ/Taktintervall <neut>, Takt <masc>, Intervall <neut>, Verkehrstakt <masc> [transp.]öffentliche Verkehrsmittel"The bus operates on a ten-minute headway from each station."  - Der Bus verkehrt im 10-Minuten-Takt zwischen den Haltestellen.headway /hˈɛdweɪ/Vorwärtskommen <neut> [transp.]"make little headway"  - nur langsam vorwärtskommenheadway /hˈɛdweɪ/Zugfolgeabstand <masc>, Zugsfolgeabstand <masc> [Ös.] , Zugsfolge <fem>, Zugfolge <fem>Bahn
+headway	headway /hˈɛdweɪ/Durchgangshöhe <fem>Fußgänger, Durchfahrtshöhe <fem> [auto]headway /hˈɛdweɪ/Fortschritt <masc>headway /hˈɛdweɪ/Taktintervall <neut>, Takt <masc>, Intervall <neut>, Verkehrstakt <masc> [transp.]öffentliche Verkehrsmittel"The bus operates on a ten-minute headway from each station."  - Der Bus verkehrt im 10-Minuten-Takt zwischen den Haltestellen.headway /hˈɛdweɪ/Vorwärtskommen <neut> [transp.]"make little headway"  - nur langsam vorwärtskommenheadway /hˈɛdweɪ/Zugfolgeabstand <masc>, Zugsfolgeabstand <masc> [Ös.] , Zugsfolge <fem>, Zugfolge <fem>Bahnheadway /hˈɛdweɪ/lichtes Maß <neut>, Lichtmaß <neut>, lichte Höhe <fem>, Bauhöhe <fem>, Lichte <fem> [constr.]  [techn.]headway /hˈɛdweɪ/streichender Stollen, Vortriebsstrecke [min.]
 headway between vehicles	headway between vehicles /hˈɛdweɪ bɪtwˌiːn vˈiəkəlz/Fahrzeugabstand <masc> [auto]
 headways	headways /hˈɛdweɪz/Taktintervalle <pl>, Takte <pl>, Intervalle <pl>
 headwear	headwear /hˈɛdweə/Kopfbedeckung <fem>
@@ -3557,7 +3557,7 @@ heartfelt	heartfelt /hˈɑːtfɛlt/innig [mus.]Vortragsbezeichnungheartfelt 
 heartfelt groan	heartfelt groan /hˈɑːtfɛlt ɡɹˈəʊn/Stoßseufzer <masc>
 heartfelt groans	heartfelt groans /hˈɑːtfɛlt ɡɹˈəʊnz/Stoßseufzer <pl>
 heartfelt relief	heartfelt relief /hˈɑːtfɛlt ɹɪlˈiːf/tiefe Erleichterung
-hearth	hearth /hˈɑːθ/Feuerstätte <fem>, Feuerstelle <fem>, Feuerraum <masc>, Feuerungsanlage <fem>, Feuerung <fem>in Gebäudenhearth /hˈɑːθ/Gestell <neut>, oberer Teil <masc> [techn.]eines Hochofenshearth /hˈɑːθ/Herdsohle <fem>, Herd <masc> [techn.]eines Brennofenshearth /hˈɑːθ/Kaminbodenplatte <fem>, Kaminplatte <fem>, Kaminsohle <fem> [constr.]"She swept the ashes from the hearth."  - Sie kehrte die Asche von der Kaminplatte.hearth /hˈɑːθ/Schmelzraum <masc>, Herd <masc> [techn.]eines Schmelzofens
+hearth	hearth /hˈɑːθ/Feuerstätte <fem>, Feuerstelle <fem>, Feuerraum <masc>, Feuerungsanlage <fem>, Feuerung <fem>in Gebäudenhearth /hˈɑːθ/Gestell <neut>, oberer Teil <masc> [techn.]eines Hochofenshearth /hˈɑːθ/Herdsohle <fem>, Herd <masc> [techn.]eines Brennofenshearth /hˈɑːθ/Kaminbodenplatte <fem>, Kaminplatte <fem>, Kaminsohle <fem> [constr.]"She swept the ashes from the hearth."  - Sie kehrte die Asche von der Kaminplatte.hearth /hˈɑːθ/Schmelzraum <masc>, Herd <masc> [techn.]eines Schmelzofenshearth /hˈɑːθ/Schmiedeesse <fem>, Esse <fem> [techn.]Schmiede
 hearth accretion	hearth accretion /hˈɑːθ ɐkɹˈɛʃən/Herdansatz <masc> [techn.]Metallurgie
 hearth and home	hearth and home /hˈɑːθ and hˈəʊm/heimischer Herd <masc>, häuslicher Herd <masc>, trautes Heim <neut> [geh.]literary"hearth and home show"  - Haushaltsmesse
 hearth area	hearth area /hˈɑːθ ˈeəɹiə/Herdfläche <fem> [techn.]Metallurgie
@@ -3617,7 +3617,7 @@ heartthrobs	heartthrobs /hˈɑːtθɹɒbz/Herzschläge <pl>
 heartwarming	heartwarming /hˈɑːtwɔːmɪŋ/herzerwärmend <adj>, herzerfreuend <adj>heart-warming /hˈɑːt wˈɔːmɪŋ/ <adj>herzerwärmend <adj>, herzerfreuend <adj>"heart-warming"  - rührendheartwarming /hˈɑːtwɔːmɪŋ/rührend <adj>
 heartwood	heartwood /hˈɑːtwʊd/Kernholz <neut>
 hearty	hearty /hˈɑːti/herzlich <adj>hearty /hˈɑːti/nahrhaft, herzhaft, reichhaltig, deftig, währschaft <adj> [Schw.]  [cook.]
-heat	heat /hˈiːt/Brunst <fem>, Brunft <fem>, Brunstzeit <fem>, Brunftzeit <fem>, Paarungszeit <fem> [zool.]heat /hˈiːt/Hitze <fem>"swelter in the heat"  - in der Hitze schmorenhigh explosive anti-tank warhead /hˈaɪ ɛksplˈəʊsɪv ˈanti tˈaŋk wˈɔːhɛd/ (HEAT /hˈiːt/)Hohlladungsgeschoss zur Panzerabwehrheat /hˈiːt/Lauf <masc>, Rennen <neut>, Durchgang <masc> [sport]heat /hˈiːt/Schmelzgut <neut>, Schmelze <fem>, Hitze <fem>, Charge <fem>Flüssigmetall im Ofen
+heat	heat /hˈiːt/Brunst <fem>, Brunft <fem>, Brunstzeit <fem>, Brunftzeit <fem>, Paarungszeit <fem> [zool.]heat /hˈiːt/Hitze <fem>"swelter in the heat"  - in der Hitze schmorenhigh explosive anti-tank warhead /hˈaɪ ɛksplˈəʊsɪv ˈanti tˈaŋk wˈɔːhɛd/ (HEAT /hˈiːt/)Hohlladungsgeschoss zur Panzerabwehrheat /hˈiːt/Lauf <masc>, Rennen <neut>, Durchgang <masc> [sport]heat /hˈiːt/Schmelzgut <neut>, Schmelze <fem>, Hitze <fem>, Charge <fem>Flüssigmetall im Ofenheat /hˈiːt/Wärme <fem> [techn.]  [phys.]heat /hˈiːt/Wärme…heat /hˈiːt/ <v>erhitzen <v, trans>heat /hˈiːt/ <v>heizen, beheizen <v, trans>
 heat baffle	heat baffle /hˈiːt bˈafəl/Hitzeschirm <masc>
 heat balance	heat balance /hˈiːt bˈaləns/Wärmebilanz <fem>heat balance /hˈiːt bˈaləns/Wärmehaushalt <masc>
 heat blowout	heat blow-out /hˈiːt blˈəʊ ˈaʊt/Platzen durch Überhitzung
@@ -3811,7 +3811,7 @@ heathland	heathland /hˈiːθlənd/Heideland <neut>, Heide <fem> [geogr.]
 heathlike	heath-like /hˈiːθ lˈaɪk/heidekrautartig, heidekrautähnlich <adj> [bot.]
 heaths	heaths /hˈiːθs/Heidekräuter <pl>, Heiden <pl>, Erikas <pl>Erica
 heathspotted orchid	heath-spotted orchid /hˈiːθ spˈɒtɪd ˈɔːkɪd/geflecktes Knabenkraut <neut>Dactylorhiza maculata
-heating	heating /hˈiːtɪŋ/Anwärmung <fem>heating /hˈiːtɪŋ/Ausheizen <neut> [techn.]mittels Gasflammeheating /hˈiːtɪŋ/Erwärmung <fem>, Heizung <fem>, Aufheizung <fem>heating /hˈiːtɪŋ/Heizen <neut>process"heating with wood"  - Heizen mit Holzheating /hˈiːtɪŋ/Heizung <fem>no indefinite article, no plural"wood-fuelled heating"  - Holzheizung
+heating	heating /hˈiːtɪŋ/Anwärmung <fem>heating /hˈiːtɪŋ/Ausheizen <neut> [techn.]mittels Gasflammeheating /hˈiːtɪŋ/Erwärmung <fem>, Heizung <fem>, Aufheizung <fem>heating /hˈiːtɪŋ/Heizen <neut>process"heating with wood"  - Heizen mit Holzheating /hˈiːtɪŋ/Heizung <fem>no indefinite article, no pluralheating /hˈiːtɪŋ/Heizungen <pl>heating /hˈiːtɪŋ/erhitzendheating /hˈiːtɪŋ/heizend, beheizendheating /hˈiːtɪŋ/wärmend, aufwärmendheating /hˈiːtɪŋ/Beheizung <fem>
 heating appliance	heating appliance /hˈiːtɪŋ ɐplˈaɪəns/Heizgerät <neut>
 heating appliances	heating appliances /hˈiːtɪŋ ɐplˈaɪənsɪz/Heizgeräte <pl>
 heating block	heating block /hˈiːtɪŋ blˈɒk/Heizblock <masc>
@@ -3940,11 +3940,11 @@ heavily overcast	heavily overcast /hˈɛvili ˌəʊvəkˈast/stark bewölkt, di
 heavily populated	heavily populated /hˈɛvili pˈɒpjʊlˌeɪtɪd/volkreich <adj>
 heavily trafficked route	heavily trafficked route /hˈɛvili tɹˈafɪkt ɹˈuːt/stark belegte Strecke, stark belastete Strecke, wichtige Abfuhrstrecke [Dt.]
 heaviness	heaviness /hˈɛvinəs/Schwere <fem>heaviness /hˈɛvinəs/Schwerfälligkeit <fem>
-heaving	heaving /hˈiːvɪŋ/Pendelschlag <masc>, Pendelschwingung <fem>, Pendelbewegung <fem>Uhrheaving /hˈiːvɪŋ/Tauchen <neut> [naut.]Schiffsbewegung auf- und abwärts parallel zur Hochachseheaving /hˈiːvɪŋ/hebend, hochhebend, wuchtend, hievendheaving /hˈiːvɪŋ/schwankend, stampfendheaving /hˈiːvɪŋ/werfend, schleudernd, schmeißend
+heaving	heaving /hˈiːvɪŋ/Pendelschlag <masc>, Pendelschwingung <fem>, Pendelbewegung <fem>Uhrheaving /hˈiːvɪŋ/Tauchen <neut> [naut.]Schiffsbewegung auf- und abwärts parallel zur Hochachseheaving /hˈiːvɪŋ/hebend, hochhebend, wuchtend, hievendheaving /hˈiːvɪŋ/schwankend, stampfendheaving /hˈiːvɪŋ/werfend, schleudernd, schmeißendheaving /hˈiːvɪŋ/rappelvoll [ugs.]mit jdm./etw.heaving /hˈiːvɪŋ/rammelvoll [ugs.] , überfüllt <adj>, brechend vollheaving /hˈiːvɪŋ/Hebung <fem>by frost
 heaving to	heaving to /hˈiːvɪŋ tuː/beidrehend
 heaviside layer	Heaviside layer /hˈɛvɪsˌaɪd lˈeɪə/E-Schicht <fem>, Heaviside-Schicht <fem> [geogr.]  [phys.]
 heavisides dolphin	Heaviside's dolphin /hˈɛvɪsˌaɪd ˈɛs dˈɒlfɪn/Heaviside-Delfin <masc>, Südafrikanischer Delfin <masc> [zool.]Cephalorhynchus heavisidii
-heavy	heavy /hˈɛvi/heavy /hˈɛvi/Figur im Buch/Film/auf der Bühne"The actor played the heavy in film after film."  - Der Schauspieler war im Film auf Bösewichte abonniert.heavy /hˈɛvi/einflussreiche Persönlichkeit/potentes Unternehmen"a business heavy"  - ein Schwergewicht aus der Wirtschaftheavy /hˈɛvi/dicht, dick, schwer, kompakt, intensiv <adj>dense, thick, compact, intense"heavy fog/smoke"  - dichter Nebel/Rauchheavy /hˈɛvi/heftig, stark, schwer, massiv <adj>strong, forceful"a heavy blow to the head"  - ein heftiger Schlag auf den Kopf
+heavy	heavy /hˈɛvi/heavy /hˈɛvi/Figur im Buch/Film/auf der Bühne"The actor played the heavy in film after film."  - Der Schauspieler war im Film auf Bösewichte abonniert.heavy /hˈɛvi/einflussreiche Persönlichkeit/potentes Unternehmen"a business heavy"  - ein Schwergewicht aus der Wirtschaftheavy /hˈɛvi/dicht, dick, schwer, kompakt, intensiv <adj>dense, thick, compact, intense"heavy fog/smoke"  - dichter Nebel/Rauchheavy /hˈɛvi/heftig, stark, schwer, massiv <adj>strong, forcefulheavy /hˈɛvi/hoch <adj>auf einer Werteskalaheavy /hˈɛvi/schwer, von hohem Gewicht <adj>heavy /hˈɛvi/schwer <adj>belastend, strapazierendheavy /hˈɛvi/schwer <adj> [cook.]schwer verdaulichheavy /hˈɛvi/schwer, wuchtig <adj> [cook.]Weingeschmackheavy /hˈɛvi/schwergewichtig <adj>
 heavy air	heavy air /hˈɛvi ˈeə/dicke Luft
 heavy artillery	heavy artillery /hˈɛvi ɑːtˈɪləɹi/schwere Artillerie
 heavy as lead	heavy as lead /hˈɛvi az lˈiːd/bleiern, bleischwer <adj>
@@ -4091,7 +4091,7 @@ heddle	heddle /hˈɛdəl/ <v>Kettfäden einziehen <v, trans> [textil.]
 hedeby	Hedeby /hˈɛdɛbi/Haithabu [geogr.]  [hist.]
 hedenbergite	hedenbergite /hˈɛdənbədʒˌaɪt/Hedenbergit <masc> [min.]
 hedg against inflation	hedg against inflation /hˈɛdʒ ɐɡˈɛnst ɪnflˈeɪʃən/Inflationssicherung <fem> [fin.]Börse
-hedge	hedge /hˈɛdʒ/Absicherungsmaßnahme <fem>, Absicherung <fem> [fin.]gegen Finanzrisikenhedge /hˈɛdʒ/ <v>ein Deckungsgeschäft abschließen, decken, absichern <v, trans> [fin.]Börsehedge /hˈɛdʒ/Hecke <fem> [agr.]"hedge of thorns"  - Dornenheckehedge /hˈɛdʒ/Kurssicherung <fem> [fin.]Börse"hedge agaist balance sheet positions"  - Kurssicherung gegen Währungsumrechnungspositionenhedge /hˈɛdʒ/ <v>
+hedge	hedge /hˈɛdʒ/Absicherungsmaßnahme <fem>, Absicherung <fem> [fin.]gegen Finanzrisikenhedge /hˈɛdʒ/ <v>ein Deckungsgeschäft abschließen, decken, absichern <v, trans> [fin.]Börsehedge /hˈɛdʒ/Hecke <fem> [agr.]"hedge of thorns"  - Dornenheckehedge /hˈɛdʒ/Kurssicherung <fem> [fin.]Börse"hedge agaist balance sheet positions"  - Kurssicherung gegen Währungsumrechnungspositionenhedge /hˈɛdʒ/ <v>hedge /hˈɛdʒ/ <v>sich absichern <v, refl> [fin.]gegen ein Risiko, Kosten usw.hedge /hˈɛdʒ/ <v>herumredenum etw., ausweichen ([+ dat]) <v, intr>, sich herumdrückenhedge /hˈɛdʒ/ <v>verklausulieren <v, trans>
 hedge accentor	hedge accentor /hˈɛdʒ ˈaksəntˌɔː/Heckenbraunelle <fem> [ornith.]Prunella modularis
 hedge against sth	hedge against sth. /hˈɛdʒ ɐɡˈɛnst ˌɛstˌiːˈeɪtʃ/sich gegen etw. absichern, sich vor etw. schützen <v, refl> [econ.]
 hedge apple	hedge apple /hˈɛdʒ ˈapəl/Milchorangenbaum <masc>, Milchorange <fem>, Indianer-Orange <fem>, Osagedorn <masc>Maclura pomifera
@@ -4147,7 +4147,7 @@ hedgerow maintenance	hedgerow maintenance /hˈɛdʒɹəʊ mˈeɪntənəns/Feldh
 hedgerows	hedgerows /hˈɛdʒɹəʊz/Feldhecken <pl>, Baum- und Strauchhecken <pl>, flurschützende Hecken <pl>
 hedgers	hedgers /hˈɛdʒəz/Hedger <pl>hedgers /hˈɛdʒəz/Herumdruckser <pl>
 hedges	hedges /hˈɛdʒɪz/Hecken <pl>"clipping of hedges"  - Rückschnitt von Hecken, Heckenschnitt
-hedging	hedging /hˈɛdʒɪŋ/ein Deckungsgeschäft abschließend, deckend, absicherndhedging /hˈɛdʒɪŋ/Feldheckenpflege <fem> [envir.]hedging /hˈɛdʒɪŋ/mit einer Hecke einfassend/umgebend/abgrenzendhedging /hˈɛdʒɪŋ/Kurssicherung <fem> [fin.]Börse"forward foreign currency hedging"  - Kurssicherung auf dem Devisenterminmarkthedging /hˈɛdʒɪŋ/Abschluss eines Kurssicherungsgeschäfts/Deckungsgeschäfts
+hedging	hedging /hˈɛdʒɪŋ/ein Deckungsgeschäft abschließend, deckend, absicherndhedging /hˈɛdʒɪŋ/Feldheckenpflege <fem> [envir.]hedging /hˈɛdʒɪŋ/mit einer Hecke einfassend/umgebend/abgrenzendhedging /hˈɛdʒɪŋ/Kurssicherung <fem> [fin.]Börse"forward foreign currency hedging"  - Kurssicherung auf dem Devisenterminmarkthedging /hˈɛdʒɪŋ/Abschluss eines Kurssicherungsgeschäfts/Deckungsgeschäftshedging /hˈɛdʒɪŋ/sich absicherndhedging /hˈɛdʒɪŋ/herumredend, ausweichend, sich herumdrückend, sich nicht festlegendhedging /hˈɛdʒɪŋ/verklausulierend
 hedging company	hedging company /hˈɛdʒɪŋ kˈʌmpəni/kurssicherndes Unternehmen
 hedging cost	hedging cost /hˈɛdʒɪŋ kˈɒst/Kurssicherungskosten <pl> [fin.]Börse
 hedging order	hedging order /hˈɛdʒɪŋ ˈɔːdə/Auftrag für ein Kurssicherungsgeschäft [fin.]Börse
@@ -4177,7 +4177,7 @@ heedless	heedless /hˈiːdləs/achtlos, unachtsam <adj>"heedless of danger"  
 heedlessly	heedlessly /hˈiːdləsli/achtlos <adv>
 heedlessness	heedlessness /hˈiːdləsnəs/Unachtsamkeit <fem>, Unbesonnenheit <fem>, Nachlässigkeit <fem>
 heehaw	hee-haw /hˈiː hˈɔː/ <v>schreien, I-A machen <v, intr>Esel
-heel	heel /hˈiːl/Brotanschnitt <masc>, Anschnitt <masc>, Brotende <neut>, Abschnitt <masc>, Knust <masc> [Nordwestdt.] , Knüstchen <neut> [Nordwestdt.] , Kante <fem> [Nordwestdt.] , Kanten <masc> [Ostdt.] , Knäppchen <neut> [Westfalen] , Krüstchen <neut> [Mittelwestdt.] , Ranft <masc> [Sachsen] , Renftel <neut> [Sachsen] , Rämpftla <neut> [Ostmitteldt.] , Knetzla <neut> [Bayr.] , Scherzel <neut> [Bayr.]  [Ös.] , Knäuschen <neut> [Südwestdt.] , Riebele <neut> [BW] , Murggel <fem> [Schw.] , Mürggeli <neut> [Schw.] , Zipfel <masc> [Südtirol]  [cook.]Anschnitt oder Endstück des Brotlaibsheel /hˈiːl/Ferse <fem> [anat.]"be close on sb.'s heels"  - jdm. dicht auf den Fersen seinheel /hˈiːl/Fußposition <fem>, Fuß <neut>Hundeabrichtung"bring a dog to heel"  - einen Hund ins Fuß bringenheel /hˈiːl/Halsansatz <masc> [mus.]Gitarrenteilheel /hˈiːl/Hinterende <neut>Hobel
+heel	heel /hˈiːl/Brotanschnitt <masc>, Anschnitt <masc>, Brotende <neut>, Abschnitt <masc>, Knust <masc> [Nordwestdt.] , Knüstchen <neut> [Nordwestdt.] , Kante <fem> [Nordwestdt.] , Kanten <masc> [Ostdt.] , Knäppchen <neut> [Westfalen] , Krüstchen <neut> [Mittelwestdt.] , Ranft <masc> [Sachsen] , Renftel <neut> [Sachsen] , Rämpftla <neut> [Ostmitteldt.] , Knetzla <neut> [Bayr.] , Scherzel <neut> [Bayr.]  [Ös.] , Knäuschen <neut> [Südwestdt.] , Riebele <neut> [BW] , Murggel <fem> [Schw.] , Mürggeli <neut> [Schw.] , Zipfel <masc> [Südtirol]  [cook.]Anschnitt oder Endstück des Brotlaibsheel /hˈiːl/Ferse <fem> [anat.]"be close on sb.'s heels"  - jdm. dicht auf den Fersen seinheel /hˈiːl/Fußposition <fem>, Fuß <neut>Hundeabrichtung"bring a dog to heel"  - einen Hund ins Fuß bringenheel /hˈiːl/Halsansatz <masc> [mus.]Gitarrenteilheel /hˈiːl/Hinterende <neut>HobelHeel! /hˈiːl/Bei Fuß!, Fuß!heel /hˈiːl/heel /hˈiːl/Schuhabsatz <masc>, Absatz <masc>
 heel bone	heel bone /hˈiːl bˈəʊn/Fersenbein <neut> [anat.]
 heel flies	heel flies /hˈiːl flˈaɪz/Dasselfliegen <pl>, Biesfliegen <pl> [zool.]Oestridae
 heel hook	heel hook /hˈiːl hˈʊk/Tritt auf Zug mit der Fersenrückseite [sport]Klettertechnik
@@ -4270,7 +4270,7 @@ heist jewels	heist jewels /hˈaɪst dʒˈuːəlz/Juwelen rauben
 heisted	heisted /hˈaɪstɪd/geraubt, ausgeraubt
 heisting	heisting /hˈaɪstɪŋ/raubend, ausraubend
 heists	heists /hˈaɪsts/Raubüberfälle <pl>, Überfälle <pl>
-held	hold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>etw. abhalten <v, trans>Treffen; Versammlungheld /hˈɛld/abgehaltenheld /hˈɛld/besitzt, innegehabt, gehabtheld /hˈɛld/besetzt, eingenommen, innegehabt, bekleidet"I/he/she held"  - ich/er/sie hatte innehold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>enthalten, bergen <v, trans>"hold sth."  - etw. in sich bergen
+held	hold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>etw. abhalten <v, trans>Treffen; Versammlungheld /hˈɛld/abgehaltenheld /hˈɛld/besitzt, innegehabt, gehabtheld /hˈɛld/besetzt, eingenommen, innegehabt, bekleidet"I/he/she held"  - ich/er/sie hatte innehold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>enthalten, bergen <v, trans>held /hˈɛld/enthalten, geborgenheld /hˈɛld/gefasst, aufnehmen gekonnt, ein Fassungsvermögen von … gehabt, Platz/Raum für … gebotenheld /hˈɛld/festgehaltenheld /hˈɛld/gefasst, enthalten <adj>hold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>halten, bereithalten, beibehalten, festhalten <v, trans>held /hˈɛld/gehalten, bereitgehalten, beibehalten, festgehaltenheld /hˈɛld/gewartet
 held a competition	held a competition /hˈɛld ɐ kˌɒmpətˈɪʃən/einen Wettbewerb ausgetragen
 held back	held back /hˈɛld bˈak/zurückgehalten
 held call	held call /hˈɛld kˈɔːl/gehaltener Anruf, gehaltenes Gespräch
@@ -4831,7 +4831,7 @@ hercules	Hercules /hˈɜːkjʊlˌiːz/Herkules <masc>, Herakles <masc>Held in 
 hercules beetle	Hercules beetle /hˈɜːkjʊlˌiːz bˈiːtəl/Herkuleskäfer <masc> [zool.]Dynastes hercules
 hercynian	Hercynian /hɜːsˈɪniən/herzynisch <adj> [geol.]Hercynian /hɜːsˈɪniən/herzyn <adj> [geol.]
 hercynite	hercynite /hˈɜːsɪnˌaɪt/Hercynit <masc> [min.]
-herd	herd /hˈɜːd/Gruppe <fem>, Herde <fem> [zool.]Waleherd /hˈɜːd/herd /hˈɜːd/Rotte <fem>von Wildschweinenherd /hˈɜːd/Tierherde <fem>, Herde <fem> [zool.]von Huftieren"herd of cattle"  - Rinderherdeherd /hˈɜːd/ <v>sich drängen, sich zusammendrängen <v, refl>
+herd	herd /hˈɜːd/Gruppe <fem>, Herde <fem> [zool.]Waleherd /hˈɜːd/herd /hˈɜːd/Rotte <fem>von Wildschweinenherd /hˈɜːd/Tierherde <fem>, Herde <fem> [zool.]von Huftieren"herd of cattle"  - Rinderherdeherd /hˈɜːd/ <v>sich drängen, sich zusammendrängen <v, refl>herd /hˈɜːd/ <v>hüten, weiden <v, trans>Vieh
 herd cattle	herd cattle /hˈɜːd kˈatəl/Rinder hüten
 herd immunity	herd immunity /hˈɜːd ɪmjˈuːnɪti/Herdenimmunität <fem>, Herdenschutz <masc>
 herd instinct	herd instinct /hˈɜːd ˈɪnstɪŋkt/Herdentrieb <masc>
@@ -5504,7 +5504,7 @@ hew a woodstone	hew a wood/stone /hjˈuː ɐ wˈʊd stˈəʊn/ (hewed /hjˈuːd/
 hew sth	hew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. hauen, etw. lösen <v, trans> [min.]hew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. schlagen, fällen <v, trans> [agr.]
 hew stones	hew stones /hjˈuː stˈəʊnz/Steine behauen, zurichten
 hew trenches	hew trenches /hjˈuː tɹˈɛntʃɪz/etw. schramhauen, etw. schrämen
-hewed	hew a wood/stone /hjˈuː ɐ wˈʊd stˈəʊn/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)Holz/Stein bearbeiten, behauen <v, trans>hew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. hauen, etw. lösen <v, trans> [min.]hewed /hjˈuːd/gehauen, gelösthewed /hjˈuːd/haute, löstehew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. schlagen, fällen <v, trans> [agr.]
+hewed	hew a wood/stone /hjˈuː ɐ wˈʊd stˈəʊn/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)Holz/Stein bearbeiten, behauen <v, trans>hew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. hauen, etw. lösen <v, trans> [min.]hewed /hjˈuːd/gehauen, gelösthewed /hjˈuːd/haute, löstehew sth. /hjˈuː ˌɛstˌiːˈeɪtʃ/ (hewed /hjˈuːd/ <>, hewed /hjˈuːd/ <>, hewn /hjˈuːn/ <>)etw. schlagen, fällen <v, trans> [agr.]hewed /hjˈuːd/geschlagen, gefällt
 hewedhewn a woodstone	hewed/hewn a wood/stone /hjˈuːd hjˈuːn ɐ wˈʊd stˈəʊn/Holz/Stein bearbeitet, behauen
 hewer	hewer /hjˈuːə/Hauer <masc> [min.]hewer /hjˈuːə/Kohlenhauer <masc>, Hauer <masc>, Häuer <masc>, Abkohler <masc> [min.]
 hewers	hewers /hjˈuːəz/Hauer <pl>hewers /hjˈuːəz/Kohlenhauer <pl>, Hauer <pl>, Häuer <pl>, Abkohler <pl>
@@ -5645,7 +5645,7 @@ hicks	hicks /hˈɪks/Hinterwäldler <pl>, Bauerntrampel <pl>, Bauernlümmel <pl
 hicksville	Hicksville /hˈɪkzvɪl/abgelegener Standort
 hid	hide sth. /hˈaɪd ˌɛstˌiːˈeɪtʃ/ (hid /hˈɪd/ <>, hidden /hˈɪdən/ <>)etw. (vor jdm.) verstecken, verbergen <v, trans> [geh.]hid /hˈɪd/versteckte, verbarg
 hid headlamps	HID headlamps /ˌeɪtʃˌaɪdˈiː hˈɛdlamps/Xenon-Scheinwerfer <pl>, Xenonscheinwerfer <pl>
-hidden	hidden /hˈɪdən/ausgeblendethidden /hˈɪdən/heimlich, hintergründig <adj>hidden /hˈɪdən/hinweggetäuschthidden /hˈɪdən/unsichtbar <adj>hide sth. /hˈaɪd ˌɛstˌiːˈeɪtʃ/ (hid /hˈɪd/ <>, hidden /hˈɪdən/ <>)etw. (vor jdm.) verstecken, verbergen <v, trans> [geh.]
+hidden	hidden /hˈɪdən/ausgeblendethidden /hˈɪdən/heimlich, hintergründig <adj>hidden /hˈɪdən/hinweggetäuschthidden /hˈɪdən/unsichtbar <adj>hide sth. /hˈaɪd ˌɛstˌiːˈeɪtʃ/ (hid /hˈɪd/ <>, hidden /hˈɪdən/ <>)etw. (vor jdm.) verstecken, verbergen <v, trans> [geh.]hidden /hˈɪdən/versteckt, verborgenhidden /hˈɪdən/versteckt gehalten, verheimlicht, verhehlthidden /hˈɪdən/versteckt, verborgen <adj>
 hidden action	hidden action /hˈɪdən ˈakʃən/verstecktes Verhalten
 hidden agenda	hidden agenda /hˈɪdən ɐdʒˈɛndə/Hintergedanke <masc>, versteckte Absicht <fem>"The allocation plan has a hidden agenda."  - Der Zuteilungsplan verfolgt noch ganz andere Ziele.
 hidden camera	hidden camera /hˈɪdən kˈamɹə/versteckte Kamera
@@ -5684,7 +5684,7 @@ hideousness	hideousness /hˈɪdiəsnəs/Abscheulichkeit <fem>
 hideout	hide-out /hˈaɪd ˈaʊt/Unterschlupf <masc>, Versteck <neut>hideout /hˈaɪdaʊt/Unterschlupf <masc>, Versteck <neut>
 hides	hides /hˈaɪdz/Tierhäute <pl>, Häute <pl>hides /hˈaɪdz/versteckt, verbirgt
 hideyhole	hidey-hole /hˈaɪdi hˈəʊl/Unterschlupf <masc>, Schlupfwinkel <masc>, Zufluchtsort <masc>"hidey-holes"  - Unterschlupfe, Schlupfwinkel, Zufluchtsorte
-hiding	hiding /hˈaɪdɪŋ/Tracht Prügelhiding /hˈaɪdɪŋ/Verstecken <neut>hiding /hˈaɪdɪŋ/ausblendendhiding /hˈaɪdɪŋ/hinwegtäuschendhiding /hˈaɪdɪŋ/versteckend, verbergend
+hiding	hiding /hˈaɪdɪŋ/Tracht Prügelhiding /hˈaɪdɪŋ/Verstecken <neut>hiding /hˈaɪdɪŋ/ausblendendhiding /hˈaɪdɪŋ/hinwegtäuschendhiding /hˈaɪdɪŋ/versteckend, verbergendhiding /hˈaɪdɪŋ/versteckt haltend, verheimlichend, verhehlend
 hiding place	hiding place /hˈaɪdɪŋ plˈeɪs/Schlupfwinkel <masc>
 hiding places	hiding places /hˈaɪdɪŋ plˈeɪsɪz/Schlupfwinkel <pl>
 hiding power	hiding power /hˈaɪdɪŋ pˈaʊə/Deckkraft <fem>, Deckfähigkeit <fem>, Deckvermögen <neut>Farbe/Email
@@ -5722,7 +5722,7 @@ higan cherry	Higan cherry /hˈɪɡən tʃˈɛɹi/Winterkirsche <fem>, Frühling
 higgledypiggledy	higgledy-piggledy /hˈɪɡəldi pˈɪɡəldi/wie Kraut und Rüben [übtr.]higgledy-piggledy /hˈɪɡəldi pˈɪɡəldi/ungeordnet, konfus, chaotisch <adj>"the higgledy-piggledy approach by the authorities"  - das konfuse Vorgehen der Behördenhiggledy-piggledy /hˈɪɡəldi pˈɪɡəldi/wild durcheinander, wirr, konfus <adv>
 higgs boson	Higgs boson /hˈɪɡz bˈɒsən/Higgs-Boson <neut>, Higgs-Teilchen <neut>, Gottesteilchen <neut> [phys.]
 higgs bosons	Higgs bosons /hˈɪɡz bˈɒsənz/Higgs-Bosonen <pl>, Higgs-Teilchen <pl>, Gottesteilchen <pl>
-high	high /hˈaɪ/Hoch <neut>, Höchststand <masc>"The Yen has reached a multi-year high."  - Der Yen hat einen Höchststand seit mehreren Jahren erreicht.high /hˈaɪ/Hochdruckgebiet <neut>, Hoch <neut>, Antizyklone <fem> [meteo.]"high-pressure areas"  - Hochdruckgebiete, Hochs, Antizyklonenhigh /hˈaɪ/mit strengem Wildgeschmack, anbrüchig, angegangen <adj> [cook.]Fleischhigh /hˈaɪ/hoch, hoher, hohe, hohes <adj>"highest of all"  - allerhöchsthigh /hˈaɪ/hoch <adv>"high above us"  - hoch über uns
+high	high /hˈaɪ/Hoch <neut>, Höchststand <masc>"The Yen has reached a multi-year high."  - Der Yen hat einen Höchststand seit mehreren Jahren erreicht.high /hˈaɪ/Hochdruckgebiet <neut>, Hoch <neut>, Antizyklone <fem> [meteo.]"high-pressure areas"  - Hochdruckgebiete, Hochs, Antizyklonenhigh /hˈaɪ/mit strengem Wildgeschmack, anbrüchig, angegangen <adj> [cook.]Fleischhigh /hˈaɪ/hoch, hoher, hohe, hohes <adj>"highest of all"  - allerhöchsthigh /hˈaɪ/hoch <adv>high /hˈaɪ/hochgradig <adj>high /hˈaɪ/vornehm <adj>
 high adze	high adze /hˈaɪ ˈadz/Flachbeilklinge <fem>, Dechselklinge <fem>, Schuhleistenkeil <masc> [hist.]Archäologie
 high adzes	high adzes /hˈaɪ ɐdzɪz/Flachbeilklingen <pl>, Dechselklingen <pl>, Schuhleistenkeile <pl>
 high alpha pulp	high alpha pulp /hˈaɪ ˈalfə pˈʌlp/Edelzellstoff <masc>, Alpha-Zellstoff <masc>
@@ -6394,7 +6394,7 @@ hindustani	Hindustani /hˌɪndəstˈɑːni/Hindustani <neut>nordindische Sprac
 hindwing markings	hindwing markings /hˈɪndwɪŋ mˈɑːkɪŋz/Hinterflügelzeichnung <fem>
 hindwings	hindwings /hˈɪndwɪŋz/Hinterflügel <pl> [zool.]eines Insekts
 hing and ting	hing and ting /hˈɪŋ and tˈɪŋ/Asant, Stinkasant, TeufelsdreckFerula assa-foetida
-hinge	hinge /hˈɪndʒ/Gelenkfalz <masc>, Gelenk <neut>, äußerer Falz <masc>am Buchrückenhinge /hˈɪndʒ/Scharnier <neut>, Scharniergelenk <neut>, Drehgelenk <neut> [techn.]hinge /hˈɪndʒ/Scharnierband <neut>, Scharnier <neut>, Band <neut>, Angel <fem> [constr.]beweglicher Beschlag"rising butt hinge"  - Hebescharnierhinge /hˈɪndʒ/Wendepunkt <masc>, Wende <fem>, Zäsur <fem>"We are at a turning point of history / at a hinge of history."  - Wir stehen an einem Wendepunkt der Geschichte.hinge /hˈɪndʒ/ <v>abhängig sein, abhängen <v, intr>von
+hinge	hinge /hˈɪndʒ/Gelenkfalz <masc>, Gelenk <neut>, äußerer Falz <masc>am Buchrückenhinge /hˈɪndʒ/Scharnier <neut>, Scharniergelenk <neut>, Drehgelenk <neut> [techn.]hinge /hˈɪndʒ/Scharnierband <neut>, Scharnier <neut>, Band <neut>, Angel <fem> [constr.]beweglicher Beschlag"rising butt hinge"  - Hebescharnierhinge /hˈɪndʒ/Wendepunkt <masc>, Wende <fem>, Zäsur <fem>"We are at a turning point of history / at a hinge of history."  - Wir stehen an einem Wendepunkt der Geschichte.hinge /hˈɪndʒ/ <v>abhängig sein, abhängen <v, intr>vonhinge /hˈɪndʒ/Schloss <neut>u.a. Bivalvia
 hinge bolt	hinge bolt /hˈɪndʒ bˈəʊlt/Gelenkbolzen <masc> [techn.]hinge bolt /hˈɪndʒ bˈəʊlt/Gelenkbolzen <masc>
 hinge bolts	hinge bolts /hˈɪndʒ bˈəʊlts/Gelenkbolzen <pl>
 hinge column	hinge column /hˈɪndʒ kˈɒlʌm/Pendelpfeiler <masc>, Pendelstütze <fem> [constr.]Brücke
@@ -6539,7 +6539,7 @@ hips	hips /hˈɪps/Hüften <pl>"with hips swaying"  - mit wiegenden Hüften
 hipster	hipster /hˈɪpstə/Anhänger einer modebewussten Alternativkultur [soc.]hipster /hˈɪpstə/
 hipsters	hipsters /hˈɪpstəz/
 hirail vehicle	hi-rail vehicle /hˈaɪ ɹˈeɪl vˈiəkəl/Zweiwegefahrzeug <neut> [transp.]"hi-rail vehicles"  - Zweiwegefahrzeuge
-hire	hire /hˈaɪə/hire /hˈaɪə/"car hire companies"  - Mietwagenfirmen, Leihwagenfirmen, Autoverleihfirmen, Autovermieter, Autoverleiherhire /hˈaɪə/ <v>anmieten <v, trans>hire /hˈaɪə/ <v>anwerben, anheuern <v, trans>hire /hˈaɪə/ <v>dingen <v, trans> [obs.]"he/she hires"  - er/sie dingt
+hire	hire /hˈaɪə/hire /hˈaɪə/"car hire companies"  - Mietwagenfirmen, Leihwagenfirmen, Autoverleihfirmen, Autovermieter, Autoverleiherhire /hˈaɪə/ <v>anmieten <v, trans>hire /hˈaɪə/ <v>anwerben, anheuern <v, trans>hire /hˈaɪə/ <v>dingen <v, trans> [obs.]hire /hˈaɪə/ <v>jdn. einstellen, anstellen, aufnehmen [Ös.] , beschäftigen <v, trans>als Angestelltenhire /hˈaɪə/ <v>leihen, mieten, chartern <v, trans>
 hire car	hire car /hˈaɪə kˈɑː/
 hire cars	hire cars /hˈaɪə kˈɑːz/Mietwagen <pl>, Mietautos <pl>, Mietfahrzeuge <pl>, Leihwagen <pl>, Leihautos <pl>, Leihfahrzeuge <pl>
 hire charge	hire charge /hˈaɪə tʃˈɑːdʒ/
@@ -6549,7 +6549,7 @@ hire purchase plan	hire purchase plan /hˈaɪə pˈɜːtʃɪs plˈan/Kaufmiete 
 hire sth	hire sth. /hˈaɪəɹ ˌɛstˌiːˈeɪtʃ/etw. mieten, leihen <v, trans>"rehire sth."  - etw. erneut mieten
 hire vehicle	hire vehicle /hˈaɪə vˈiəkəl/
 hire vehicles	hire vehicles /hˈaɪə vˈiəkəlz/Mietwagen <pl>, Mietautos <pl>, Mietfahrzeuge <pl>, Leihwagen <pl>, Leihautos <pl>, Leihfahrzeuge <pl>
-hired	hired /hˈaɪəd/angemietethired /hˈaɪəd/angeworben, angeheuerthired /hˈaɪəd/gedungen"I/he/she hired"  - ich/er/sie dingtehired /hˈaɪəd/eingestellt, angestellt, aufgenommen, beschäftigthired /hˈaɪəd/geliehen, gemietet, gechartert
+hired	hired /hˈaɪəd/angemietethired /hˈaɪəd/angeworben, angeheuerthired /hˈaɪəd/gedungen"I/he/she hired"  - ich/er/sie dingtehired /hˈaɪəd/eingestellt, angestellt, aufgenommen, beschäftigthired /hˈaɪəd/geliehen, gemietet, gecharterthired /hˈaɪəd/gemietet, geliehenhired /hˈaɪəd/mietete, lieh
 hired article	hired article /hˈaɪəd ˈɑːtɪkəl/Mietsache <fem>, Mietgegenstand <masc> [jur.]
 hired articles	hired articles /hˈaɪəd ˈɑːtɪkəlz/Mietsachen <pl>, Mietgegenstände <pl>
 hired car	hired car /hˈaɪəd kˈɑː/
@@ -6572,7 +6572,7 @@ hirepurchase transaction	hire-purchase transaction /hˈaɪə pˈɜːtʃɪs tɹan
 hirer	hirer /hˈaɪəɹə/einer beweglichen Sache"hirer of a safe"  - Anmieter eines Tresorshirer /hˈaɪəɹə/hirer /hˈaɪəɹə/von beweglichen Sachen
 hirers	hirers /hˈaɪəɹəz/Anmieter <pl>, Mieter <pl>hirers /hˈaɪəɹəz/Teilzahlungskunden <pl>, Teilzahlungskäufer <pl>, Abzahlungskunden <pl>, Abzahlungskäufer <pl>hirers /hˈaɪəɹəz/Vermieter <pl>, Verleiher <pl>
 hires	hires /hˈaɪəz/Beschäftigte <pl>, Angestellte <pl>, Mitarbeiter <pl>, Mitarbeiterinnen <pl>hires /hˈaɪəz/Mietwagenfirmen <pl>, Leihwagenfirmen <pl>, Autoverleihfirmen <pl>, Autovermieter <pl>, Autoverleiher <pl>hires /hˈaɪəz/mietet, leiht
-hiring	hiring /hˈaɪəɹɪŋ/Überlassung <fem>hiring /hˈaɪəɹɪŋ/Vermietung <fem>, Verleih <masc>outhiring /hˈaɪəɹɪŋ/anmietendhiring /hˈaɪəɹɪŋ/anwerbend, anheuerndhiring /hˈaɪəɹɪŋ/dingend
+hiring	hiring /hˈaɪəɹɪŋ/Überlassung <fem>hiring /hˈaɪəɹɪŋ/Vermietung <fem>, Verleih <masc>outhiring /hˈaɪəɹɪŋ/anmietendhiring /hˈaɪəɹɪŋ/anwerbend, anheuerndhiring /hˈaɪəɹɪŋ/dingendhiring /hˈaɪəɹɪŋ/einstellend, anstellend, aufnehmend, beschäftigendhiring /hˈaɪəɹɪŋ/leihend, mietend, charterndhiring /hˈaɪəɹɪŋ/mietend, leihend
 hiring ad	hiring ad /hˈaɪəɹɪŋ ˈad/in einer Zeitung usw.
 hiring ads	hiring ads /hˈaɪəɹɪŋ ˈadz/Stellenanzeigen <pl>, Stellenannoncen <pl>
 hiring advert	hiring advert /hˈaɪəɹɪŋ ˈadvɜːt/in einer Zeitung usw.
@@ -6740,7 +6740,7 @@ histrionic	histrionic /hˌɪstɹɪˈɒnɪk/schauspielerisch <adj>, Schauspieler
 histrionic art	histrionic art /hˌɪstɹɪˈɒnɪk ˈɑːt/Schauspielkunst <fem>
 histrionically	histrionically /hˌɪstɹɪˈɒnɪkli/schauspielerisch <adv> [art]"There isn't much to do histrionically in that film."  - Schauspielerisch gibt's in diesem Film nicht viel zu tun.histrionically /hˌɪstɹɪˈɒnɪkli/theatralisch, pathetisch, voller Pathos, wie auf der Theaterbühne <adv>
 histrionics	histrionics /hˌɪstɹɪˈɒnɪks/
-hit	hit /hˈɪt/Internet-Fundstelle <fem>, Fundstelle <fem>, Treffer <masc>, Suchergebnis <neut> [comp.]"An internet search returns/yields only few hits for this name."  - Bei einer Internetsuche erhält man nur wenige Treffer zu diesem Namen.hit /hˈɪt/Treffer <masc>, Stoß <masc>, Hieb <masc>hit /hˈɪt/Treffer <masc> [mil.]mit einer Waffehit /hˈɪt/Treffer <masc> [sport]hit /hˈɪt/angestoßen, angefahren, gerammt"An animal ran onto the motorway and was hit by a lorry."  - Ein Tier rannte auf die Autobahn und wurde von einem LKW erfasst.
+hit	hit /hˈɪt/Internet-Fundstelle <fem>, Fundstelle <fem>, Treffer <masc>, Suchergebnis <neut> [comp.]"An internet search returns/yields only few hits for this name."  - Bei einer Internetsuche erhält man nur wenige Treffer zu diesem Namen.hit /hˈɪt/Treffer <masc>, Stoß <masc>, Hieb <masc>hit /hˈɪt/Treffer <masc> [mil.]mit einer Waffehit /hˈɪt/Treffer <masc> [sport]hit /hˈɪt/angestoßen, angefahren, gerammthit /hˈɪt/erfolgreicher Titel <masc>, Erfolgsschlager <masc>, Erfolgstitel <masc>, Hit <masc> [mus.]hit /hˈɪt/ (hit /hˈɪt/ <>, hit /hˈɪt/ <>) <v>hauen, schlagen <v>hit /hˈɪt/gehauen, geschlagenhit /hˈɪt/ (hit /hˈɪt/ <>, hit /hˈɪt/ <>) <v>treffen, schlagen, anschlagen, aufschlagen, hinschlagen <v, trans>hit /hˈɪt/getroffen, geschlagen, angeschlagen, aufgeschlagen, hingeschlagen
 hit back	hit back /hˈɪt bˈak/zurückschlagen <v, intr>hit back /hˈɪt bˈak/kontern <v, intr>
 hit each other	hit each other /hˈɪt ˈiːtʃ ˈʌðə/zusammenprallen, aufeinanderprallen, kollidieren <v, intr>"hit each other"  - zusammengeprallt, aufeinandergeprallt, kollidiert
 hit hard	hit hard /hˈɪt hˈɑːd/fest zuschlagen <v, intr>
@@ -6773,7 +6773,7 @@ hitandrun	hit-and-run /hˈɪt and ɹˈʌn/blitzartig <adj>zuschlagend"hit-and
 hitandrun accident	hit-and-run accident /hˈɪt and ɹˈʌn ˈaksɪdənt/Verkehrsunfall mit Fahrerfluchthit-and-run accident /hˈɪt and ɹˈʌn ˈaksɪdənt/Unfall mit Fahrerflucht
 hitandrun driving	hit-and-run driving /hˈɪt and ɹˈʌn dɹˈaɪvɪŋ/Fahrerflucht <fem> [auto]
 hitandrun offenceoffense	hit-and-run offence/offense /hˈɪt and ɹˈʌn əfˈɛns əfˈɛns/
-hitch	hitch /hˈɪtʃ/Anhängekupplung <fem>, Anhängerkupplung <fem> [auto]hitch /hˈɪtʃ/ <v>per Anhalter fahren, per Autostopp fahren, autostoppen [Ös.] , trampen <v, intr>"he/she hitchhikes"  - er/sie fährt per Anhalter, er/sie trampthitch /hˈɪtʃ/kleine Verwerfunghitch /hˈɪtʃ/Hürde <fem>, Komplikation <fem>, Schwierigkeit <fem>small problem delaying sth."last-minute hitch"  - Komplikation in letzter Minutehitch /hˈɪtʃ/Ruck <masc>, Stoß <masc>
+hitch	hitch /hˈɪtʃ/Anhängekupplung <fem>, Anhängerkupplung <fem> [auto]hitch /hˈɪtʃ/ <v>per Anhalter fahren, per Autostopp fahren, autostoppen [Ös.] , trampen <v, intr>"he/she hitchhikes"  - er/sie fährt per Anhalter, er/sie trampthitch /hˈɪtʃ/kleine Verwerfunghitch /hˈɪtʃ/Hürde <fem>, Komplikation <fem>, Schwierigkeit <fem>small problem delaying sth."last-minute hitch"  - Komplikation in letzter Minutehitch /hˈɪtʃ/Ruck <masc>, Stoß <masc>hitch /hˈɪtʃ/Seilknoten <masc>zum Festmachen, Stich <masc>, Stek <masc> [naut.]
 hitch sth	hitch sth. /hˈɪtʃ ˌɛstˌiːˈeɪtʃ/etw. anhaken, festhaken, befestigen <v, trans>
 hitch up sth	hitch up sth. /hˈɪtʃ ˌʌp ˌɛstˌiːˈeɪtʃ/etw. (an etw.) festmachen <v, trans>to sth.hitch up sth. /hˈɪtʃ ˌʌp ˌɛstˌiːˈeɪtʃ/etw. hochziehen <v, trans>
 hitched	hitched /hˈɪtʃt/angehakt, festgehakt, befestigt
@@ -7005,7 +7005,7 @@ hogwash	hogwash /hˈɒɡwɒʃ/Geschwätz <neut>, Gefasel <neut>, Gewäsch <neut
 hogweeds	hogweeds /hˈɒɡwiːdz/Bärenklau <neut> [bot.]Heracleum
 hohhot	Hohhot /hˈəʊhɒt/Hohhot [geogr.]Stadt in der Mongolei
 hohum	ho-hum /hˈəʊ hˈʌm/bieder, hausbacken, fade, wenig aufregend, uninteressant <adj>
-hoist	hoist /hˈɔɪst/Hebezeug <neut>"dust ignition proof hoist"  - staubexplosionsgeschütztes Hebezeughoist /hˈɔɪst/Hebezug <masc>hoist /hˈɔɪst/Hochziehen <neut>, Heben <neut>einer Lasthoist /hˈɔɪst/Hubwerk <neut> [techn.]"hoisting unit with end switch"  - Hubwerk mit Endschalterhoist /hˈɔɪst/ <v>aufwinden, hissen, hochziehen <v, trans>"hoist a flag"  - eine Flagge hissen
+hoist	hoist /hˈɔɪst/Hebezeug <neut>"dust ignition proof hoist"  - staubexplosionsgeschütztes Hebezeughoist /hˈɔɪst/Hebezug <masc>hoist /hˈɔɪst/Hochziehen <neut>, Heben <neut>einer Lasthoist /hˈɔɪst/Hubwerk <neut> [techn.]"hoisting unit with end switch"  - Hubwerk mit Endschalterhoist /hˈɔɪst/ <v>aufwinden, hissen, hochziehen <v, trans>hoist /hˈɔɪst/ <v>heben <v, trans>hoist /hˈɔɪst/Hebewerkzeug <neut>hoist /hˈɔɪst/ <v>ausbauen <v, trans>hoist /hˈɔɪst/Fördermaschine <fem> [min.]
 hoist frame	hoist frame /hˈɔɪst fɹˈeɪm/Förderturm <masc>hoist frame /hˈɔɪst fɹˈeɪm/Fördergerüst <neut> [min.]
 hoist frames	hoist frames /hˈɔɪst fɹˈeɪmz/Fördertürme <pl>
 hoist gear	hoist gear /hˈɔɪst ɡˈiə/Hubgetriebe <neut>
@@ -7057,7 +7057,7 @@ hokum	hokum /hˈəʊkəm/Humbug <masc>, Schnickschnack <masc>, Schwindel <masc>
 hokums	hokums /hˈəʊkəmz/Mätzchen <pl>
 holarctic	holarctic /hɒlˈɑːktɪk/Holarktis <fem> [geogr.]
 holcomb	Holcomb /hˈɒlkəʊm/Holcomb <neut> [geogr.]verschiedene Orte in den USA
-hold	hold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>etw. abhalten <v, trans>Treffen; Versammlunghold /hˈəʊld/ <v>besitzen, innehaben, haben <v, trans> [ugs.]"have and to hold (real property conveyance contracts)"  - besitzen, innehabenhold /hˈəʊld/ <v>eine Stelle/Stellung besetzen, einnehmen, innehaben, bekleiden <v, trans> [adm.]"he/she hold"  - er/sie hat innehold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>enthalten, bergen <v, trans>"hold sth."  - etw. in sich bergenhold /hˈəʊld/ <v>etw. fassen, etw. aufnehmen können, ein Fassungsvermögen von … haben, Platz/Raum für … bieten <v, trans>Theater, Stadion"The hall holds/accommodates/seats 1.500 people."  - Die Halle fasst 1.500 Personen.
+hold	hold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>etw. abhalten <v, trans>Treffen; Versammlunghold /hˈəʊld/ <v>besitzen, innehaben, haben <v, trans> [ugs.]"have and to hold (real property conveyance contracts)"  - besitzen, innehabenhold /hˈəʊld/ <v>eine Stelle/Stellung besetzen, einnehmen, innehaben, bekleiden <v, trans> [adm.]"he/she hold"  - er/sie hat innehold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>enthalten, bergen <v, trans>"hold sth."  - etw. in sich bergenhold /hˈəʊld/ <v>etw. fassen, etw. aufnehmen können, ein Fassungsvermögen von … haben, Platz/Raum für … bieten <v, trans>Theater, Stadionhold /hˈəʊld/ (held /hˈɛld/ <>, held /hˈɛld/ <>) <v>halten, bereithalten, beibehalten, festhalten <v, trans>hold /hˈəʊld/ <v>warten <v, intr> [aviat.]
 hold a ballot	hold a ballot /hˈəʊld ɐ bˈalət/eine Abstimmung (über etw.) durchführen
 hold a competition	hold a competition /hˈəʊld ɐ kˌɒmpətˈɪʃən/einen Wettbewerb austragen <v, trans> [sport]
 hold a meeting	hold a meeting /hˈəʊld ɐ mˈiːtɪŋ/zusammentreten, zusammenkommen, tagen <v, intr> [adm.]Gremium
@@ -7131,7 +7131,7 @@ holdfast organ	holdfast organ /hˈəʊldfast ˈɔːɡən/Haftorgan <neut> [anat
 holdfast organs	holdfast organs /hˈəʊldfast ˈɔːɡənz/Haftorgane <pl>
 holdfile	hold-file /hˈəʊld fˈaɪl/Wiedervorlage <fem> [adm.]Objekt
 holdharmless agreement	hold-harmless agreement /hˈəʊld hˈɑːmləs ɐɡɹˈiːmənt/Haftungsfreistellungsvereinbarung <fem> [jur.]"hold-harmless agreements"  - Haftungsfreistellungsvereinbarungen
-holding	holding /hˈəʊldɪŋ/Besitz <masc>, Bestand <masc> [econ.]an Aktien usw.holding /hˈəʊldɪŋ/Beteiligung <fem>, Anteil <masc> [fin.]  [econ.]an etw."have a holding in a company"  - an einem Unternehmen beteiligt seinholding /hˈəʊldɪŋ/Dachgesellschaft <fem>, Holdinggesellschaft <fem>, Holding <fem> [econ.]"financial holding company"  - Finanzholdinggesellschaftholding /hˈəʊldɪŋ/Durchführung <fem>, Abhaltung <fem>, Austragung <fem>eines Ereignissesholding /hˈəʊldɪŋ/Festhalten <neut> [sport]Regelverstoß beim Ballsport
+holding	holding /hˈəʊldɪŋ/Besitz <masc>, Bestand <masc> [econ.]an Aktien usw.holding /hˈəʊldɪŋ/Beteiligung <fem>, Anteil <masc> [fin.]  [econ.]an etw."have a holding in a company"  - an einem Unternehmen beteiligt seinholding /hˈəʊldɪŋ/Dachgesellschaft <fem>, Holdinggesellschaft <fem>, Holding <fem> [econ.]"financial holding company"  - Finanzholdinggesellschaftholding /hˈəʊldɪŋ/Durchführung <fem>, Abhaltung <fem>, Austragung <fem>eines Ereignissesholding /hˈəʊldɪŋ/Festhalten <neut> [sport]Regelverstoß beim Ballsportholding /hˈəʊldɪŋ/Haltungsbetrieb <masc> [agr.]holding /hˈəʊldɪŋ/Warteflug <masc> [aviat.]holding /hˈəʊldɪŋ/abhaltendholding /hˈəʊldɪŋ/besitzend, innehabend, habendholding /hˈəʊldɪŋ/besetzend, einnehmend, innehabend, bekleidendholding /hˈəʊldɪŋ/enthaltend, bergendholding /hˈəʊldɪŋ/fassend, aufnehmen könnend, ein Fassungsvermögen von … habend, Platz/Raum für … bietendholding /hˈəʊldɪŋ/festhaltendholding /hˈəʊldɪŋ/haltend, bereithaltend, beibehaltend, festhaltendholding /hˈəʊldɪŋ/selbsthaltend <adj>Tasteholding /hˈəʊldɪŋ/wartend
 holding a competition	holding a competition /hˈəʊldɪŋ ɐ kˌɒmpətˈɪʃən/einen Wettbewerb austragend
 holding altitude	holding altitude /hˈəʊldɪŋ ˈaltɪtjˌuːd/Wartehöhe über NN [aviat.]
 holding anchorage	holding anchorage /hˈəʊldɪŋ ˈaŋkəɹɪdʒ/Ausweichankerplatz <masc>
@@ -7207,7 +7207,7 @@ holdtorun control	hold-to-run control /hˈəʊld tə ɹˈʌn kəntɹˈəʊl/Tip
 holdup	hold-up /hˈəʊld ˈʌp/Füllmenge <fem>Pipelinehold-up /hˈəʊld ˈʌp/Raubüberfall <masc>, Überfall <masc>auf eine Einrichtung"hold-ups"  - Raubüberfälle, Überfällehold-up /hˈəʊld ˈʌp/Stockung <fem>hold-up /hˈəʊld ˈʌp/"traffic hold-ups"  - Verkehrsbehinderungen, Behinderungenhold-up /hˈəʊld ˈʌp/Verzögerung <fem>
 holdup murder	holdup murder /hˈəʊldʌp mˈɜːdə/Raubmord <masc> [jur.]
 holdup murders	holdup murders /hˈəʊldʌp mˈɜːdəz/Raubmorde <pl>
-hole	hole /hˈəʊl/Bohrloch <neut>, Bohrung <fem>, Loch <neut> [techn.]aus dem Vollen"tapped through hole"  - Durchgangsbohrung mit Gewindehole /hˈəʊl/Elektronendefektstelle <fem>, Defektelektron <neut>, Mangelelektron <neut>, Elektronenlücke <fem>, Elektronenloch <neut>, Loch <neut> [electr.]im Halbleiter"p-holes"  - Elektronendefektstellen, Defektelektronen, Mangelelektronen, Elektronenlücken, Elektronenlöcher, Löcherhole /hˈəʊl/Höhle <fem>, Bau <masc>hole /hˈəʊl/Loch <neut>"tear a hole in"  - ein Loch reißen inhole /hˈəʊl/Loch <neut> [sport]Golf"high side of the hole"  - hohe Seite des Lochs
+hole	hole /hˈəʊl/Bohrloch <neut>, Bohrung <fem>, Loch <neut> [techn.]aus dem Vollen"tapped through hole"  - Durchgangsbohrung mit Gewindehole /hˈəʊl/Elektronendefektstelle <fem>, Defektelektron <neut>, Mangelelektron <neut>, Elektronenlücke <fem>, Elektronenloch <neut>, Loch <neut> [electr.]im Halbleiter"p-holes"  - Elektronendefektstellen, Defektelektronen, Mangelelektronen, Elektronenlücken, Elektronenlöcher, Löcherhole /hˈəʊl/Höhle <fem>, Bau <masc>hole /hˈəʊl/Loch <neut>"tear a hole in"  - ein Loch reißen inhole /hˈəʊl/Loch <neut> [sport]Golfhole /hˈəʊl/ <v>ein Loch machen <v>hole /hˈəʊl/ <v>Löcher bekommen, löchrig werden <v, intr>hole /hˈəʊl/Markierung <fem>hole /hˈəʊl/ <v>einlochen <v, trans> [sport]Golfhole /hˈəʊl/Sonde <fem>
 hole centre	hole centre /hˈəʊl sˈɛntə/Bohrungsmitte <fem>
 hole conduction	hole conduction /hˈəʊl kəndˈʌkʃən/Defektelektronenleitung <fem>, Defektleitung <fem>, Löcherleitung <fem>, p-Leitung <fem> [electr.]Halbleiter
 hole current	hole current /hˈəʊl kˈʌɹənt/Löcherstrom <masc>Halbl.
@@ -7340,7 +7340,7 @@ hollering	hollering /hˈɒləɹɪŋ/brüllend, schreiend
 hollering out	hollering out /hˈɒləɹɪŋ ˈaʊt/brüllend, schreiend
 hollers	hollers /hˈɒləz/Bodensenken <pl>, Senken <pl>
 hollies	hollies /hˈɒliz/Stechpalmen <pl>, Christdorne <pl>, Winterbeeren <pl> [bot.]Ilexhollies /hˈɒliz/Stechpalmen <pl>, Stechpalmenzweige <pl>
-hollow	hollow /hˈɒləʊ/Bodensenke <fem>, Senke <fem> [geogr.]kleines Tal"bowl-shaped hollow"  - schüsselförmige Vertiefunghollow /hˈɒləʊ/Höhlung <fem>, Aushöhlung <fem>, Hohlraum <masc>"hold sth. in the hollow of your hand"  - etw. in der hohlen Hand haltenhollow /hˈɒləʊ/Hülse <fem>zwischen Buchblock und Buchrückenhollow /hˈɒləʊ/Vertiefung <fem>, Mulde <fem>, ausgehöhlte Stelle <fem>"the hollow of his throat"  - die Vertiefung seiner Kehlehollow /hˈɒləʊ/ <v>aushöhlen, vertiefen <v, trans>
+hollow	hollow /hˈɒləʊ/Bodensenke <fem>, Senke <fem> [geogr.]kleines Tal"bowl-shaped hollow"  - schüsselförmige Vertiefunghollow /hˈɒləʊ/Höhlung <fem>, Aushöhlung <fem>, Hohlraum <masc>"hold sth. in the hollow of your hand"  - etw. in der hohlen Hand haltenhollow /hˈɒləʊ/Hülse <fem>zwischen Buchblock und Buchrückenhollow /hˈɒləʊ/Vertiefung <fem>, Mulde <fem>, ausgehöhlte Stelle <fem>"the hollow of his throat"  - die Vertiefung seiner Kehlehollow /hˈɒləʊ/ <v>aushöhlen, vertiefen <v, trans>hollow /hˈɒləʊ/eingefallen <adj>Wangenhollow /hˈɒləʊ/hohl <adj>hollow /hˈɒləʊ/leer, hohl, unaufrichtig, falsch <adj>hollow /hˈɒləʊ/Mulde <fem> [geol.]
 hollow abutment	hollow abutment /hˈɒləʊ ɐbˈʌtmənt/aufgelöstes Widerlager
 hollow axle	hollow axle /hˈɒləʊ ˈaksəl/Hohlachse <fem>
 hollow axles	hollow axles /hˈɒləʊ ˈaksəlz/Hohlachsen <pl>
@@ -7493,7 +7493,7 @@ homage	homage /hˈɒmɪdʒ/Hommage <fem>an jdn./etw., Würdigung ([+ gen]) <fe
 homarylamine	homarylamine /hˌɒmɑːɹˈɪlɐmˌiːn/Homarylamin <neut> [chem.]
 homburg	homburg /hˈɒmbɜːɡ/Homburg <masc>, Homburger Hut <masc>Filzhut für Männer
 homburg hat	homburg hat /hˈɒmbɜːɡ hˈat/Homburg <masc>, Homburger Hut <masc>Filzhut für Männer
-home	home /hˈəʊm/Haus <neut>, Zuhause <neut>"stay at home"  - im (eigenen) Haus bleibenhome /hˈəʊm/Heim <neut>home /hˈəʊm/Heim…home /hˈəʊm/Heimat <fem>von jdm./etw."in homeward direction"  - Richtung Heimathome /hˈəʊm/Stift <neut>, Heim <neut>
+home	home /hˈəʊm/Haus <neut>, Zuhause <neut>"stay at home"  - im (eigenen) Haus bleibenhome /hˈəʊm/Heim <neut>home /hˈəʊm/Heim…home /hˈəʊm/Heimat <fem>von jdm./etw."in homeward direction"  - Richtung Heimathome /hˈəʊm/Stift <neut>, Heim <neut>home /hˈəʊm/heimwärts <adv>home … /hˈəʊm/innenpolitisch, innerpolitisch <adj>
 home accident	home accident /hˈəʊm ˈaksɪdənt/Haushaltsunfall <masc>, Unfall im Haushalt, Hausunfall <masc>
 home address	home address /hˈəʊm ɐdɹˈɛs/Ausgangsadresse <fem>, Sprungadresse <fem> [comp.]home address /hˈəʊm ɐdɹˈɛs/Heimatadresse <fem>home address /hˈəʊm ɐdɹˈɛs/Wohnanschrift <fem>, Privatadresse <fem>, Privatanschrift <fem>, Wohnadresse <fem>, Wohnsitzadresse <fem>, Wohnungsadresse <fem>
 home addresses	home addresses /hˈəʊm ɐdɹˈɛsɪz/Ausgangsadressen <pl>, Sprungadressen <pl>home addresses /hˈəʊm ɐdɹˈɛsɪz/Heimatadressen <pl>home addresses /hˈəʊm ɐdɹˈɛsɪz/Wohnanschriften <pl>, Privatadressen <pl>, Wohnadressen <pl>, Wohnsitzadressen <pl>, Wohnungsadressen <pl>
@@ -8036,7 +8036,7 @@ honorary senator	honorary senator /ˈɒnəɹəɹi sˈɛnətə/Ehrensenator <mas
 honorary senators	honorary senators /ˈɒnəɹəɹi sˈɛnətəz/Ehrensenatoren <pl>
 honorary title	honorary title /ˈɒnəɹəɹi tˈaɪtəl/Ehrentitel <masc>
 honorary titles	honorary titles /ˈɒnəɹəɹi tˈaɪtəlz/Ehrentitel <pl>
-honored	honored /ˈɒnəd/anerkennet, honorierthonored /ˈɒnəd/anerkannt und bezahlt, beglichen"unhonoured/unhonored payment"  - nicht akzeptierte Zahlunghonored /ˈɒnəd/angenommen, akzeptierthonored /ˈɒnəd/beehrthonored /ˈɒnəd/beehrte
+honored	honored /ˈɒnəd/anerkennet, honorierthonored /ˈɒnəd/anerkannt und bezahlt, beglichen"unhonoured/unhonored payment"  - nicht akzeptierte Zahlunghonored /ˈɒnəd/angenommen, akzeptierthonored /ˈɒnəd/beehrthonored /ˈɒnəd/beehrtehonored /ˈɒnəd/erfüllt, eingelöst, beglichen
 honorific	honorific /ˌɒnɔːɹˈɪfɪk/ehrend, ehrfürchtig, Verehrung ausdrückend <adj>"honorific form of address"  - respektvolle Anredehonorific /ˌɒnɔːɹˈɪfɪk/Höflichkeitsform <fem>
 honorific title	honorific title /ˌɒnɔːɹˈɪfɪk tˈaɪtəl/Ehrentitel <masc>
 honorific titles	honorific titles /ˌɒnɔːɹˈɪfɪk tˈaɪtəlz/Ehrentitel <pl>
@@ -8054,7 +8054,7 @@ honourable	honourable /ˈɒnəɹəbəl/
 honourable discharge	honourable discharge /ˈɒnəɹəbəl dɪstʃˈɑːdʒ/
 honourable ordinary	honourable ordinary /ˈɒnəɹəbəl ˈɔːdɪnəɹi/Wappenbild <neut>, Heroldsbild <neut>, Heroldsfigur <fem>, Heroldsstück <neut>Wappenkunde
 honourably	honourably /ˈɒnəɹəbli/ <adv>
-honoured	honoured /ˈɒnəd/anerkennet, honorierthonoured /ˈɒnəd/anerkannt und bezahlt, beglichen"unhonoured/unhonored payment"  - nicht akzeptierte Zahlunghonoured /ˈɒnəd/angenommen, akzeptierthonoured /ˈɒnəd/beehrthonoured /ˈɒnəd/beehrte
+honoured	honoured /ˈɒnəd/anerkennet, honorierthonoured /ˈɒnəd/anerkannt und bezahlt, beglichen"unhonoured/unhonored payment"  - nicht akzeptierte Zahlunghonoured /ˈɒnəd/angenommen, akzeptierthonoured /ˈɒnəd/beehrthonoured /ˈɒnəd/beehrtehonoured /ˈɒnəd/erfüllt, eingelöst, beglichen
 honouring	honouring /ˈɒnəɹɪŋ/anerkennend, honorierendhonouring /ˈɒnəɹɪŋ/anerkennend und bezahlend, begleichendhonouring /ˈɒnəɹɪŋ/annehmend, akzeptierendhonouring /ˈɒnəɹɪŋ/beehrendhonouring /ˈɒnəɹɪŋ/erfüllend, einlösend, begleichend
 honourless	honourless /ˈɒnələs/
 honours	honours /ˈɒnəz/Ehren <pl>, Ehrungen <pl>"be loaded with honours"  - mit Ehrungen überhäuft werdenhonours /ˈɒnəz/beehrt
@@ -8179,7 +8179,7 @@ hookon meter	hook-on meter /hˈʊk ˌɒn mˈiːtə/Zangenamperemeter <neut>, Za
 hooks	hooks /hˈʊks/Aufhänger <pl>hooks /hˈʊks/Haken <pl>hooks /hˈʊks/Sicheln <pl>hooks /hˈʊks/hakt, hakt an, hakt ein
 hookshaped	hook-shaped /hˈʊk ʃˈeɪpt/hakenförmig <adj>
 hookshaped process	hook-shaped process /hˈʊk ʃˈeɪpt pɹˈəʊsɛs/Hakenfortsatz <masc>, Hamulus <masc> [med.]
-hookup	hook-up /hˈʊk ˈʌp/Anschlussstelle <fem> [vorübergehende] , Anschluss <masc>Wasser, Strom"hook-ups"  - Anschlussstellen, Anschlüssehookup /hˈʊkʌp/Anschlussstelle <fem> [vorübergehende] , Anschluss <masc>Wasser, Stromhook-up /hˈʊk ˈʌp/Aufhängekette <fem>, Zughakenkette <fem> [agr.]"hook-ups"  - Aufhängeketten, Zughakenkettenhookup /hˈʊkʌp/Aufhängekette <fem>, Zughakenkette <fem> [agr.]hook-up /hˈʊk ˈʌp/Bauteileschaltplan <masc>, Verlegeplan <masc> [electr.]"hook-ups"  - Bauteileschaltpläne, Verlegepläne
+hookup	hook-up /hˈʊk ˈʌp/Anschlussstelle <fem> [vorübergehende] , Anschluss <masc>Wasser, Strom"hook-ups"  - Anschlussstellen, Anschlüssehookup /hˈʊkʌp/Anschlussstelle <fem> [vorübergehende] , Anschluss <masc>Wasser, Stromhook-up /hˈʊk ˈʌp/Aufhängekette <fem>, Zughakenkette <fem> [agr.]"hook-ups"  - Aufhängeketten, Zughakenkettenhookup /hˈʊkʌp/Aufhängekette <fem>, Zughakenkette <fem> [agr.]hook-up /hˈʊk ˈʌp/Bauteileschaltplan <masc>, Verlegeplan <masc> [electr.]hookup /hˈʊkʌp/Bauteileschaltplan <masc>, Verlegeplan <masc> [electr.]hook-up /hˈʊk ˈʌp/Doppelrandrechen <masc> [textil.]Strumpferzeugunghookup /hˈʊkʌp/Doppelrandrechen <masc> [textil.]Strumpferzeugunghook-up /hˈʊk ˈʌp/Laboraufbau <masc> [electr.]hookup /hˈʊkʌp/Ringsendung <fem>, Zusammenschaltung <fem>zu einer Gemeinschaftssendung
 hookup attachment	hookup attachment /hˈʊkʌp ɐtˈatʃmənt/Doppelrandrecheneinführung <fem>
 hookup unit	hook-up unit /hˈʊk ˌʌp jˈuːnɪt/Ergänzungsteil <masc>, Ergänzungseinheit <fem> [techn.]"hook-up units"  - Ergänzungsteile, Ergänzungseinheiten
 hookup wire	hook-up wire /hˈʊk ˌʌp wˈaɪə/Schaltdraht <masc> [electr.]"hook-up wires"  - Schaltdrähtehookup wire /hˈʊkʌp wˈaɪə/Schaltdraht <masc> [electr.]
@@ -8195,7 +8195,7 @@ hoolivan	hoolivan /hˈuːlɪvˌan/Überwachungsfahrzeug <neut>bei Demonstratio
 hoolock gibbons	hoolock gibbons /hˈuːlɒk ɡˈɪbənz/Weißbrauengibbons <pl>, Hulocks <pl> [zool.]Hoolock
 hoon	hoon /hˈuːn/
 hoons	hoons /hˈuːnz/Rowdys <pl>, Randalierer <pl>, Rockertypen <pl>, Halbstarke <pl>
-hoop	hoop /hˈuːp/Bandstahl <masc>hoop /hˈuːp/Basketballring <masc> [sport]"shoot a few hoops"  - ein paar Körbe werfen, ein paar Bälle werfen (ein bisschen Basketball spielen)hoop /hˈuːp/reifenförmiger Ohrring, Kreole <fem>hoop /hˈuːp/Reifen <masc>, Band <neut>das umschließt und zusammenhälthoop /hˈuːp/Reifen <masc>Gymnastik, Zirkus, Spielzeug
+hoop	hoop /hˈuːp/Bandstahl <masc>hoop /hˈuːp/Basketballring <masc> [sport]"shoot a few hoops"  - ein paar Körbe werfen, ein paar Bälle werfen (ein bisschen Basketball spielen)hoop /hˈuːp/reifenförmiger Ohrring, Kreole <fem>hoop /hˈuːp/Reifen <masc>, Band <neut>das umschließt und zusammenhälthoop /hˈuːp/Reifen <masc>Gymnastik, Zirkus, Spielzeughoop /hˈuːp/Schrumpfrohr <neut>, Schrumpfring <masc> [mil.]Kanonehoop /hˈuːp/Stickrahmen <masc> [textil.]Nähmaschine
 hoop earring	hoop earring /hˈuːp ˈiəɹɪŋ/reifenförmiger Ohrring, Kreole <fem>
 hoop iron	hoop iron /hˈuːp ˈaɪən/
 hoop stress	hoop stress /hˈuːp stɹˈɛs/Umfangsspannung <fem>
@@ -8207,7 +8207,7 @@ hoopla	hoopla /hˈuːplə/Ringwerfen <neut>hoopla /hˈuːplə/Tamtam <neut>
 hoopoe	hoopoe /hˈuːpəʊ/Wiedehopf <masc> [ornith.]
 hoopoe lark	hoopoe lark /hˈuːpəʊ lˈɑːk/Wüstenläuferlerche <fem> [ornith.]
 hoopoes	hoopoes /hˈuːpəʊz/Wiedehopfe <pl>
-hoops	hoops /hˈuːps/hoops /hˈuːps/Basketballringe <pl>"shoot a few hoops"  - ein paar Körbe werfen, ein paar Bälle werfen (ein bisschen Basketball spielen)hoops /hˈuːps/Reifen <pl>, Bänder <pl>hoops /hˈuːps/Reifen <pl>hoops /hˈuːps/Schrumpfrohre <pl>, Schrumpfringe <pl>
+hoops	hoops /hˈuːps/hoops /hˈuːps/Basketballringe <pl>"shoot a few hoops"  - ein paar Körbe werfen, ein paar Bälle werfen (ein bisschen Basketball spielen)hoops /hˈuːps/Reifen <pl>, Bänder <pl>hoops /hˈuːps/Reifen <pl>hoops /hˈuːps/Schrumpfrohre <pl>, Schrumpfringe <pl>hoops /hˈuːps/Stickrahmen <pl>
 hoops game	hoops game /hˈuːps ɡˈeɪm/
 hoops games	hoops games /hˈuːps ɡˈeɪmz/Basketballspiele <pl>
 hoopster	hoopster /hˈuːpstə/
@@ -8215,16 +8215,16 @@ hooray	Hooray! /hˈɔːɹeɪ/Hurra! <int>Hooray! /hˈɔːɹeɪ/Verabschied
 hooroo	Hooroo! /hˈɔːɹuː/Verabschiedung
 hoosegow	hoosegow /hˈuːsɪɡˌaʊ/Gefängnis
 hoosier	Hoosier /hˈuːʒə/
-hoot	hoot /hˈuːt/ <v>hoot /hˈuːt/ <v>auspfeifen, ausbuhen <v, trans>hoot /hˈuːt/ <v>heulen, schreien, rufen <v, intr>Eulehoot /hˈuːt/ <v>johlen, buhen <v, intr>"he/she hoots"  - er/sie johlt, er/sie buhthoot /hˈuːt/ <v>tröten <v, intr>
+hoot	hoot /hˈuːt/ <v>hoot /hˈuːt/ <v>auspfeifen, ausbuhen <v, trans>hoot /hˈuːt/ <v>heulen, schreien, rufen <v, intr>Eulehoot /hˈuːt/ <v>johlen, buhen <v, intr>"he/she hoots"  - er/sie johlt, er/sie buhthoot /hˈuːt/ <v>tröten <v, intr>hoot /hˈuːt/Heulen <neut>
 hoot down	hoot down /hˈuːt dˈaʊn/niederschreien <v, trans>
 hootchykootchy	hootchy-kootchy /hˈuːtʃi kˈuːtʃi/Hoochie Coochie, Hoochy Coochy, Hoochy Koochyerotische Tanzform in den USA
-hooted	hooted /hˈuːtɪd/gehupthooted /hˈuːtɪd/huptehooted /hˈuːtɪd/ausgepfiffen, ausgebuhthooted /hˈuːtɪd/pfiff aus, buhte aushooted /hˈuːtɪd/geheult, geschrien, gerufen
+hooted	hooted /hˈuːtɪd/gehupthooted /hˈuːtɪd/huptehooted /hˈuːtɪd/ausgepfiffen, ausgebuhthooted /hˈuːtɪd/pfiff aus, buhte aushooted /hˈuːtɪd/geheult, geschrien, gerufenhooted /hˈuːtɪd/heulte, schrie, riefhooted /hˈuːtɪd/gejohlt, gebuhthooted /hˈuːtɪd/getrötet
 hooted down	hooted down /hˈuːtɪd dˈaʊn/niedergeschrien
 hootenannies	hootenannies /hˈuːtənˌanɪz/Volksmusikfeste <pl>
 hootenanny	hootenanny /hˈuːtənˌani/Volksmusikfest <neut>
 hooter	hooter /hˈuːtə/hooter /hˈuːtə/Schiff, Fabrik
 hooters	hooters /hˈuːtəz/Hupen <pl>hooters /hˈuːtəz/Signalhörner <pl>, Sirenen <pl>
-hooting	hooting /hˈuːtɪŋ/hupendhooting /hˈuːtɪŋ/Hupen <neut>hooting /hˈuːtɪŋ/auspfeifend, ausbuhendhooting /hˈuːtɪŋ/heulend, schreiend, rufendhooting /hˈuːtɪŋ/johlend, buhend
+hooting	hooting /hˈuːtɪŋ/hupendhooting /hˈuːtɪŋ/Hupen <neut>hooting /hˈuːtɪŋ/auspfeifend, ausbuhendhooting /hˈuːtɪŋ/heulend, schreiend, rufendhooting /hˈuːtɪŋ/johlend, buhendhooting /hˈuːtɪŋ/trötend
 hooting down	hooting down /hˈuːtɪŋ dˈaʊn/niederschreiend
 hoots	hoots /hˈuːts/hupthoots /hˈuːts/pfeift aus, buht aushoots /hˈuːts/heult, schreit, ruft
 hooved	hooved /hˈuːvd/behuft <adj>, mit Hufen
@@ -8232,7 +8232,7 @@ hoover	hoover /hˈuːvə/ <v>"he/she hoovers"  - er/sie saugt StaubHoover /h
 hoovered	hoovered /hˈuːvəd/Staub gesaugt, staubgesaugt
 hoovering	hoovering /hˈuːvəɹɪŋ/Staub saugend, staubsaugend
 hooves	hooves /hˈuːvz/Hufe <pl>
-hop	hop /hˈɒp/Flugstrecke <fem>hop /hˈɒp/Hopfen <masc> [bot.]Humulushop /hˈɒp/Hopser <masc>, Hüpfer <masc>, Hupfer <neut> [Süddt.]  [Ös.] , kleiner Sprung <masc>hop /hˈɒp/Spritzfahrt <fem>, Spritztour <fem>, kurze Reise <fem>hop /hˈɒp/ <v>hopsen <v, intr>
+hop	hop /hˈɒp/Flugstrecke <fem>hop /hˈɒp/Hopfen <masc> [bot.]Humulushop /hˈɒp/Hopser <masc>, Hüpfer <masc>, Hupfer <neut> [Süddt.]  [Ös.] , kleiner Sprung <masc>hop /hˈɒp/Spritzfahrt <fem>, Spritztour <fem>, kurze Reise <fem>hop /hˈɒp/ <v>hopsen <v, intr>hop /hˈɒp/ <v>springen, hüpfen <v, intr>
 hop bitter substance	hop bitter substance /hˈɒp bˈɪtə sˈʌbstəns/Hopfenbitterstoff <masc>"hop bitter substances"  - Hopfenbitterstoffe
 hop cultivation	hop cultivation /hˈɒp kˌʌltɪvˈeɪʃən/Hopfenanbau <masc>, Hopfenbau <masc> [agr.]
 hop it	hop it /hˈɒp ɪt/stiften gehen, stiftengehen <v, intr> [alt]
@@ -8267,7 +8267,7 @@ hopped	hopped /hˈɒpt/gehopsthopped /hˈɒpt/gesprungen, gehüpft"I/he/s
 hopped for	hopped for /hˈɒpt fɔː/gehofft auf, erhofft
 hopped in into	hopped in / into /hˈɒpt ɪn ˌɪntʊ/hineingehüpft
 hopped wort	hopped wort /hˈɒpt wˈɔːt/gehopfte Bierwürze <fem>
-hopper	hopper /hˈɒpə/Baggerprahm <masc>, Prahm <masc>of a dredgerhopper /hˈɒpə/Bodenentleerer <masc> [auto]Trichteraufliegerhopper /hˈɒpə/Einfülltrichter <masc> [techn.]hopper /hˈɒpə/Heuschrecke <fem>, Heupferd <neut>, Grashüpfer <masc>, Heuschreck <masc> [Ös.] , Heuhüpfer <masc> [Ös.] , Heugumper <masc> [Schw.]  [zool.]solitär lebende Heuschrecke"common green grasshopper"  - grasshopperbunter Grashüpfer (Omocestus viridulus)hopper /hˈɒpə/Hopfenpflücker <masc>, Hopfenzupfer <masc> [agr.]
+hopper	hopper /hˈɒpə/Baggerprahm <masc>, Prahm <masc>of a dredgerhopper /hˈɒpə/Bodenentleerer <masc> [auto]Trichteraufliegerhopper /hˈɒpə/Einfülltrichter <masc> [techn.]hopper /hˈɒpə/Heuschrecke <fem>, Heupferd <neut>, Grashüpfer <masc>, Heuschreck <masc> [Ös.] , Heuhüpfer <masc> [Ös.] , Heugumper <masc> [Schw.]  [zool.]solitär lebende Heuschrecke"common green grasshopper"  - grasshopperbunter Grashüpfer (Omocestus viridulus)hopper /hˈɒpə/Hopfenpflücker <masc>, Hopfenzupfer <masc> [agr.]hopper /hˈɒpə/Schürfkübel <masc> [constr.]des Schürfzugshopper /hˈɒpə/Trichter <masc>, Glocke <fem> [techn.]Hochofenhopper /hˈɒpə/Trichter <masc>, Rumpf <masc>, Silo <masc>, Bunker <masc>, Bunkertasche <fem>hopper /hˈɒpə/Zuführungsmagazin <neut>, Magazin <neut> [techn.]hopper /hˈɒpə/Zugluftschutz bei Kippflügelfenstern [constr.]
 hopper ballast wagon	hopper ballast wagon /hˈɒpə bˈaləst wˈaɡən/Bahn
 hopper barge	hopper barge /hˈɒpə bˈɑːdʒ/Klappschute <fem>, Bodenentleerschute <fem> [naut.]
 hopper barges	hopper barges /hˈɒpə bˈɑːdʒɪz/Klappschuten <pl>, Bodenentleerschuten <pl>
@@ -8286,7 +8286,7 @@ hopper throats	hopper throats /hˈɒpə θɹˈəʊts/Trichtermündungen <pl>
 hopper trapdoor	hopper trap-door /hˈɒpə tɹˈap dˈɔː/Trichterauslauf <masc>, Siloverschluss <masc>, Bunkerverschluss <masc>"hopper trap-doors"  - Trichterauslaufe, Siloverschlüsse, Bunkerverschlüsse
 hopper vibrator	hopper vibrator /hˈɒpə vaɪbɹˈeɪtə/Rüttelschuh <masc> [min.]
 hopper vibrators	hopper vibrators /hˈɒpə vaɪbɹˈeɪtəz/Rüttelschuhe <pl>
-hoppers	hoppers /hˈɒpəz/Baggerprahme <pl>, Prahme <pl>hoppers /hˈɒpəz/Bodenentleerer <pl>hoppers /hˈɒpəz/Einfülltrichter <pl>hoppers /hˈɒpəz/Heuschrecken <pl>, Heupferde <pl>, Grashüpfer <pl>, Heuschrecken <pl>, Heuhüpfer <pl>, Heugumper <pl>hoppers /hˈɒpəz/Hopfenpflücker <pl>, Hopfenzupfer <pl>
+hoppers	hoppers /hˈɒpəz/Baggerprahme <pl>, Prahme <pl>hoppers /hˈɒpəz/Bodenentleerer <pl>hoppers /hˈɒpəz/Einfülltrichter <pl>hoppers /hˈɒpəz/Heuschrecken <pl>, Heupferde <pl>, Grashüpfer <pl>, Heuschrecken <pl>, Heuhüpfer <pl>, Heugumper <pl>hoppers /hˈɒpəz/Hopfenpflücker <pl>, Hopfenzupfer <pl>hoppers /hˈɒpəz/Schürfkübel <pl>hoppers /hˈɒpəz/Trichter <pl>, Glocken <pl>hoppers /hˈɒpəz/Trichter <pl>, Rümpfe <pl>, Silos <pl>, Bunker <pl>, Bunkertaschen <pl>hoppers /hˈɒpəz/Zuführungsmagazine <pl>, Magazinen <pl>
 hoppet	hoppet /hˈɒpɪt/Fördergefäß <neut> [min.]hoppet /hˈɒpɪt/Förderkübel <masc> [min.]
 hoppicking season	hop-picking season /hˈɒp pˈɪkɪŋ sˈiːzən/Hopfenernte <fem> [agr.]
 hopping	hopping /hˈɒpɪŋ/Ausfederung <fem>hopping /hˈɒpɪŋ/hopsendhopping /hˈɒpɪŋ/hüpfend, spiccato [mus.]Vortragsangabe zur Bogenführung bei Streichinstrumentenhopping /hˈɒpɪŋ/springend, hüpfend
@@ -8404,7 +8404,7 @@ hormone treatment	hormone treatment /hˈɔːməʊn tɹˈiːtmənt/Hormonbehandl
 hormone treatments	hormone treatments /hˈɔːməʊn tɹˈiːtmənts/Hormonbehandlungen <pl>
 hormones	hormones /hˈɔːməʊnz/Hormone <pl>
 hormonewithdrawal bleeding	hormone-withdrawal bleeding /hˈɔːməʊn wɪθdɹˈɔːl blˈiːdɪŋ/Hormonentzugsblutung <fem> [med.]
-horn	horn /hˈɔːn/Horn <neut>horn /hˈɔːn/Horn <neut> [mus.]horn /hˈɔːn/Horn <neut> [mach.]Hobelgriffhorn /hˈɔːn/Hornstoff <masc>, Hornsubstanz <fem> [biol.]horn /hˈɔːn/Hupe <fem> [auto]
+horn	horn /hˈɔːn/Horn <neut>horn /hˈɔːn/Horn <neut> [mus.]horn /hˈɔːn/Horn <neut> [mach.]Hobelgriffhorn /hˈɔːn/Hornstoff <masc>, Hornsubstanz <fem> [biol.]horn /hˈɔːn/Hupe <fem> [auto]horn /hˈɔːn/Tröte <fem>
 horn button	horn button /hˈɔːn bˈʌtən/Signalhornbetätigung <fem> [auto]
 horn cell	horn cell /hˈɔːn sˈɛl/Hornzelle <fem> [biol.]
 horn cells	horn cells /hˈɔːn sˈɛlz/Hornzellen <pl>
@@ -8470,7 +8470,7 @@ hornification	hornification /hˌɔːnɪfɪkˈeɪʃən/Hornhautbildung <fem>, Ve
 horniness	horniness /hˈɔːninəs/Geilheit <fem>
 hornlike	hornlike /hˈɔːnlaɪk/ <adj>hornartig <adj>
 hornpipe	hornpipe /hˈɔːnpaɪp/Hornpfeife <fem> [mus.]kelt. Musikinstrumenthornpipe /hˈɔːnpaɪp/Hornpipe <fem>ein Tanz
-horns	horns /hˈɔːnz/Geweih <neut> [zool.]horns /hˈɔːnz/Geweihe <pl>horns /hˈɔːnz/Hörner <pl>horns /hˈɔːnz/Hupen <pl>horns /hˈɔːnz/Tröten <pl>"noise from horns"  - Getröte
+horns	horns /hˈɔːnz/Geweih <neut> [zool.]horns /hˈɔːnz/Geweihe <pl>horns /hˈɔːnz/Hörner <pl>horns /hˈɔːnz/Hupen <pl>horns /hˈɔːnz/Tröten <pl>
 hornstone	hornstone /hˈɔːnstəʊn/Hornstein <masc> [min.]
 hornswoggle sb	hornswoggle sb. /hˈɔːnswɒɡəl ˌɛsbˈiː/jdn. hereinlegen, jdn. über den Tisch ziehen, jdn. übers Ohr hauen <v, trans> [ugs.]
 hornswoggled	hornswoggled /hˈɔːnswɒɡəld/hereingelegt, über den Tisch gezogen, übers Ohr gehauen
@@ -8827,7 +8827,7 @@ hospitalizing sb	hospitalizing sb. /hˈɒspɪtəlˌaɪzɪŋ ˌɛsbˈiː/jdn. in
 hospitaller order	hospitaller order /hˈɒspɪtˌɔːləɹ ˈɔːdə/Hospitaliterorden <masc>, Hospitaliter <pl> [relig.]  [hist.]
 hospitallers	hospitallers /hˈɒspɪtˌɔːləz/Hospitallers /hˈɒspɪtˌɔːləz/Malteser Ritter- und Hospitalorden vom heiligen Johannes <masc>, Malteser Ritterorden <masc>, Malteserorden <masc>, Johanniterorden <masc>, Malteser <pl>, Johanniter <pl> [relig.]
 hospitals	hospitals /hˈɒspɪtəlz/Krankenhäuser <pl>, Kliniken <pl>, Klinika <pl>, Spitale <pl>hospitals /hˈɒspɪtəlz/Krankenhauswesen <neut>, Spitalswesen <neut> [Ös.] , Spitalwesen <neut> [Schw.]
-host	host /hˈəʊst/Gastgeber <masc>, Hausherr <masc>, Herr des Hauses [soc.]"We thanked our hosts for their hospitality."  - Wir dankten unseren Gastgebern für ihre Gastfreundschaft.host /hˈəʊst/Gastgeber…, gastgebend <adj>host /hˈəʊst/Hauptcomputer <masc>host /hˈəʊst/Heer <neut> [mil.]  [hist.]"host of horsemen"  - Reiterheerhost /hˈəʊst/Heerschar <fem>"host of heaven"  - himmlische Heerscharen
+host	host /hˈəʊst/Gastgeber <masc>, Hausherr <masc>, Herr des Hauses [soc.]"We thanked our hosts for their hospitality."  - Wir dankten unseren Gastgebern für ihre Gastfreundschaft.host /hˈəʊst/Gastgeber…, gastgebend <adj>host /hˈəʊst/Hauptcomputer <masc>host /hˈəʊst/Heer <neut> [mil.]  [hist.]"host of horsemen"  - Reiterheerhost /hˈəʊst/Heerschar <fem>host /hˈəʊst/Hostie <fem>kath., Abendmahlsbrot <neut>host /hˈəʊst/Menge <fem>, Schwarm <masc>, Unzahl <fem>, Heer <neut>host /hˈəʊst/TV, Conférencier <masc> [veraltend]host /hˈəʊst/Transplantatempfänger <masc>, Empfänger <masc> [med.]host /hˈəʊst/Unterkunftgeber <masc>, Quartiergeber <masc>host /hˈəʊst/Wirtsorganismus <masc>, Wirt <masc> [biol.]host /hˈəʊst/Wirtspflanze <fem> [bot.]host /hˈəʊst/Wirtstier <neut> [zool.]host /hˈəʊst/in einem Netzwerkhost /hˈəʊst/Zeremonienmeister <masc>host /hˈəʊst/ <v>aufnehmen, unterbringen, beherbergen <v, trans>host /hˈəʊst/ <v>bewirten, Gastgeber sein, ausrichten <v, trans>
 host a competition	host a competition /hˈəʊst ɐ kˌɒmpətˈɪʃən/einen Wettbewerb austragen <v, trans> [sport]
 host animal	host animal /hˈəʊst ˈanɪməl/Wirtstier <neut> [zool.]
 host animals	host animals /hˈəʊst ˈanɪməlz/Wirtstiere <pl>
@@ -8906,7 +8906,7 @@ hosting a competition	hosting a competition /hˈəʊstɪŋ ɐ kˌɒmpətˈɪʃə
 hostler	hostler /hˈɒslə/Stallknecht <masc> [hist.]bes. in einer Gastwirtschafthostler /hˈɒslə/Bahn
 hostlers	hostlers /hˈɒsləz/Stallknechte <pl>hostlers /hˈɒsləz/Triebfahrzeugwarte <pl>
 hostname	hostname /hˈəʊstneɪm/Hostname <masc>, Sitename <masc> [comp.]
-hosts	hosts /hˈəʊsts/Gastgeber <pl>, Hausherren <pl>, Herren des Hauses"We thanked our hosts for their hospitality."  - Wir dankten unseren Gastgebern für ihre Gastfreundschaft.hosts /hˈəʊsts/die Hausherren <pl>hosts /hˈəʊsts/Heere <pl>hosts /hˈəʊsts/Transplantatempfänger <pl>, Empfänger <pl>hosts /hˈəʊsts/Unterkunftgeber <pl>, Quartiergeber <pl>
+hosts	hosts /hˈəʊsts/Gastgeber <pl>, Hausherren <pl>, Herren des Hauses"We thanked our hosts for their hospitality."  - Wir dankten unseren Gastgebern für ihre Gastfreundschaft.hosts /hˈəʊsts/die Hausherren <pl>hosts /hˈəʊsts/Heere <pl>hosts /hˈəʊsts/Transplantatempfänger <pl>, Empfänger <pl>hosts /hˈəʊsts/Unterkunftgeber <pl>, Quartiergeber <pl>hosts /hˈəʊsts/Wirtsorganismen <pl>, Wirte <pl>hosts /hˈəʊsts/Wirtspflanzen <pl>hosts /hˈəʊsts/Wirtstiere <pl>hosts /hˈəʊsts/Zentralrechner <pl>, Hauptrechner <pl>, Leitrechner <pl>, Wirtsrechner <pl>, Hostrechner <pl>
 hosts of	hosts of /hˈəʊsts ɒv/eine Unzahl, sehr viele
 hot	hot /hˈɒt/heiß, sehr warm <adj>hot /hˈɒt/scharf, scharf gewürzt <adj>
 hot age	hot age /hˈɒt ˈeɪdʒ/Warmzeit <fem>, Heißzeit <fem> [meteo.]
@@ -8986,7 +8986,7 @@ hot shortness	hot shortness /hˈɒt ʃˈɔːtnəs/Heißrissanfälligkeit <fem> 
 hot sources	hot sources /hˈɒt sˈɔːsɪz/heiße Quellen
 hot spare	hot spare /hˈɒt spˈeə/ständig einsatzbereites Reservesystem <neut>, sofort verfügbares Ausfallsystem <neut>, Warmreserve <fem> [techn.]
 hot spell	hot spell /hˈɒt spˈɛl/Hitzeperiode <fem>
-hot spot	hot spot /hˈɒt spˈɒt/Aktivierungsbereich am Bildschirm [comp.]für Mausklickshot spot /hˈɒt spˈɒt/Brandnest <neut>, Glutnest <neut>hot spot /hˈɒt spˈɒt/Brennpunkt <masc>, Schwerpunkt ([+ gen]) <masc> [pej.]for sth.hot spot /hˈɒt spˈɒt/Drehscheibe <fem> [übtr.] , Hochburg <fem>, Anlaufstelle <fem>, Zentrum <neut>für etw.hot spot /hˈɒt spˈɒt/Hotspot <masc> [envir.]radioaktiv verseuchte Stelle"radioactive / nuclear hot spot"  - radioaktiver Hotspot, radioaktiv verseuchtes Gebiet
+hot spot	hot spot /hˈɒt spˈɒt/Aktivierungsbereich am Bildschirm [comp.]für Mausklickshot spot /hˈɒt spˈɒt/Brandnest <neut>, Glutnest <neut>hot spot /hˈɒt spˈɒt/Brennpunkt <masc>, Schwerpunkt ([+ gen]) <masc> [pej.]for sth.hot spot /hˈɒt spˈɒt/Drehscheibe <fem> [übtr.] , Hochburg <fem>, Anlaufstelle <fem>, Zentrum <neut>für etw.hot spot /hˈɒt spˈɒt/Hotspot <masc> [envir.]radioaktiv verseuchte Stellehot spot /hˈɒt spˈɒt/beliebter Treffpunkt <masc>, Szenetreff <masc>, Szenetreffpunkt <masc>, Szeneviertel <neut>, Trendviertel <neut>, Szenelokal <neut>, heißer Schuppen [ugs.]  [soc.]hot spot /hˈɒt spˈɒt/überhitzte Stelle <fem>, Überhitzungsstelle <fem> [techn.]Kunststoffe usw.hot spot /hˈɒt spˈɒt/Brennpunkt <masc>, Krisenherd <masc>
 hot spots	hot spots /hˈɒt spˈɒts/Aktivierungsbereiche am Bildschirmhot spots /hˈɒt spˈɒts/Brandnester <pl>, Glutnester <pl>hot spots /hˈɒt spˈɒts/Brennpunkte <pl>, Schwerpunkte <pl>hot spots /hˈɒt spˈɒts/überhitzte Stellen <pl>, Überhitzungsstellen <pl>hot spots /hˈɒt spˈɒts/Brennpunkte <pl>, Krisenherde <pl>
 hot spring	hot spring /hˈɒt spɹˈɪŋ/Thermalquelle <fem>, Therme <fem>
 hot springs	hot springs /hˈɒt spɹˈɪŋz/heiße Quellenhot springs /hˈɒt spɹˈɪŋz/Thermalbad <neut>hot springs /hˈɒt spɹˈɪŋz/Thermalquellen <pl>, Thermen <pl>
@@ -9117,7 +9117,7 @@ hotsealing	hot-sealing /hˈɒt sˈiːlɪŋ/Heißsiegeln <neut> [techn.]hot-s
 hotselling itemproduct	hot-selling item/product /hˈɒt sˈɛlɪŋ ˈaɪtəm pɹˈɒdʌkt/Selbstläufer <masc>Produkt, das sich wie von selbst verkauft
 hotsetting	hot-setting /hˈɒt sˈɛtɪŋ/warm abbindend, warm härtend, heiß härtend <adj>Klebstoff
 hotshot	hotshot /hˈɒtʃɒt/Heißpunkt <masc>Halbleiterhotshot /hˈɒtʃɒt/Kanone <fem>, Ass <neut>, Koryphäe <fem>, Kapazunder <masc> [Ös.]bei etw.
-hotspot	hotspot /hˈɒtspɒt/Aktivierungsbereich am Bildschirm [comp.]für Mausklickshotspot /hˈɒtspɒt/Brennpunkt <masc>, Schwerpunkt ([+ gen]) <masc> [pej.]"hotspot for accidents"  - Unfallschwerpunkthotspot /hˈɒtspɒt/Drehscheibe <fem> [übtr.] , Hochburg <fem>, Anlaufstelle <fem>, Zentrum <neut>für etw.hotspot /hˈɒtspɒt/Hotspot <masc> [envir.]radioaktiv verseuchte Stelle"radioactive / nuclear hotspot"  - radioaktiver Hotspot, radioaktiv verseuchtes Gebiethotspot /hˈɒtspɒt/öffentlicher WLAN-Einwahlpunkt <masc>, Hotspot <masc>insb. für Internetzugang
+hotspot	hotspot /hˈɒtspɒt/Aktivierungsbereich am Bildschirm [comp.]für Mausklickshotspot /hˈɒtspɒt/Brennpunkt <masc>, Schwerpunkt ([+ gen]) <masc> [pej.]"hotspot for accidents"  - Unfallschwerpunkthotspot /hˈɒtspɒt/Drehscheibe <fem> [übtr.] , Hochburg <fem>, Anlaufstelle <fem>, Zentrum <neut>für etw.hotspot /hˈɒtspɒt/Hotspot <masc> [envir.]radioaktiv verseuchte Stelle"radioactive / nuclear hotspot"  - radioaktiver Hotspot, radioaktiv verseuchtes Gebiethotspot /hˈɒtspɒt/öffentlicher WLAN-Einwahlpunkt <masc>, Hotspot <masc>insb. für Internetzuganghotspot /hˈɒtspɒt/Magmaaustrittspunkt <masc>, Magma-Hotspot <masc> [geol.]hotspot /hˈɒtspɒt/beliebter Treffpunkt <masc>, Szenetreff <masc>, Szenetreffpunkt <masc>, Szeneviertel <neut>, Trendviertel <neut>, Szenelokal <neut>, heißer Schuppen [ugs.]  [soc.]hotspot /hˈɒtspɒt/Brennpunkt <masc>, Krisenherd <masc>hot-spot /hˈɒt spˈɒt/Brennpunkt <masc>, Krisenherd <masc>
 hotspots	hotspots /hˈɒtspɒts/Aktivierungsbereiche am Bildschirmhotspots /hˈɒtspɒts/Brennpunkte <pl>, Schwerpunkte <pl>hotspots /hˈɒtspɒts/Brennpunkte <pl>, Krisenherde <pl>
 hotspur	hotspur /hˈɒtspʊə/
 hotspurs	hotspurs /hˈɒtspʊəz/Hitzköpfe <pl>, Feuerköpfe <pl>, Heißsporne <pl>, Stürmi <pl>
@@ -9304,7 +9304,7 @@ housed joints	housed joints /hˈaʊzd dʒˈɔɪnts/Gratverbindungen <pl>
 housefather	housefather /hˈaʊsfɑːðə/Familienoberhaupthousefather /hˈaʊsfɑːðə/Hausvater <masc>Leiter eines Internats, Heims, etc.
 houseflies	houseflies /hˈaʊsflaɪz/Stubenfliegen <pl>
 housefly	housefly /hˈaʊsflaɪ/
-household	household /hˈaʊshəʊld/Haushalt <masc>"live in the same household with sb."  - im gemeinsamen Haushalt mit jdm. lebenhousehold /hˈaʊshəʊld/Haushalts…, haushaltsüblich <adj>"household washing machines"  - haushaltsübliche Waschmaschinenhousehold /hˈaʊshəʊld/hauswirtschaftlich <adj>, Haushalts…, Haus…household /hˈaʊshəʊld/Hausstand <masc>household /hˈaʊshəʊld/Hausgemeinschaft <fem>
+household	household /hˈaʊshəʊld/Haushalt <masc>"live in the same household with sb."  - im gemeinsamen Haushalt mit jdm. lebenhousehold /hˈaʊshəʊld/Haushalts…, haushaltsüblich <adj>"household washing machines"  - haushaltsübliche Waschmaschinenhousehold /hˈaʊshəʊld/hauswirtschaftlich <adj>, Haushalts…, Haus…household /hˈaʊshəʊld/Hausstand <masc>household /hˈaʊshəʊld/Hausgemeinschaft <fem>household /hˈaʊshəʊld/
 household account book	household account book /hˈaʊshəʊld ɐkˈaʊnt bˈʊk/Haushaltsbuch <neut>, Wirtschaftsbuch <neut>
 household affairs	household affairs /hˈaʊshəʊld ɐfˈeəz/Haushaltangelegenheiten <pl>, Hauswesen <neut>
 household appliance	household appliance /hˈaʊshəʊld ɐplˈaɪəns/Haushaltsgerät <neut>, Hausgerät <neut>
@@ -9396,7 +9396,7 @@ housework	housework /hˈaʊswɜːk/Hausarbeit <fem>, Arbeit im Haushalt, häusl
 housework maniac	housework maniac /hˈaʊswɜːk mˈeɪnɪˌak/Putzteufel ugs
 housewrecker	housewrecker /hˈaʊsɹɛkə/
 housewreckers	housewreckers /hˈaʊsɹɛkəz/Abbruchfirmen <pl>, Abbruchunternehmen <pl>
-housing	housing /hˈaʊzɪŋ/Aufstallung <fem> [agr.]Viehzuchthousing /hˈaʊzɪŋ/Einhausung <fem>housing /hˈaʊzɪŋ/Gehäuse <neut>, Umhüllung <fem> [techn.]housing /hˈaʊzɪŋ/Hüsing <fem> [naut.]Schiffhousing /hˈaʊzɪŋ/Unterkunft <fem>
+housing	housing /hˈaʊzɪŋ/Aufstallung <fem> [agr.]Viehzuchthousing /hˈaʊzɪŋ/Einhausung <fem>housing /hˈaʊzɪŋ/Gehäuse <neut>, Umhüllung <fem> [techn.]housing /hˈaʊzɪŋ/Hüsing <fem> [naut.]Schiffhousing /hˈaʊzɪŋ/Unterkunft <fem>housing /hˈaʊzɪŋ/housing /hˈaʊzɪŋ/Wohnraum <masc>Raumplanunghousing /hˈaʊzɪŋ/Wohnungswesen <neut>, Wohnen <neut>housing /hˈaʊzɪŋ/unterbringend, beherbergendhousing /hˈaʊzɪŋ/Behausung <fem>
 housing agencies	housing agencies /hˈaʊzɪŋ ˈeɪdʒənsiz/Wohnungsagenturen <pl>
 housing agency	housing agency /hˈaʊzɪŋ ˈeɪdʒənsi/Wohnungsagentur <fem>
 housing agent	housing agent /hˈaʊzɪŋ ˈeɪdʒənt/Wohnungsagent <masc>
@@ -9721,7 +9721,7 @@ huguenots	huguenots /hjˈuːɡənˌɒts/Hugenotten <pl>
 huia	huia /hjˈuːiə/Lappenhopf <masc>, Huia <masc> [ornith.]  [hist.]Heteralocha acutirostris
 huingos	huingos /hjuːˈɪŋɡəʊz/Kalebassenbäume <pl>, Kalebassen/Kalabassen <pl> [bot.]Crescentia
 huisache	huisache /hjˈuːɪsˌaʃ/Antillenakazie <fem>, süße Akazie <fem>, westindische Akazie <fem>, Schwammbaum <masc> [bot.]Acacia farnesiana
-hulk	hulk /hˈʌlk/Holk <masc> [naut.]  [hist.]hulk /hˈʌlk/Klotz <masc>hulk /hˈʌlk/Koloss <masc>hulk /hˈʌlk/ausrangierter Schiffsrumpf <masc>of a shiphulk /hˈʌlk/Wrack <neut>Fahrzeug, Schiff, etc.
+hulk	hulk /hˈʌlk/Holk <masc> [naut.]  [hist.]hulk /hˈʌlk/Klotz <masc>hulk /hˈʌlk/Koloss <masc>hulk /hˈʌlk/ausrangierter Schiffsrumpf <masc>of a shiphulk /hˈʌlk/Wrack <neut>Fahrzeug, Schiff, etc.hulk /hˈʌlk/Ruine <fem>Gebäude
 hulking	hulking /hˈʌlkɪŋ/unförmig, sperrig, plump, schwerfällig, klotzig <adj>hulking /hˈʌlkɪŋ/ <adj>
 hulks	hulks /hˈʌlks/Klötze <pl>
 hull	hull /hˈʌl/Hülle <fem>, Schale <fem>hull /hˈʌl/Hülse <fem>, Spelze <fem>, Spelz <masc> [bot.]hull /hˈʌl/Schiffsrumpf <masc>, Rumpf <masc>, Schiffskörper <masc> [naut.]
@@ -9737,7 +9737,7 @@ hulless oat	hulless oat /hˈʌlləs ˈəʊt/Nackthafer <masc>Avena nuda
 hulling	hulling /hˈʌlɪŋ/enthülsend, entstielend, schälend
 hullo	Hullo! /hˈʌləʊ/Begrüßung
 hulls	hulls /hˈʌlz/Hüllen <pl>, Schalen <pl>hulls /hˈʌlz/Hülsen <pl>, Spelzen <pl>hulls /hˈʌlz/Schiffsrumpfe <pl>, Rumpfe <pl>, Schiffskörper <pl>hulls /hˈʌlz/enthülst, entstiehlt, schält
-hum	hum /hˈʌm/Brausen <neut>des Verkehrshum /hˈʌm/elektrische Störung <fem>hum /hˈʌm/Summen <neut>, Brummen <neut>hum /hˈʌm/Surren <neut>hum /hˈʌm/ <v>brummen <v, intr>
+hum	hum /hˈʌm/Brausen <neut>des Verkehrshum /hˈʌm/elektrische Störung <fem>hum /hˈʌm/Summen <neut>, Brummen <neut>hum /hˈʌm/Surren <neut>hum /hˈʌm/ <v>brummen <v, intr>hum /hˈʌm/ <v>summen <v, trans, v, intr>hum /hˈʌm/ <v>surren, leise brummen <v, intr>
 hum eliminator	hum eliminator /hˈʌm ɪlˈɪmɪnˌeɪtə/Entbrummer <masc> [electr.]
 hum frequencies	hum frequencies /hˈʌm fɹˈiːkwənsiz/Brummfrequenzen <pl>
 hum frequency	hum frequency /hˈʌm fɹˈiːkwənsi/Brummfrequenz <fem> [electr.]
@@ -9977,7 +9977,7 @@ humourless	humourless /hjˈuːmələs/
 humourlessly	humourlessly /hjˈuːmələsli/ <adv>
 humourlessness	humourlessness /hjˈuːmələsnəs/
 humous	humous /hjˈuːməs/Kichererbsen-Paste <fem> [cook.]
-hump	hump /hˈʌmp/Ablaufberg <masc>Bahn"hump-avoiding line"  - Umfahrgleis des Ablaufbergshump /hˈʌmp/Höcker <masc>, Buckel <masc>"dowager's hump"  - Altersbuckelhump /hˈʌmp/kleiner Hügelhump /hˈʌmp/Rundhöcker <masc>, Rundbuckel <masc> [geol.]hump /hˈʌmp/
+hump	hump /hˈʌmp/Ablaufberg <masc>Bahn"hump-avoiding line"  - Umfahrgleis des Ablaufbergshump /hˈʌmp/Höcker <masc>, Buckel <masc>"dowager's hump"  - Altersbuckelhump /hˈʌmp/kleiner Hügelhump /hˈʌmp/Rundhöcker <masc>, Rundbuckel <masc> [geol.]hump /hˈʌmp/hump /hˈʌmp/ <v>hump /hˈʌmp/ <v>jdn. ficken, vögeln, bumsen, poppen, pimpern, rammeln, pudern <v, trans> [Ös.]  [vulg.]Mannhump /hˈʌmp/ <v>schleppen <v, trans>, tragen <v, trans>, sich etw. aufladen <v, refl>hump /hˈʌmp/Rundhöcker <masc>
 hump control cabin	hump control cabin /hˈʌmp kəntɹˈəʊl kˈabɪn/
 hump control tower	hump control tower /hˈʌmp kəntɹˈəʊl tˈaʊə/
 hump home	hump home /hˈʌmp hˈəʊm/nach Hause eilen
@@ -10012,7 +10012,7 @@ humus layer	humus layer /hjˈuːməs lˈeɪə/Humusschicht <fem> [agr.]  [geol.
 humus soil	humus soil /hjˈuːməs sˈɔɪl/Humusboden <masc>, Humuserde <fem>
 humvee	Humvee /hˈʌmviː/geländegängiges Fahrzeug der US-Armee [mil.]Hum-Vee /hˈʌm vˈiː/geländegängiges Fahrzeug der US-Armee [mil.]
 hun	Hun /hˈʌn/hun /hˈʌn/Hunne <masc>, Hunnin <fem> [hist.]
-hunch	hunch /hˈʌntʃ/Ahnung <fem>, Gefühl <neut>Vorahnung, Vorgefühl"play one's hunch"  - einer Intuition folgenhunch /hˈʌntʃ/Höcker <masc>, Buckel <masc>hunch /hˈʌntʃ/Klumpen <masc>hunch /hˈʌntʃ/ <v>kauern <v, intr>, sich kauern <v, refl>"hunch around the fire"  - sich um das Feuer zusammenkauernhunch /hˈʌntʃ/ <v>sich krümmen, sich wölben <v, refl>"hunch one's back"  - einen Buckel machen
+hunch	hunch /hˈʌntʃ/Ahnung <fem>, Gefühl <neut>Vorahnung, Vorgefühl"play one's hunch"  - einer Intuition folgenhunch /hˈʌntʃ/Höcker <masc>, Buckel <masc>hunch /hˈʌntʃ/Klumpen <masc>hunch /hˈʌntʃ/ <v>kauern <v, intr>, sich kauern <v, refl>"hunch around the fire"  - sich um das Feuer zusammenkauernhunch /hˈʌntʃ/ <v>sich krümmen, sich wölben <v, refl>
 hunch up	hunch up /hˈʌntʃ ˈʌp/kauern <v, intr>, sich kauern <v, refl>
 hunchback	hunchback /hˈʌntʃbak/Buckel <masc>hunchback /hˈʌntʃbak/Buckelwal <masc>, Knurrwal <masc> [zool.]Megaptera novaeangliaehunchback /hˈʌntʃbak/Bucklige <masc, fem>, Buckligerhunchback /hˈʌntʃbak/Rückgratverkrümmung nach hinten, Rundrücken <masc>, Buckel <masc> [ugs.]  [med.]
 hunchback whale	hunchback whale /hˈʌntʃbak wˈeɪl/Buckelwal <masc>, Knurrwal <masc> [zool.]Megaptera novaeangliae
@@ -10024,7 +10024,7 @@ hunched up	hunched up /hˈʌntʃt ˈʌp/gekauert
 hunches	hunches /hˈʌntʃɪz/Höcker <pl>, Buckel <pl>
 hunching	hunching /hˈʌntʃɪŋ/sich krümmend, sich wölbend
 hunching up	hunching up /hˈʌntʃɪŋ ˈʌp/kauernd
-hundred	hundred /hˈʌndɹɪd/Hundert <fem>hundred /hˈʌndɹɪd/hundred /hˈʌndɹɪd/Banknote mit dem Nennwert fünfzig"hundred dollar note"  - Hunderter (Dollarnote)hundred /hˈʌndɹɪd/Hunderter <masc>hundred /hˈʌndɹɪd/hundert <num>"multi-hundred"  - mehrere hundert
+hundred	hundred /hˈʌndɹɪd/Hundert <fem>hundred /hˈʌndɹɪd/hundred /hˈʌndɹɪd/Banknote mit dem Nennwert fünfzig"hundred dollar note"  - Hunderter (Dollarnote)hundred /hˈʌndɹɪd/Hunderter <masc>hundred /hˈʌndɹɪd/hundert <num>
 hundred of times	hundred of times /hˈʌndɹɪd ɒv tˈaɪmz/x-mal, zigmal, x-fach <adv> [ugs.]
 hundredfold	hundredfold /hˈʌndɹɪdfˌəʊld/hundertfach <adj>
 hundreds	hundreds /hˈʌndɹɪdz/hunderte"hundreds even thousands of …"  - Hunderte, nein Tausende von …
@@ -10035,7 +10035,7 @@ hundredth	hundredth /hˈʌndɹədθ/Hundertste <masc, fem>, Hundertsterhundr
 hundredths	hundredths /hˈʌndɹədθs/Hundertstel <pl>
 hundredweight	hundredweight /hˈʌndɹɪdwˌeɪt/ca. 50,8 kghundredweight /hˈʌndɹɪdwˌeɪt/ca. 45,36 kg
 hunebed	Hunebed /hˈʌnɛbd/Dolmen <masc>, Hünengrab <neut> [hist.]
-hung	hung /hˈʌŋ/abgehangen <adj>Fleischhang sth. /hˈaŋ ˌɛstˌiːˈeɪtʃ/ (hung /hˈʌŋ/ <>, hung /hˈʌŋ/ <>)etw. aufhängen, an einen Ort hängen <v, trans>in a placehung /hˈʌŋ/aufgehängt, gehängt"I/he/she hung"  - ich/er/sie hängte, ich/er/sie hinghang /hˈaŋ/ (hung /hˈʌŋ/ <>, hung /hˈʌŋ/ <>) <v>hängen <v, intr>"he/she hangs"  - er/sie hängthung /hˈʌŋ/gehangen"I/he/she hung"  - ich/er/sie hing
+hung	hung /hˈʌŋ/abgehangen <adj>Fleischhang sth. /hˈaŋ ˌɛstˌiːˈeɪtʃ/ (hung /hˈʌŋ/ <>, hung /hˈʌŋ/ <>)etw. aufhängen, an einen Ort hängen <v, trans>in a placehung /hˈʌŋ/aufgehängt, gehängt"I/he/she hung"  - ich/er/sie hängte, ich/er/sie hinghang /hˈaŋ/ (hung /hˈʌŋ/ <>, hung /hˈʌŋ/ <>) <v>hängen <v, intr>"he/she hangs"  - er/sie hängthung /hˈʌŋ/gehangenhang /hˈaŋ/ (hung /hˈʌŋ/ <>, hung /hˈʌŋ/ <>) <v>herunterhängen lassen, hängenlassen <v, intr>hung /hˈʌŋ/herunterhängen lassen, hängenlassen
 hung about	hung about /hˈʌŋ ɐbˈaʊt/kurz gewartet
 hung aboutround	hung about/round /hˈʌŋ ɐbˌaʊt ɹˈaʊnd/sich herumgetrieben, herumgezogen, um die Häuser gezogen, herumgegammelt
 hung aboutroundaround	hung about/round/around /hˈʌŋ ɐbˌaʊt ɹˈaʊnd ɐɹˈaʊnd/herumgestanden, dagestanden, herumgelungert
@@ -10101,7 +10101,7 @@ hunted	hunted /hˈʌntɪd/gejagt"These animals were hunted out of existence."
 hunted down	hunted down /hˈʌntɪd dˈaʊn/zur Strecke gebracht
 hunted for	hunted for /hˈʌntɪd fɔː/Ausschau gehalten, sich umgesehen, gesucht"We hunted for our driver."  - Wie hielten nach unserem Fahrer Ausschau.
 hunted out	hunted out /hˈʌntɪd ˈaʊt/aufgespürt, aufgestöbert
-hunter	hunter /hˈʌntə/Jäger <masc>, Jägersmann <masc> [poet.] , Weidmann <masc>, Waidmann <masc> [Jägersprache] , Wildschütz <masc> [veraltet] , Grünrock <masc> [humor.]hunter /hˈʌntə/Jagdhund <masc> [zool.]Arbeitshundhunter /hˈʌntə/Jagdpferd <neut> [zool.]hunter /hˈʌntə/Jagdtier <neut>, jagendes Tier <neut>, Jäger <masc> [zool.]hunter /hˈʌntə/Orion <masc> [astron.]Sternbild
+hunter	hunter /hˈʌntə/Jäger <masc>, Jägersmann <masc> [poet.] , Weidmann <masc>, Waidmann <masc> [Jägersprache] , Wildschütz <masc> [veraltet] , Grünrock <masc> [humor.]hunter /hˈʌntə/Jagdhund <masc> [zool.]Arbeitshundhunter /hˈʌntə/Jagdpferd <neut> [zool.]hunter /hˈʌntə/Jagdtier <neut>, jagendes Tier <neut>, Jäger <masc> [zool.]hunter /hˈʌntə/Orion <masc> [astron.]Sternbildhunter /hˈʌntə/Sprungdeckeluhr <fem>pocket watch with cover
 hunter spring	hunter spring /hˈʌntə spɹˈɪŋ/Springfeder <fem>Taschenuhr
 hunter springs	hunter springs /hˈʌntə spɹˈɪŋz/Springfedern <pl>
 huntergatherers	hunter-gatherers /hˈʌntə ɡˈaðəɹəz/Jäger und Sammler <pl> [hist.]
@@ -10110,7 +10110,7 @@ hunterkiller	hunter-killer /hˈʌntə kˈɪlə/Jagd-U-Boot <neut> [mil.]"hunt
 hunters	hunters /hˈʌntəz/Jäger <pl>, Jägersmänner <pl>, Weidmänner <pl>, Waidmänner <pl>, Wildschützen <pl>, Grünröcke <pl>hunters /hˈʌntəz/Jagdhunde <pl>hunters /hˈʌntəz/Jagdpferde <pl>hunters /hˈʌntəz/Jagdtiere <pl>, jagende Tiere <pl>, Jäger <pl>hunters /hˈʌntəz/Sprungdeckeluhren <pl>
 hunters cisticola	Hunter's cisticola /hˈʌntəɹ ˈɛs sˌɪstɪkˈəʊlə/Gebirgscistensänger <masc> [ornith.]
 hunters sunbird	Hunter's sunbird /hˈʌntəɹ ˈɛs sˈʌnbɜːd/Purpurbürzel-Glanzköpfchen <neut> [ornith.]
-hunting	hunting /hˈʌntɪŋ/Jagdausübung <fem>hunting /hˈʌntɪŋ/das Jagdwesen <neut>, das Jagen <neut>, die Jagd <fem>, die Jägerei <fem>, das Weidwerk <neut> [geh.] , das Waidwerk <neut> [Jägersprache]hunting /hˈʌntɪŋ/Schwenkbewegung <fem>Rotorflügelhunting /hˈʌntɪŋ/Sinuslauf <masc>, Schlingern <neut>Bahnhunting /hˈʌntɪŋ/Verfolgung <fem>
+hunting	hunting /hˈʌntɪŋ/Jagdausübung <fem>hunting /hˈʌntɪŋ/das Jagdwesen <neut>, das Jagen <neut>, die Jagd <fem>, die Jägerei <fem>, das Weidwerk <neut> [geh.] , das Waidwerk <neut> [Jägersprache]hunting /hˈʌntɪŋ/Schwenkbewegung <fem>Rotorflügelhunting /hˈʌntɪŋ/Sinuslauf <masc>, Schlingern <neut>Bahnhunting /hˈʌntɪŋ/Verfolgung <fem>hunting /hˈʌntɪŋ/jagdlich <adj>hunting /hˈʌntɪŋ/jagendhunting /hˈʌntɪŋ/nachstellend
 hunting accident	hunting accident /hˈʌntɪŋ ˈaksɪdənt/Jagdunfall <masc>
 hunting act	Hunting Act /hˈʌntɪŋ ˈakt/Jagdgesetz <neut> [jur.]
 hunting ammunition	hunting ammunition /hˈʌntɪŋ ˌamjuːnˈɪʃən/Jagdmunition <fem>
@@ -10256,7 +10256,7 @@ hurried downstairs	hurried downstairs /hˈʌɹid dˈaʊnsteəz/hinuntergeeilt, 
 hurried towards	hurried towards /hˈʌɹid təwˈɔːdz/zugeeilt
 hurriedly	hurriedly /hˈʌɹɪdli/eilig <adv>hurriedly /hˈʌɹɪdli/fluchtartig <adv>
 hurriedness	hurriedness /hˈʌɹidnəs/Eile <fem>
-hurry	hurry /hˈʌɹi/Eile <fem>, Hast <fem>"hurry-scurry"  - überstürzte Eilehurry /hˈʌɹi/Hatz <fem> [Süddt.]hurry /hˈʌɹi/ <v>sich beeilen, sich sputen, sich tummeln <v, refl> [Ös.] , eilen, pressieren <v, intr> [Süddt.]  [Ös.]  [Schw.]up"hurry up with sth."  - sich mit/bei etw. beeilenhurry /hˈʌɹi/ <v>preschen <v, intr>hurry /hˈʌɹi/ <v>überstürzen, übereilen <v, trans>
+hurry	hurry /hˈʌɹi/Eile <fem>, Hast <fem>"hurry-scurry"  - überstürzte Eilehurry /hˈʌɹi/Hatz <fem> [Süddt.]hurry /hˈʌɹi/ <v>sich beeilen, sich sputen, sich tummeln <v, refl> [Ös.] , eilen, pressieren <v, intr> [Süddt.]  [Ös.]  [Schw.]up"hurry up with sth."  - sich mit/bei etw. beeilenhurry /hˈʌɹi/ <v>preschen <v, intr>hurry /hˈʌɹi/ <v>überstürzen, übereilen <v, trans>hurry /hˈʌɹi/Rutsche <fem> [mach.]  [techn.]Fördertechnik
 hurry ahead	hurry ahead /hˈʌɹi ɐhˈɛd/vorauseilen <v, intr>
 hurry away	hurry away /hˈʌɹi ɐwˈeɪ/davoneilen, forteilen, enteilen <v, intr> [geh.]
 hurry downstairs	hurry downstairs /hˈʌɹi dˈaʊnsteəz/hinuntereilen [Treppe] , nach unten eilen <v, intr>
@@ -10269,7 +10269,7 @@ hurrying away	hurrying away /hˈʌɹiɪŋ ɐwˈeɪ/davoneilend, forteilend, ent
 hurrying downstairs	hurrying downstairs /hˈʌɹiɪŋ dˈaʊnsteəz/hinuntereilend, nach unten eilend
 hurrying towards	hurrying towards /hˈʌɹiɪŋ təwˈɔːdz/zueilend
 hurryingly	hurryingly /hˈʌɹiɪŋli/eilend <adv>
-hurt	hurt /hˈɜːt/Leid <neut>, Kummer <masc>hurt /hˈɜːt/Schmerz <masc>hurt /hˈɜːt/Verletzung <fem>, Verwundung <fem>hurt /hˈɜːt/ (hurt /hˈɜːt/ <>, hurt /hˈɜːt/ <>) <v>schmerzen, wehtun <v, intr> [med.]  [psych.]  [übtr.]"a fine that hurts"  - eine Geldstrafe, die schmerzt/wehtuthurt /hˈɜːt/geschmerzt, wehgetan"a fine that hurts"  - eine Geldstrafe, die schmerzt/wehtut
+hurt	hurt /hˈɜːt/Leid <neut>, Kummer <masc>hurt /hˈɜːt/Schmerz <masc>hurt /hˈɜːt/Verletzung <fem>, Verwundung <fem>hurt /hˈɜːt/ (hurt /hˈɜːt/ <>, hurt /hˈɜːt/ <>) <v>schmerzen, wehtun <v, intr> [med.]  [psych.]  [übtr.]"a fine that hurts"  - eine Geldstrafe, die schmerzt/wehtuthurt /hˈɜːt/geschmerzt, wehgetanhurt /hˈɜːt/schmerzte, tat wehhurt sb. /hˈɜːt ˌɛsbˈiː/ (hurt /hˈɜːt/ <>, hurt /hˈɜːt/ <>)jdn. verletzen, jdn. verwunden <v, trans> [med.]hurt /hˈɜːt/verletzt, verwundethurt /hˈɜːt/verletzt, gekränkt, zu nahe getretenhurt /hˈɜːt/ <v>versehren <v, trans> [obs.]hurt /hˈɜːt/versehrt
 hurt sb	hurt sb. /hˈɜːt ˌɛsbˈiː/jdm. ein Leid antun, jdm. etw. antun, jdm. etw. zuleide tun <v, trans>hurt sb. /hˈɜːt ˌɛsbˈiː/ (hurt /hˈɜːt/ <>, hurt /hˈɜːt/ <>)jdn. verletzen, jdn. verwunden <v, trans> [med.]hurt sb. /hˈɜːt ˌɛsbˈiː/jdn. verletzen, kränken <v, trans>, jdm. zu nahe treten <v, intr> [psych.]hurt sb. /hˈɜːt ˌɛsbˈiː/jdm. weh tun <v>
 hurter	hurter /hˈɜːtə/Stoßdämpfer <masc>
 hurtful	hurtful /hˈɜːtfəl/schädlich <adj>fürhurtful /hˈɜːtfəl/schmerzlich, verletzend <adj>
@@ -10302,7 +10302,7 @@ hush mutes	hush mutes /hˈʌʃ mjˈuːts/Huschdämpfer <pl>
 hush sb	hush sb. /hˈʌʃ ˌɛsbˈiː/jdn. zum Schweigen bringen, zum Verstummen bringen <v, trans>hush sb. /hˈʌʃ ˌɛsbˈiː/jdn. beruhigen, besänftigen <v, trans>
 hush shush	Hush! Shush! /hˈʌʃ ʃˈʌʃ/Pst!, Psst!, Pscht!, Sch! <int>Aufforderung zum Stillsein
 hush up sth	hush up sth. /hˈʌʃ ˌʌp ˌɛstˌiːˈeɪtʃ/etw. vertuschen, totschweigen <v, trans>
-hushed	hushed /hˈʌʃt/zum Schweigen gebracht, zum Verstummen gebrachthushed /hˈʌʃt/beruhigt, besänftigthushed /hˈʌʃt/beruhigte, besänftigtehushed /hˈʌʃt/gedämpft, leise, still, schweigend <adj>hushed /hˈʌʃt/schweigend, gedämpft <adj>
+hushed	hushed /hˈʌʃt/zum Schweigen gebracht, zum Verstummen gebrachthushed /hˈʌʃt/beruhigt, besänftigthushed /hˈʌʃt/beruhigte, besänftigtehushed /hˈʌʃt/gedämpft, leise, still, schweigend <adj>hushed /hˈʌʃt/schweigend, gedämpft <adj>hushed /hˈʌʃt/still gewesen, verstummt
 hushed up	hushed up /hˈʌʃt ˈʌp/vertuscht, totgeschwiegenhushed up /hˈʌʃt ˈʌp/vertuschte, schwieg tot
 hushes	hushes /hˈʌʃɪz/beruhigt, besänftigt
 hushes up	hushes up /hˈʌʃɪz ˈʌp/vertuscht, schweigt tot
@@ -10330,7 +10330,7 @@ hussars	hussars /hʌzˈɑːz/Husaren <pl>
 hussies	hussies /hˈʌsɪz/Flittchen <pl>, Luder <pl>, Schlampen <pl>, Flitscherl <pl>, leichte Mädchen <pl>, verruchte Weiber <pl>
 hussy	hussy /hˈʌsi/Flittchen <neut>, Luder <neut>, Schlampe <fem>, Flitscherl <neut> [Ös.] , leichtes Mädchen <neut> [geh.] , verruchtes Weib <neut> [altertümlich]  [pej.]frivole/freizügige Frau"What a hussy (she is)!"  - So ein Flittchen!, So eine frivole Person!
 hustings	hustings /hˈʌstɪŋz/hustings /hˈʌstɪŋz/"be on the hustings"  - auf Wahlkampftour sein, wahlkämpfend unterwegs sein
-hustle	hustle /hˈʌsəl/Gedränge <neut>, Gewühle <neut>, Treiben <neut>hustle /hˈʌsəl/Hetze <fem>, Eile <fem>hustle /hˈʌsəl/ <v>hustle /hˈʌsəl/hustle /hˈʌsəl/ <v>sich durchdrängen, sich durchdrängeln <v, refl>, vorstoßen <v, intr>"hustle through a crowd"  - sich seinen Weg durch eine Menschenmenge bahnen
+hustle	hustle /hˈʌsəl/Gedränge <neut>, Gewühle <neut>, Treiben <neut>hustle /hˈʌsəl/Hetze <fem>, Eile <fem>hustle /hˈʌsəl/ <v>hustle /hˈʌsəl/hustle /hˈʌsəl/ <v>sich durchdrängen, sich durchdrängeln <v, refl>, vorstoßen <v, intr>hustle /hˈʌsəl/ <v>hasten, eilen <v, intr>
 hustle and bustle	hustle and bustle /hˈʌsəl and bˈʌsəl/hektischer Betrieb <masc>, Trubel <masc>, reges Treiben, geschäftiges Treiben"the hustle and bustle of the city"  - der Trubel der Stadthustle and bustle /hˈʌsəl and bˈʌsəl/Hektik <fem>, Trubel <masc>, Geschäftigkeit <fem>
 hustle scene	hustle scene /hˈʌsəl sˈiːn/Stricherszene <fem>
 hustle things along	hustle things along /hˈʌsəl θˈɪŋz ɐlˈɒŋ/Dinge vorantreiben, Dinge beschleunigen

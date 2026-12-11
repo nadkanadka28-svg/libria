@@ -33,7 +33,7 @@ vacated	vacated /veɪkˈeɪtɪd/entleert
 vacated a place	vacated a place /veɪkˈeɪtɪd ɐ plˈeɪs/einen Ort freigemacht, geräumt
 vacating	vacating /veɪkˈeɪtɪŋ/entleerend
 vacating a place	vacating a place /veɪkˈeɪtɪŋ ɐ plˈeɪs/einen Ort freimachend, räumend
-vacation	vacation /veɪkˈeɪʃən/"fall half-term vacation"  - Herbstferienvacation /veɪkˈeɪʃən/Freimachen <neut>, Freiwerden <neut>einer Sache"on the vacation of the post"  - bei/nach Freiwerden der Stellevacation /veɪkˈeɪʃən/Universitätsferien <pl>, Gerichtsferien <pl> [hist.] , Ferien <pl> [stud.]"half-term vacation"  - Herbstferienvacation /veɪkˈeɪʃən/Arbeitsrechtvacation /veɪkˈeɪʃən/ <v>"he/she vacationed"  - er/sie machte Urlaub
+vacation	vacation /veɪkˈeɪʃən/"fall half-term vacation"  - Herbstferienvacation /veɪkˈeɪʃən/Freimachen <neut>, Freiwerden <neut>einer Sache"on the vacation of the post"  - bei/nach Freiwerden der Stellevacation /veɪkˈeɪʃən/Universitätsferien <pl>, Gerichtsferien <pl> [hist.] , Ferien <pl> [stud.]"half-term vacation"  - Herbstferienvacation /veɪkˈeɪʃən/Arbeitsrechtvacation /veɪkˈeɪʃən/ <v>vacation /veɪkˈeɪʃən/bei Berufstätigen, Ferien <pl>
 vacation apartment	vacation apartment /veɪkˈeɪʃən ɐpˈɑːtmənt/"serviced vacation apartment"  - Ferienwohnung mit Gästebetreuung
 vacation apartments	vacation apartments /veɪkˈeɪʃən ɐpˈɑːtmənts/Ferienwohnungen <pl>
 vacation behavior	vacation behavior /veɪkˈeɪʃən bɪhˈeɪvjə/
@@ -200,7 +200,7 @@ vacuous	vacuous /vˈakjuːəs/abgeschmackt, geistlos, einfallslos, nichtssagend
 vacuous slogans	vacuous slogans /vˈakjuːəs slˈəʊɡənz/abgeschmackte Slogans
 vacuously	vacuously /vˈakjuːəsli/leer <adv>
 vacuousness	vacuousness /vˈakjuːəsnəs/Einfallslosigkeit <fem>, Geistlosigkeit <fem>, Abgeschmacktheit <fem>einer Sache
-vacuum	vacuum /vˈakjuːm/Leerraum <masc>vacuum /vˈakjuːm/ <v>Staub saugen, staubsaugen <v, intr>"he/she vacuum-cleans"  - er/sie saugt Staubvacuum /vˈakjuːm/"battery-operated vacuum cleaner"  - Akku-Staubsaugervacuum /vˈakjuːm/Vakuum <neut>, luftleerer Raum <masc> [phys.]vacuum /vˈakjuːm/ <v>absaugen <v, trans>
+vacuum	vacuum /vˈakjuːm/Leerraum <masc>vacuum /vˈakjuːm/ <v>Staub saugen, staubsaugen <v, intr>"he/she vacuum-cleans"  - er/sie saugt Staubvacuum /vˈakjuːm/"battery-operated vacuum cleaner"  - Akku-Staubsaugervacuum /vˈakjuːm/Vakuum <neut>, luftleerer Raum <masc> [phys.]vacuum /vˈakjuːm/ <v>absaugen <v, trans>vacuum /vˈakjuːm/luftleer <adj>
 vacuum advance unit	vacuum advance unit /vˈakjuːm ɐdvˈans jˈuːnɪt/Frühdose <fem>, Unterdruckdose der Zündzeitverstellung <fem> [auto]
 vacuum bag	vacuum bag /vˈakjuːm bˈaɡ/Staubsaugerbeutel <masc>
 vacuum bag sealer	vacuum bag sealer /vˈakjuːm bˈaɡ sˈiːlə/Folienschweißgerät <neut>, Folienschweißer <masc>, Vakuumiergerät <neut>, Vakuumierer <masc>"vacuum bag sealers"  - Folienschweißgeräte, Folienschweißer, Vakuumiergeräte, Vakuumierer
@@ -555,7 +555,7 @@ valueadded tax	value-added tax /vˈaljuː ˈadɪd tˈaks/Mehrwertsteuer <fem>Mw
 valueadded tax consolidation	value-added tax consolidation /vˈaljuː ˈadɪd tˈaks kənsˌɒlɪdˈeɪʃən/umsatzsteuerliche Organschaft
 valueadding	value-adding /vˈaljuː ˈadɪŋ/ <adj>wertschöpfend <adj>"non-value-adding"  - nichtwertschöpfend
 valueatrisk	value-at-risk /vˈaljuː at ɹˈɪsk/Wertänderungsrisiko <neut>
-valued	valued /vˈaljuːd/bewertet <adj>"valued at cost value"  - bewertet zu Anschaffungswertenvalued /vˈaljuːd/bewertet, taxiert, den Wert einer Sache bestimmtvalued /vˈaljuːd/bewertete, taxierte, bestimmte den Wert einer Sachevalued /vˈaljuːd/geschätzt, bewertet, taxiertvalued /vˈaljuːd/schätzte, bewertete, taxierte
+valued	valued /vˈaljuːd/bewertet <adj>"valued at cost value"  - bewertet zu Anschaffungswertenvalued /vˈaljuːd/bewertet, taxiert, den Wert einer Sache bestimmtvalued /vˈaljuːd/bewertete, taxierte, bestimmte den Wert einer Sachevalued /vˈaljuːd/geschätzt, bewertet, taxiertvalued /vˈaljuːd/schätzte, bewertete, taxiertevalued /vˈaljuːd/geschätzt, wertgeschätzt, hoch geachtetvalued /vˈaljuːd/schätzte, wertschätzte, achtete hoch
 valuefree	value-free /vˈaljuː fɹˈiː/ <adj>wertneutral <adj>
 valueless	valueless /vˈaljuːləs/wertlos, ohne (jeden) Wertnachgestellt, nicht werthaltig <adj> [adm.]
 valueneutral	value-neutral /vˈaljuː njˈuːtɹəl/ <adj>wertneutral <adj>
@@ -570,7 +570,7 @@ values ranges	values ranges /vˈaljuːz ɹˈeɪndʒɪz/Wertebereiche <pl>
 valueweighted market index	value-weighted market index /vˈaljuː wˈeɪtɪd mˈɑːkɪt ˈɪndɛks/kursgewichteter Börsenindex
 valuing	valuing /vˈaljuːɪŋ/bewertend, taxierend, den Wert einer Sache bestimmendvaluing /vˈaljuːɪŋ/schätzend, bewertend, taxierendvaluing /vˈaljuːɪŋ/schätzend, wertschätzend, hoch achtend
 valuta	valuta /valˈuːtə/Valuta <fem>valuta /valˈuːtə/Währung <fem>
-valve	valve /vˈalv/valve /vˈalv/Radioröhre <fem>valve /vˈalv/Rohrarmatur <fem>, Armatur <fem> [constr.]zur Durchflussregelung in Rohrleitungen"shut-off valve"  - Absperrarmaturvalve /vˈalv/Ventil <neut> [techn.]"yoke-type valve"  - Aufsatzventilvalve /vˈalv/Ventil <neut>, Pumpventil <neut> [mus.]Blasinstrument
+valve	valve /vˈalv/valve /vˈalv/Radioröhre <fem>valve /vˈalv/Rohrarmatur <fem>, Armatur <fem> [constr.]zur Durchflussregelung in Rohrleitungen"shut-off valve"  - Absperrarmaturvalve /vˈalv/Ventil <neut> [techn.]"yoke-type valve"  - Aufsatzventilvalve /vˈalv/Ventil <neut>, Pumpventil <neut> [mus.]Blasinstrumentvalve /vˈalv/Klappe <fem>palaeontology
 valve actuation	valve actuation /vˈalv ˌaktʃuːˈeɪʃən/Ventilsteuerung <fem>"variable valve actuation"  - variable Ventilsteuerung
 valve aperture	valve aperture /vˈalv ˈapətʃə/Ventilloch <neut> [techn.]valve aperture /vˈalv ˈapətʃə/Ventilschlitz <masc>
 valve apertures	valve apertures /vˈalv ˈapətʃəz/Ventillöcher <pl>valve apertures /vˈalv ˈapətʃəz/Ventilschlitze <pl>
@@ -693,7 +693,7 @@ vamoose	vamoose /vˈamuːs/ <v>
 vamoosed	vamoosed /vˈamuːst/verduftetvamoosed /vˈamuːst/verduftete, zog Leine
 vamooses	vamooses /vˈamuːsɪz/verduftet, zieht leine
 vamoosing	vamoosing /vˈamuːsɪŋ/verduftend
-vamp	vamp /vˈamp/ <v>eine sich wiederholende Begleitung spielen <v, trans> [mus.]vamp /vˈamp/Blatt <neut>, Besatz <masc>am Schuhschaftvamp /vˈamp/verführerische und berechnende Frauvamp /vˈamp/ <v>den Vamp spielenvamp /vˈamp/Flicken <masc> [aufgesetzter] , Flickwerk <neut>
+vamp	vamp /vˈamp/ <v>eine sich wiederholende Begleitung spielen <v, trans> [mus.]vamp /vˈamp/Blatt <neut>, Besatz <masc>am Schuhschaftvamp /vˈamp/verführerische und berechnende Frauvamp /vˈamp/ <v>den Vamp spielenvamp /vˈamp/Flicken <masc> [aufgesetzter] , Flickwerk <neut>vamp /vˈamp/Ostinato <neut>Klassik, Vamp <masc>
 vamp up	vamp up /vˈamp ˈʌp/flicken, reparieren <v, trans>
 vamp up sth	vamp up sth. /vˈamp ˌʌp ˌɛstˌiːˈeɪtʃ/etw. aufpolieren, etw. aufmotzen <v, trans>
 vamped up	vamped up /vˈampt ˈʌp/aufpoliert, aufgemotztvamped up /vˈampt ˈʌp/geflickt, repariert
@@ -941,7 +941,7 @@ variantions calculus	variantions calculus /veəɹˈiənʃənz kˈalkjʊləs/Var
 variantly	variantly /vˈeəɹiəntli/abwechselnd <adv>
 variants	variants /vˈeəɹiənts/Abarten <pl>, Varianten <pl>, Variationen <pl>variants /vˈeəɹiənts/Varianten <pl>
 variate	variate /vˈeəɹɪˌeɪt/Ist-Maß <neut> [techn.]Steuerungstechnikvariate /vˈeəɹɪˌeɪt/Wert einer Variablen
-variation	variation /vˌeəɹɪˈeɪʃən/Abart <fem>, Variante <fem>, Variation <fem>von etw.variation /vˌeəɹɪˈeɪʃən/Abwandlung <fem>variation /vˌeəɹɪˈeɪʃən/Abweichung <fem>beivariation /vˌeəɹɪˈeɪʃən/Schwankung <fem>, Variation <fem> [math.]"variation of constants"  - Variation der Konstantenvariation /vˌeəɹɪˈeɪʃən/Variante <fem> [ling.]von etw."a regional variation/variant of …"  - eine regionale Variante von …
+variation	variation /vˌeəɹɪˈeɪʃən/Abart <fem>, Variante <fem>, Variation <fem>von etw.variation /vˌeəɹɪˈeɪʃən/Abwandlung <fem>variation /vˌeəɹɪˈeɪʃən/Abweichung <fem>beivariation /vˌeəɹɪˈeɪʃən/Schwankung <fem>, Variation <fem> [math.]"variation of constants"  - Variation der Konstantenvariation /vˌeəɹɪˈeɪʃən/Variante <fem> [ling.]von etw.variation /vˌeəɹɪˈeɪʃən/Variation <fem> [mus.]über etw.variation /vˌeəɹɪˈeɪʃən/Variation <fem> [astron.]periodische Abweichung von der Umlaufbahn
 variation coefficient	variation coefficient /vˌeəɹɪˈeɪʃən kˌəʊɪfˈɪʃənt/Variationszahl <fem>, Variationskoeffizient <masc> [statist.]
 variation in length	variation in length /vˌeəɹɪˈeɪʃən ɪn lˈɛŋθ/Längenabweichung <fem>, unterschiedliche Länge <fem>
 variation in size	variation in size /vˌeəɹɪˈeɪʃən ɪn sˈaɪz/Abmaß <neut>Differenz zwischen Nominalmaß und Istmaß
@@ -953,7 +953,7 @@ variation range	variation range /vˌeəɹɪˈeɪʃən ɹˈeɪndʒ/Variationsbre
 variational	variational /vˌeəɹɪˈeɪʃənəl/Variations…
 variational calculus	variational calculus /vˌeəɹɪˈeɪʃənəl kˈalkjʊləs/Variationsrechnung <fem>
 variational derivative	variational derivative /vˌeəɹɪˈeɪʃənəl dɪɹˈɪvətˌɪv/Variationsableitung <fem> [math.]
-variations	variations /vˌeəɹɪˈeɪʃənz/Abarten <pl>, Varianten <pl>, Variationen <pl>variations /vˌeəɹɪˈeɪʃənz/Abwandlungen <pl>variations /vˌeəɹɪˈeɪʃənz/Abweichungen <pl>variations /vˌeəɹɪˈeɪʃənz/Schwankungen <pl>bei etw."seasonal and inter-annual fluctuations/variations"  - saisonale und jahresübergreifende Schwankungenvariations /vˌeəɹɪˈeɪʃənz/Varianten <pl>
+variations	variations /vˌeəɹɪˈeɪʃənz/Abarten <pl>, Varianten <pl>, Variationen <pl>variations /vˌeəɹɪˈeɪʃənz/Abwandlungen <pl>variations /vˌeəɹɪˈeɪʃənz/Abweichungen <pl>variations /vˌeəɹɪˈeɪʃənz/Schwankungen <pl>bei etw."seasonal and inter-annual fluctuations/variations"  - saisonale und jahresübergreifende Schwankungenvariations /vˌeəɹɪˈeɪʃənz/Varianten <pl>variations /vˌeəɹɪˈeɪʃənz/Variationen <pl>
 variations in length	variations in length /vˌeəɹɪˈeɪʃənz ɪn lˈɛŋθ/Längenabweichungen <pl>, unterschiedliche Längen <pl>
 variations in temperature	variations in temperature /vˌeəɹɪˈeɪʃənz ɪn tˈɛmpɹɪtʃə/Temperaturschwankungen <pl>
 variator	variator /vˈeəɹɪˌeɪtə/stufenloses Getriebe <neut>, Variatorgetriebe <neut>, Variator <masc> [auto]variator /vˈeəɹɪˌeɪtə/Variator <masc> [textil.]zur Veränderung der Griffigkeit
@@ -970,7 +970,7 @@ varicose vein	varicose vein /vˈaɹɪkˌəʊs vˈeɪn/Krampfader <fem>, erweite
 varicose veins	varicose veins /vˈaɹɪkˌəʊs vˈeɪnz/Krampfadern <pl>, erweiterte Venen <pl>, variköse Venen <pl>, Varizen <pl>
 varicosis	varicosis /vˌaɹɪkˈəʊsɪs/Krampfaderleiden <neut>, Varikose <fem> [med.]
 varicosity	varicosity /vˌaɹɪkˈɒsɪti/Krampfaderleiden <neut>, Varikose <fem> [med.]
-varied	varied /vˈeəɹid/gegensätzlich, kontrastreich <adj>"a varied climate"  - ein kontrastreiches Klimavaried /vˈeəɹid/geschwankt, Schwankungen unterlegen, fluktuiertvaried /vˈeəɹid/schwankte, unterlag Schwankungen, fluktuiertevaried /vˈeəɹid/"for many and varied reasons"  - aus den unterschiedlichsten Gründen, aus vielen verschiedenen Gründenvaried /vˈeəɹid/variiert, abgewandelt, anders gestaltet"The sentence was later varied to 10 years."  - Die Strafe wurde später auf 10 Jahre hinaufgesetzt/herabgesetzt.
+varied	varied /vˈeəɹid/gegensätzlich, kontrastreich <adj>"a varied climate"  - ein kontrastreiches Klimavaried /vˈeəɹid/geschwankt, Schwankungen unterlegen, fluktuiertvaried /vˈeəɹid/schwankte, unterlag Schwankungen, fluktuiertevaried /vˈeəɹid/"for many and varied reasons"  - aus den unterschiedlichsten Gründen, aus vielen verschiedenen Gründenvaried /vˈeəɹid/variiert, abgewandelt, anders gestaltetvaried /vˈeəɹid/variierte, wandelte ab, gestaltete andersvaried /vˈeəɹid/variiert, gewechselt, geschwankt, verschieden/unterschiedlich gewesenvaried /vˈeəɹid/vielfältig, abwechslungsreich, bunt gemischt, variationsreich <adj>
 varied bunting	varied bunting /vˈeəɹid bˈʌntɪŋ/Vielfarbenfink <masc> [ornith.]
 varied carpet beetle	varied carpet beetle /vˈeəɹid kˈɑːpɪt bˈiːtəl/Wollkrautblütenkäfer <masc>Anthrenus verbasci
 varied flow	varied flow /vˈeəɹid flˈəʊ/veränderlicher Abflussvaried flow /vˈeəɹid flˈəʊ/ungleichförmige Strömung, ungleichförmiger Gerinneabfluss
@@ -982,7 +982,7 @@ varied tit	varied tit /vˈeəɹid tˈɪt/Buntmeise <fem> [ornith.]
 varied trush	varied trush /vˈeəɹid tɹˈʌʃ/Halsbanddrossel <fem> [ornith.]
 variedly	variedly /vˈeəɹɪdli/verschieden <adv>
 variegate	variegate /vˈeəɹɪɡˌeɪt/ <v>abwandeln, variieren, bunt gestalten <v, trans>variegate /vˈeəɹɪɡˌeɪt/ <v>beleben <v, trans>
-variegated	variegated /vˈeəɹɪɡˌeɪtɪd/abgewandelt, variiert, bunt gestaltetvariegated /vˈeəɹɪɡˌeɪtɪd/wandelte ab, variiertevariegated /vˈeəɹɪɡˌeɪtɪd/belebtvariegated /vˈeəɹɪɡˌeɪtɪd/bunt, vielfarbig, buntfarbig, verschiedenfarbig <adj>variegated /vˈeəɹɪɡˌeɪtɪd/geflammt <adj>Färben
+variegated	variegated /vˈeəɹɪɡˌeɪtɪd/abgewandelt, variiert, bunt gestaltetvariegated /vˈeəɹɪɡˌeɪtɪd/wandelte ab, variiertevariegated /vˈeəɹɪɡˌeɪtɪd/belebtvariegated /vˈeəɹɪɡˌeɪtɪd/bunt, vielfarbig, buntfarbig, verschiedenfarbig <adj>variegated /vˈeəɹɪɡˌeɪtɪd/geflammt <adj>Färbenvariegated /vˈeəɹɪɡˌeɪtɪd/panaschiert <adj> [bot.]bunt, farbigvariegated /vˈeəɹɪɡˌeɪtɪd/
 variegated antpitta	variegated antpitta /vˈeəɹɪɡˌeɪtɪd ˈantpɪtə/Königsameisenpitta <masc>
 variegated bristle tyrant	variegated bristle tyrant /vˈeəɹɪɡˌeɪtɪd bɹˈɪsəl tˈaɪɹənt/Ohrstreif-Borstentyrann <masc> [ornith.]
 variegated cooper ore	variegated cooper ore /vˈeəɹɪɡˌeɪtɪd kˈuːpəɹ ˈɔː/Bornit <masc>, Buntkupferkies <masc>, Buntkupfererz <neut>, Kupferlasurerz <neut>, Kupferlasur <fem> [min.] Cu5FeS4,  /kˈuː fˈaɪv fˈiː ˈɛs fˈɔː/
@@ -1006,7 +1006,7 @@ varietal form	varietal form /vˈeəɹaɪətəl fˈɔːm/Unterart <fem>, Abart <
 varietal forms	varietal forms /vˈeəɹaɪətəl fˈɔːmz/Unterarten <pl>, Abarten <pl>, Varietäten <pl>
 varieties	varieties /vəɹˈaɪətiz/Arten <pl>, Exemplare <pl>"rare varieties of fishes"  - seltene Exemplare von Fischenvarieties /vəɹˈaɪətiz/Sorten <pl>varieties /vəɹˈaɪətiz/Unterarten <pl>, Abarten <pl>, Varietäten <pl>
 varieties of wine	varieties of wine /vəɹˈaɪətiz ɒv wˈaɪn/Weinsorten <pl>
-variety	variety /vəɹˈaɪəti/Art <fem>, Exemplar <neut> [bot.]  [zool.]variety /vəɹˈaɪəti/Auswahl <fem>anvariety /vəɹˈaɪəti/Sorte <fem> [bot.]  [cook.]"seed-propagated variety"  - aus Samen gezogene Sortevariety /vəɹˈaɪəti/Unterart <fem>, Abart <fem>, Varietät <fem> [biol.]variety /vəɹˈaɪəti/Variationsreichtum <masc>
+variety	variety /vəɹˈaɪəti/Art <fem>, Exemplar <neut> [bot.]  [zool.]variety /vəɹˈaɪəti/Auswahl <fem>anvariety /vəɹˈaɪəti/Sorte <fem> [bot.]  [cook.]"seed-propagated variety"  - aus Samen gezogene Sortevariety /vəɹˈaɪəti/Unterart <fem>, Abart <fem>, Varietät <fem> [biol.]variety /vəɹˈaɪəti/Variationsreichtum <masc>variety /vəɹˈaɪəti/Verschiedenheit <fem>variety /vəɹˈaɪəti/Vielfalt <fem>, Vielfältigkeit <fem>, Mannigfaltigkeit <fem>, Abwechslung <fem>variety /vəɹˈaɪəti/Unterschiedlichkeit <fem>
 variety entertainment	variety entertainment /vəɹˈaɪəti ˌɛntətˈeɪnmənt/Varietéaufführung <fem>, Varietéschaubühne <fem>
 variety of images	variety of images /vəɹˈaɪəti ɒv ˈɪmɪdʒɪz/
 variety of products	variety of products /vəɹˈaɪəti ɒv pɹˈɒdʌkts/Produktvielfalt <fem>
@@ -1050,7 +1050,7 @@ varmeters	varmeters /vˈɑːmiːtəz/Blindleistungsmesser <pl>, Varmeter <pl>, 
 varmin	varmin /vˈɑːmɪn/
 varmint	varmint /vˈɑːmɪnt/
 varmints	varmints /vˈɑːmɪnts/Gauner <pl>, Strolche <pl>, krumme Hunde <pl>, Früchtchen <pl>, Haderlumpen <pl>
-varnish	varnish /vˈɑːnɪʃ/Firnis <neut>varnish /vˈɑːnɪʃ/Lack <masc>, Lackfarbe <fem>varnish /vˈɑːnɪʃ/Lackierung <fem>, Lackschicht <fem>auf Holzvarnish /vˈɑːnɪʃ/Schutzlack <masc>, Lack <masc>varnish /vˈɑːnɪʃ/ <v>etw. lackieren <v, trans>"varnished, coated"  - lackiert
+varnish	varnish /vˈɑːnɪʃ/Firnis <neut>varnish /vˈɑːnɪʃ/Lack <masc>, Lackfarbe <fem>varnish /vˈɑːnɪʃ/Lackierung <fem>, Lackschicht <fem>auf Holzvarnish /vˈɑːnɪʃ/Schutzlack <masc>, Lack <masc>varnish /vˈɑːnɪʃ/ <v>etw. lackieren <v, trans>
 varnish profile	varnish profile /vˈɑːnɪʃ pɹˈəʊfaɪl/Lackprofil <neut>
 varnish tree	varnish tree /vˈɑːnɪʃ tɹˈiː/Lichtnussbaum <masc>, Kerzennussbaum <masc>, Kemirinussbaum <masc>, Kukuinussbaum <masc> [bot.]Aleurites moluccanus
 varnished cambric	varnished cambric /vˈɑːnɪʃt kˈambɹɪk/Lackleinen <masc>
@@ -1168,7 +1168,7 @@ vats	vats /vˈats/Bütten <pl>vats /vˈats/Fässer <pl>, Bottiche <pl>va
 vaudeville	vaudeville /vˈɔːdvɪl/Varieté <neut>, Variete <neut> [art]
 vaudevilles	vaudevilles /vˈɔːdəvˌɪlz/Varietés <pl>, Varietes <pl>
 vaudevillian	vaudevillian /vˌɔːdəvˈɪliən/ <adj>Vaudeville… [art]
-vault	vault /vˈɒlt/Gewölbe <neut> [arch.]gewölbte Gebäudedecke"fan-tracery vault"  - Fächergewölbe, Strahlengewölbevault /vˈɒlt/Gewölbe <neut> [constr.]Lagerraum mit gewölbter Decke und massiven Mauern"in a brick-lined vault"  - in einem Ziegelgewölbevault /vˈɒlt/Grabgewölbe <neut>, Gruft <fem>vault /vˈɒlt/Sprungtisch <masc> [sport]Turngerätvault /vˈɒlt/Sprungturnen <neut>, Sprung <masc>, Pferdsprung <masc> [sport]
+vault	vault /vˈɒlt/Gewölbe <neut> [arch.]gewölbte Gebäudedecke"fan-tracery vault"  - Fächergewölbe, Strahlengewölbevault /vˈɒlt/Gewölbe <neut> [constr.]Lagerraum mit gewölbter Decke und massiven Mauern"in a brick-lined vault"  - in einem Ziegelgewölbevault /vˈɒlt/Grabgewölbe <neut>, Gruft <fem>vault /vˈɒlt/Sprungtisch <masc> [sport]Turngerätvault /vˈɒlt/Sprungturnen <neut>, Sprung <masc>, Pferdsprung <masc> [sport]vault /vˈɒlt/Stützsprung <masc> [sport]Geräteturnenvault /vˈɒlt/Tresorraum <masc>vault /vˈɒlt/ <v>voltigieren <v, intr>vault /vˈɒlt/Wölbung <fem>, Dach <neut>, Bogen <masc>, Kuppel <fem> [anat.]vault /vˈɒlt/ <v>sich wölben <v, refl>, überwölben <v, trans>
 vault gymnastics	vault gymnastics /vˈɒlt dʒɪmnˈastɪks/Sprungturnen <neut>, Sprung <masc>, Pferdsprung <masc> [sport]
 vault over sth	vault over sth. /vˈɒlt ˌəʊvəɹ ˌɛstˌiːˈeɪtʃ/sich über etw. schwingen <v, refl>
 vaulted	vaulted /vˈɒltɪd/sich gewölbt, überwölbt
@@ -1215,7 +1215,7 @@ veal goulash	veal goulash /vˈiːl ɡˈuːlaʃ/Kalbsgulasch <neut>
 veal loin	veal loin /vˈiːl lˈɔɪn/Kalbskarree <neut> [cook.]
 veal sausage	veal sausage /vˈiːl sˈɒsɪdʒ/Weißwurst <fem>
 vection	vection /vˈɛkʃən/Vektion <fem>
-vector	vector /vˈɛktə/Bakterienausscheider <masc> [med.]vector /vˈɛktə/Einflussfaktor <masc>, Einfluss <masc>vector /vˈɛktə/Genfähre <fem>, Klonierungsvektor <masc>, Vektor <masc> [biochem.]für den Transport einer DNS-Sequenz beim Klonierenvector /vˈɛktə/Trägerorganismus <masc>, Träger <masc>, Überträgerorganismus <masc>, Überträger <masc> [biol.]  [med.]von Krankheitserregern/Parasiten"vector of infection"  - Infektionsträger, Infektionsüberträgervector /vˈɛktə/Vektor <masc> [math.]
+vector	vector /vˈɛktə/Bakterienausscheider <masc> [med.]vector /vˈɛktə/Einflussfaktor <masc>, Einfluss <masc>vector /vˈɛktə/Genfähre <fem>, Klonierungsvektor <masc>, Vektor <masc> [biochem.]für den Transport einer DNS-Sequenz beim Klonierenvector /vˈɛktə/Trägerorganismus <masc>, Träger <masc>, Überträgerorganismus <masc>, Überträger <masc> [biol.]  [med.]von Krankheitserregern/Parasiten"vector of infection"  - Infektionsträger, Infektionsüberträgervector /vˈɛktə/Vektor <masc> [math.]vector /vˈɛktə/Vektor <masc> [phys.]vector /vˈɛktə/vektoriell, Vektor… <adj> [electr.]vector … /vˈɛktə/vektoriell, Vektor… <adj> [math.]  [phys.]
 vector addition	vector addition /vˈɛktəɹ ɐdˈɪʃən/Vektoraddition <fem> [math.]  [phys.]
 vector analysis	vector analysis /vˈɛktəɹ ɐnˈaləsˌɪs/Vektorrechnung <fem> [math.]
 vector autoregression	vector autoregression /vˈɛktəɹ ˌɔːtəʊɹɪɡɹˈɛʃən/ (VAR /vˈɑː/)Vektorautoregression <fem>VAR,  /vˈɑː/
@@ -1274,18 +1274,18 @@ vee belts	vee belts /vˈiː bˈɛlts/Keilriemen <pl>
 veeblock	vee-block /vˈiː blˈɒk/Prismenauflegebock <masc>, Bohrprisma <neut>, Prisma <neut> [techn.]"vee-blocks"  - Prismenauflegeböcke, Bohrprismen, Prismen
 veep	veep /vˈiːp/
 veeps	veeps /vˈiːps/Vizepräsidenten <pl>
-veer	veer /vˈiə/Biegung <fem>im Straßenverlaufveer /vˈiə/Kurswechsel <masc> [pol.]"a political veer to the left"  - ein politischer Linksruckveer /vˈiə/ <v>abrupt die Richtung ändern, ausscheren, abschwenken <v, intr> [naut.]veer /vˈiə/Richtungsänderung <fem>Person, Tier; Fahrzeug, Kursänderung <fem> [transp.]veer /vˈiə/ <v>abbiegen, abzweigen, seine Richtung ändernPerson, Tier, die Fahrtrichtung ändern"veer sharply to the left"  - scharf nach links abbiegen
+veer	veer /vˈiə/Biegung <fem>im Straßenverlaufveer /vˈiə/Kurswechsel <masc> [pol.]"a political veer to the left"  - ein politischer Linksruckveer /vˈiə/ <v>abrupt die Richtung ändern, ausscheren, abschwenken <v, intr> [naut.]veer /vˈiə/Richtungsänderung <fem>Person, Tier; Fahrzeug, Kursänderung <fem> [transp.]veer /vˈiə/ <v>abbiegen, abzweigen, seine Richtung ändernPerson, Tier, die Fahrtrichtung ändernveer /vˈiə/ <v>sich (im Uhrzeigersinn) drehen, drehen <v, intr> [meteo.]  [aviat.]  [naut.]Wind, der von einer Himmelsrichtung auf eine andere drehtveer /vˈiə/ <v>fieren [das Tauwerk] , halsen, abschießen <v, trans> [naut.]veer /vˈiə/ <v>schwanken <v, intr>zwischen
 veer away	veer away /vˈiəɹ ɐwˈeɪ/abschwenken <v, intr>
 veer from sth	veer from sth. /vˈiə fɹɒm ˌɛstˌiːˈeɪtʃ/von etw. abgehen <v, intr> [übtr.]
 veer off course	veer off course /vˈiəɹ ˈɒf kˈɔːs/vom Kurs abkommen
 veer round	veer round /vˈiə ɹˈaʊnd/sich (im Uhrzeigersinn) drehen, drehen <v, intr> [meteo.]  [aviat.]  [naut.]Wind, der von einer Himmelsrichtung auf eine andere dreht
 veer sharply	veer sharply /vˈiə ʃˈɑːpli/abrupt ausweichen, ausscheren, ausbrechen [seitlich] , sein Fahrzeug verreißen <v, intr> [auto]
 veer to sth	veer to sth. /vˈiə tʊ ˌɛstˌiːˈeɪtʃ/
-veered	veered /vˈiəd/abrupt die Richtung geändert, ausgeschert, abgeschwenktveered /vˈiəd/abgebogen, abgezweigt, seine Richtung geändert, die Fahrtrichtung geändert, eine Biegung gemacht"The ship veered round."  - Das Schiff drehte ab.veered /vˈiəd/abgegangenveered /vˈiəd/sich gedreht, gedreht"The wind veered from southerly to south-westerly."  - Der Wind drehte von Südlich auf Südwestlich.veered /vˈiəd/gefiert, gehalst, abgeschossen
+veered	veered /vˈiəd/abrupt die Richtung geändert, ausgeschert, abgeschwenktveered /vˈiəd/abgebogen, abgezweigt, seine Richtung geändert, die Fahrtrichtung geändert, eine Biegung gemacht"The ship veered round."  - Das Schiff drehte ab.veered /vˈiəd/abgegangenveered /vˈiəd/sich gedreht, gedreht"The wind veered from southerly to south-westerly."  - Der Wind drehte von Südlich auf Südwestlich.veered /vˈiəd/gefiert, gehalst, abgeschossenveered /vˈiəd/geschwanktveered /vˈiəd/umgeschwenkt
 veered away off	veered away / off /vˈiəd ɐwˈeɪ ˈɒf/abgekommen
 veered round	veered round /vˈiəd ɹˈaʊnd/sich gedreht, gedreht"The wind has veered round to the south."  - Der Wind hat auf Süd gedreht
 veered sharply	veered sharply /vˈiəd ʃˈɑːpli/abrupt ausgewichen, ausgeschert, ausgebrochen, sein Fahrzeug verrissen
-veering	veering /vˈiəɹɪŋ/Ausscheren <neut>, Ausbrechen <neut> [auto] , Gieren <neut> [naut.]veering /vˈiəɹɪŋ/abrupt die Richtung ändernd, ausscherend, abschwenkendveering /vˈiəɹɪŋ/abbiegend, abzweigend, seine Richtung ändernd, die Fahrtrichtung ändernd, eine Biegung machendveering /vˈiəɹɪŋ/abgehendveering /vˈiəɹɪŋ/sich drehend, drehend"The wind was veering (to the) east."  - Der Wind drehte allmählich nach Osten.
+veering	veering /vˈiəɹɪŋ/Ausscheren <neut>, Ausbrechen <neut> [auto] , Gieren <neut> [naut.]veering /vˈiəɹɪŋ/abrupt die Richtung ändernd, ausscherend, abschwenkendveering /vˈiəɹɪŋ/abbiegend, abzweigend, seine Richtung ändernd, die Fahrtrichtung ändernd, eine Biegung machendveering /vˈiəɹɪŋ/abgehendveering /vˈiəɹɪŋ/sich drehend, drehendveering /vˈiəɹɪŋ/fierend, halsend, abschießendveering /vˈiəɹɪŋ/schwankendveering /vˈiəɹɪŋ/umschwenkend
 veering away off	veering away / off /vˈiəɹɪŋ ɐwˈeɪ ˈɒf/abkommend
 veering round	veering round /vˈiəɹɪŋ ɹˈaʊnd/sich drehend, drehend
 veering sharply	veering sharply /vˈiəɹɪŋ ʃˈɑːpli/abrupt ausweichend, ausscherend, ausbrechend, sein Fahrzeug verreißend
@@ -1380,7 +1380,7 @@ vegetarianism	vegetarianism /vˌɛdʒɪtˈeəɹiənˌɪzəm/vegetarische Ernäh
 vegetarians	vegetarians /vˌɛdʒɪtˈeəɹiənz/Vegetarier <pl>, Vegetarierinnen <pl>
 vegetate	vegetate /vˈɛdʒɪtˌeɪt/ <v>herumhängen, rumhängen [ugs.] , faulenzen <v, intr>, auf der faulen Haut liegen, sich einen faulen Tag machen <v>away"vegetate/veg out in front of the television"  - vor dem Fernseher herumhängenvegetate /vˈɛdʒɪtˌeɪt/ <v>vegetate /vˈɛdʒɪtˌeɪt/ <v>kristallisieren <v, intr> [min.]
 vegetate an area	vegetate an area /vˈɛdʒɪtˌeɪt ɐn ˈeəɹiə/eine Fläche (mit etw.) bepflanzen, begrünen <v, trans> [envir.]with sth.
-vegetated	vegetated /vˈɛdʒɪtˌeɪtɪd/mit Vegetation bestanden <adj> [geogr.]vegetated /vˈɛdʒɪtˌeɪtɪd/bepflanzt, begrüntvegetated /vˈɛdʒɪtˌeɪtɪd/bepflanzte, begrüntevegetated /vˈɛdʒɪtˌeɪtɪd/herumgehangen, rumhangen, gefaulenzt, auf der faulen Haut gelegen, sich einen faulen Tag gemachtvegetated /vˈɛdʒɪtˌeɪtɪd/gesprießt, gegrünt, zum Leben erwacht
+vegetated	vegetated /vˈɛdʒɪtˌeɪtɪd/mit Vegetation bestanden <adj> [geogr.]vegetated /vˈɛdʒɪtˌeɪtɪd/bepflanzt, begrüntvegetated /vˈɛdʒɪtˌeɪtɪd/bepflanzte, begrüntevegetated /vˈɛdʒɪtˌeɪtɪd/herumgehangen, rumhangen, gefaulenzt, auf der faulen Haut gelegen, sich einen faulen Tag gemachtvegetated /vˈɛdʒɪtˌeɪtɪd/gesprießt, gegrünt, zum Leben erwachtvegetated /vˈɛdʒɪtˌeɪtɪd/kristallisiert
 vegetated area	vegetated area /vˈɛdʒɪtˌeɪtɪd ˈeəɹiə/Vegetationsfläche <fem> [envir.]
 vegetated areas	vegetated areas /vˈɛdʒɪtˌeɪtɪd ˈeəɹiəz/Vegetationsflächen <pl>
 vegetated roof cover	vegetated roof cover /vˈɛdʒɪtˌeɪtɪd ɹˈuːf kˈʌvə/begrüntes Dach <neut>, Dachbegrünung <fem> [constr.]Ergebnis
@@ -1421,7 +1421,7 @@ vehemences	vehemences /vˈiəmənsɪz/Heftigkeiten <pl>
 vehemency	vehemency /vˈiəmənsi/Heftigkeit <fem>
 vehement	vehement /vˈiəmənt/stürmisch, gewaltig, heftig <adj>vehement /vˈiəmənt/vehement, ungestüm, leidenschaftlich <adj>
 vehemently	vehemently /vˈiəməntli/heftig <adv>vehemently /vˈiəməntli/vehement, ungestüm, leidenschaftlich <adv>
-vehicle	vehicle /vˈiəkəl/Arzneistoffträger <masc>, Stoffträger <masc>, pharmazeutischer Hilfsstoff <masc> [pharm.]vehicle /vˈiəkəl/Bindemittel <neut>für Farbenvehicle /vˈiəkəl/Fahrzeug <neut> [transp.]"end-of-life vehicles"  - Altfahrzeugevehicle /vˈiəkəl/Trägerstoff <masc>, Trägersubstanz <fem>, Träger <masc> [chem.]vehicle /vˈiəkəl/Vehikel <neut>, Mittel <neut>
+vehicle	vehicle /vˈiəkəl/Arzneistoffträger <masc>, Stoffträger <masc>, pharmazeutischer Hilfsstoff <masc> [pharm.]vehicle /vˈiəkəl/Bindemittel <neut>für Farbenvehicle /vˈiəkəl/Fahrzeug <neut> [transp.]"end-of-life vehicles"  - Altfahrzeugevehicle /vˈiəkəl/Trägerstoff <masc>, Trägersubstanz <fem>, Träger <masc> [chem.]vehicle /vˈiəkəl/Vehikel <neut>, Mittel <neut>vehicle /vˈiəkəl/Wagen <masc>, Gefährt <neut> [geh.]  [transp.]
 vehicle axis system	vehicle axis system /vˈiəkəl ˈaksɪs sˈɪstəm/Achssystem des Fahrzeugs [auto]
 vehicle bodies	vehicle bodies /vˈiəkəl bˈɒdiz/Karosserien <pl>, Fahrzeugaufbauten <pl>
 vehicle body	vehicle body /vˈiəkəl bˈɒdi/Karosserie <fem>, Fahrzeugaufbau <masc> [auto]vehicle body /vˈiəkəl bˈɒdi/Wagenkasten <masc>
@@ -1538,7 +1538,7 @@ veiled threat	veiled threat /vˈeɪld θɹˈɛt/versteckte Drohung
 veiling	veiling /vˈeɪlɪŋ/Verschleierung <fem>veiling /vˈeɪlɪŋ/verschleiernd, verhüllend, verbrämend
 veilings	veilings /vˈeɪlɪŋz/Verschleierungen <pl>
 veils	veils /vˈeɪlz/Schleier <pl>veils /vˈeɪlz/verschleiert
-vein	vein /vˈeɪn/Ausreißer <masc> [min.]disappearing in the rockvein /vˈeɪn/Erzader <fem>, Ader <fem>, Erzgang <masc> [min.]  [geol.]"veins of ore"  - Erzadern, Adern, Erzgängevein /vˈeɪn/gangartige Erzausscheidungvein /vˈeɪn/Gangtrum <neut>, Schachttrum <neut>, Trum <neut> [min.]vein /vˈeɪn/Laune <fem>, Stimmung <fem>
+vein	vein /vˈeɪn/Ausreißer <masc> [min.]disappearing in the rockvein /vˈeɪn/Erzader <fem>, Ader <fem>, Erzgang <masc> [min.]  [geol.]"veins of ore"  - Erzadern, Adern, Erzgängevein /vˈeɪn/gangartige Erzausscheidungvein /vˈeɪn/Gangtrum <neut>, Schachttrum <neut>, Trum <neut> [min.]vein /vˈeɪn/Laune <fem>, Stimmung <fem>vein /vˈeɪn/Maserung <fem>, Maser <fem>, Zeichnung <fem>, Textur <fem>Holz, Anstrichvein /vˈeɪn/Neigung <fem>, Hang <masc>vein /vˈeɪn/vein /vˈeɪn/Stil <masc>, Manier <fem>vein /vˈeɪn/Vene <fem>, Blutader <fem> [anat.]
 vein branch	vein branch /vˈeɪn bɹˈantʃ/Seitenader <fem> [geol.]
 vein deposit	vein deposit /vˈeɪn dɪpˈɒzɪt/Ganglagerstätte <fem> [min.]
 vein deposits	vein deposits /vˈeɪn dɪpˈɒzɪts/Ganglagerstätten <pl>
@@ -1742,7 +1742,7 @@ venous hypertension	venous hypertension /vˈɛnəs hˌaɪpətˈɛnʃən/venöse
 venous stasis	venous stasis /vˈɛnəs stˈeɪsɪs/venöse Stauung
 venously	venously /vˈɛnəsli/venös <adv>
 venritidine	venritidine /vˈɛnɹɪtˌɪdiːn/Venritidin <neut> [pharm.]
-vent	vent /vˈɛnt/Abzugsöffnung <fem>vent /vˈɛnt/Abzugsrohr <neut>, Dunstrohr <neut>, Dunstabzug <masc>vent /vˈɛnt/Ausbruchkanal <masc> [geol.]eines Vulkansvent /vˈɛnt/Gehschlitz <masc>, abgedeckter Schlitz <masc> [textil.]in einem Rock oder Kleidvent /vˈɛnt/Luftloch <neut>, Abzug <masc>, Abzugsschacht <masc>
+vent	vent /vˈɛnt/Abzugsöffnung <fem>vent /vˈɛnt/Abzugsrohr <neut>, Dunstrohr <neut>, Dunstabzug <masc>vent /vˈɛnt/Ausbruchkanal <masc> [geol.]eines Vulkansvent /vˈɛnt/Gehschlitz <masc>, abgedeckter Schlitz <masc> [textil.]in einem Rock oder Kleidvent /vˈɛnt/Luftloch <neut>, Abzug <masc>, Abzugsschacht <masc>vent /vˈɛnt/Öffnung <fem>vent /vˈɛnt/Schlitz <masc>in Mantel; Jackevent /vˈɛnt/Splitleitung <fem> [chem.]vent /vˈɛnt/Spundloch <neut>vent /vˈɛnt/für etw.vent /vˈɛnt/ <v>abreagieren [Gefühle] , auslassen <v, trans>anvent /vˈɛnt/Entgasungsbohrung <fem> [techn.]vent /vˈɛnt/Schlot <masc>
 vent cap	vent cap /vˈɛnt kˈap/Entlüftungskappe <fem>, Entlüftungsdeckel <masc>
 vent caps	vent caps /vˈɛnt kˈaps/Entlüftungskappen <pl>, Entlüftungsdeckel <pl>
 vent hem	vent hem /vˈɛnt hˈɛm/Scheitellochrand <masc>Fallschirm
@@ -1768,7 +1768,7 @@ ventiducts	ventiducts /vˈɛntɪdˌʌkts/Entlüftungsöffnungen <pl>, Entlüftu
 ventifact	ventifact /vˈɛntɪfˌakt/Windkanter <masc> [geol.]
 ventilate	ventilate /vˈɛntɪlˌeɪt/ <v>belüften, lüften <v, trans>ventilate /vˈɛntɪlˌeɪt/ <v>einem Bergwerk/Schacht Frischluft zuführen, ein Bergwerk / einen Schacht bewettern, die Wetter fassen / führen <v, trans> [veraltet]  [min.]ventilate /vˈɛntɪlˌeɪt/ <v>ventilieren <v, trans>
 ventilate sb	ventilate sb. /vˈɛntɪlˌeɪt ˌɛsbˈiː/jdn. beatmen <v, trans> [med.]bei einer Operation
-ventilated	ventilated /vˈɛntɪlˌeɪtɪd/beatmetventilated /vˈɛntɪlˌeɪtɪd/belüftend, lüftendventilated /vˈɛntɪlˌeɪtɪd/belüftet, gelüftetventilated /vˈɛntɪlˌeɪtɪd/belüftete, lüftetventilated /vˈɛntɪlˌeɪtɪd/Frischluft zugeführt, ein Bergwerk bewettert
+ventilated	ventilated /vˈɛntɪlˌeɪtɪd/beatmetventilated /vˈɛntɪlˌeɪtɪd/belüftend, lüftendventilated /vˈɛntɪlˌeɪtɪd/belüftet, gelüftetventilated /vˈɛntɪlˌeɪtɪd/belüftete, lüftetventilated /vˈɛntɪlˌeɪtɪd/Frischluft zugeführt, ein Bergwerk bewettertventilated /vˈɛntɪlˌeɪtɪd/ventiliertventilated /vˈɛntɪlˌeɪtɪd/ventilierteventilated /vˈɛntɪlˌeɪtɪd/ventiliert <adj>
 ventilated flat roof	ventilated flat roof /vˈɛntɪlˌeɪtɪd flˈat ɹˈuːf/Kaltdach <neut> [arch.]"ventilated flat roofs"  - Kaltdächer
 ventilated from behind	ventilated from behind /vˈɛntɪlˌeɪtɪd fɹɒm bɪhˈaɪnd/hinterlüftet <adj>
 ventilated rib	ventilated rib /vˈɛntɪlˌeɪtɪd ɹˈɪb/belüftete Laufschiene, ventilierte Laufschiene
@@ -1783,7 +1783,7 @@ ventilating pipes	ventilating pipes /vˈɛntɪlˌeɪtɪŋ pˈaɪps/Wetterlutten
 ventilating plug	ventilating plug /vˈɛntɪlˌeɪtɪŋ plˈʌɡ/Entlüftungsschraube <fem> [techn.]
 ventilating plugs	ventilating plugs /vˈɛntɪlˌeɪtɪŋ plˈʌɡz/Entlüftungsschrauben <pl>
 ventilating road	ventilating road /vˈɛntɪlˌeɪtɪŋ ɹˈəʊd/Wetterstrecke <fem>, Wettersohle <fem> [min.]"parallel ventilating road"  - Begleitwetterstrecke
-ventilation	ventilation /vˌɛntɪlˈeɪʃən/Äußerung <fem>, Vorbringen <neut>einer Meinungventilation /vˌɛntɪlˈeɪʃən/künstliche Beatmung <fem>, Beatmung <fem> [med.]"assisted mechanical ventilation"  - assistierte Beatmungventilation /vˌɛntɪlˈeɪʃən/Entlüftung <fem>, Entlüften <neut>ventilation /vˌɛntɪlˈeɪʃən/Grubenbewetterung <fem>, Bewetterung <fem> [min.]  [min.]im Untertagebauventilation /vˌɛntɪlˈeɪʃən/Luftzufuhr <fem>, Lüftung <fem>, Belüftung <fem>, Entlüftung <fem>, Auslüftung <fem>, Durchlüftung <fem>, Ventilation <fem>"motor with combined ventilation"  - Motor mit kombinierter Lüftung, Motor mit Eigen- und Fremdbelüftung
+ventilation	ventilation /vˌɛntɪlˈeɪʃən/Äußerung <fem>, Vorbringen <neut>einer Meinungventilation /vˌɛntɪlˈeɪʃən/künstliche Beatmung <fem>, Beatmung <fem> [med.]"assisted mechanical ventilation"  - assistierte Beatmungventilation /vˌɛntɪlˈeɪʃən/Entlüftung <fem>, Entlüften <neut>ventilation /vˌɛntɪlˈeɪʃən/Grubenbewetterung <fem>, Bewetterung <fem> [min.]  [min.]im Untertagebauventilation /vˌɛntɪlˈeɪʃən/Luftzufuhr <fem>, Lüftung <fem>, Belüftung <fem>, Entlüftung <fem>, Auslüftung <fem>, Durchlüftung <fem>, Ventilation <fem>
 ventilation borehole	ventilation borehole /vˌɛntɪlˈeɪʃən bˈɔːhəʊl/Wetterbohrloch <neut>, Wetterloch <neut> [min.]
 ventilation boreholes	ventilation boreholes /vˌɛntɪlˈeɪʃən bˈɔːhəʊlz/Wetterbohrlöcher <pl>, Wetterlöcher <pl>
 ventilation channel	ventilation channel /vˌɛntɪlˈeɪʃən tʃˈanəl/Zuluftkanal <masc>
@@ -1887,7 +1887,7 @@ ventriloquize ventriloquise	ventriloquize / ventriloquise /vɛntɹˈɪləkwˌɪz
 ventriloquize ventriloquise sbsth	ventriloquize / ventriloquise sb./sth. /vɛntɹˈɪləkwˌɪz vɛntɹˈɪləkwˌɪz ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdm./einer Sache eine Stimme geben/verleihen <v, trans>ventriloquize / ventriloquise sb./sth. /vɛntɹˈɪləkwˌɪz vɛntɹˈɪləkwˌɪz ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw. (an dessen Stelle) wiedergeben <v, trans>
 ventriloquy	ventriloquy /vˈɛntɹɪlˌɒkwɪ/Bauchrednerei <fem>
 ventrohysteropexy	ventrohysteropexy /vˈɛntɹəʊˌɪstəɹˌəʊpksi/Gebärmutterfixierung an der Bauchwand [operative] , Bauchdeckenanheftung der Gebärmutter, Ventrofixation <fem>, Ventrohysteropexie <fem> [med.]  [hist.]Ventrifixatio uteri
-vents	vents /vˈɛnts/Abzugsöffnungen <pl>vents /vˈɛnts/Abzugsrohre <pl>, Dunstrohre <pl>, Dunstabzüge <pl>vents /vˈɛnts/Gehschlitze <pl>, abgedeckte Schlitze <pl>vents /vˈɛnts/Luftlöcher <pl>, Abzüge <pl>, Abzugsschächte <pl>vents /vˈɛnts/Öffnungen <pl>
+vents	vents /vˈɛnts/Abzugsöffnungen <pl>vents /vˈɛnts/Abzugsrohre <pl>, Dunstrohre <pl>, Dunstabzüge <pl>vents /vˈɛnts/Gehschlitze <pl>, abgedeckte Schlitze <pl>vents /vˈɛnts/Luftlöcher <pl>, Abzüge <pl>, Abzugsschächte <pl>vents /vˈɛnts/Öffnungen <pl>vents /vˈɛnts/Splitleitungen <pl>vents /vˈɛnts/Spundlöcher <pl>vents /vˈɛnts/reagiert ab, lässt ausvents /vˈɛnts/Schlote <pl>
 venture	venture /vˈɛntʃə/Unternehmung <fem>, Unternehmen <neut> [riskantes] , Unterfangen <neut>, Vorhaben <neut>
 venture a guess	venture a guess /vˈɛntʃəɹ ɐ ɡˈɛs/eine Vermutung anstellen, mutmaßen <v, intr>"I don't want to venture a guess as to whether …"  - Ich will mich nicht auf Mutmaßungen einlassen, ob …
 venture capital	venture capital /vˈɛntʃə kˈapɪtəl/Risikokapital <neut>, Wagniskapital <neut>, Beteiligungskapital <neut> [fin.]
@@ -1912,7 +1912,7 @@ venturine quartz	venturine quartz /vˈɛntʃəɹˌiːn kwˈɔːts/Aventurin <ma
 venturing	venturing /vˈɛntʃəɹɪŋ/sich wagend"The group's frontman is now venturing on a solo career."  - Der Leadsänger der Gruppe wagt jetzt den Sprung in eine Solokarriere.venturing /vˈɛntʃəɹɪŋ/wagend, riskierend
 venturous	venturous /vˈɛntʃəɹəs/riskant, kühn <adj>venturous /vˈɛntʃəɹəs/verwegen, wagemutig, riskant, risikoreich <adj>
 venturously	venturously /vˈɛntʃəɹəsli/kühn <adv>venturously /vˈɛntʃəɹəsli/verwegen <adv>
-venue	venue /vˈɛnjuː/Aufführungsort <masc>, Aufführungsstätte <fem>, Spielort <masc> [art]venue /vˈɛnjuː/Gerichtsstand <masc> [jur.]"change the venue"  - die Rechtssache an ein Gericht an einem anderen Ort abtretenvenue /vˈɛnjuː/Konferenzort <masc>, Tagungsort <masc>of a conferencevenue /vˈɛnjuː/Spielstätte <fem>, Austragungsort <masc> [sport]"the Olympic venues"  - die olympischen Austragungsortevenue /vˈɛnjuː/Veranstaltungsort <masc>, Tagungsort <masc>
+venue	venue /vˈɛnjuː/Aufführungsort <masc>, Aufführungsstätte <fem>, Spielort <masc> [art]venue /vˈɛnjuː/Gerichtsstand <masc> [jur.]"change the venue"  - die Rechtssache an ein Gericht an einem anderen Ort abtretenvenue /vˈɛnjuː/Konferenzort <masc>, Tagungsort <masc>of a conferencevenue /vˈɛnjuː/Spielstätte <fem>, Austragungsort <masc> [sport]"the Olympic venues"  - die olympischen Austragungsortevenue /vˈɛnjuː/Veranstaltungsort <masc>, Tagungsort <masc>venue /vˈɛnjuː/Verhandlungsort <masc> [jur.]venue /vˈɛnjuː/
 venues	venues /vˈɛnjuːz/Aufführungsorte <pl>, Aufführungsstätte <pl>, Spielorte <pl>venues /vˈɛnjuːz/Spielstätten <pl>, Austragungsorte <pl>"the Olympic venues"  - die olympischen Austragungsortevenues /vˈɛnjuːz/Veranstaltungsorte <pl>, Tagungsorte <pl>venues /vˈɛnjuːz/Verhandlungsorte <pl>
 venus	Venus /vˈiːnəs/Venus <fem> [astron.]
 venus clams	Venus clams /vˈiːnəs klˈamz/Venusmuscheln <pl> [zool.]Veneridae
@@ -2753,7 +2753,7 @@ vidding	vidding /vˈɪdɪŋ/das Erstellen von Fanvideos
 vide	vide … /vˈaɪd/siehe …
 vide infra	vide infra /vˈaɪd ˌɪnfɹə/siehe unten
 videlicet	videlicet /vˈaɪdlɪsɪt/ (viz. /vˈɪz/)und zwar, als da wären, als da sind [altertümlich]  [humor.]vor Aufzählungen
-video	video /vˈɪdɪəʊ/Bildteil <masc> [techn.]TVvideo /vˈɪdɪəʊ/Videoaufzeichnung <fem>, Videoaufnahme <fem>, Video <neut>"short video clip"  - Kurzvideovideo /vˈɪdɪəʊ/video /vˈɪdɪəʊ/Videosignale <pl>, Videobilder <pl>, Videodaten <pl>, Video <neut> [comp.]  [techn.]im Gegensatz zu Audiovideo /vˈɪdɪəʊ/ <v>"Could you videotape the film at 8.15 for me?"  - Könntest du den Film um 20 Uhr 15 für mich aufnehmen?
+video	video /vˈɪdɪəʊ/Bildteil <masc> [techn.]TVvideo /vˈɪdɪəʊ/Videoaufzeichnung <fem>, Videoaufnahme <fem>, Video <neut>"short video clip"  - Kurzvideovideo /vˈɪdɪəʊ/video /vˈɪdɪəʊ/Videosignale <pl>, Videobilder <pl>, Videodaten <pl>, Video <neut> [comp.]  [techn.]im Gegensatz zu Audiovideo /vˈɪdɪəʊ/ <v>
 video accelerator	video accelerator /vˈɪdɪəʊ ɐksˈɛləɹˌeɪtə/Beschleunigerkarte <fem>, Grafikbeschleuniger <masc> [comp.]
 video accelerators	video accelerators /vˈɪdɪəʊ ɐksˈɛləɹˌeɪtəz/Beschleunigerkarten <pl>, Grafikbeschleuniger <pl>
 video adapters	video adapters /vˈɪdɪəʊ ɐdˈaptəz/Grafikkarten <pl>, Graphikkarten <pl>, Bildschirmkarten <pl>
@@ -2903,7 +2903,7 @@ vietnamese gourd	Vietnamese gourd /vˌiːɛtnəmˈiːz ɡˈʊəd/Schwammkürbis
 vietnamese luffa	Vietnamese luffa /vˌiːɛtnəmˈiːz lˈʌfə/Schwammkürbis <masc>, Schwammgurke <fem>Luffa aegyptiaca
 vietnamese people	Vietnamese people /vˌiːɛtnəmˈiːz pˈiːpəl/Vietnamesen <pl>, Vietnamesinnen <pl>, Kinh <pl>
 vietnameses	Vietnameses /vˌiːɛtnəmˈiːzɪz/Vietnamesen <pl>, Vietnamesinnen <pl>, Kinh <pl>
-view	view /vjˈuː/Ansicht <fem>von etw."view from below"  - Unteransicht, Ansicht von untenview /vjˈuː/Aussicht <fem>, Ausblick <masc>, Blick <masc>auf etw."a room with a view"  - ein Zimmer mit Aussichtview /vjˈuː/Betrachtungsweise <fem>, Anschauungsweise <fem>, Sichtweise <fem>, Sicht <fem>"upon a closer view"  - bei näherem Hinsehenview /vjˈuː/Bild <neut>Vorstellung; Eindruck"provide a distorted view of sth."  - ein falsches Bild von etw. vermittelnview /vjˈuː/Meinung <fem>, Ansicht <fem>, Auffassung <fem>, Anschauung <fem> [geh.]über/zu etw."have differing views on sth."  - unterschiedliche Ansichten über etw. haben
+view	view /vjˈuː/Ansicht <fem>von etw."view from below"  - Unteransicht, Ansicht von untenview /vjˈuː/Aussicht <fem>, Ausblick <masc>, Blick <masc>auf etw."a room with a view"  - ein Zimmer mit Aussichtview /vjˈuː/Betrachtungsweise <fem>, Anschauungsweise <fem>, Sichtweise <fem>, Sicht <fem>"upon a closer view"  - bei näherem Hinsehenview /vjˈuː/Bild <neut>Vorstellung; Eindruck"provide a distorted view of sth."  - ein falsches Bild von etw. vermittelnview /vjˈuː/Meinung <fem>, Ansicht <fem>, Auffassung <fem>, Anschauung <fem> [geh.]über/zu etw.view /vjˈuː/Sicht <fem>auf etw., Sichtweite <fem>, Blickfeld <neut>view /vjˈuː/Strahlengang <masc> [med.]Durchleuchtungsrichtung in der Radiologieview /vjˈuː/ <v>besichtigen <v, trans>view /vjˈuː/ <v>betrachten, ansehen, anschauen <v, trans>view /vjˈuː/ <v>sehen, ansehen <v, trans>
 view a house	view a house /vjˈuː ɐ hˈaʊs/eine Hausbesichtigung machen, ein Haus besichtigen
 view axes	view axes /vjˈuː ˈaksɪz/Blickachsen <pl>, Blickbezüge <pl>, Sichtachsen <pl>, Sichten <pl>
 view axis	view axis /vjˈuː ˈaksɪs/Blickachse <fem>, Blickbezug <masc>, Sichtachse <fem>, Sicht <fem> [arch.]
@@ -3536,7 +3536,7 @@ visibly impressed	visibly impressed /vˈɪzɪbli ɪmpɹˈɛst/sichtlich beeindr
 visibly shaken	visibly shaken /vˈɪzɪbli ʃˈeɪkən/sichtlich erregt
 visigoth	Visigoth /vˈɪsɪɡˌɒθ/Westgote <masc>, Westgotin <fem>
 visigothic	Visigothic /vˌɪsɪɡˈɒθɪk/westgotisch
-vision	vision /vˈɪʒən/Sehkraft <fem>, Sehvermögen <neut>, Sehen <neut>, Augenlicht <neut> [geh.]"loss of eyesight/sight/vision"  - Verlust der Sehkraft/des Sehvermögensvision /vˈɪʒən/Sehschärfe <fem>, Sehstärke <fem>, Visus <masc> [med.]"20/20 vision"  - ein Visus von 20/20vision /vˈɪʒən/Traumbild <neut>vision /vˈɪʒən/von etw.vision /vˈɪʒən/Weitblick <masc>"a man of vision"  - ein Mann mit Weitblick
+vision	vision /vˈɪʒən/Sehkraft <fem>, Sehvermögen <neut>, Sehen <neut>, Augenlicht <neut> [geh.]"loss of eyesight/sight/vision"  - Verlust der Sehkraft/des Sehvermögensvision /vˈɪʒən/Sehschärfe <fem>, Sehstärke <fem>, Visus <masc> [med.]"20/20 vision"  - ein Visus von 20/20vision /vˈɪʒən/Traumbild <neut>vision /vˈɪʒən/von etw.vision /vˈɪʒən/Weitblick <masc>vision /vˈɪʒən/Leitvorstellung <fem>
 vision controller	vision controller /vˈɪʒən kəntɹˈəʊlə/Bildtechniker <masc>Film, TV, Radio
 vision controllers	vision controllers /vˈɪʒən kəntɹˈəʊləz/Bildtechniker <pl>
 vision disorders	vision disorders /vˈɪʒən dɪsˈɔːdəz/Sehstörungen <pl> [med.]
@@ -3707,7 +3707,7 @@ visàvis prep	vis-à-vis prep /vˌiːzɐvˈiː pɹˈɛp/im Bezug auf, gegenübe
 visàvis sbsth	vis-à-vis sb./sth. /vˌiːzɐvˈiː ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/
 visàvis third parties	vis-à-vis third parties /vˌiːzɐvˈiː θˈɜːd pˈɑːtiz/im Außenverhältnis
 vitaceous plants	vitaceous plants /vɪtˈeɪʃəs plˈants/Weinrebengewächse <pl>, Rebengewächse <pl> [bot.]Vitaceae
-vital	vital /vˈaɪtəl/entscheidend, wesentlich, grundlegend <adj>"it is of vital importance"  - es ist von entscheidender Bedeutungvital /vˈaɪtəl/lebendig, vital, kraftvoll <adj>vital /vˈaɪtəl/lebenswichtig, lebensnotwendig <adj>vital /vˈaɪtəl/überlebenswichtig <adj>vital /vˈaɪtəl/unerlässlich, elementar, von entscheidender Bedeutung, lebenswichtig, lebensnotwendig <adj>für etw.
+vital	vital /vˈaɪtəl/entscheidend, wesentlich, grundlegend <adj>"it is of vital importance"  - es ist von entscheidender Bedeutungvital /vˈaɪtəl/lebendig, vital, kraftvoll <adj>vital /vˈaɪtəl/lebenswichtig, lebensnotwendig <adj>vital /vˈaɪtəl/überlebenswichtig <adj>vital /vˈaɪtəl/unerlässlich, elementar, von entscheidender Bedeutung, lebenswichtig, lebensnotwendig <adj>für etw.vital /vˈaɪtəl/lebensentscheidend <adj>
 vital breath	vital breath /vˈaɪtəl bɹˈɛθ/Lebensatem <masc>
 vital capacity	vital capacity /vˈaɪtəl kəpˈasɪti/Vitalkapazität <fem>, maximales Atemvolumen [med.]
 vital dye	vital dye /vˈaɪtəl dˈaɪ/Lebendfarbstoff <masc>, Intravitalfarbstoff <masc>, Vitalfarbstoff <masc> [biol.]  [med.]Labor
@@ -3996,7 +3996,7 @@ vogue word	vogue word /vˈəʊɡ wˈɜːd/Modewort <neut>
 vogue words	vogue words /vˈəʊɡ wˈɜːdz/Modewörter <pl>
 vogues	vogues /vˈəʊɡz/Moden <pl>
 voguish	voguish /vˈəʊɡɪʃ/modisch, schick <adj>
-voice	voice /vˈɔɪs/stimmhafter Laut <masc>voice /vˈɔɪs/Sprache <fem>, Sprach…voice /vˈɔɪs/Stimme <fem>"with lowered voice"  - mit gesenkter Stimmevoice /vˈɔɪs/Stimmlage <fem>, Stimme <fem> [ugs.]  [mus.]"What voice do you sing in the choir?"  - Welche Stimme singst du im Chor?voice /vˈɔɪs/ <v>äußern [Kritik] , zum Ausdruck bringen, ausdrücken <v, trans>
+voice	voice /vˈɔɪs/stimmhafter Laut <masc>voice /vˈɔɪs/Sprache <fem>, Sprach…voice /vˈɔɪs/Stimme <fem>"with lowered voice"  - mit gesenkter Stimmevoice /vˈɔɪs/Stimmlage <fem>, Stimme <fem> [ugs.]  [mus.]"What voice do you sing in the choir?"  - Welche Stimme singst du im Chor?voice /vˈɔɪs/ <v>äußern [Kritik] , zum Ausdruck bringen, ausdrücken <v, trans>voice /vˈɔɪs/ <v>stimmhaft aussprechen <v, trans>
 voice actor	voice actor /vˈɔɪs ˈaktə/Synchronsprecher <masc>, Synchronsprecherin <fem>
 voice actors	voice actors /vˈɔɪs ˈaktəz/Synchronsprecher <pl>, Synchronsprecherinnen <pl>
 voice analysis	voice analysis /vˈɔɪs ɐnˈaləsˌɪs/Sprachanalyse <fem>
@@ -4067,7 +4067,7 @@ voicer	voicer /vˈɔɪsə/Aufsager <masc>TV, Radio
 voicerecorder	voice-recorder /vˈɔɪs ɹɪkˈɔːdə/Aufzeichnungsgerät für Gespräche
 voices	voices /vˈɔɪsɪz/Stimmen <pl>voices /vˈɔɪsɪz/äußert, bringt zum Ausdruck, drückt aus
 voicing	voicing /vˈɔɪsɪŋ/äußernd, zum Ausdruck bringend, ausdrückendvoicing /vˈɔɪsɪŋ/stimmhaft aussprechend
-void	void /vˈɔɪd/Fehlerstelle <fem>void /vˈɔɪd/Fehlstelle <fem>void /vˈɔɪd/Hohlraum <masc>void /vˈɔɪd/Leere <fem>, Nichts <neut>, Gefühl der Leerevoid /vˈɔɪd/Lücke <fem>
+void	void /vˈɔɪd/Fehlerstelle <fem>void /vˈɔɪd/Fehlstelle <fem>void /vˈɔɪd/Hohlraum <masc>void /vˈɔɪd/Leere <fem>, Nichts <neut>, Gefühl der Leerevoid /vˈɔɪd/Lücke <fem>void /vˈɔɪd/Porenraum <masc>, Porenvolumen <neut>void /vˈɔɪd/leer, nichtig, ungültig <adj>void /vˈɔɪd/ <v>leeren, ausleeren, entleeren <v, trans>void /vˈɔɪd/ <v>ungültig machen, für ungültig erklären, für nichtig erklären <v, trans>
 void of space	void of space /vˈɔɪd ɒv spˈeɪs/kosmischer Leerraum <masc>, Leerraum im Weltall [astron.]
 void period	void period /vˈɔɪd pˈiəɹɪəd/Leerstandsdauer <fem>
 void ratio	void ratio /vˈɔɪd ɹˈeɪʃɪˌəʊ/Porenindex <masc>, Porenzahl <fem>, Porenziffer <fem>, Porenanteil <masc>void ratio /vˈɔɪd ɹˈeɪʃɪˌəʊ/Porenzahl <fem>, Porosität <fem>, Hohlraumanteil <masc>, Hohlraumgehalt <fem>Schüttgut
@@ -4108,7 +4108,7 @@ volatilise	volatilise /vˈɒlɐtəlˌaɪz/ <v>
 volatilised	volatilised /vˈɒlɐtəlˌaɪzd/verflüchtigt, verdunstetvolatilised /vˈɒlɐtəlˌaɪzd/verflüchtigte
 volatilises	volatilises /vˈɒlɐtəlˌaɪzɪz/verflüchtigt
 volatilising	volatilising /vˈɒlɐtəlˌaɪzɪŋ/verflüchtigend, verdunstend
-volatility	volatility /vˌɒlɐtˈɪlɪti/Flüchtigkeit <fem> [chem.]volatility /vˌɒlɐtˈɪlɪti/Instabilität <fem>volatility /vˌɒlɐtˈɪlɪti/Preisschwankung <fem> [econ.]volatility /vˌɒlɐtˈɪlɪti/Sprunghaftigkeit <fem>, Impulsivität <fem> [psych.]volatility /vˌɒlɐtˈɪlɪti/Unbeständigkeit <fem>, Wechselhaftigkeit <fem>, Brisanz <fem> [pol.]
+volatility	volatility /vˌɒlɐtˈɪlɪti/Flüchtigkeit <fem> [chem.]volatility /vˌɒlɐtˈɪlɪti/Instabilität <fem>volatility /vˌɒlɐtˈɪlɪti/Preisschwankung <fem> [econ.]volatility /vˌɒlɐtˈɪlɪti/Sprunghaftigkeit <fem>, Impulsivität <fem> [psych.]volatility /vˌɒlɐtˈɪlɪti/Unbeständigkeit <fem>, Wechselhaftigkeit <fem>, Brisanz <fem> [pol.]volatility /vˌɒlɐtˈɪlɪti/Volatilität <fem> [fin.]  [math.]
 volatility process	volatility process /vˌɒlɐtˈɪlɪti pɹˈəʊsɛs/Verflüchtigungsverfahren <neut> [techn.]Kerntechnik
 volatility product	volatility product /vˌɒlɐtˈɪlɪti pɹˈɒdʌkt/Flüchtigkeitsprodukt <neut> [chem.]
 volatility products	volatility products /vˌɒlɐtˈɪlɪti pɹˈɒdʌkts/Flüchtigkeitsprodukte <pl>
@@ -4368,7 +4368,7 @@ voluntary service	voluntary service /vˈɒləntəɹi sˈɜːvɪs/Freiwilligendi
 voluntary trainee	voluntary trainee /vˈɒləntəɹi tɹˈeɪniː/Volontär <masc>
 voluntary traineeship	voluntary traineeship /vˈɒləntəɹi tɹˈeɪniːʃˌɪp/freiwilliges Praktikum <neut>, Volontariat <neut>
 voluntary traineeship position	voluntary traineeship position /vˈɒləntəɹi tɹˈeɪniːʃˌɪp pəzˈɪʃən/Volontariatsplatz <masc>, Volontariatsstelle <fem>"voluntary traineeship positions"  - Volontariatsplätze, Volontariatsstellen
-volunteer	volunteer /vˌɒləntˈiə/Ehrenamtliche <masc, fem>, Ehrenamtlichervolunteer /vˌɒləntˈiə/Freiwillige <masc, fem>, Freiwilligervolunteer /vˌɒləntˈiə/ <v>Hilfe anbieten, sich erbieten <v, refl>volunteer /vˌɒləntˈiə/ehrenamtlich <adj>volunteer /vˌɒləntˈiə/ <v>sich freiwillig melden <v, refl>zu
+volunteer	volunteer /vˌɒləntˈiə/Ehrenamtliche <masc, fem>, Ehrenamtlichervolunteer /vˌɒləntˈiə/Freiwillige <masc, fem>, Freiwilligervolunteer /vˌɒləntˈiə/ <v>Hilfe anbieten, sich erbieten <v, refl>volunteer /vˌɒləntˈiə/ehrenamtlich <adj>volunteer /vˌɒləntˈiə/ <v>sich freiwillig melden <v, refl>zuvolunteer /vˌɒləntˈiə/ <v>etw. von sich aus sagen <v>
 volunteer corps	volunteer corps /vˌɒləntˈiə kˈɔː/Freikorps <neut>
 volunteer fire company	volunteer fire company /vˌɒləntˈiə fˈaɪə kˈʌmpəni/in small towns
 volunteered	volunteered /vˌɒləntˈiəd/Hilfe angeboten, sich erbietendvolunteered /vˌɒləntˈiəd/sich erboten, sich anheischig/anerbötig gemachtvolunteered /vˌɒləntˈiəd/sich freiwillig gemeldetvolunteered /vˌɒləntˈiəd/meldete sich freiwillig
@@ -4479,7 +4479,7 @@ voters notification	voter's notification /vˈəʊtəɹ ˈɛs nˌəʊtɪfɪkˈeɪ
 voters roll	voters' roll /vˈəʊtəz ɹˈəʊl/Wählerliste <fem>, Wählerregister <neut>, Wahlregister <neut>, Wählerverzeichnis <neut> [adm.]"voters' rolls"  - Wählerlisten, Wählerregister, Wahlregister, Wählerverzeichnisse
 voters verdict	voters' verdict /vˈəʊtəz vˈɜːdɪkt/Wählervotum <neut> [pol.]
 voters volatility	voters' volatility /vˈəʊtəz vˌɒlɐtˈɪlɪti/Wahlverhalten <neut>, Wahlvolatilität <fem>, Wählervolatilität <fem> [pol.]
-votes	votes /vˈəʊts/Abstimmungen <pl>votes /vˈəʊts/Stimmen <pl>"count the votes / ballots"  - die Stimmen auszählenvotes /vˈəʊts/Wählerstimmen <pl>, Stimmen <pl>"just to win votes"  - nur um Wählerstimmen zu bekommenvotes /vˈəʊts/stimmt ab, wähltvotes /vˈəʊts/stimmt, wählt, stimmt ab
+votes	votes /vˈəʊts/Abstimmungen <pl>votes /vˈəʊts/Stimmen <pl>"count the votes / ballots"  - die Stimmen auszählenvotes /vˈəʊts/Wählerstimmen <pl>, Stimmen <pl>"just to win votes"  - nur um Wählerstimmen zu bekommenvotes /vˈəʊts/stimmt ab, wähltvotes /vˈəʊts/stimmt, wählt, stimmt abvotes /vˈəʊts/Voten <pl>, Vota <pl>
 votes against	votes against /vˈəʊts ɐɡˈɛnst/Gegenstimmen <pl>
 votes of confidence	votes of confidence /vˈəʊts ɒv kˈɒnfɪdəns/Vertrauensabstimmungen <pl>
 voting	voting /vˈəʊtɪŋ/Abstimmen <neut>, Abstimmung <fem>voting /vˈəʊtɪŋ/Stimmabgabe <fem>voting /vˈəʊtɪŋ/Stimmrechtsausübung <fem> [adm.]"voting by proxy"  - Stimmrechtsausübung durch Vertretervoting /vˈəʊtɪŋ/abstimmend, wählendvoting /vˈəʊtɪŋ/stimmend, wählend, abstimmend
@@ -4642,7 +4642,7 @@ vulgarness	vulgarness /vˈʌlɡənəs/Gemeinheiten <pl>
 vulnerabilities	vulnerabilities /vˌʌlnəɹəbˈɪlɪtiz/Schadenspotenziale <pl>, Schadenspotentiale <pl>, Schadpotenziale <pl>vulnerabilities /vˌʌlnəɹəbˈɪlɪtiz/Schwachstellen <pl>vulnerabilities /vˌʌlnəɹəbˈɪlɪtiz/Verwundbarkeiten <pl>, Verletzbarkeiten <pl>, Verletzlichkeiten <pl>, Anfälligkeiten <pl>, Vulnerabilitäten <pl>
 vulnerability	vulnerability /vˌʌlnəɹəbˈɪlɪti/Schadenspotenzial <neut>, Schadenspotential <neut>, Schadpotenzial <neut>vulnerability /vˌʌlnəɹəbˈɪlɪti/Schadensanfälligkeit <fem>vulnerability /vˌʌlnəɹəbˈɪlɪti/Schwachstelle <fem> [anfällige]vulnerability /vˌʌlnəɹəbˈɪlɪti/Ungeschütztheit <fem>vulnerability /vˌʌlnəɹəbˈɪlɪti/Verwundbarkeit <fem>, Verletzbarkeit <fem>, Verletzlichkeit <fem>, Anfälligkeit <fem>, Vulnerabilität <fem>für
 vulnerability to poverty	vulnerability to poverty /vˌʌlnəɹəbˈɪlɪti tə pˈɒvəti/Armutsgefährdung <fem> [soc.]
-vulnerable	vulnerable /vˈʌlnəɹəbəl/angreifbar, anfechtbar <adj>"a vulnerable spot"  - eine schwache Stellevulnerable /vˈʌlnəɹəbəl/gefährdet <adj>einer Gefahr ausgesetztvulnerable /vˈʌlnəɹəbəl/schutzlos, ungeschützt, verwundbar <adj>"be vulnerable to attack"  - Angriffen schutzlos ausgeliefert seinvulnerable /vˈʌlnəɹəbəl/unfallgefährdet <adj> [auto]Personvulnerable /vˈʌlnəɹəbəl/verwundbar, verletzbar, verletzlich, schutzbedürftig <adj>Person"particularly vulnerable persons"  - besonders schutzbedürftige Personen
+vulnerable	vulnerable /vˈʌlnəɹəbəl/angreifbar, anfechtbar <adj>"a vulnerable spot"  - eine schwache Stellevulnerable /vˈʌlnəɹəbəl/gefährdet <adj>einer Gefahr ausgesetztvulnerable /vˈʌlnəɹəbəl/schutzlos, ungeschützt, verwundbar <adj>"be vulnerable to attack"  - Angriffen schutzlos ausgeliefert seinvulnerable /vˈʌlnəɹəbəl/unfallgefährdet <adj> [auto]Personvulnerable /vˈʌlnəɹəbəl/verwundbar, verletzbar, verletzlich, schutzbedürftig <adj>Person
 vulnerable children	vulnerable children /vˈʌlnəɹəbəl tʃˈɪldɹən/gefährdete Kinder
 vulnerable situation	vulnerable situation /vˈʌlnəɹəbəl sˌɪtʃuːˈeɪʃən/Zwangslage <fem>eines Opfers
 vulnerable to flooding	vulnerable to flooding /vˈʌlnəɹəbəl tə flˈʌdɪŋ/hochwasserempfindlich <adj>Gebäude, angebaute Pflanzen usw.

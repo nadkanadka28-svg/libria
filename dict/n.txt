@@ -218,7 +218,7 @@ namespaces	namespaces /nˈeɪmspeɪsɪz/Namensräume <pl>
 nametitle added entry	name-title added entry /nˈeɪm tˈaɪtəl ˈadɪd ˈɛntɹi/zweiteilige Nebeneintragung <fem>
 namib desert viper	Namib desert viper /nˈamɪb dˈɛzət vˈaɪpə/Zwergpuffotter <fem>, Namibviper <fem>Bitis peringueyi
 namibia	Namibia /namˈɪbiə/Namibia <neut> [geogr.] NA,  /nˈɑː/Kfz:
-naming	naming /nˈeɪmɪŋ/Benennung <fem>, Nominierung <fem>naming /nˈeɪmɪŋ/Namensgebung <fem>naming /nˈeɪmɪŋ/benennendnaming /nˈeɪmɪŋ/namentlich erwähnend, nennend, aufzählendnaming /nˈeɪmɪŋ/namhaft machend, benennend
+naming	naming /nˈeɪmɪŋ/Benennung <fem>, Nominierung <fem>naming /nˈeɪmɪŋ/Namensgebung <fem>naming /nˈeɪmɪŋ/benennendnaming /nˈeɪmɪŋ/namentlich erwähnend, nennend, aufzählendnaming /nˈeɪmɪŋ/namhaft machend, benennendnaming /nˈeɪmɪŋ/taufend, abstempelnd, titulierend
 naming convention	naming convention /nˈeɪmɪŋ kənvˈɛnʃən/Namenskonvention <fem>
 naming conventions	naming conventions /nˈeɪmɪŋ kənvˈɛnʃənz/Namenskonventionen <pl>
 naming terrain features	naming terrain features /nˈeɪmɪŋ təɹˈeɪn fˈiːtʃəz/Geländetaufe <fem> [mil.]
@@ -276,7 +276,7 @@ nantucket	Nantucket /nantˈʌkɪt/Nantucket [geogr.]Insel in Massachusetts, US
 nao	National Audit Office /nˈaʃənəl ˈɔːdɪt ˈɒfɪs/ (NAO /nˈaʊ/)
 naomi	naomi /neɪˈəʊmi/Naomi <masc>
 naos	naos /nˈaʊz/Naos <masc>, Cella <fem> [arch.]Innenraum eines griechischen Tempels
-nap	nap /nˈap/gerauter Faserflor <masc>, geraute Oberfläche [textil.]nap /nˈap/Flaum <masc>, Flausch <masc>nap /nˈap/Noppe <fem>nap /nˈap/Schläfchen <neut>, Nickerchen <neut>"have a catnap"  - ein Schläfchen machen, ein Nickerchen machen, sich (kurz) hinlegen, sich aufs Ohr legen/hauen, eine Runde pennen, büselnnap /nˈap/ <v>ein Schläfchen machen, ein Nickerchen machen, sich (kurz) hinlegen, sich aufs Ohr legen/hauen [ugs.] , eine Runde pennen [Dt.]  [ugs.] , büseln <v> [Ös.]  [ugs.]"He is having a nap/catnap/snooze/zizz/kip on the sofa."  - Er macht gerade ein Nickerchen auf dem Sofa.
+nap	nap /nˈap/gerauter Faserflor <masc>, geraute Oberfläche [textil.]nap /nˈap/Flaum <masc>, Flausch <masc>nap /nˈap/Noppe <fem>nap /nˈap/Schläfchen <neut>, Nickerchen <neut>"have a catnap"  - ein Schläfchen machen, ein Nickerchen machen, sich (kurz) hinlegen, sich aufs Ohr legen/hauen, eine Runde pennen, büselnnap /nˈap/ <v>ein Schläfchen machen, ein Nickerchen machen, sich (kurz) hinlegen, sich aufs Ohr legen/hauen [ugs.] , eine Runde pennen [Dt.]  [ugs.] , büseln <v> [Ös.]  [ugs.]nap /nˈap/Kalkknolle <fem>
 nap finish	nap finish /nˈap fˈɪnɪʃ/Aufrauen <neut>, Rauen <neut>von Gewebe, Velourieren <neut> [textil.]
 nap sth	nap sth. /nˈap ˌɛstˌiːˈeɪtʃ/etw. veloutieren <v, trans> [techn.]samtartig machen
 napa cabbage	napa cabbage /nˈɑːpə kˈabɪdʒ/Chinakohl <masc>, Pekingkohl <masc>, Japankohl <masc>, Jägersalat <masc> [Ös.]  [cook.]
@@ -392,7 +392,7 @@ narrating	narrating /nɐɹˈeɪtɪŋ/erzählend
 narration	narration /nɐɹˈeɪʃən/Erzählung <fem>
 narration time	narration time /nɐɹˈeɪʃən tˈaɪm/Erzählzeit <fem> [lit.]
 narrations	narrations /nɐɹˈeɪʃənz/Erzählungen <pl>
-narrative	narrative /nˈaɹətˌɪv/Erzählen <neut>, Erzählkunst <fem>, Erzählwelt <fem> [lit.]art or practice of telling stories"in the realm of mythic narrative"  - in der mythischen Erzählweltnarrative /nˈaɹətˌɪv/Erzähltext <masc>, erzählender Text <masc> [lit.]im Gegensatz zu Dialogpassagennarrative /nˈaɹətˌɪv/"the film's narrative"  - die filmische Erzählungnarrative /nˈaɹətˌɪv/Erzählweise <fem> [lit.]"break from traditional narrative"  - aus der traditionellen Erzählweise ausbrechennarrative /nˈaɹətˌɪv/Narrativ <neut> [pol.]  [soc.]Ereignisse/Zuschreibungen, auf denen jds. Selbstbild oder Feindbild beruht
+narrative	narrative /nˈaɹətˌɪv/Erzählen <neut>, Erzählkunst <fem>, Erzählwelt <fem> [lit.]art or practice of telling stories"in the realm of mythic narrative"  - in der mythischen Erzählweltnarrative /nˈaɹətˌɪv/Erzähltext <masc>, erzählender Text <masc> [lit.]im Gegensatz zu Dialogpassagennarrative /nˈaɹətˌɪv/"the film's narrative"  - die filmische Erzählungnarrative /nˈaɹətˌɪv/Erzählweise <fem> [lit.]"break from traditional narrative"  - aus der traditionellen Erzählweise ausbrechennarrative /nˈaɹətˌɪv/Narrativ <neut> [pol.]  [soc.]Ereignisse/Zuschreibungen, auf denen jds. Selbstbild oder Feindbild beruhtnarrative /nˈaɹətˌɪv/Schilderung <fem>, Darstellung <fem> [epische]von etw.narrative /nˈaɹətˌɪv/erzählend, erzählerisch <adj>, Erzähl… [lit.]narrative /nˈaɹətˌɪv/erzählende Dichtung, Erzähldichtung, epische Dichtung
 narrative literature	narrative literature /nˈaɹətˌɪv lˈɪtɹɪtʃə/erzählende Dichtung, Erzähldichtung, epische Dichtung
 narrative perspective	narrative perspective /nˈaɹətˌɪv pəspˈɛktɪv/Erzählperspektive <fem>
 narrative psychology	narrative psychology /nˈaɹətˌɪv saɪkˈɒlədʒi/narrative Psychologie
@@ -406,7 +406,7 @@ narrativization	narrativization /nɐɹˌatɪvaɪzˈeɪʃən/Narrativierung <fem
 narratology	narratology /nɐɹɐtˈɒlədʒi/Narratologie <fem>narratology /nɐɹɐtˈɒlədʒi/Erzähltheorie <fem>narratology /nɐɹɐtˈɒlədʒi/Erzählforschung <fem>
 narrator	narrator /nɐɹˈeɪtə/Begleitkommentator <masc>, Kommentator <masc>TV, film"voice-over narrators"  - Begleitkommentatoren, Kommentatorennarrator /nɐɹˈeɪtə/Erzähler <masc> [lit.]"1st person narrator"  - Ich-Erzähler
 narrators	narrators /nɐɹˈeɪtəz/Begleitkommentatoren <pl>, Kommentatoren <pl>narrators /nɐɹˈeɪtəz/Erzähler <pl>
-narrow	narrow /nˈaɹəʊ/Engstelle <fem>, Verengung <fem>narrow /nˈaɹəʊ/ <v>Maschen abnehmen/fallen lassennarrow /nˈaɹəʊ/beschränkt, engstirnig <adj>narrow /nˈaɹəʊ/ <v>einengen, beschränken <v, trans>narrow /nˈaɹəʊ/eng, knapp, schmal, begrenzt <adj>"by a narrow margin"  - knapp
+narrow	narrow /nˈaɹəʊ/Engstelle <fem>, Verengung <fem>narrow /nˈaɹəʊ/ <v>Maschen abnehmen/fallen lassennarrow /nˈaɹəʊ/beschränkt, engstirnig <adj>narrow /nˈaɹəʊ/ <v>einengen, beschränken <v, trans>narrow /nˈaɹəʊ/eng, knapp, schmal, begrenzt <adj>narrow /nˈaɹəʊ/enge Stelle <fem>, Einschnürung <fem>narrow /nˈaɹəʊ/ <v>enger machen, verengen <v, trans>narrow /nˈaɹəʊ/ <v>enger werden <v, intr>, einengen, sich verengennarrow /nˈaɹəʊ/ <v>geringer werden <v, intr>, sich verringern <v, refl>narrow /nˈaɹəʊ/ <v>verkleinern <v, trans>
 narrow and winding	narrow and winding /nˈaɹəʊ and wˈaɪndɪŋ/verwinkelt <adj>Gässchen, Haus
 narrow band	narrow band /nˈaɹəʊ bˈand/Schmalband <neut>Niederfrequenz
 narrow beech fern	narrow beech fern /nˈaɹəʊ bˈiːtʃ fˈɜːn/gewöhnlicher Buchenfarn <masc> [bot.]Phegopteris connectilis
@@ -437,7 +437,7 @@ narrowboat	narrowboat /nˈaɹəʊbˌəʊt/Kanalboot <neut>
 narrowboats	narrowboats /nˈaɹəʊbˌəʊts/Kanalboote <pl>
 narrowbordered bee hawkmoth	narrow-bordered bee hawkmoth /nˈaɹəʊ bˈɔːdəd bˈiː hˈɔːkmɒθ/Skabiosenschwärmer <masc> [zool.]Hemaris tityus
 narrowchested	narrow-chested /nˈaɹəʊ tʃˈɛstɪd/schmalbrüstig <adj>
-narrowed	narrowed /nˈaɹəʊd/eingeengt, beschränktnarrowed /nˈaɹəʊd/engte ein, beschränktenarrowed /nˈaɹəʊd/enger gemacht, verengtnarrowed /nˈaɹəʊd/machte enger, verengtenarrowed /nˈaɹəʊd/enger geworden, eingeengt, sich verengt
+narrowed	narrowed /nˈaɹəʊd/eingeengt, beschränktnarrowed /nˈaɹəʊd/engte ein, beschränktenarrowed /nˈaɹəʊd/enger gemacht, verengtnarrowed /nˈaɹəʊd/machte enger, verengtenarrowed /nˈaɹəʊd/enger geworden, eingeengt, sich verengtnarrowed /nˈaɹəʊd/wurde enger, engte ein, verengte sichnarrowed /nˈaɹəʊd/enggestellt <adj> [med.]Blutgefäßenarrowed /nˈaɹəʊd/geringer geworden, sich verringertnarrowed /nˈaɹəʊd/geschmälert <adj>narrowed /nˈaɹəʊd/verkleinert
 narrowed down	narrowed down /nˈaɹəʊd dˈaʊn/eingegrenzt, beschränkt"The choices have been narrowed down to two."  - Die Auswahl wurde auf zwei beschränkt.
 narrowed pelvis	narrowed pelvis /nˈaɹəʊd pˈɛlvɪs/enges Becken, verengtes Becken
 narrowedged	narrow-edged /nˈaɹəʊ ˈɛdʒd/schmalrandig <adj>
@@ -450,7 +450,7 @@ narrowest	narrowest /nˈaɹəʊɪst/am beschränktesten, am engstirnigstenna
 narrowgap welding	narrow-gap welding /nˈaɹəʊ ɡˈap wˈɛldɪŋ/Engspaltschweißen <neut> [techn.]
 narrowgauge	narrow-gauge /nˈaɹəʊ ɡˈeɪdʒ/Schmalspur <fem>
 narrowgauged	narrow-gauged /nˈaɹəʊ ɡˈeɪdʒd/schmalspurig <adj>
-narrowing	narrowing /nˈaɹəʊɪŋ/Engstellung <fem> [med.]von Blutgefäßennarrowing /nˈaɹəʊɪŋ/Verengung <fem>, Verengerung <fem> [selten] , Enge <fem>, Striktur <fem>, Stenose <fem> [med.]"narrowing of the lacrimal duct"  - Tränengangeinengung, Tränengangverengung, Ausführungsgangverengung, Tränengangstenosenarrowing /nˈaɹəʊɪŋ/Verengung <fem>, Einengung <fem>, Einschnürung <fem>narrowing /nˈaɹəʊɪŋ/Verengung <fem>Vorgangnarrowing /nˈaɹəʊɪŋ/einengend, beschränkend
+narrowing	narrowing /nˈaɹəʊɪŋ/Engstellung <fem> [med.]von Blutgefäßennarrowing /nˈaɹəʊɪŋ/Verengung <fem>, Verengerung <fem> [selten] , Enge <fem>, Striktur <fem>, Stenose <fem> [med.]"narrowing of the lacrimal duct"  - Tränengangeinengung, Tränengangverengung, Ausführungsgangverengung, Tränengangstenosenarrowing /nˈaɹəʊɪŋ/Verengung <fem>, Einengung <fem>, Einschnürung <fem>narrowing /nˈaɹəʊɪŋ/Verengung <fem>Vorgangnarrowing /nˈaɹəʊɪŋ/einengend, beschränkendnarrowing /nˈaɹəʊɪŋ/enger machend, verengendnarrowing /nˈaɹəʊɪŋ/enger werdend, einengend, sich verengendnarrowing /nˈaɹəʊɪŋ/geringer werdend, sich verringerndnarrowing /nˈaɹəʊɪŋ/verkleinernd
 narrowing down	narrowing down /nˈaɹəʊɪŋ dˈaʊn/eingrenzend, beschränkend
 narrowings	narrowings /nˈaɹəʊɪŋz/Verengungen <pl>, Einengungen <pl>, Einschnürungen <pl>
 narrowleaf plantain	narrow-leaf plantain /nˈaɹəʊ lˈiːf plˈanteɪn/Spitzwegerich <masc>, Spitzwegeblatt <neut>, Spießkraut <neut>, Rippenkraut <neut>, Siebenrippe <fem>, Schlangenzunge <fem>, Lungenblattl <neut> [Süddt.]Plantago lanceolata
@@ -727,7 +727,7 @@ nationals	nationals /nˈaʃənəlz/Staatsangehörige <pl>, Staatsbürger <pl>
 nationhood	nationhood /nˈeɪʃənhˌʊd/nationale Einheit <fem>, nationale Geschlossenheit <fem>
 nations	nations /nˈeɪʃənz/Völker <pl>, Nationen <pl>
 nationwide	nationwide /nˈeɪʃənwˌaɪd/landesweit, bundesweit, überregional <adj>"a nationwide campaign"  - eine landesweite/überregionale Kampagne
-native	native /nˈeɪtɪv/Eingeborene <masc, fem>, Eingeborenernative /nˈeɪtɪv/native /nˈeɪtɪv/angeboren, natürlich, nativ <adj> [geh.]  [psych.]"his native wit"  - sein Mutterwitznative /nˈeɪtɪv/einheimisch, eingeboren, indigen, autochthon <adj> [soc.]native /nˈeɪtɪv/ <adj>heimatlich <adj>, Heimat… [soc.]  [pol.]"his native Poland"  - sein heimatliches Polen, seine Heimat Polen
+native	native /nˈeɪtɪv/Eingeborene <masc, fem>, Eingeborenernative /nˈeɪtɪv/native /nˈeɪtɪv/angeboren, natürlich, nativ <adj> [geh.]  [psych.]"his native wit"  - sein Mutterwitznative /nˈeɪtɪv/einheimisch, eingeboren, indigen, autochthon <adj> [soc.]native /nˈeɪtɪv/ <adj>heimatlich <adj>, Heimat… [soc.]  [pol.]native /nˈeɪtɪv/heimisch, einheimisch, beheimatet, autochthon <adj> [bot.]  [zool.]an einem Ortnative /nˈeɪtɪv/heimisch, einheimisch, eingesessen [alt] , bodenständig <adj> [soc.]native /nˈeɪtɪv/muttersprachlich <adj> [ling.]native /nˈeɪtɪv/programmeigen, systemeigen, auf die Software/Hardware zugeschnitten <adj> [comp.]native /nˈeɪtɪv/programmspezifisch, programmeigen, nativ <adj> [comp.]native /nˈeɪtɪv/systemspezifisch, systemeigen, maschinenspezifisch, nativ <adj> [comp.]native /nˈeɪtɪv/ursprünglich, original <adj>, Ur…native /nˈeɪtɪv/gediegen <adj> [min.]
 native advertising	native advertising /nˈeɪtɪv ˈadvətˌaɪzɪŋ/Werbung, die unauffällig in die gewohnten Abläufe von Internetplattformen und -diensten integriert wird [comp.]
 native american	native American /nˈeɪtɪv ɐmˈɛɹɪkən/Ureinwohner Nordamerikas
 native arsenic	native arsenic /nˈeɪtɪv ˈɑːsnɪk/Scherbenkobalt <masc> [min.]
@@ -797,7 +797,7 @@ nattily dressed	nattily dressed /nˈatɪli dɹˈɛst/schick gekleidet
 nattiness	nattiness /nˈatɪnəs/Geschicktheit <fem>
 natty	natty /nˈati/schick <adj>"She's a natty dresser."  - Sie ist immer schick gekleidet.natty /nˈati/ <adj>schick <adj>, schmuck <adj>, adrett <adj>
 natuna serpent eagle	Natuna serpent eagle /natˈuːnə sˈɜːpənt ˈiːɡəl/Natunaschlangenweihe <fem>Spilornis (ceela) natunensis
-natural	natural /nˈatʃəɹəl/Auflösungszeichen <neut> [mus.]natural /nˈatʃəɹəl/Naturtalent <neut>natural /nˈatʃəɹəl/angeboren <adj>natural /nˈatʃəɹəl/natürlich <adj>"by natural ways"  - auf natürlichem Wegnatural /nˈatʃəɹəl/natürliche Zahl <fem> [math.]
+natural	natural /nˈatʃəɹəl/Auflösungszeichen <neut> [mus.]natural /nˈatʃəɹəl/Naturtalent <neut>natural /nˈatʃəɹəl/angeboren <adj>natural /nˈatʃəɹəl/natürlich <adj>"by natural ways"  - auf natürlichem Wegnatural /nˈatʃəɹəl/natürliche Zahl <fem> [math.]natural /nˈatʃəɹəl/naturbelassen, natürlich <adj> [envir.]natural /nˈatʃəɹəl/naturell <adj>natural /nˈatʃəɹəl/naturgegeben <adj>natural /nˈatʃəɹəl/naturhaft <adj>natural /nˈatʃəɹəl/urtümlich <adj>
 natural ageing	natural ageing /nˈatʃəɹəl ˈeɪdʒɪŋ/Aushärten <neut>bei Raumtemperatur, Kaltauslagern <neut> [techn.]
 natural aging	natural aging /nˈatʃəɹəl ˈeɪdʒɪŋ/Aushärten <neut>bei Raumtemperatur, Kaltauslagern <neut> [techn.]
 natural asphalt	natural asphalt /nˈatʃəɹəl ˈasfɒlt/Naturasphalt <masc>, Naturbitumen <neut>, Asphaltpech <neut>, Erdpech <neut> [veraltet]
@@ -959,7 +959,7 @@ naturalized	naturalized /nˈatʃəɹəlˌaɪzd/im Naturzustand belassennatur
 naturalized epistemology	naturalized epistemology /nˈatʃəɹəlˌaɪzd ɪpˌɪstɪmˈɒlədʒi/naturalistische Erkenntnistheorie
 naturalizing	naturalizing /nˈatʃəɹəlˌaɪzɪŋ/einbürgerndnaturalizing /nˈatʃəɹəlˌaɪzɪŋ/naturalisierend
 naturallanguage	natural-language /nˈatʃəɹəl lˈaŋɡwɪdʒ/natürlichsprachlich <adj> [comp.]"natural-language software"  - natürlichsprachliche Software
-naturally	naturally /nˈatʃəɹəli/von Natur aus <adv>naturally /nˈatʃəɹəli/ganz natürlich, ganz normal <adv>"come naturally to sb."  - für jdn. ganz normal seinnaturally /nˈatʃəɹəli/natürlich <adv>nicht künstlich"leave your hair to dry naturally"  - die Haare natürlich trocknen lassennaturally /nˈatʃəɹəli/natürlich, selbstverständlich, selbstredend, natürlicherweise <adv>naturally /nˈatʃəɹəli/naturgemäß, erwartungsgemäß, wie zu erwarten, begreiflicherweise <adv>
+naturally	naturally /nˈatʃəɹəli/von Natur aus <adv>naturally /nˈatʃəɹəli/ganz natürlich, ganz normal <adv>"come naturally to sb."  - für jdn. ganz normal seinnaturally /nˈatʃəɹəli/natürlich <adv>nicht künstlich"leave your hair to dry naturally"  - die Haare natürlich trocknen lassennaturally /nˈatʃəɹəli/natürlich, selbstverständlich, selbstredend, natürlicherweise <adv>naturally /nˈatʃəɹəli/naturgemäß, erwartungsgemäß, wie zu erwarten, begreiflicherweise <adv>naturally /nˈatʃəɹəli/prompt <adv>wie erwartet/befürchtet
 naturally curly	naturally curly /nˈatʃəɹəli kˈɜːli/naturgelockt <adj>Haare
 naturally frizzy	naturally frizzy /nˈatʃəɹəli fɹˈɪzi/naturkraus <adj>Haare
 naturally gifted person	naturally gifted person /nˈatʃəɹəli ɡˈɪftɪd pˈɜːsən/Naturtalent <neut>Person
@@ -1234,7 +1234,7 @@ neap tide	neap tide /nˈiːp tˈaɪd/Nippflut <fem>
 neapolitan	Neapolitan /niːpˈɒlɪtən/Neapolitanisch <neut> [ling.]Neapolitan /niːpˈɒlɪtən/neapolitanisch <adj> [geogr.]  [soc.]Neapolitan /niːpˈɒlɪtən/Neapolitaner <masc>, Neapolitanerin <fem> [geogr.]Bewohner Neapels
 neapolitan war	Neapolitan War /niːpˈɒlɪtən wˈɔː/Österreichisch-Neapolitanischer Krieg [hist.]
 neapolitans	Neapolitans /niːpˈɒlɪtənz/Neapolitaner <pl>, Neapolitanerinnen <pl>
-near	near /nˈiə/bei ([+ dat]) <prep>"near the stadium"  - nahe beim (= bei dem) Stadionnear /nˈiə/fast, beinahe, beinah, nahezu, schier, meist <adv>"in almost/nearly all cases"  - in fast allen Fällennear /nˈiə/ <v>sich (einer Sache) nähern, sich (einer Sache) annähern, sich auf etw. zubewegen <v, refl>, herannahen <v, intr>sth."be nearing/approaching 90"  - sich auf die 90 zubewegen, auf die 90 zugehennear /nˈiə/ <v>näherrücken, nahen <v, intr> [geh.]"Winter is nearing/drawing near/approaching."  - Der Winter rückt näher.near /nˈiə/nah <adj>"from near and far"  - von nah und fern
+near	near /nˈiə/bei ([+ dat]) <prep>"near the stadium"  - nahe beim (= bei dem) Stadionnear /nˈiə/fast, beinahe, beinah, nahezu, schier, meist <adv>"in almost/nearly all cases"  - in fast allen Fällennear /nˈiə/ <v>sich (einer Sache) nähern, sich (einer Sache) annähern, sich auf etw. zubewegen <v, refl>, herannahen <v, intr>sth."be nearing/approaching 90"  - sich auf die 90 zubewegen, auf die 90 zugehennear /nˈiə/ <v>näherrücken, nahen <v, intr> [geh.]"Winter is nearing/drawing near/approaching."  - Der Winter rückt näher.near /nˈiə/nah <adj>near /nˈiə/nahe <adv>near /nˈiə/nahe <adj> [geogr.]  [übtr.]
 near accident	near accident /nˌiəɹ ˈaksɪdənt/Beinaheunfall <masc>
 near at hand	near at hand /nˌiəɹ at hˈand/dort in der Nähe <adv>
 near beer	near beer /nˌiə bˈiə/alkoholarmes Bier
@@ -1293,7 +1293,7 @@ nearthrosis	nearthrosis /nɜːθɹˈəʊsɪs/Fehlgelenk <neut> [med.]
 neartragedies	near-tragedies /nˌiə tɹˈadʒədiz/Beinahekatastrophen <pl>
 neartragedy	near-tragedy /nˌiə tɹˈadʒədi/Beinahekatastrophe <fem>
 nearwheel drive	near-wheel drive /nˌiə wˈiːl dɹˈaɪv/radnaher Antrieb <masc> [auto]
-neat	neat /nˈiːt/neat /nˈiːt/Stück RindviehNeat! /nˈiːt/Spitze!, Klasse! [Dt.] , Dufte! [Berlin] , Sauber! <int> [Süddt.]  [Ös.]  [Schw.]  [ugs.]neat /nˈiːt/akkurat <adj>Handschriftneat /nˈiːt/nett, adrett, gepflegt, schmuck <adj> [veraltet]
+neat	neat /nˈiːt/neat /nˈiːt/Stück RindviehNeat! /nˈiːt/Spitze!, Klasse! [Dt.] , Dufte! [Berlin] , Sauber! <int> [Süddt.]  [Ös.]  [Schw.]  [ugs.]neat /nˈiːt/akkurat <adj>Handschriftneat /nˈiːt/nett, adrett, gepflegt, schmuck <adj> [veraltet]neat /nˈiːt/ordentlich, sauber, aufgeräumt <adj>neat /nˈiːt/pur, unverdünnt <adj>neat /nˈiːt/saubergehalten, ordentlich, proper <adj> [veraltend]
 neated	neated /nˈiːtɪd/versäubert
 neaten	neaten /nˈiːtən/ <v>Ordnung machen <v>
 neaten up sth	neaten up sth. /nˈiːtən ˌʌp ˌɛstˌiːˈeɪtʃ/etw. aufräumen <v, trans>
@@ -1350,7 +1350,7 @@ necessitative mood	necessitative mood /nəsˈɛsɪtətˌɪv mˈuːd/Notwendigke
 necessities	necessities /nəsˈɛsɪtiz/Notwendigkeiten <pl>
 necessities of life	necessities of life /nəsˈɛsɪtiz ɒv lˈaɪf/lebensnotwendiger Bedarf, Lebensgrundlagen <pl>
 necessitous	necessitous /nəsɪsˈɪtəs/Not leidend, notleidend <adj>
-necessity	necessity /nəsˈɛsɪti/Bedürfnis <neut> [dringendes]necessity /nəsˈɛsɪti/Erforderlichkeit <fem> [Dt.]  [jur.]necessity /nəsˈɛsɪti/Not <fem>, äußerer Zwang"bow to necessity"  - der Not gehorchennecessity /nəsˈɛsɪti/Notstand <masc> [jur.]Strafrecht, Zivilrecht"necessity as excuse"  - entschuldigender Notstandnecessity /nəsˈɛsɪti/Notwendigkeit <fem>zu etw. / etw. zu tun"when the necessity arises"  - wenn sich die Notwendigkeit ergibt
+necessity	necessity /nəsˈɛsɪti/Bedürfnis <neut> [dringendes]necessity /nəsˈɛsɪti/Erforderlichkeit <fem> [Dt.]  [jur.]necessity /nəsˈɛsɪti/Not <fem>, äußerer Zwang"bow to necessity"  - der Not gehorchennecessity /nəsˈɛsɪti/Notstand <masc> [jur.]Strafrecht, Zivilrecht"necessity as excuse"  - entschuldigender Notstandnecessity /nəsˈɛsɪti/Notwendigkeit <fem>zu etw. / etw. zu tun
 necessity dictates it	Necessity dictates it. /nəsˈɛsɪti dɪktˈeɪts ɪt/Die Not gebietet es.
 neck	neck /nˈɛk/Hals <masc>, Collum <neut>, Zervix <fem> [anat.]Cervix"crick one's neck"  - einen steifen Hals bekommenneck /nˈɛk/Halsausschnitt <masc>, Ausschnitt <masc> [textil.]"round/square neckline"  - runder/eckiger Ausschnittneck /nˈɛk/Schlotgang <masc>, Stielgang <masc> [geol.]
 neck and neck	neck and neck /nˈɛk and nˈɛk/gleichauf, dicht beieinander, nebeneinander <adv>, Kopf-an-Kopf …
@@ -1578,7 +1578,7 @@ negates	negates /nɪɡˈeɪts/verneint, negiert
 negating	negating /nɪɡˈeɪtɪŋ/verneinend, negierend
 negation	negation /nɪɡˈeɪʃən/Aufhebung <fem>, Negation <fem> [phil.]einer Sache durch das Entgegengesetztenegation /nɪɡˈeɪʃən/Verneinung <fem>, Negation <fem> [ling.]  [phil.]"the negation of an assertion"  - die Verneinung einer Aussage
 negation anything	negation + anything /nɪɡˈeɪʃən ˈɛnɪθˌɪŋ/nichts, nix <num> [ugs.]
-negative	negative /nˈɛɡətˌɪv/ohne Befundo. B.,  /ˈəʊ bˈiː/ , Negativbefund <masc>negative /nˈɛɡətˌɪv/Negativ <neut> [photo.]negative /nˈɛɡətˌɪv/Verneinung <fem>, Negation <fem> [ling.]  [phil.]negative /nˈɛɡətˌɪv/minus <adv>negative /nˈɛɡətˌɪv/negativ <adj>neg.,  /nˈɛɡ/
+negative	negative /nˈɛɡətˌɪv/ohne Befundo. B.,  /ˈəʊ bˈiː/ , Negativbefund <masc>negative /nˈɛɡətˌɪv/Negativ <neut> [photo.]negative /nˈɛɡətˌɪv/Verneinung <fem>, Negation <fem> [ling.]  [phil.]negative /nˈɛɡətˌɪv/minus <adv>negative /nˈɛɡətˌɪv/negativ <adj>neg.,  /nˈɛɡ/negative /nˈɛɡətˌɪv/negativ <adj> [math.]
 negative acknowledge	negative acknowledge /nˈɛɡətˌɪv ɐknˈɒlɪdʒ/ (NAK /nˈak/)negative Rückmeldung <fem>, negative Quittung <fem>, Negativrückmeldung <fem>, Negativmeldung <fem>, Schlechtmeldung <fem>, Schlechtquittung <fem> [comp.]
 negative acknowledgement	negative acknowledgement /nˈɛɡətˌɪv ɐknˈɒlɪdʒmənt/negative Rückmeldung <fem>, negative Quittung <fem>, Negativrückmeldung <fem>, Negativmeldung <fem>, Schlechtmeldung <fem>, Schlechtquittung <fem> [comp.]
 negative allowance	negative allowance /nˈɛɡətˌɪv ɐlˈaʊəns/Übermaß <neut> [techn.]Differenz zwischen Innen- und Außenpassfläche
@@ -1641,7 +1641,7 @@ negator	negator /nɛɡˈeɪtə/NICHT-Schaltung <fem>
 neglect	neglect /nɪɡlˈɛkt/Vernachlässigung <fem>, Nachlässigkeit <fem>neglect /nɪɡlˈɛkt/Versäumnis <neut>neglect /nɪɡlˈɛkt/Verwahrlosung <fem>neglect /nɪɡlˈɛkt/ <v>versäumen, unterlassen <v, trans>
 neglect sb	neglect sb. /nɪɡlˈɛkt ˌɛsbˈiː/jdn. zurücksetzen <v, trans>
 neglect sth	neglect sth. /nɪɡlˈɛkt ˌɛstˌiːˈeɪtʃ/etw. nicht befolgen, nicht einhalten <v, trans>neglect sth. /nɪɡlˈɛkt ˌɛstˌiːˈeɪtʃ/etw. vernachlässigen, etw. negligieren <v, trans> [geh.]
-neglected	neglected /nɪɡlˈɛktɪd/nicht befolgt, nicht eingehaltenneglected /nɪɡlˈɛktɪd/vernachlässigt, negligiert"can be neglected"  - kann vernachlässigt werdenneglected /nɪɡlˈɛktɪd/vernachlässigte"can be neglected"  - kann vernachlässigt werdenneglected /nɪɡlˈɛktɪd/versäumt, unterlassenneglected /nɪɡlˈɛktɪd/verwahrlost <adj>
+neglected	neglected /nɪɡlˈɛktɪd/nicht befolgt, nicht eingehaltenneglected /nɪɡlˈɛktɪd/vernachlässigt, negligiert"can be neglected"  - kann vernachlässigt werdenneglected /nɪɡlˈɛktɪd/vernachlässigte"can be neglected"  - kann vernachlässigt werdenneglected /nɪɡlˈɛktɪd/versäumt, unterlassenneglected /nɪɡlˈɛktɪd/verwahrlost <adj>neglected /nɪɡlˈɛktɪd/zurückgesetzt
 neglectful	neglectful /nɪɡlˈɛktfəl/nachlässig <adj>bei etw."You are being neglectful of our guests."  - Du vernachlässigst unsere Gäste.neglectful /nɪɡlˈɛktfəl/pflichtvergessen <adj>"be neglectful of one's duties"  - seine Pflichten vernachlässigen
 neglectful parents	neglectful parents /nɪɡlˈɛktfəl pˈeəɹənts/pflichtvergessene Eltern
 neglectfully	neglectfully /nˈɛɡəlktfəli/nachlässig <adv>
@@ -1668,7 +1668,7 @@ negotiable instrument	negotiable instrument /nɪɡˈəʊʃɪəbəl ˈɪnstɹəm�
 negotiable warehouse receipt	negotiable warehouse receipt /nɪɡˈəʊʃɪəbəl wˈeəhaʊs ɹɪsˈiːt/"negotiable warehouse receipts"  - Lagerscheine, Lagerpfandscheine
 negotiate	negotiate /nɪɡˈəʊʃɪˌeɪt/ <v>negoziieren <v, trans>negotiate /nɪɡˈəʊʃɪˌeɪt/ <v>überwinden, passieren, nehmen <v, trans>negotiate /nɪɡˈəʊʃɪˌeɪt/ <v>unterhandeln <v, intr>übernegotiate /nɪɡˈəʊʃɪˌeɪt/ <v>verhandeln <v, intr> [über etw. mit jdm.]about; on; for
 negotiate sth	negotiate sth. /nɪɡˈəʊʃɪˌeɪt ˌɛstˌiːˈeɪtʃ/etw. aushandeln <v, trans>mit jdm.
-negotiated	negotiated /nɪɡˈəʊʃɪˌeɪtɪd/ausgehandeltnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/handelte ausnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/negoziiertnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/überwunden, passiert, genommennegotiated /nɪɡˈəʊʃɪˌeɪtɪd/unterhandelt
+negotiated	negotiated /nɪɡˈəʊʃɪˌeɪtɪd/ausgehandeltnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/handelte ausnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/negoziiertnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/überwunden, passiert, genommennegotiated /nɪɡˈəʊʃɪˌeɪtɪd/unterhandeltnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/unterhandeltenegotiated /nɪɡˈəʊʃɪˌeɪtɪd/verhandeltnegotiated /nɪɡˈəʊʃɪˌeɪtɪd/verhandelte
 negotiates	negotiates /nɪɡˈəʊʃɪˌeɪts/handelt ausnegotiates /nɪɡˈəʊʃɪˌeɪts/unterhandeltnegotiates /nɪɡˈəʊʃɪˌeɪts/verhandelt
 negotiating	negotiating /nɪɡˈəʊʃɪˌeɪtɪŋ/aushandelndnegotiating /nɪɡˈəʊʃɪˌeɪtɪŋ/negoziierendnegotiating /nɪɡˈəʊʃɪˌeɪtɪŋ/überwindend, passierend, nehmendnegotiating /nɪɡˈəʊʃɪˌeɪtɪŋ/unterhandelndnegotiating /nɪɡˈəʊʃɪˌeɪtɪŋ/verhandelnd
 negotiating point	negotiating point /nɪɡˈəʊʃɪˌeɪtɪŋ pˈɔɪnt/Verhandlungspunkt <masc>
@@ -2030,7 +2030,7 @@ nestable	nestable /nˈɛstəbəl/ineinander schachtelbar, ineinander stellbar, 
 nestable container	nestable container /nˈɛstəbəl kəntˈeɪnə/stapelfähiger Behälter
 nestably	nestably /nˈɛstəbli/ineinander schachtelbar, ineinander stellbar, stapelbar <adv>"Multiple tubs can be nestably stacked."  - Mehrere Wannen können ineinander gestapelt werden.
 nestbuilding	nest-building /nˈɛst bˈɪldɪŋ/Nestbau <masc>
-nested	nested /nˈɛstɪd/eingenistetnested /nˈɛstɪd/geschachtelt <adj>nested /nˈɛstɪd/genistetnested /nˈɛstɪd/verschachtelt"multiple nested menus"  - mehrfach verschachtelte Menüsnested /nˈɛstɪd/verschachtelte"multiple nested menus"  - mehrfach verschachtelte Menüs
+nested	nested /nˈɛstɪd/eingenistetnested /nˈɛstɪd/geschachtelt <adj>nested /nˈɛstɪd/genistetnested /nˈɛstɪd/verschachtelt"multiple nested menus"  - mehrfach verschachtelte Menüsnested /nˈɛstɪd/verschachtelte
 nested design	nested design /nˈɛstɪd dɪzˈaɪn/verschachtelte Versuchsanordnung
 nested sampling	nested sampling /nˈɛstɪd sˈamplɪŋ/hierarchisch geschachtelte Stichprobennahme
 nested volcano	nested volcano /nˈɛstɪd vɒlkˈeɪnəʊ/Vulkan mit zentralen Kegeln
@@ -2063,7 +2063,7 @@ nests	nests /nˈɛsts/Nester <pl>nests /nˈɛsts/verschachtelt
 nests of ore	nests of ore /nˈɛsts ɒv ˈɔː/Erznester <pl>, Erztaschen <pl>, Nester <pl>
 nests of screens	nests of screens /nˈɛsts ɒv skɹˈiːnz/Siebsätze <pl>
 nests of sieves	nests of sieves /nˈɛsts ɒv sˈɪvz/Siebsätze <pl>
-net	net /nˈɛt/Netto <neut>net /nˈɛt/Netz <neut>net /nˈɛt/Netz <neut>, Netzwerk <neut> [ugs.]  [electr.]  [telco.]  [comp.]"local area network"  - lokales Netznet /nˈɛt/ <v>mit dem Netz fangen <v, trans>net /nˈɛt/Netzball <masc> [sport]Tennis
+net	net /nˈɛt/Netto <neut>net /nˈɛt/Netz <neut>net /nˈɛt/Netz <neut>, Netzwerk <neut> [ugs.]  [electr.]  [telco.]  [comp.]"local area network"  - lokales Netznet /nˈɛt/ <v>mit dem Netz fangen <v, trans>net /nˈɛt/Netzball <masc> [sport]Tennisnet /nˈɛt/Netzgewebe <neut> [textil.]net /nˈɛt/Tüll <masc>net /nˈɛt/netto, rein, nach allen Abzügen <adv> [fin.]net /nˈɛt/netzartig, netzförmig <adj>, Netz…net /nˈɛt/ <v>vernetzen <v, trans>net /nˈɛt/ <adj>netto <adj>
 net activist	net activist /nˈɛt ˈaktɪvˌɪst/Netzaktivist <masc>, Netzaktivistin <fem>
 net amount	net amount /nˈɛt ɐmˈaʊnt/Nettobetrag <masc>, Nettosumme <fem>
 net asset value	net asset value /nˈɛt ˈasɛt vˈaljuː/Marktwert <masc>, Substanzwert <masc> [econ.]"net asset values"  - Marktwerte, Substanzwertenet asset value /nˈɛt ˈasɛt vˈaljuː/ (NAV /nˈav/)Nettoinventarwert <masc>NIW,  /nˈɪw/ , Liquidationswert <masc> [fin.]"net asset values"  - Nettoinventarwerte, Liquidationswerte
@@ -2211,7 +2211,7 @@ nettles	nettles /nˈɛtəlz/Brennnesseln <pl>, Nesseln <pl> [bot.]Urtica
 nettlespurges	nettlespurges /nˈɛtəlspˌɜːdʒɪz/Jatrophapflanzen <pl> [bot.]Jatropha
 nettling	nettling /nˈɛtəlɪŋ/reizend, aufbringend, ärgernd
 netwar	netwar /nˈɛtwɔː/Kriegsführung über Netzwerke [soc.]  [mil.]
-network	network /nˈɛtwɜːk/Geflecht <neut>network /nˈɛtwɜːk/Netz <neut>, Netzwerk <neut> [ugs.]  [electr.]  [telco.]  [comp.]"local area network"  - lokales Netznetwork /nˈɛtwɜːk/Netzwerk <neut>, Netz <neut> [soc.]network /nˈɛtwɜːk/Verbund <masc>network /nˈɛtwɜːk/ <v>vernetzen <v, trans>
+network	network /nˈɛtwɜːk/Geflecht <neut>network /nˈɛtwɜːk/Netz <neut>, Netzwerk <neut> [ugs.]  [electr.]  [telco.]  [comp.]"local area network"  - lokales Netznetwork /nˈɛtwɜːk/Netzwerk <neut>, Netz <neut> [soc.]network /nˈɛtwɜːk/Verbund <masc>network /nˈɛtwɜːk/ <v>vernetzen <v, trans>network /nˈɛtwɜːk/Sendernetz <neut> [techn.]network /nˈɛtwɜːk/Vernetzung <fem>network … /nˈɛtwɜːk/netzseitig <adj>
 network access	network access /nˈɛtwɜːk ˈaksɛs/Netzzugang <masc>
 network adapter	network adapter /nˈɛtwɜːk ɐdˈaptə/Netzwerkkarte <fem>, Netzwerkadapter <masc>, Netzadapter <masc> [comp.]  [telco.]
 network adapters	network adapters /nˈɛtwɜːk ɐdˈaptəz/Netzwerkkarten <pl>, Netzwerkadapter <pl>, Netzadapter <pl>
@@ -2425,9 +2425,9 @@ neurovegetative	neurovegetative /njˈuːɹəʊvɡˌɛtətˌɪv/neurovegetativ <
 neuschwanstein castle	Neuschwanstein Castle /njˈuːʃwɐnstˌaɪn kˈasəl/Schloss Neuschwanstein
 neuss	Neuss /njˈuːs/Neuss [geogr.]Stadt in Nordrhein-Westfalen
 neuston	neuston /njˈuːstən/Neuston <neut> [biol.]Lebewesen unter der Wasseroberfläche
-neuter	neuter /njˈuːtə/Neutrum <neut>, sächliches Substantiv <neut> [ling.]"in the neuter"  - im Neutrum, in der sächlichen Formneuter /njˈuːtə/geschlechtslos, ungeschlechtlich <adj>neuter /njˈuːtə/geschlechtsloses Wesen, ungeschlechtliche Pflanzeneuter /njˈuːtə/ <v>ein männliches Tier kastrieren"Has your dog been neutered?"  - Ist dein Hund kastriert?neuter /njˈuːtə/kastriert <adj>
+neuter	neuter /njˈuːtə/Neutrum <neut>, sächliches Substantiv <neut> [ling.]"in the neuter"  - im Neutrum, in der sächlichen Formneuter /njˈuːtə/geschlechtslos, ungeschlechtlich <adj>neuter /njˈuːtə/geschlechtsloses Wesen, ungeschlechtliche Pflanzeneuter /njˈuːtə/ <v>ein männliches Tier kastrieren"Has your dog been neutered?"  - Ist dein Hund kastriert?neuter /njˈuːtə/kastriert <adj>neuter /njˈuːtə/kastriertes Tierneuter /njˈuːtə/sächlich <adj> [ling.]
 neuterly	neuterly /njˈuːtəli/geschlechtslos <adv>
-neutral	neutral /njˈuːtɹəl/Neutralleiter <masc>, Neutralleitung <fem>, Nullleiter <masc>, Nulleitung <fem>, Rückleiter <masc>neutral /njˈuːtɹəl/Mittelleiter <masc> [electr.]neutral /njˈuːtɹəl/neutral, wertfrei <adj>neutral /njˈuːtɹəl/neutral, blockfrei, nicht paktgebunden <adj> [pol.]neutral /njˈuːtɹəl/neutral <adj>, Null…, Ruhe…
+neutral	neutral /njˈuːtɹəl/Neutralleiter <masc>, Neutralleitung <fem>, Nullleiter <masc>, Nulleitung <fem>, Rückleiter <masc>neutral /njˈuːtɹəl/Mittelleiter <masc> [electr.]neutral /njˈuːtɹəl/neutral, wertfrei <adj>neutral /njˈuːtɹəl/neutral, blockfrei, nicht paktgebunden <adj> [pol.]neutral /njˈuːtɹəl/neutral <adj>, Null…, Ruhe…neutral /njˈuːtɹəl/ <adj>wertneutral <adj>neutral /njˈuːtɹəl/entspannt <adj> [geol.]
 neutral asylum	neutral asylum /njˈuːtɹəl ɐsˈaɪləm/Asylgewährung durch ein neutrales Land
 neutral axis	neutral axis /njˈuːtɹəl ˈaksɪs/Nulllinie <fem>, Nullinie <fem> [alt]
 neutral conductor	neutral conductor /njˈuːtɹəl kəndˈʌktə/Neutralleiter <masc>, Neutralleitung <fem>, Nullleiter <masc>, Nulleitung <fem>, Rückleiter <masc>neutral conductor /njˈuːtɹəl kəndˈʌktə/Mittelleiter <masc> [electr.]neutral conductor /njˈuːtɹəl kəndˈʌktə/Null-Leiter <masc> [electr.]
@@ -2922,7 +2922,7 @@ nicaraguan grackle	nicaraguan grackle /nˌɪkɐɹˈaɡjuːən ɡɹˈakəl/Nicar
 nicaraguan seed finch	nicaraguan seed finch /nˌɪkɐɹˈaɡjuːən sˈiːd fˈɪntʃ/Nicaraguareisknacker <masc> [ornith.]
 nicaraguans	Nicaraguans /nˌɪkɐɹˈaɡjuːənz/Nikaraguaner <pl>, Nicaraguaner <pl>, Nikaraguanerinnen <pl>, Nicaraguanerinnen <pl>
 niccolite	niccolite /nˈɪkəlˌaɪt/Rotnickelkies <masc> [min.]niccolite /nˈɪkəlˌaɪt/Nickelin <masc> [min.]niccolite /nˈɪkəlˌaɪt/Rammelsbergit <masc> [min.]
-nice	nice /nˈaɪs/fein <adj>feinsinnig; scharfsinnig"a nice distinction"  - eine feine Unterscheidungnice /nˈaɪs/gemütlich <adj>nice /nˈaɪs/gut, lecker <adj>Essennice /nˈaɪs/nett, lieb, sympathisch <adj>Person"It was very nice of you to drive me home."  - Es war sehr nett von dir, mich nach Hause zu fahren.nice /nˈaɪs/schön, angenehm <adj>"a nice restaurant"  - ein schönes Restaurant
+nice	nice /nˈaɪs/fein <adj>feinsinnig; scharfsinnig"a nice distinction"  - eine feine Unterscheidungnice /nˈaɪs/gemütlich <adj>nice /nˈaɪs/gut, lecker <adj>Essennice /nˈaɪs/nett, lieb, sympathisch <adj>Person"It was very nice of you to drive me home."  - Es war sehr nett von dir, mich nach Hause zu fahren.nice /nˈaɪs/schön, angenehm <adj>Nice /nˈaɪs/Nizza [geogr.]Stadt in Frankreich
 nice change	nice change /nˈaɪs tʃˈeɪndʒ/schöne Abwechslung
 nice going	Nice going! /nˈaɪs ɡˈəʊɪŋ/Gut gemacht!, Bravo!
 nice guy	nice guy /nˈaɪs ɡˈaɪ/Frauenversteher <masc>towards womennice guy /nˈaɪs ɡˈaɪ/Saubermann <masc>
@@ -3526,7 +3526,7 @@ nmro	National Measurement and Regulation Office /nˈaʃənəl mˈɛʒəmənt and
 nms	network management system /nˈɛtwɜːk mˈanɪdʒmənt sˈɪstəm/ (NMS /ˌɛnˌɛmˈɛs/)Netzmanagementsystem <neut>, Netzverwaltungssystem <neut> [telco.]"network management systems"  - Netzmanagementsysteme, Netzverwaltungssysteme
 nndiethylnicotinamide	N,N-diethylnicotinamide /ˈɛn ˈɛn dˈaɪəθɪlnˌɪkətˌɪnɐmˌaɪd/Nikethamid <neut>, Nikotinsäurediethylamid <neut> [pharm.]
 nnp	net national product /nˈɛt nˈaʃənəl pɹˈɒdʌkt/ (NNP /ˌɛnˌɛnpˈiː/)Nettosozialprodukt <neut> [econ.] NSP,  /ˌɛnˌɛspˈiː/
-no	no /nˈəʊ/Nein <neut>"vote yes or no"  - mit Ja oder Nein stimmennumber /nˈʌmbə/ (no. /nˈəʊ/, ) (No. /nˈəʊ/)Nummer <fem>Nr.,  /ˌɛnˈɑː/"I live just round the corner at number 5."  - Ich wohne gleich ums Eck auf/in Nummer 5.National Insurance Number /nˈaʃənəl ɪnʃˈʊəɹəns nˈʌmbə/ (NI /nˈaɪ/, ) (No /nˈəʊ/, ) (NINO /nˈiːnəʊ/)nitrogen(II) oxide /nˈaɪtɹədʒən ɹˌəʊmən tˈuː ˈɒksaɪd/ (NO /nˈəʊ/)Stickstoffmonoxid <neut>, Stickstoff(II)-oxid <neut> [chem.] NO,  /nˈəʊ/normal output /nˈɔːməl ˈaʊtpʊt/ (NO /nˈəʊ/)normale Leistung
+no	no /nˈəʊ/Nein <neut>"vote yes or no"  - mit Ja oder Nein stimmennumber /nˈʌmbə/ (no. /nˈəʊ/, ) (No. /nˈəʊ/)Nummer <fem>Nr.,  /ˌɛnˈɑː/"I live just round the corner at number 5."  - Ich wohne gleich ums Eck auf/in Nummer 5.National Insurance Number /nˈaʃənəl ɪnʃˈʊəɹəns nˈʌmbə/ (NI /nˈaɪ/, ) (No /nˈəʊ/, ) (NINO /nˈiːnəʊ/)nitrogen(II) oxide /nˈaɪtɹədʒən ɹˌəʊmən tˈuː ˈɒksaɪd/ (NO /nˈəʊ/)Stickstoffmonoxid <neut>, Stickstoff(II)-oxid <neut> [chem.] NO,  /nˈəʊ/normal output /nˈɔːməl ˈaʊtpʊt/ (NO /nˈəʊ/)normale Leistungno /nˈəʊ/keine, keiner, keines <pron>no /nˈəʊ/nein, ne [Dt.]  [ugs.] , nee [Dt.]  [ugs.]Ausspracheschreibung, näh [Dt.]  [ugs.]number, subparagraph, item /nˈʌmbə sˈʌbpɐɹˌaɡɹaf ˈaɪtəm/ (No. /nˈəʊ/, ) (no. /nˈəʊ/)ZifferZi.,  /zˈaɪ/
 no 10	No 10 /nˈəʊ tˈɛn/
 no answer	no answer /nˈəʊ ˈansə/keine Angabek. A.,  /kˈeɪ ˈeɪ/n
 no avail	no avail /nˈəʊ ɐvˈeɪl/erfolglos, vergeblich, vergebens <adv>
@@ -3721,7 +3721,7 @@ nodding off	nodding off /nˈɒdɪŋ ˈɒf/einnickend, einschlummernd, wegdämme
 nodding toat	nodding to/at /nˈɒdɪŋ tʊ at/zunickend
 nodding tremor	nodding tremor /nˈɒdɪŋ tɹˈɛmə/Wackeltremor <masc>, posturaler Tremor <masc>, Titubation <fem> [med.]
 noddle	noddle /nˈɒdəl/"Use your noddle!"  - Schalt doch mal dein Hirn ein!, Streng deinen Grips ein bisschen an!
-node	node /nˈəʊd/Knoten <masc>, Nodus <masc> [med.]"Tawara's node"  - Aschoff-Tawara'scher Knotennode /nˈəʊd/Knoten <masc> [electr.]Endpunkt eines Zweiges in einem Netznode /nˈəʊd/Knoten <masc> [astron.]node /nˈəʊd/Knoten <masc> [comp.]  [math.]in Baumstrukturen"non-terminal node"  - innerer Knoten, nichtterminaler Knotennode /nˈəʊd/Knotenpunkt <masc>, Knoten <masc> [telco.]in einem Telekommunikationsnetz
+node	node /nˈəʊd/Knoten <masc>, Nodus <masc> [med.]"Tawara's node"  - Aschoff-Tawara'scher Knotennode /nˈəʊd/Knoten <masc> [electr.]Endpunkt eines Zweiges in einem Netznode /nˈəʊd/Knoten <masc> [astron.]node /nˈəʊd/Knoten <masc> [comp.]  [math.]in Baumstrukturen"non-terminal node"  - innerer Knoten, nichtterminaler Knotennode /nˈəʊd/Knotenpunkt <masc>, Knoten <masc> [telco.]in einem Telekommunikationsnetznode /nˈəʊd/Knotenpunkt <masc>
 node guarding	node guarding /nˈəʊd ɡˈɑːdɪŋ/Ausfallüberwachung <fem> [electr.]  [comp.]
 nodedive	node-dive /nˈəʊd dˈaɪv/Kurssturz <masc>
 nodeguarding	nodeguarding /nˈəʊdɡɑːdɪŋ/Ausfallüberwachung <fem> [electr.]  [comp.]
@@ -3737,7 +3737,7 @@ nodular goitre	nodular goitre /nˈɒdjʊlə ɡˈɔɪtə/knotige Schilddrüsenve
 nodular graphite	nodular graphite /nˈɒdjʊlə ɡɹˈafaɪt/Kugelgraphit <masc> [min.]
 nodular limestone	nodular limestone /nˈɒdjʊlə lˈaɪmstəʊn/Knollenkalk <masc> [min.]
 nodular structure	nodular structure /nˈɒdjʊlə stɹˈʌktʃə/Augentextur <fem> [geol.]
-nodule	nodule /nˈɒdjuːl/Druse <fem>, Geode <fem> [min.]nodule /nˈɒdjuːl/Kernstück <neut> [geol.]von Gesteinnodule /nˈɒdjuːl/Klümpchen <neut>nodule /nˈɒdjuːl/Knötchen <neut>, Nodulus <masc>, Papel <fem>, Papula <fem>, Tuberkel <neut> [med.]"Aschoff's nodule"  - Aschoff-Geipel'sches Knötchennodule /nˈɒdjuːl/Knötchen <neut> [bot.]
+nodule	nodule /nˈɒdjuːl/Druse <fem>, Geode <fem> [min.]nodule /nˈɒdjuːl/Kernstück <neut> [geol.]von Gesteinnodule /nˈɒdjuːl/Klümpchen <neut>nodule /nˈɒdjuːl/Knötchen <neut>, Nodulus <masc>, Papel <fem>, Papula <fem>, Tuberkel <neut> [med.]"Aschoff's nodule"  - Aschoff-Geipel'sches Knötchennodule /nˈɒdjuːl/Knötchen <neut> [bot.]nodule /nˈɒdjuːl/Knollen <masc> [geol.]nodule /nˈɒdjuːl/kleine Knollenodule /nˈɒdjuːl/Knollen <masc> [min.]nodule /nˈɒdjuːl/Olivinbombe <fem>
 nodules	nodules /nˈɒdjuːlz/Drusen <pl>, Geoden <pl>nodules /nˈɒdjuːlz/Knötchen <pl>, Noduli <pl>, Papeln <pl>, Papuli <pl>, Tuberkel <pl>nodules /nˈɒdjuːlz/Knötchen <pl>nodules /nˈɒdjuːlz/Knollen <pl>
 nodulized	nodulized /nˈɒdəlˌaɪzd/knollig, knotig <adj> [min.]
 nodulus	nodulus /nˈɒdjʊləs/Knötchen <neut>, Nodulus <masc>, Papel <fem>, Papula <fem>, Tuberkel <neut> [med.]
@@ -3772,7 +3772,7 @@ nohow	nohow /nˈəʊhaʊ/keinesfalls <adv>, auf gar keinen Fall
 noils	noils /nˈɔɪlz/Kämmlingswolle <fem> [textil.]
 noirish	noirish /nwˈɑːɹɪʃ/in der Art des „Film noir“
 noiron	no-iron /nˈəʊ ˈaɪən/
-noise	noise /nˈɔɪz/Geräusch <neut>"a hammering noise"  - ein hämmerndes Geräuschnoise /nˈɔɪz/Getöse <neut>"a deafening noise"  - ein ohrenbetäubendes Getösenoise /nˈɔɪz/Lärm <masc>"annoying loud noise"  - lästiger Lärmnoise /nˈɔɪz/elektrisches Rauschen <neut>, Rauschen <neut> [electr.]  [telco.]"atmospheric radio noise"  - atmosphärisches Rauschennoise /nˈɔɪz/Störung <fem>Regelungstechnik
+noise	noise /nˈɔɪz/Geräusch <neut>"a hammering noise"  - ein hämmerndes Geräuschnoise /nˈɔɪz/Getöse <neut>"a deafening noise"  - ein ohrenbetäubendes Getösenoise /nˈɔɪz/Lärm <masc>"annoying loud noise"  - lästiger Lärmnoise /nˈɔɪz/elektrisches Rauschen <neut>, Rauschen <neut> [electr.]  [telco.]"atmospheric radio noise"  - atmosphärisches Rauschennoise /nˈɔɪz/Störung <fem>Regelungstechniknoise /nˈɔɪz/ <v>lärmen <v, intr>
 noise abatement	noise abatement /nˈɔɪz ɐbˈeɪtmənt/Lärmbekämpfung <fem> [envir.]noise abatement /nˈɔɪz ɐbˈeɪtmənt/Lärmreduzierung <fem>
 noise analyses	noise analyses /nˈɔɪz ˈanɐlˌaɪzɪz/Geräuschanalysen <pl>
 noise analysis	noise analysis /nˈɔɪz ɐnˈaləsˌɪs/Geräuschanalyse <fem>
@@ -4615,7 +4615,7 @@ norm	norm /nˈɔːm/Norm <fem>, Regel <fem>, Typ <masc>norm /nˈɔːm/Norm 
 norm sample	norm sample /nˈɔːm sˈampəl/Eichstichprobe <fem>, Normstichprobe <fem>
 norma	norma /nˈɔːmə/Regel <fem>Norma /nˈɔːmə/Winkelmaß <neut> [astron.]Sternbild
 normaesthesia	normaesthesia /nˌɔːmaɪsθˈiːziə/Normaesthesie <fem>, seitengleiche Aesthesie
-normal	normal /nˈɔːməl/Normale <fem> [math.]Normal /nˈɔːməl/Winkelmaß <neut> [astron.]Sternbildnormal /nˈɔːməl/einnormal, einsnormal <adj> [chem.]normal /nˈɔːməl/normal, gewöhnlich <adj>"have a normal childhood"  - eine normale Kindheit habennormal /nˈɔːməl/üblich, allgemein üblich, gebräuchlich, gewohnt <adj>
+normal	normal /nˈɔːməl/Normale <fem> [math.]Normal /nˈɔːməl/Winkelmaß <neut> [astron.]Sternbildnormal /nˈɔːməl/einnormal, einsnormal <adj> [chem.]normal /nˈɔːməl/normal, gewöhnlich <adj>"have a normal childhood"  - eine normale Kindheit habennormal /nˈɔːməl/üblich, allgemein üblich, gebräuchlich, gewohnt <adj>normal /nˈɔːməl/unauffällig <adj> [med.]normal /nˈɔːməl/unverstellt <adj>
 normal acceleration	normal acceleration /nˈɔːməl ɐksˌɛləɹˈeɪʃən/Normalbeschleunigung <fem>
 normal bank	normal bank … /nˈɔːməl bˈaŋk/bankenüblich <adj> [fin.]
 normal baseline	normal baseline /nˈɔːməl bˈeɪslaɪn/normale Basislinie
@@ -4906,7 +4906,7 @@ norwegian sea	Norwegian Sea /nɔːwˈiːdʒən sˈiː/europäisches Nordmeer <n
 norwegian sweater	Norwegian sweater /nɔːwˈiːdʒən swˈɛtə/Norwegerpullover <masc>, Norwegerpulli <masc>
 norwegians	Norwegians /nɔːwˈiːdʒənz/Norweger <pl>, Norwegerinnen <pl>
 nosayer	nosayer /nˈɒseɪə/Neinsager <masc>
-nose	nose /nˈəʊz/abtauchende Antiklinalenose /nˈəʊz/Bug <masc>, Nase <fem> [aviat.]eines Luftfahrzeugsnose /nˈəʊz/Bukett <neut>, Bouquet <neut>, Weinblume <fem>, Blume <fem> [cook.]Geruch des Weinesnose /nˈəʊz/Nase <fem> [anat.]"I've got a runny nose."  - Mir läuft die Nase., Meine Nase läuft.nose /nˈəʊz/Nase <fem> [mach.]Hobelgriff
+nose	nose /nˈəʊz/abtauchende Antiklinalenose /nˈəʊz/Bug <masc>, Nase <fem> [aviat.]eines Luftfahrzeugsnose /nˈəʊz/Bukett <neut>, Bouquet <neut>, Weinblume <fem>, Blume <fem> [cook.]Geruch des Weinesnose /nˈəʊz/Nase <fem> [anat.]"I've got a runny nose."  - Mir läuft die Nase., Meine Nase läuft.nose /nˈəʊz/Nase <fem> [mach.]Hobelgriffnose /nˈəʊz/Riecher <masc> [ugs.]Gespürnose /nˈəʊz/Sporn <masc> [techn.]an Wasserturbinenose /nˈəʊz/Spürsinn <masc>beim Hund
 nose around	nose around /nˈəʊz ɐɹˈaʊnd/herumstöbern [an einem Ort] , herumschnüffeln <v, intr>in a place
 nose bit	nose bit /nˈəʊz bˈɪt/Löffelbohrer <masc>Holz
 nose blowing	nose blowing /nˈəʊz blˈəʊɪŋ/Nasenschnäuzen <neut>, Nasenschneuzen <neut> [alt]"the constant nose blowing"  - das viele Nasenschnäuzen
@@ -5019,7 +5019,7 @@ not aone whit	not a/one whit /nˌɒtə wˈɒn wˈɪt/kein bisschen, keinen Deut
 not applicable	not applicable /nˌɒt ɐplˈɪkəbəl/entfällt, nicht zutreffendin Formularen"Please write n/a where the question is not applicable to you."  - Schreiben Sie bitte k. A., wenn die Frage auf Sie nicht zutrifft.
 not as yet	not (as) yet /nˌɒt az jˈɛt/bisher (noch) nicht
 not assigned	not assigned /nˌɒt ɐsˈaɪnd/nicht zugeordnet
-not at all	Not at all! /nˌɒt at ˈɔːl/Nichts zu danken!, Keine Ursache!, Das ist (doch) nicht der Rede wert!, Da nicht für! [Norddt.]  [ugs.]Antwort auf eine Dankesäußerungnot at all /nˌɒt at ˈɔːl/ganz und gar nichtnot at all /nˌɒt at ˈɔːl/gar nichtnot at all /nˌɒt at ˈɔːl/keinerlei <adj>not at all /nˌɒt at ˈɔːl/keinesfalls <adv>
+not at all	Not at all! /nˌɒt at ˈɔːl/Nichts zu danken!, Keine Ursache!, Das ist (doch) nicht der Rede wert!, Da nicht für! [Norddt.]  [ugs.]Antwort auf eine Dankesäußerungnot at all /nˌɒt at ˈɔːl/ganz und gar nichtnot at all /nˌɒt at ˈɔːl/gar nichtnot at all /nˌɒt at ˈɔːl/keinerlei <adj>not at all /nˌɒt at ˈɔːl/keinesfalls <adv>not at all /nˌɒt at ˈɔːl/keineswegs, keinesfalls, auf keinen Fall <adv>not at all /nˌɒt at ˈɔːl/mitnichten <adv>not at all /nˌɒt at ˈɔːl/ (NAA /nˈɑː/)ganz und gar nicht
 not bad	not bad /nˌɒt bˈad/nicht schlecht"not bad at all"  - gar nicht so schlecht
 not be necessary	not be necessary /nˌɒt biː nˈɛsɪsəɹi/zu entbehren sein <v>
 not been done	not been done /nˌɒt bˌiːn dˈʌn/unterblieben"if this has not been done"  - wenn das unterblieben ist
@@ -5142,13 +5142,13 @@ notary public	notary public /nˈəʊtəɹi pˈʌblɪk/Notar mit eingeschränkte
 notary trust account	notary trust account /nˈəʊtəɹi tɹˈʌst ɐkˈaʊnt/
 notarys assistant	notary's assistant /nˈəʊtəɹi ˈɛs ɐsˈɪstənt/"notary's assistants"  - Notariatsgehilfen
 notarys office	notary's office /nˈəʊtəɹi ˈɛs ˈɒfɪs/Notariat <neut>"notary's offices"  - Notariate
-notation	notation /nəʊtˈeɪʃən/Bezeichnung <fem>notation /nəʊtˈeɪʃən/Darstellungsart <fem>notation /nəʊtˈeɪʃən/Notation <fem>notation /nəʊtˈeɪʃən/Schreibweise <fem>notation /nəʊtˈeɪʃən/Vermerk <masc>, Notiz <masc>, Anmerkung <fem>, Aufzeichnung <fem>"a superimposed notation"  - ein zugefügter Vermerk
+notation	notation /nəʊtˈeɪʃən/Bezeichnung <fem>notation /nəʊtˈeɪʃən/Darstellungsart <fem>notation /nəʊtˈeɪʃən/Notation <fem>notation /nəʊtˈeɪʃən/Schreibweise <fem>notation /nəʊtˈeɪʃən/Vermerk <masc>, Notiz <masc>, Anmerkung <fem>, Aufzeichnung <fem>notation /nəʊtˈeɪʃən/Zeichensystem <neut>notation /nəʊtˈeɪʃən/Notenschrift <fem>, Notation <fem> [mus.]
 notational	notational /nəʊtˈeɪʃənəl/Notations…, Noten… [mus.]
 notational sign	notational sign /nəʊtˈeɪʃənəl sˈaɪn/Notenzeichen <pl>
 notational system	notational system /nəʊtˈeɪʃənəl sˈɪstəm/Notationssystem <neut>
 notational systems	notational systems /nəʊtˈeɪʃənəl sˈɪstəmz/Notationssysteme <pl>
 notations	notations /nəʊtˈeɪʃənz/Aufzeichnungen <pl>notations /nəʊtˈeɪʃənz/Bezeichnungen <pl>notations /nəʊtˈeɪʃənz/Darstellungsarten <pl>notations /nəʊtˈeɪʃənz/Notationen <pl>notations /nəʊtˈeɪʃənz/Vermerke <pl>, Notizen <pl>, Anmerkungen <pl>, Aufzeichnungen <pl>
-notch	notch /nˈɒtʃ/Abstichrinne <fem>, Ausgussrinne <fem>, Abstichöffnung <fem>, Stichöffnung <fem>, Abstichloch <neut>, Stichloch <neut>, Floßloch <neut>, Abstich <masc>, Stich <neut> [techn.]eines Ofensnotch /nˈɒtʃ/Ausklinkung <fem>, Einschnitt <masc> [techn.]notch /nˈɒtʃ/notch /nˈɒtʃ/Kurzzeiteinbruch <masc> [electr.]notch /nˈɒtʃ/Raste <fem>, Anschlag <masc> [techn.]
+notch	notch /nˈɒtʃ/Abstichrinne <fem>, Ausgussrinne <fem>, Abstichöffnung <fem>, Stichöffnung <fem>, Abstichloch <neut>, Stichloch <neut>, Floßloch <neut>, Abstich <masc>, Stich <neut> [techn.]eines Ofensnotch /nˈɒtʃ/Ausklinkung <fem>, Einschnitt <masc> [techn.]notch /nˈɒtʃ/notch /nˈɒtʃ/Kurzzeiteinbruch <masc> [electr.]notch /nˈɒtʃ/Raste <fem>, Anschlag <masc> [techn.]notch /nˈɒtʃ/Scharte <fem>, Schramme <fem> [techn.]Materialfehlernotch /nˈɒtʃ/Zahneinschnitt <masc>, Einschnitt <masc>, Einkerbung <fem>, Kerbe <fem>, Zahnung <fem>, Zacke <fem>, Zacken <masc> [techn.]notch /nˈɒtʃ/Zarge <fem>Nutnotch /nˈɒtʃ/ <v>ausklinken, nuten, falzen <v, trans>notch /nˈɒtʃ/Blatt <neut>an einer Kappe
 notch effect	notch effect /nˈɒtʃ ɪfˈɛkt/Kerbwirkung <fem>
 notch impact strength	notch impact strength /nˈɒtʃ ˈɪmpakt stɹˈɛŋθ/Kerbschlagzähigkeit <fem>
 notch planting	notch planting /nˈɒtʃ plˈantɪŋ/
@@ -5171,7 +5171,7 @@ notched trowels	notched trowels /nˈɒtʃt tɹˈaʊəlz/Zahnspachteln <pl>
 notched up	notched up /nˈɒtʃt ˈʌp/errungen, erzielt, erreicht
 notcher	notcher /nˈɒtʃə/Gargelkamm <masc>, Kimmhobel <masc>Fassnotcher /nˈɒtʃə/Nutenstanzmaschine <fem> [techn.]
 notchers	notchers /nˈɒtʃəz/Nutenstanzmaschinen <pl>
-notches	notches /nˈɒtʃɪz/Abstichrinnen <pl>, Ausgussrinnen <pl>, Abstichöffnungen <pl>, Stichöffnungen <pl>, Abstichlöcher <pl>, Stichlöcher <pl>, Floßlöcher <pl>, Abstiche <pl>, Stiche <pl>notches /nˈɒtʃɪz/Kurzzeiteinbrüche <pl>notches /nˈɒtʃɪz/Rasten <pl>, Anschläge <pl>notches /nˈɒtʃɪz/Scharten <pl>, Schrammen <pl>notches /nˈɒtʃɪz/Zahneinschnitte <pl>, Einschnitte <pl>, Einkerbungen <pl>, Kerben <pl>, Zahnungen <pl>, Zacken <pl>
+notches	notches /nˈɒtʃɪz/Abstichrinnen <pl>, Ausgussrinnen <pl>, Abstichöffnungen <pl>, Stichöffnungen <pl>, Abstichlöcher <pl>, Stichlöcher <pl>, Floßlöcher <pl>, Abstiche <pl>, Stiche <pl>notches /nˈɒtʃɪz/Kurzzeiteinbrüche <pl>notches /nˈɒtʃɪz/Rasten <pl>, Anschläge <pl>notches /nˈɒtʃɪz/Scharten <pl>, Schrammen <pl>notches /nˈɒtʃɪz/Zahneinschnitte <pl>, Einschnitte <pl>, Einkerbungen <pl>, Kerben <pl>, Zahnungen <pl>, Zacken <pl>notches /nˈɒtʃɪz/Zargen <pl>notches /nˈɒtʃɪz/kerbt ein, kerbt
 notching	notching /nˈɒtʃɪŋ/Auszackung <fem>, Zackenschnitt <masc> [techn.]notching /nˈɒtʃɪŋ/ausklinkend, nutend, falzendnotching /nˈɒtʃɪŋ/einkerbend, kerbend, schneidend, einschneidend, einfeilend
 notching die	notching die /nˈɒtʃɪŋ dˈaɪ/Ausklinkwerkzeug <neut>
 notching dies	notching dies /nˈɒtʃɪŋ dˈaɪz/Ausklinkwerkzeuge <pl>
@@ -5179,7 +5179,7 @@ notching tool	notching tool /nˈɒtʃɪŋ tˈuːl/Ausklinkwerkzeug <neut>not
 notching tools	notching tools /nˈɒtʃɪŋ tˈuːlz/Ausklinkwerkzeuge <pl>
 notching up	notching up /nˈɒtʃɪŋ ˈʌp/erringend, erzielend, erreichend
 notchy	notchy /nˈɒtʃi/hakelig <adj> [techn.]"a notchy gear change"  - eine hakelige Gangschaltung
-note	note /nˈəʊt/Aktenvermerk <masc>, Vermerk <masc>, Aktennotiz <fem> [adm.]"notes for the files"  - Aktenvermerke, Vermerke, Aktennotizennote /nˈəʊt/Anmerkung <fem>Anm.,  /ˈanəm/ , Notiz <fem>, Vermerk <masc>"enter a note in the passport"  - im Reisepass einen Vermerk anbringennote /nˈəʊt/Banknote <fem>, Geldschein <masc>, Schein <masc> [ugs.]"issue of notes"  - Ausgabe von Banknotennote /nˈəʊt/"hit/strike just the right note with sb."  - bei jdm. den richtigen Nerv treffennote /nˈəʊt/Merkblatt <neut>, Merkzettel <masc>
+note	note /nˈəʊt/Aktenvermerk <masc>, Vermerk <masc>, Aktennotiz <fem> [adm.]"notes for the files"  - Aktenvermerke, Vermerke, Aktennotizennote /nˈəʊt/Anmerkung <fem>Anm.,  /ˈanəm/ , Notiz <fem>, Vermerk <masc>"enter a note in the passport"  - im Reisepass einen Vermerk anbringennote /nˈəʊt/Banknote <fem>, Geldschein <masc>, Schein <masc> [ugs.]"issue of notes"  - Ausgabe von Banknotennote /nˈəʊt/"hit/strike just the right note with sb."  - bei jdm. den richtigen Nerv treffennote /nˈəʊt/Merkblatt <neut>, Merkzettel <masc>note /nˈəʊt/Note <fem>, Musiknote <fem> [mus.]note /nˈəʊt/Note <fem>, Memorandum <neut> [pol.]Kurzmitteilung im diplomatischen Dienstnote /nˈəʊt/Notierung <fem>, Auftragsnotierung <fem>note /nˈəʊt/Notiz <fem>, Mitteilung <fem>, Hinweis <masc>note /nˈəʊt/Stück Papier <neut>, Zettel <masc>note /nˈəʊt/Spur <fem>, Hauch <masc>, Nuance <fem>, Kleinigkeit <fem>, Anflug <masc>von etw.note /nˈəʊt/Ton <masc> [mus.]  [einzelner]note /nˈəʊt/Vermerk <masc>, Bemerkung <fem>note /nˈəʊt/Zettelchen <neut>
 note blindness	note blindness /nˈəʊt blˈaɪndnəs/musikalische Aphasie <fem>, Amusie <fem> [med.]
 note broker	note broker /nˈəʊt bɹˈəʊkə/
 note brokers	note brokers /nˈəʊt bɹˈəʊkəz/Diskontmakler <pl>, Wechselmakler <pl>, Wechselhändler <pl>
@@ -5216,7 +5216,7 @@ noteholders	noteholders /nˈəʊthəʊldəz/Wechselinhaber <pl>
 notencephalocele	notencephalocele /nˈəʊtənsˌɛfɐlˌəʊsəl/Hinterhirnvorfall <masc>, Hinterhirnbruch <masc> [med.]
 notepad	notepad /nˈəʊtpad/Notizblock <masc>"spiral-bound/ring-bound notepad"  - spiralgebundener Notizblock
 notepaper	notepaper /nˈəʊtpeɪpə/Briefpapier <neut>notepaper /nˈəʊtpeɪpə/Notizpapier <neut>"sheet of notepaper"  - Notizzettel
-notes	notes /nˈəʊts/Aktenvermerke <pl>, Vermerke <pl>, Aktennotizen <pl>notes /nˈəʊts/"notes to the financial statement"  - Anhang zum Jahresabschlussnotes /nˈəʊts/Anmerkungen <pl>, Notizen <pl>, Vermerke <pl>notes /nˈəʊts/Aufzeichnung <fem>"take notes of"  - sich Aufzeichnungen machen übernotes /nˈəʊts/Banknoten <pl>, Geldscheine <pl>, Scheine <pl>"issue of notes"  - Ausgabe von Banknoten
+notes	notes /nˈəʊts/Aktenvermerke <pl>, Vermerke <pl>, Aktennotizen <pl>notes /nˈəʊts/"notes to the financial statement"  - Anhang zum Jahresabschlussnotes /nˈəʊts/Anmerkungen <pl>, Notizen <pl>, Vermerke <pl>notes /nˈəʊts/Aufzeichnung <fem>"take notes of"  - sich Aufzeichnungen machen übernotes /nˈəʊts/Banknoten <pl>, Geldscheine <pl>, Scheine <pl>notes /nˈəʊts/Merkblätter <pl>, Merkzettel <pl>notes /nˈəʊts/Mitschrift <fem>notes /nˈəʊts/Noten <pl>, Musiknoten <pl>notes /nˈəʊts/Notizen <pl>, Mitteilungen <pl>, Hinweise <pl>notes /nˈəʊts/Stücke Papier <pl>, Zettel <pl>notes /nˈəʊts/Redekonzept <neut>, Konzept <neut>, Redeentwurf <masc>notes /nˈəʊts/Schuldtitel <pl>, Schuldversprechen aller Art [fin.]notes /nˈəʊts/Stichworte <pl>, Stichpunkte <pl>notes /nˈəʊts/Vermerke <pl>, Bemerkungen <pl>notes /nˈəʊts/merkt an, bemerkt, vermerkt
 notes down	notes down /nˈəʊts dˈaʊn/notiert, schreibt auf, vermerkt
 notes of congratulation	notes of congratulation /nˈəʊts ɒv kəŋɡɹˈatʃʊlˈeɪʃən/Glückwunschschreiben <pl>
 notes payable	notes payable /nˈəʊts pˈeɪəbəl/Schuldscheinverbindlichkeiten <pl>
@@ -5241,7 +5241,7 @@ nothing special	nothing special /nˈʌθɪŋ spˈɛʃəl/nichts Besonderes
 nothing whatsoever	nothing whatsoever /nˈʌθɪŋ wɒtsˌəʊˈɛvə/gar nichts
 nothingness	nothingness /nˈʌθɪŋnəs/Nichtsein <neut>, Nichts <neut> [phil.]
 nothrow	no-throw /nˈəʊ θɹˈəʊ/Fehlwurf <masc>"no-throws"  - Fehlwürfe
-notice	notice /nˈəʊtɪs/Ankündigung <fem>, Vorankündigung <fem>, Anzeige <fem>, Bekanntgabe <fem>, Benachrichtigung <fem> [adm.]von etw."on reasonable notice"  - nach angemessener vorheriger Ankündigungnotice /nˈəʊtɪs/Avis <masc, neut>, Aviso <neut> [Ös.]notice /nˈəʊtɪs/Beachtung <fem>, Aufmerksamkeit <fem>für etw."deserve some attention / some notice"  - Beachtung verdienennotice /nˈəʊtɪs/Bekanntmachung <fem>, Aushang <masc>, Anschlag <masc>"notice of initiation"  - Einleitungsbekanntmachungnotice /nˈəʊtɪs/Benachrichtigung <fem>von etw., Bekanntmachung ([+ gen]) <fem>
+notice	notice /nˈəʊtɪs/Ankündigung <fem>, Vorankündigung <fem>, Anzeige <fem>, Bekanntgabe <fem>, Benachrichtigung <fem> [adm.]von etw."on reasonable notice"  - nach angemessener vorheriger Ankündigungnotice /nˈəʊtɪs/Avis <masc, neut>, Aviso <neut> [Ös.]notice /nˈəʊtɪs/Beachtung <fem>, Aufmerksamkeit <fem>für etw."deserve some attention / some notice"  - Beachtung verdienennotice /nˈəʊtɪs/Bekanntmachung <fem>, Aushang <masc>, Anschlag <masc>"notice of initiation"  - Einleitungsbekanntmachungnotice /nˈəʊtɪs/Benachrichtigung <fem>von etw., Bekanntmachung ([+ gen]) <fem>notice /nˈəʊtɪs/Bescheid <masc> [adm.]notice /nˈəʊtɪs/Kündigung <fem>notice /nˈəʊtɪs/ <v>achten auf, denken an <v, intr>notice /nˈəʊtɪs/ <v>notieren, vermerken, anmerken, bemerken <v, trans>
 notice account	notice account /nˈəʊtɪs ɐkˈaʊnt/Kündigungskonto <neut> [fin.]
 notice accounts	notice accounts /nˈəʊtɪs ɐkˈaʊnts/Kündigungskonten <pl>
 notice board	notice board /nˈəʊtɪs bˈɔːd/Anschlagbrett <neut>, schwarzes Brett <neut>
@@ -5277,7 +5277,7 @@ noticeable	noticeable /nˈəʊtɪsəbəl/merklich, merkbar, bemerkbar, spürbar
 noticeably	noticeably /nˈəʊtɪsəbli/sichtlich, zusehends, merklich, merkbar, spürbar, erkennbar <adv>"The situation has worsened noticeably."  - Die Lage hat sich merklich verschlechtert.
 noticeboard	noticeboard /nˈəʊtɪsbˌɔːd/"be up on the noticeboard"  - am schwarzen Brett aushängen
 noticeboards	noticeboards /nˈəʊtɪsbˌɔːdz/Anschlagbretter <pl>, schwarze Bretter <pl>
-noticed	noticed /nˈəʊtɪst/geachtet auf, gedacht annoticed /nˈəʊtɪst/bemerkt, wahrgenommen, gewahr geworden"little-noticed"  - kaum beachtet, kaum wahrgenommennoticed /nˈəʊtɪst/bemerkte, nahm wahr, wurde gewahr"little-noticed"  - kaum beachtet, kaum wahrgenommennoticed /nˈəʊtɪst/festgestelltnoticed /nˈəʊtɪst/notiert, vermerkt, angemerkt, bemerkt
+noticed	noticed /nˈəʊtɪst/geachtet auf, gedacht annoticed /nˈəʊtɪst/bemerkt, wahrgenommen, gewahr geworden"little-noticed"  - kaum beachtet, kaum wahrgenommennoticed /nˈəʊtɪst/bemerkte, nahm wahr, wurde gewahr"little-noticed"  - kaum beachtet, kaum wahrgenommennoticed /nˈəʊtɪst/festgestelltnoticed /nˈəʊtɪst/notiert, vermerkt, angemerkt, bemerktnoticed /nˈəʊtɪst/notierte, vermerkte, merkte an, bemerkte
 notices	notices /nˈəʊtɪsɪz/Bekanntmachungen <pl>, Aushänge <pl>, Anschläge <pl>notices /nˈəʊtɪsɪz/Benachrichtigungen <pl>, Bekanntmachungen <pl>notices /nˈəʊtɪsɪz/Bescheide <pl>notices /nˈəʊtɪsɪz/bemerkt, nimmt wahr, wird gewahrnotices /nˈəʊtɪsɪz/notiert, vermerkt, merkt an, bemerkt
 notices of abandonment	notices of abandonment /nˈəʊtɪsɪz ɒv ɐbˈandənmənt/Abandonerklärungen <pl>
 notices of absence	notices of absence /nˈəʊtɪsɪz ɒv ˈabsəns/Abwesenheitsnotizen <pl>
@@ -5447,7 +5447,7 @@ noxious weeds	noxious weeds /nˈɒkʃəs wˈiːdz/Schadpflanzen <pl>
 noxiously	noxiously /nˈɒkʃəsli/giftig, schädlich <adv>
 noxiousness	noxiousness /nˈɒkʃəsnəs/Schädlichkeit <fem>
 noyes fludde	'Noye's Fludde' /nˈɔɪ ˈɛs flˈʌd/'Noahs Sintflut' [mus.]von Britten / Werktitel
-nozzle	nozzle /nˈɒzəl/Blasdüse <fem>, Blasform <fem>, Winddüse <fem>, Windform <fem> [techn.]des Hochofensnozzle /nˈɒzəl/Düse <fem> [techn.]"con-di nozzle"  - eingezogene Düse, Lavaldüsenozzle /nˈɒzəl/Mundstück <neut>, Ansatzrohr <neut> [techn.]nozzle /nˈɒzəl/Stutzen <masc> [chem.]for chemical equipmentnozzle /nˈɒzəl/Ziehende <neut>eines Rohrs"nozzle a tube"  - bei einem Rohr das Ziehende herstellen
+nozzle	nozzle /nˈɒzəl/Blasdüse <fem>, Blasform <fem>, Winddüse <fem>, Windform <fem> [techn.]des Hochofensnozzle /nˈɒzəl/Düse <fem> [techn.]"con-di nozzle"  - eingezogene Düse, Lavaldüsenozzle /nˈɒzəl/Mundstück <neut>, Ansatzrohr <neut> [techn.]nozzle /nˈɒzəl/Stutzen <masc> [chem.]for chemical equipmentnozzle /nˈɒzəl/Ziehende <neut>eines Rohrs
 nozzle application	nozzle application /nˈɒzəl ˌaplɪkˈeɪʃən/Düsenauftrag <masc> [techn.]
 nozzle coating	nozzle coating /nˈɒzəl kˈəʊtɪŋ/Düsenauftrag <masc> [techn.]
 nozzle flow	nozzle flow /nˈɒzəl flˈəʊ/Düsenströmung <fem>
@@ -5838,7 +5838,7 @@ numb sth	numb sth. /nˈʌm ˌɛstˌiːˈeɪtʃ/etw. taub machen, gefühllos mac
 numb with grief	numb with grief /nˈʌm wɪð ɡɹˈiːf/wie betäubt vor Schmerz, starr vor Schmerz
 numbat	numbat /nˈʌmbat/Numbat <masc>, Ameisenbeutler <masc>Myrmecobius fasciatus
 numbed	numbed /nˈʌmd/fassungslos/sprachlos/bestürzt gemacht, völlig gekonsterniert, völlig gefrappiertnumbed /nˈʌmd/betäubt, starr <adj>vornumbed /nˈʌmd/taub gemacht, gefühllos gemacht
-number	number /nˈʌmbə/Anzahl <fem>, Zahl <fem>von etw."six in number"  - sechs an der Zahlnumber /nˈʌmbə/einer Geschichte"appear / to be published in instalments / in successive parts / in successive numbers"  - in Fortsetzungen erscheinennumber /nˈʌmbə/ (no. /nˈəʊ/, ) (No. /nˈəʊ/)Nummer <fem>Nr.,  /ˌɛnˈɑː/"I live just round the corner at number 5."  - Ich wohne gleich ums Eck auf/in Nummer 5.number /nˈʌmbə/Zahl <fem> [math.] Z.,  /zˈɛd/"highly composite number"  - hochzusammengesetzte Zahlnumber /nˈʌmbə/ <v>zählen <v, intr> [geh.] , … an der Zahl sein <v>+ Zahlenangabe"The demonstrators numbered more than 2,000."  - Die Zahl der Demonstranten betrug mehr als 2.000.
+number	number /nˈʌmbə/Anzahl <fem>, Zahl <fem>von etw."six in number"  - sechs an der Zahlnumber /nˈʌmbə/einer Geschichte"appear / to be published in instalments / in successive parts / in successive numbers"  - in Fortsetzungen erscheinennumber /nˈʌmbə/ (no. /nˈəʊ/, ) (No. /nˈəʊ/)Nummer <fem>Nr.,  /ˌɛnˈɑː/"I live just round the corner at number 5."  - Ich wohne gleich ums Eck auf/in Nummer 5.number /nˈʌmbə/Zahl <fem> [math.] Z.,  /zˈɛd/"highly composite number"  - hochzusammengesetzte Zahlnumber /nˈʌmbə/ <v>zählen <v, intr> [geh.] , … an der Zahl sein <v>+ Zahlenangabe
 number among	number among /nˈʌmbəɹ ɐmˈʌŋ/zu (einer Gruppe) zählen, zu (einer Gruppe) gehören <v, intr>
 number code	number code /nˈʌmbə kˈəʊd/Zahlenkode <masc>, Zahlencode <masc>, Ziffernkode <masc>, Zifferncode <masc>, Nummernkode <masc>, Nummerncode <masc>"six-digit number code"  - sechsstelliger Zahlenkode
 number codes	number codes /nˈʌmbə kˈəʊdz/Zahlenkodes <pl>, Zahlencodes <pl>, Ziffernkodes <pl>, Zifferncodes <pl>, Nummernkodes <pl>, Nummerncodes <pl>
@@ -6053,14 +6053,14 @@ nurdle	nurdle /nˈɜːdəl/Kunststoffgranulat <neut>
 nurds	nurds /nˈɜːdz/Narren <pl>, Freaks <pl>, Junkies <pl>, Spezialisten <pl>
 nuremberg	Nuremberg /njʊəɹˈɛmbɜːɡ/Nürnberg [geogr.]Stadt in Deutschland
 nuremberg rally	Nuremberg Rally /njʊəɹˈɛmbɜːɡ ɹˈali/Reichsparteitag <masc> [hist.]der NSDAP
-nurse	nurse /nˈɜːs/Amme <fem>, Kinderfrau <fem>nurse /nˈɜːs/nurse /nˈɜːs/Krankenschwester <fem>, Krankenpfleger <masc>, Krankenpflegerin <fem> [med.]"registered general nurse"  - diplomierte Krankenschwester, diplomierter Krankenpflegernurse /nˈɜːs/Pflegekraft <fem>, Pfleger <masc>, Pflegerin <fem>, Pflegehelfer <masc>, Pflegehelferin <fem>, medizinische Betreuungsperson <fem> [med.]nurse /nˈɜːs/ <v>jdn./etw. aufziehen <v, trans>Kind, Pflanze
+nurse	nurse /nˈɜːs/Amme <fem>, Kinderfrau <fem>nurse /nˈɜːs/nurse /nˈɜːs/Krankenschwester <fem>, Krankenpfleger <masc>, Krankenpflegerin <fem> [med.]"registered general nurse"  - diplomierte Krankenschwester, diplomierter Krankenpflegernurse /nˈɜːs/Pflegekraft <fem>, Pfleger <masc>, Pflegerin <fem>, Pflegehelfer <masc>, Pflegehelferin <fem>, medizinische Betreuungsperson <fem> [med.]nurse /nˈɜːs/ <v>jdn./etw. aufziehen <v, trans>Kind, Pflanzenurse /nˈɜːs/ <v>etw. hegen, nähren, schüren <v, trans> [übtr.]nurse /nˈɜːs/ <v>stillen <v, trans> [ein Baby]a baby
 nurse a disease	nurse a disease /nˈɜːs ɐ dɪzˈiːz/eine Krankheit auskurieren
 nurse crop	nurse crop /nˈɜːs kɹˈɒp/Untersaat <fem> [agr.]
 nurse ones voice	nurse one's voice /nˈɜːs wˈɒn ˈɛs vˈɔɪs/seine Stimme schonen
 nurse sbsth	nurse sb./sth. /nˈɜːs ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn. pflegen, jdn./etw. schonend behandeln <v, trans> [med.]
 nurse sharks	nurse sharks /nˈɜːs ʃˈɑːks/Ammenhaie <pl> [zool.]Ginglymostomatidae
 nurse watch	nurse watch /nˈɜːs wˈɒtʃ/Krankenschwesternuhr <fem>, Schwesternuhr <fem>
-nursed	nursed /nˈɜːsd/aufgezogennursed /nˈɜːsd/zog aufnursed /nˈɜːsd/gehegt, genährt, geschürtnursed /nˈɜːsd/hegte, nährte, schürtenursed /nˈɜːsd/gepflegt, schonend behandelt
+nursed	nursed /nˈɜːsd/aufgezogennursed /nˈɜːsd/zog aufnursed /nˈɜːsd/gehegt, genährt, geschürtnursed /nˈɜːsd/hegte, nährte, schürtenursed /nˈɜːsd/gepflegt, schonend behandeltnursed /nˈɜːsd/pflegte, behandelte schonendnursed /nˈɜːsd/gestillt
 nurseling	nurseling /nˈɜːslɪŋ/Säugling <masc>
 nursemaid	nursemaid /nˈɜːsmeɪd/
 nursemaid sb	nursemaid sb. /nˈɜːsmeɪd ˌɛsbˈiː/jdn. umsorgen, jdn. umhegen [geh.] , für jdn. das Kindermädchen spielen <v, trans>
@@ -6091,8 +6091,8 @@ nursery teachers	nursery teachers /nˈɜːsəɹi tˈiːtʃəz/Kindergärtnerinn
 nursery web spiders	nursery web spiders /nˈɜːsəɹi wˈɛb spˈaɪdəz/Jagdspinnen <pl>, Raubspinnen <pl> [zool.]
 nurseryman	nurseryman /nˈɜːsəɹˌɪmən/Kunstgärtner <masc>
 nurserymen	nurserymen /nˈɜːsəɹˌɪmɛn/Kunstgärtner <pl>
-nurses	nurses /nˈɜːsɪz/Ammen <pl>, Kinderfrauen <pl>nurses /nˈɜːsɪz/Kindermädchen <pl>, Kinderfrauen <pl>nurses /nˈɜːsɪz/Krankenschwestern <pl>, Krankenpfleger <pl>, Krankenpflegerinnen <pl>nurses /nˈɜːsɪz/Pflegekräfte <pl>, Pfleger <pl>, Pflegerinnen <pl>, Pflegehelfer <pl>, Pflegehelferinnen <pl>, medizinische Betreuungspersonen <pl>nurses /nˈɜːsɪz/Pfleger <pl>
-nursing	nursing /nˈɜːsɪŋ/Krankenpflege <fem>, Pflege <fem>nursing /nˈɜːsɪŋ/aufziehendnursing /nˈɜːsɪŋ/hegend, nährend, schürendnursing /nˈɜːsɪŋ/pflegend, schonend behandelndnursing /nˈɜːsɪŋ/pflegerisch <adj>
+nurses	nurses /nˈɜːsɪz/Ammen <pl>, Kinderfrauen <pl>nurses /nˈɜːsɪz/Kindermädchen <pl>, Kinderfrauen <pl>nurses /nˈɜːsɪz/Krankenschwestern <pl>, Krankenpfleger <pl>, Krankenpflegerinnen <pl>nurses /nˈɜːsɪz/Pflegekräfte <pl>, Pfleger <pl>, Pflegerinnen <pl>, Pflegehelfer <pl>, Pflegehelferinnen <pl>, medizinische Betreuungspersonen <pl>nurses /nˈɜːsɪz/Pfleger <pl>nurses /nˈɜːsɪz/zieht aufnurses /nˈɜːsɪz/hegt, nährt, schürtnurses /nˈɜːsɪz/pflegt, behandelt schonend
+nursing	nursing /nˈɜːsɪŋ/Krankenpflege <fem>, Pflege <fem>nursing /nˈɜːsɪŋ/aufziehendnursing /nˈɜːsɪŋ/hegend, nährend, schürendnursing /nˈɜːsɪŋ/pflegend, schonend behandelndnursing /nˈɜːsɪŋ/pflegerisch <adj>nursing /nˈɜːsɪŋ/stillend
 nursing bed	nursing bed /nˈɜːsɪŋ bˈɛd/Pflegebett <neut>
 nursing bra	nursing bra /nˈɜːsɪŋ bɹˈɑː/Still-BH
 nursing care	nursing care /nˈɜːsɪŋ kˈeə/Krankenpflege <fem>, Pflege <fem>
@@ -6126,7 +6126,7 @@ nurture sth	nurture sth. /nˈɜːtʃəɹ ˌɛstˌiːˈeɪtʃ/
 nurtured	nurtured /nˈɜːtʃəd/aufgezogennurtured /nˈɜːtʃəd/zog aufnurtured /nˈɜːtʃəd/gehegt, genährt, geschürtnurtured /nˈɜːtʃəd/hegte, nährte, schürte
 nurtures	nurtures /nˈɜːtʃəz/zieht aufnurtures /nˈɜːtʃəz/hegt, nährt, schürt
 nurturing	nurturing /nˈɜːtʃəɹɪŋ/aufziehendnurturing /nˈɜːtʃəɹɪŋ/hegend, nährend, schürend
-nut	nut /nˈʌt/Kopfnut /nˈʌt/Klemmkeil <masc> [sport]Kletternnut /nˈʌt/in Zusammensetzungen, Fan <masc>nut /nˈʌt/Nuss <fem>, Nuß <fem> [alt]"The competition is a hard/tough nut to crack for beginners."  - Der Wettbewerb ist für Anfänger eine harte Nuss.nut /nˈʌt/Schraubenmutter <fem>, Mutter <fem> [techn.]"screw-nuts"  - Schraubenmuttern, Muttern
+nut	nut /nˈʌt/Kopfnut /nˈʌt/Klemmkeil <masc> [sport]Kletternnut /nˈʌt/in Zusammensetzungen, Fan <masc>nut /nˈʌt/Nuss <fem>, Nuß <fem> [alt]"The competition is a hard/tough nut to crack for beginners."  - Der Wettbewerb ist für Anfänger eine harte Nuss.nut /nˈʌt/Schraubenmutter <fem>, Mutter <fem> [techn.]
 nut bread	nut bread /nˈʌt bɹˈɛd/Nussbrot <neut>
 nut cake	nut cake /nˈʌt kˈeɪk/Nusstorte <fem>
 nut clams	nut clams /nˈʌt klˈamz/Nussmuscheln <pl> [zool.]Nuculidae
@@ -6241,7 +6241,7 @@ nutritive sweeteners	nutritive sweeteners /njˈuːtɹɪtˌɪv swˈiːtənəz/ka
 nutritive sweetening agents	nutritive sweetening agents /njˈuːtɹɪtˌɪv swˈiːtənɪŋ ˈeɪdʒənts/kalorienreiche Süßungsmittel <pl>, Zucker und Zuckeraustauschstoffe <pl> [cook.]
 nutritive value	nutritive value /njˈuːtɹɪtˌɪv vˈaljuː/Nährwert <masc> [biol.]
 nutritively	nutritively /njˈuːtɹɪtˌɪvli/nahrhaft <adv>
-nuts	nuts /nˈʌts/Eier <pl>, Nüsse <pl>, Klöten <pl> [Norddt.]  [slang]Hodennuts /nˈʌts/Klemmkeile <pl>nuts /nˈʌts/Liebhaber <pl>, Fanatiker <pl>, Enthusiasten <pl>, Freaks <pl>, Fans <pl>nuts /nˈʌts/Nüsse <pl>nuts /nˈʌts/Nusskohle <fem> [min.]
+nuts	nuts /nˈʌts/Eier <pl>, Nüsse <pl>, Klöten <pl> [Norddt.]  [slang]Hodennuts /nˈʌts/Klemmkeile <pl>nuts /nˈʌts/Liebhaber <pl>, Fanatiker <pl>, Enthusiasten <pl>, Freaks <pl>, Fans <pl>nuts /nˈʌts/Nüsse <pl>nuts /nˈʌts/Nusskohle <fem> [min.]nuts /nˈʌts/Schraubenmuttern <pl>, Muttern <pl>
 nuts to you	Nuts to you! /nˈʌts tə juː/Rutsch mir den Buckel runter!
 nutsch filter	Nutsch filter /nˈʌtʃ fˈɪltə/Nutschfilter <masc>, Nutsche <fem> [chem.]
 nutsch filters	Nutsch filters /nˈʌtʃ fˈɪltəz/Nutschfilter <pl>, Nutschen <pl>

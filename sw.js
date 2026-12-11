@@ -1,10 +1,10 @@
 /* LIBRIA – Service Worker: macht die App offline nutzbar */
-const SHELL = 'lf-shell-v1';
+const SHELL = 'lf-shell-v2';
 const LIBS = 'lf-libs-v1';
 
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/storage.js', 'js/text.js', 'js/importers.js', 'js/dict.js', 'js/translate.js',
+  'js/storage.js', 'js/text.js', 'js/importers.js', 'js/dict.js', 'js/translate.js', 'js/sense.js',
   'js/tts.js', 'js/reader.js', 'js/pdfview.js', 'js/app.js',
   'icons/icon-192.png', 'icons/icon-512.png'
 ];
@@ -28,7 +28,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    const keep = [SHELL, LIBS, 'lf-dict-v1'];
+    const keep = [SHELL, LIBS, 'lf-dict-v2'];
     for (const k of await caches.keys()) if (!keep.includes(k)) await caches.delete(k);
     await self.clients.claim();
   })());

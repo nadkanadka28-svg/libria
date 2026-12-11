@@ -122,7 +122,7 @@ gag order	gag order /ɡˈaɡ ˈɔːdə/Maulkorberlass <masc>gag order /ɡˈa
 gag reflex	gag reflex /ɡˈaɡ ɹˈiːflɛks/Würgreflex <neut>, Würgereflex <masc>, Würgreiz <masc>, Würgereiz <masc> [med.]
 gag sb	gag sb. /ɡˈaɡ ˌɛsbˈiː/jdn. zum Schweigen bringen, jdn. mundtot machen <v, trans>gag sb. /ɡˈaɡ ˌɛsbˈiː/jdn. knebeln <v, trans>
 gaga	gaga /ɡˈɑːɡə/verblödet, vertrottelt <adj>
-gage	gage /ɡˈeɪdʒ/für etw.gage /ɡˈeɪdʒ/Edelpflaume <fem>Prunus domestica subsp. italicagage /ɡˈeɪdʒ/Reneklode <fem> [Dt.] , Reineclaude <fem> [BW]  [Schw.] , Ringlotte <fem> [Ös.] , Ringlo <fem> [Bayr.]  [Tirol]Prunus domestica subsp. italica var. claudianagage /ɡˈeɪdʒ/Werkzeug zur Prüfung der Maße eines Werkstücksgage /ɡˈeɪdʒ/"crest stage gage"  - Hochwassergrenzwertpegel
+gage	gage /ɡˈeɪdʒ/für etw.gage /ɡˈeɪdʒ/Edelpflaume <fem>Prunus domestica subsp. italicagage /ɡˈeɪdʒ/Reneklode <fem> [Dt.] , Reineclaude <fem> [BW]  [Schw.] , Ringlotte <fem> [Ös.] , Ringlo <fem> [Bayr.]  [Tirol]Prunus domestica subsp. italica var. claudianagage /ɡˈeɪdʒ/Werkzeug zur Prüfung der Maße eines Werkstücksgage /ɡˈeɪdʒ/
 gage height	gage height /ɡˈeɪdʒ hˈaɪt/
 gage heights	gage heights /ɡˈeɪdʒ hˈaɪts/Wasserstände <pl>, Pegelstände <pl>, Wasserpegel <pl>, Wasserspiegel <pl>
 gage nut	gage nut /ɡˈeɪdʒ nˈʌt/Lehrmutter <fem> [techn.]
@@ -191,7 +191,7 @@ gain sth	gain sth. /ɡˈeɪn ˌɛstˌiːˈeɪtʃ/etw. einheimsen, etw. ernten, 
 gain strength	gain strength /ɡˈeɪn stɹˈɛŋθ/stärker werden, sich verstärken, an Stärke gewinnen, erstarken <v> [geh.]
 gain time	gain time /ɡˈeɪn tˈaɪm/Zeit gewinnen
 gain weight	gain weight /ɡˈeɪn wˈeɪt/an Gewicht zulegengain weight /ɡˈeɪn wˈeɪt/zunehmen, schwerer werden <v, intr>
-gained	gained /ɡˈeɪnd/eingeheimst, geerntet, bekommen"have gained/garnered several awards"  - mehrere Preise eingeheimst habengained /ɡˈeɪnd/gewonnen, erlangt, errungen, lukriert"It gained a lot through that."  - Es hat dadurch viel dazugewonnen.gained /ɡˈeɪnd/gewann, erlangte, errang, lukrierte"It gained a lot through that."  - Es hat dadurch viel dazugewonnen.gained /ɡˈeɪnd/gewonnengained /ɡˈeɪnd/zugelegt, an Wert gewonnen"The share index gained from 890 points to 1,030."  - Der Aktienindex hat von 890 Punkten auf 1.030 zugelegt.
+gained	gained /ɡˈeɪnd/eingeheimst, geerntet, bekommen"have gained/garnered several awards"  - mehrere Preise eingeheimst habengained /ɡˈeɪnd/gewonnen, erlangt, errungen, lukriert"It gained a lot through that."  - Es hat dadurch viel dazugewonnen.gained /ɡˈeɪnd/gewann, erlangte, errang, lukrierte"It gained a lot through that."  - Es hat dadurch viel dazugewonnen.gained /ɡˈeɪnd/gewonnengained /ɡˈeɪnd/zugelegt, an Wert gewonnen
 gained in	gained in /ɡˈeɪnd ˈɪn/gewonnen
 gained promotion	gained promotion /ɡˈeɪnd pɹəmˈəʊʃən/aufgestiegen
 gained strength	gained strength /ɡˈeɪnd stɹˈɛŋθ/stärker geworden, sich verstärkt, an Stärke gewonnen, erstarkt
@@ -327,7 +327,7 @@ galimatias	galimatias /ɡˌalɪmˈeɪʃəz/Galimathias <masc>, Geschwätz <neut
 galingales	galingales /ɡˈeɪlɪŋɡˌeɪlz/Zypergräser <pl> [bot.]Cyperus
 galinstan thermometer	galinstan thermometer /ɡˌeɪlɪnstˈɑːn θɜːmˈɒmɪtə/Galinstan-Fieberthermometer <neut>
 galipot	galipot /ɡˈalɪpˌɒt/weißes Fichtenharz <neut>
-gall	gall /ɡˈɔːl/Gallenblase <fem>, Galle <fem> [anat.]gall /ɡˈɔːl/gall /ɡˈɔːl/Pflanzengalle <fem>, Galle <fem>, Cecidium <neut> [bot.]Gewebewucherunggall /ɡˈɔːl/Schürfwunde <fem> [med.]gall /ɡˈɔːl/Unverschämtheit <fem>, Frechheit <fem>
+gall	gall /ɡˈɔːl/Gallenblase <fem>, Galle <fem> [anat.]gall /ɡˈɔːl/gall /ɡˈɔːl/Pflanzengalle <fem>, Galle <fem>, Cecidium <neut> [bot.]Gewebewucherunggall /ɡˈɔːl/Schürfwunde <fem> [med.]gall /ɡˈɔːl/Unverschämtheit <fem>, Frechheit <fem>gall /ɡˈɔːl/Wundstelle <fem>gall /ɡˈɔːl/ <v>ärgern [maßlos] , schmerzen <v, trans>gall /ɡˈɔːl/ <v>wund scheuern, wund reiben <v, trans>gall /ɡˈɔːl/Dreistigkeit <fem>, Unverfrorenheit <fem>
 gall adelgids	gall adelgids /ɡˈɔːl ɐdˈɛldʒɪdz/Gallläuse <pl> [zool.]
 gall apple	gall apple /ɡˈɔːl ˈapəl/Gallapfel <masc> [bot.]Pflanzengalle
 gall apples	gall apples /ɡˈɔːl ˈapəlz/Galläpfel <pl>
@@ -354,8 +354,8 @@ galled	galled /ɡˈɔːld/geärgertgalled /ɡˈɔːld/ärgertegalled /ɡ
 galled by riding	galled by riding /ɡˈɔːld baɪ ɹˈaɪdɪŋ/durchgeritten
 galleon	galleon /ɡˈalɪən/Galeone <fem> [naut.]  [hist.]
 galleons	galleons /ɡˈalɪənz/Galeonen <pl>
-galleries	galleries /ɡˈaləɹiz/Emporen <pl>galleries /ɡˈaləɹiz/Galerien <pl>galleries /ɡˈaləɹiz/Kunstgalerien <pl>, Galerien <pl>galleries /ɡˈaləɹiz/Kunsthallen <pl>galleries /ɡˈaləɹiz/Zuschauertribünen <pl>, Tribünen <pl>
-gallery	gallery /ɡˈaləɹi/Empore <fem> [arch.]"in the gallery"  - auf der Emporegallery /ɡˈaləɹi/Galerie <fem> [arch.]Empore/Balkon für Veranstaltungsteilnehmer in einem öffentlichen Gebäudegallery /ɡˈaləɹi/Kunstgalerie <fem>, Galerie <fem> [art]Kunsthandlung für Bilder/Skulpturen, die auch Ausstellungen veranstaltetgallery /ɡˈaləɹi/Kunsthalle <fem> [art]öffentliches Ausstellungsgebäudegallery /ɡˈaləɹi/dritter Rang, Galerie [veraltend]
+galleries	galleries /ɡˈaləɹiz/Emporen <pl>galleries /ɡˈaləɹiz/Galerien <pl>galleries /ɡˈaləɹiz/Kunstgalerien <pl>, Galerien <pl>galleries /ɡˈaləɹiz/Kunsthallen <pl>galleries /ɡˈaləɹiz/Zuschauertribünen <pl>, Tribünen <pl>galleries /ɡˈaləɹiz/Tunnel <pl>
+gallery	gallery /ɡˈaləɹi/Empore <fem> [arch.]"in the gallery"  - auf der Emporegallery /ɡˈaləɹi/Galerie <fem> [arch.]Empore/Balkon für Veranstaltungsteilnehmer in einem öffentlichen Gebäudegallery /ɡˈaləɹi/Kunstgalerie <fem>, Galerie <fem> [art]Kunsthandlung für Bilder/Skulpturen, die auch Ausstellungen veranstaltetgallery /ɡˈaləɹi/Kunsthalle <fem> [art]öffentliches Ausstellungsgebäudegallery /ɡˈaləɹi/dritter Rang, Galerie [veraltend]gallery /ɡˈaləɹi/Strecke <fem> [min.]gallery /ɡˈaləɹi/Zuschauertribüne <fem>, Tribüne <fem>gallery /ɡˈaləɹi/Tunnel <masc> [min.]
 gallery back	gallery back /ɡˈaləɹi bˈak/Stollenfirste <fem> [min.]
 gallery forest	gallery forest /ɡˈaləɹi fˈɒɹɪst/Galeriewald <masc> [geogr.]
 gallery furnace	gallery furnace /ɡˈaləɹi fˈɜːnɪs/Galeerenofen <masc> [chem.]  [techn.]Vitriolverfahren
@@ -391,7 +391,7 @@ gallicolous	gallicolous /ɡˈalɪkələs/gallenbewohnend <adj> [zool.]
 galliforms	galliforms /ɡˈalɪfˌɔːmz/Hühnervögel <pl> [ornith.]Galliformes
 gallimaufry	gallimaufry /ɡˈalɪmˌɔːfɹi/Mischmasch <masc>, Sammelsurium <neut>, Wirrwarr <neut>an/von etw., Gemengelage <fem> [geh.]
 gallinaceous birds	gallinaceous birds /ɡˌalɪnˈeɪʃəs bˈɜːdz/Hühnervögel <pl> [ornith.]Galliformes
-galling	galling /ɡˈɔːlɪŋ/Gallapfelbeize <fem>, Gallapfelfarbe <fem>galling /ɡˈɔːlɪŋ/Kaltverschweißen <neut>galling /ɡˈɔːlɪŋ/ärgerlich, äußerst unangenehm <adj>galling /ɡˈɔːlɪŋ/ärgerndgalling /ɡˈɔːlɪŋ/wund scheuernd, wund reibend
+galling	galling /ɡˈɔːlɪŋ/Gallapfelbeize <fem>, Gallapfelfarbe <fem>galling /ɡˈɔːlɪŋ/Kaltverschweißen <neut>galling /ɡˈɔːlɪŋ/ärgerlich, äußerst unangenehm <adj>galling /ɡˈɔːlɪŋ/ärgerndgalling /ɡˈɔːlɪŋ/wund scheuernd, wund reibendgalling /ɡˈɔːlɪŋ/ <adj>
 galling by riding	galling by riding /ɡˈɔːlɪŋ baɪ ɹˈaɪdɪŋ/durchreitend
 gallipot	gallipot /ɡˈalɪpˌɒt/Salbentopf <masc>, Salbenbüchse <fem> [pharm.]
 gallipots	gallipots /ɡˈalɪpˌɒts/Salbentöpfe <pl>, Salbenbüchsen <pl>
@@ -521,7 +521,7 @@ gambols	gambols /ɡˈambɒlz/tollt herum, springt herum, tanzt herum
 gambow	gambow /ɡˈambəʊ/selbstgebasteltes Kinderfahrzeug mit Holzgestell und ohne Motor
 gambrel roof	gambrel roof /ɡˈambɹəl ɹˈuːf/
 gambusias	gambusias /ɡambˈɪziəz/Kärpflinge <pl>, Gambusen <pl> [zool.]Gambusia
-game	game /ɡˈeɪm/Jagdwild <neut>, Wild <neut>"female game animals"  - Kahlwildgame /ɡˈeɪm/"a lost game"  - eine verlorene Partiegame /ɡˈeɪm/Spiel <neut>Wettbewerb nach Regeln"room escape game"  - Befreiungsspielgame /ɡˈeɪm/Spielchen <neut>, Spiel <neut> [pej.]unehrliches Verhalten"I've seen through your little game."  - Ich habe dein Spielchen durchschaut.game /ɡˈeɪm/Wildbret <neut>
+game	game /ɡˈeɪm/Jagdwild <neut>, Wild <neut>"female game animals"  - Kahlwildgame /ɡˈeɪm/"a lost game"  - eine verlorene Partiegame /ɡˈeɪm/Spiel <neut>Wettbewerb nach Regeln"room escape game"  - Befreiungsspielgame /ɡˈeɪm/Spielchen <neut>, Spiel <neut> [pej.]unehrliches Verhalten"I've seen through your little game."  - Ich habe dein Spielchen durchschaut.game /ɡˈeɪm/Wildbret <neut>game /ɡˈeɪm/game /ɡˈeɪm/mutig <adj>game /ɡˈeɪm/ <v>computer games
 game act	Game Act /ɡˈeɪm ˈakt/
 game animals	game animals /ɡˈeɪm ˈanɪməlz/Jagdwild <neut>, Wild <neut>"female game animals"  - Kahlwild
 game bag	game bag /ɡˈeɪm bˈaɡ/Jagdtasche <fem>, Weidmannstasche <fem>, Waidmannstasche <fem> [Jägersprache] , Weidtasche <fem>, Waidtasche <fem> [Jägersprache]
@@ -744,7 +744,7 @@ gander	gander /ɡˈandə/Gänserich <masc>, Ganter <masc> [Norddt.] , Ganserer 
 ganders	ganders /ɡˈandəz/Gänseriche <pl>, Ganter <pl>, Ganserer <pl>, Ganauser <pl>
 gandule bean	gandule bean /ɡˈandjuːl bˈiːn/Straucherbse <fem>Cajanus cajan
 ganf of four	ganf of four /ɡˈanf ɒv fˈɔː/Viererbande <fem>
-gang	gang /ɡˈaŋ/Arbeitstrupp <masc>, Trupp <masc>, Arbeitsrotte <fem>, Rotte <fem>Arbeitskolonne im Straßen- und Gleisbau"track maintenance gang"  - Bahnbautrupp, Bahninstandhaltungsrotte, Bahnunterhaltungsrotte, Bahndienstrottegang /ɡˈaŋ/Arbeitstrupp <masc>, Trupp <masc>, Arbeitspartie <fem> [Ös.] , Partie <fem> [Ös.]gang /ɡˈaŋ/Bande <fem>, Verbrecherbande <fem>gang /ɡˈaŋ/Bande <fem>, Rotte <fem>, Zusammenrottung <fem>gang /ɡˈaŋ/Gruppe <fem>
+gang	gang /ɡˈaŋ/Arbeitstrupp <masc>, Trupp <masc>, Arbeitsrotte <fem>, Rotte <fem>Arbeitskolonne im Straßen- und Gleisbau"track maintenance gang"  - Bahnbautrupp, Bahninstandhaltungsrotte, Bahnunterhaltungsrotte, Bahndienstrottegang /ɡˈaŋ/Arbeitstrupp <masc>, Trupp <masc>, Arbeitspartie <fem> [Ös.] , Partie <fem> [Ös.]gang /ɡˈaŋ/Bande <fem>, Verbrecherbande <fem>gang /ɡˈaŋ/Bande <fem>, Rotte <fem>, Zusammenrottung <fem>gang /ɡˈaŋ/Gruppe <fem>gang /ɡˈaŋ/Kolonne <fem>Arbeiter
 gang car	gang car /ɡˈaŋ kˈɑː/Bahn
 gang cars	gang cars /ɡˈaŋ kˈɑːz/Gleiskraftwagen <pl>, Draisinen <pl>
 gang cutter	gang cutter /ɡˈaŋ kˈʌtə/Fräsersatz <masc>
@@ -876,7 +876,7 @@ gap windows	gap windows /ɡˈap wˈɪndəʊz/Schlitzfenster <pl>
 gap year	gap year /ɡˈap jˈiə/im Berufslebengap year /ɡˈap jˈiə/Überbrückungsjahr zum Studium [stud.]nach der Reifeprüfung
 gap year student	gap year student /ɡˈap jˈiə stjˈuːdənt/Abiturient / Maturant / Maturand im Überbrückungsjahr zum Studium [stud.]
 gape	gape /ɡˈeɪp/ <v>angaffen, gaffen, bestaunen, mit offenem Mund anstarren <v, trans>gape /ɡˈeɪp/ <v>gähnen <v, intr>gape /ɡˈeɪp/ <v>gaffen, glotzen <v, intr>, Glotzaugen machengape /ɡˈeɪp/ <v>klaffen <v, intr>Öffnung etc.gape /ɡˈeɪp/ <v>aufklaffen <v, intr>, auseinanderklaffen <v, intr>, weit offen sein
-gaped	gaped /ɡˈeɪpt/angegafft, gegafft, bestaunt, mit offenem Mund angestarrtgaped /ɡˈeɪpt/gaffte an, bestauntegaped /ɡˈeɪpt/gegähntgaped /ɡˈeɪpt/gähntegaped /ɡˈeɪpt/gegafft, geglotzt
+gaped	gaped /ɡˈeɪpt/angegafft, gegafft, bestaunt, mit offenem Mund angestarrtgaped /ɡˈeɪpt/gaffte an, bestauntegaped /ɡˈeɪpt/gegähntgaped /ɡˈeɪpt/gähntegaped /ɡˈeɪpt/gegafft, geglotztgaped /ɡˈeɪpt/gaffte, glotztegaped /ɡˈeɪpt/gerissen, rissig <adj> [constr.]gaped /ɡˈeɪpt/geklafft
 gaper	gaper /ɡˈeɪpə/Gaffer <masc>
 gapers	gapers /ɡˈeɪpəz/Gaffer <pl>gapers /ɡˈeɪpəz/Klaffmuscheln <pl> [zool.]Mya
 gapers block	gaper's block /ɡˈeɪpəɹ ˈɛs blˈɒk/Gafferstau <masc>, Stau durch Gaffer
@@ -898,7 +898,7 @@ garage jacks	garage jacks /ɡˈaɹɪdʒ dʒˈaks/Rangierwagenheber <pl>, Rangie
 garage sale	garage sale /ɡˈaɹɪdʒ sˈeɪl/Garagenflohmarkt <masc>privater Flohmarkt
 garages	garages /ɡˈaɹɪdʒɪz/Autowerkstätten <pl>, Reparaturwerkstätten <pl>garages /ɡˈaɹɪdʒɪz/Garagen <pl>"row of garages"  - Reihengaragegarages /ɡˈaɹɪdʒɪz/Reparaturwerkstätten <pl>
 garb	garb /ɡˈɑːb/Tracht <fem>, Gewand <neut> [textil.]einer bestimmten sozialen Gruppe
-garbage	garbage /ɡˈɑːbɪdʒ/"take out/take down the rubbish/garbage"  - den Müll hinaustragen/hinuntertragengarbage /ɡˈɑːbɪdʒ/garbage /ɡˈɑːbɪdʒ/Ausschussdaten <pl>garbage /ɡˈɑːbɪdʒ/dummes oder wertloses Zeuggarbage /ɡˈɑːbɪdʒ/Quatsch <masc>
+garbage	garbage /ɡˈɑːbɪdʒ/"take out/take down the rubbish/garbage"  - den Müll hinaustragen/hinuntertragengarbage /ɡˈɑːbɪdʒ/garbage /ɡˈɑːbɪdʒ/Ausschussdaten <pl>garbage /ɡˈɑːbɪdʒ/dummes oder wertloses Zeuggarbage /ɡˈɑːbɪdʒ/Quatsch <masc>garbage /ɡˈɑːbɪdʒ/Unrat <masc>
 garbage bag	garbage bag /ɡˈɑːbɪdʒ bˈaɡ/Müllsack <masc>, Müllbeutel <masc>
 garbage bags	garbage bags /ɡˈɑːbɪdʒ bˈaɡz/Müllsäcke <pl>, Müllbeutel <pl>
 garbage can	garbage can /ɡˈɑːbɪdʒ kˈan/garbage can /ɡˈɑːbɪdʒ kˈan/öffentlicher Behälter zur Müllabfuhr
@@ -1213,7 +1213,7 @@ gartering	gartering /ɡˈɑːtəɹɪŋ/mit Strumpfband befestigend
 garters	garters /ɡˈɑːtəz/Strumpfbänder <pl>garters /ɡˈɑːtəz/
 garts test	Gart's test /ɡˈɑːt ˈɛs tˈɛst/Gartscher Test
 garuda	garuda /ɡɑːjˈuːdə/mystisches Vogelwesen <neut> [relig.]Indien; Wappentier, Hoheitssymbol in Thailand
-gas	gas /ɡˈas/"low-octane petrol/gasoline/gas"  - Normalbenzingas /ɡˈas/Gas <neut> [phys.]"cook by gas"  - auf Gas kochengas /ɡˈas/"step on the gas"  - aufs Gas steigengas /ɡˈas/gibberellins /dʒˌɪbəɹˈɛlɪnz/ (GAs /ɡˈas/)Gibberelline <pl> [bot.]  [biochem.]Pflanzenhormone
+gas	gas /ɡˈas/"low-octane petrol/gasoline/gas"  - Normalbenzingas /ɡˈas/Gas <neut> [phys.]"cook by gas"  - auf Gas kochengas /ɡˈas/"step on the gas"  - aufs Gas steigengas /ɡˈas/gibberellins /dʒˌɪbəɹˈɛlɪnz/ (GAs /ɡˈas/)Gibberelline <pl> [bot.]  [biochem.]Pflanzenhormonegas /ɡˈas/ <v>
 gas allowance	gas allowance /ɡˈas ɐlˈaʊəns/
 gas analysis	gas analysis /ɡˈas ɐnˈaləsˌɪs/Gasanalyse <fem> [chem.]
 gas attack	gas attack /ɡˈas ɐtˈak/Gasangriff <masc> [mil.]
@@ -1581,7 +1581,7 @@ gastroscopy	gastroscopy /ɡastɹˈɒskəpi/Magenspiegelung <fem>, Gastroskopie 
 gastrulation	gastrulation /ɡˌastɹuːlˈeɪʃən/Gastrulabildung <fem>, Gastrulation <fem> [biol.]
 gasturbine motor unit	gas-turbine motor unit /ɡˈas tˈɜːbaɪn mˈəʊtə jˈuːnɪt/Gasturbinentriebwagen <masc>, Turbinentriebwagen <masc>
 gat	gat /ɡˈat/Knarre <fem>, Kanone <fem>, Schießeisen <neut>, Ballermann <masc>, Schießprügel <masc> [humor.] , Bleispritze <fem> [humor.] , Knallbüchse <fem> [humor.] , Donnerbüchse <fem> [humor.]  [ugs.]  [mil.]Schusswaffe
-gate	gate /ɡˈeɪt/Anguss <masc>, Anschnitt <masc> [techn.]am Gussstückgate /ɡˈeɪt/Bahnschranke <fem>, Bahnschranken <masc> [Ös.] , Schranke <fem>, Schranken <masc> [Ös.]Bahn"on-call gate"  - Anrufschranke (Bahnschranke mit Gegensprechanlage)gate /ɡˈeɪt/Belichtungsfenster <neut> [print]gate /ɡˈeɪt/Diaschacht <masc>bei einem Diaprojektorgate /ɡˈeɪt/Flugsteig <masc> [transp.]am Flughafen
+gate	gate /ɡˈeɪt/Anguss <masc>, Anschnitt <masc> [techn.]am Gussstückgate /ɡˈeɪt/Bahnschranke <fem>, Bahnschranken <masc> [Ös.] , Schranke <fem>, Schranken <masc> [Ös.]Bahn"on-call gate"  - Anrufschranke (Bahnschranke mit Gegensprechanlage)gate /ɡˈeɪt/Belichtungsfenster <neut> [print]gate /ɡˈeɪt/Diaschacht <masc>bei einem Diaprojektorgate /ɡˈeɪt/Flugsteig <masc> [transp.]am Flughafengate /ɡˈeɪt/Schranke <fem>, Schranken <masc> [Ös.] , Barriere <fem> [Schw.]in compoundsgate /ɡˈeɪt/Schütz <neut>, Schütze <fem> [Dt.]  [Ös. veraltend]  [Schw.] , Wehrverschluss <masc>Wasserbaugate /ɡˈeɪt/Steuerelektrode <fem> [electr.]beim Tyristor und Feldeffekttransistorgate /ɡˈeɪt/Teilsohlenstrecke <fem>, Ortsstrecke <fem> [min.]gate /ɡˈeɪt/Tor <neut>, Pforte <fem> [Dt.]zu einer Anlagegate /ɡˈeɪt/Verknüpfungsschaltung <fem>, Verknüpfungsglied <neut>, Verknüpfungsbaustein <masc>, logisches Element <neut>, logische Schaltung <fem>, logisches Gatter <neut>, Logikgatter <neut> [comp.]  [electr.]
 gate barrier	gate barrier /ɡˈeɪt bˈaɹiə/Torschranke <fem>
 gate belt conveyor	gate belt conveyor /ɡˈeɪt bˈɛlt kənvˈeɪə/Streckenförderband <neut> [min.]"gate belt conveyors"  - Streckenförderbänder
 gate electrode	gate electrode /ɡˈeɪt ɪlˈɛktɹəʊd/Steuerelektrode <fem> [electr.]beim Tyristor und Feldeffekttransistor
@@ -1617,10 +1617,10 @@ gatekeeper	gatekeeper /ɡˈeɪtkiːpə/Pförtner <masc>, Torwächter <masc>
 gatekeepers	gatekeepers /ɡˈeɪtkiːpəz/Pförtner <pl>, Torwächter <pl>
 gatepost	gatepost /ɡˈeɪtpəʊst/Torpfosten <masc> [constr.]
 gateposts	gateposts /ɡˈeɪtpəʊsts/Torpfosten <pl>
-gates	gates /ɡˈeɪts/Bahnschranken <pl>, Bahnschranken <pl>, Schranken <pl>gates /ɡˈeɪts/Diaschächte <pl>gates /ɡˈeɪts/Flugsteige <pl>gates /ɡˈeɪts/Schranken <pl>, Schranken <pl>, Barrieren <pl>gates /ɡˈeɪts/Steuerelektroden <pl>
+gates	gates /ɡˈeɪts/Bahnschranken <pl>, Bahnschranken <pl>, Schranken <pl>gates /ɡˈeɪts/Diaschächte <pl>gates /ɡˈeɪts/Flugsteige <pl>gates /ɡˈeɪts/Schranken <pl>, Schranken <pl>, Barrieren <pl>gates /ɡˈeɪts/Steuerelektroden <pl>gates /ɡˈeɪts/Tore <pl>, Pforten <pl>gates /ɡˈeɪts/Verknüpfungsschaltungen <pl>, Verknüpfungsglieder <pl>, Verknüpfungsbausteine <pl>, logische Elemente <pl>, logische Schaltungen <pl>, logische Gatter <pl>, Logikgatter <pl>
 gates of heaven	Gates of Heaven /ɡˈeɪts ɒv hˈɛvən/Himmelstür <fem>, Himmelspforte <fem> [humor.]"at the Pearly Gates/Gates of Heaven"  - an der Himmelspforte
 gateturnoff thyristor	gate-turn-off thyristor /ɡˈeɪt tˈɜːn ˈɒf θˈaɪɹɪstə/ (GTO /dʒˌiːtˌiːˈəʊ/)Abschaltthyristor <masc> [electr.]"gate-turn-off thyristors"  - Abschaltthyristoren
-gateway	gateway /ɡˈeɪtweɪ/Ausfahrt <fem>gateway /ɡˈeɪtweɪ/Gateway <neut> [telco.]  [comp.]"gateway with network transfer function"  - Gateway mit Netzübergangsfunktiongateway /ɡˈeɪtweɪ/Toreinfahrt <fem>gateway /ɡˈeɪtweɪ/Torweg <masc>, überdachte Einfahrt <fem> [arch.]gateway /ɡˈeɪtweɪ/zu etw."the gateway to paradise"  - das Tor zum Paradies
+gateway	gateway /ɡˈeɪtweɪ/Ausfahrt <fem>gateway /ɡˈeɪtweɪ/Gateway <neut> [telco.]  [comp.]"gateway with network transfer function"  - Gateway mit Netzübergangsfunktiongateway /ɡˈeɪtweɪ/Toreinfahrt <fem>gateway /ɡˈeɪtweɪ/Torweg <masc>, überdachte Einfahrt <fem> [arch.]gateway /ɡˈeɪtweɪ/zu etw.gateway /ɡˈeɪtweɪ/Einfallstor <neut>
 gateway drug	gateway drug /ɡˈeɪtweɪ dɹˈʌɡ/Einstiegsdroge <fem>
 gateway drugs	gateway drugs /ɡˈeɪtweɪ dɹˈʌɡz/Einstiegsdrogen <pl>
 gateway exchange	gateway exchange /ɡˈeɪtweɪ ɛkstʃˈeɪndʒ/Knotenamt <neut> [telco.]
@@ -1638,13 +1638,13 @@ gather sb	gather sb. /ɡˈaðəɹ ˌɛsbˈiː/jdn. sammeln, versammeln <v, tran
 gather speed	gather speed /ɡˈaðə spˈiːd/an Geschwindigkeit zunehmen, schneller werden
 gather sth	gather sth. /ɡˈaðəɹ ˌɛstˌiːˈeɪtʃ/etw. raffen, etw. in Falten legen <v, trans> [textil.]gather sth. /ɡˈaðəɹ ˌɛstˌiːˈeɪtʃ/etw. sammeln <v, trans> [übtr.]sich aus verschiedenen Quellen beschaffengather sth. /ɡˈaðəɹ ˌɛstˌiːˈeɪtʃ/etw. sammeln <v, trans>gather sth. /ɡˈaðəɹ ˌɛstˌiːˈeɪtʃ/etw. zusammensammeln, etw. einsammeln <v, trans>
 gather up sth	gather up sth. /ɡˈaðəɹ ˌʌp ˌɛstˌiːˈeɪtʃ/etw. (vom Boden) aufheben, aufnehmen, auflesen [Mitteldt.]  [BW]  [Schw.] , aufklauben <v, trans> [Bayr.]  [Ös.]lift from the groundgather up sth. /ɡˈaðəɹ ˌʌp ˌɛstˌiːˈeɪtʃ/etw. (verstreut Liegendes) aufsammeln [Dt.] , auflesen [Mitteldt.]  [BW]  [Schw.] , zusammenlesen [BW]  [Schw.] , aufklauben [Bayr.]  [Ös.] , zusammenklauben <v, trans> [Bayr.]  [Ös.]scattered
-gathered	gathered /ɡˈaðəd/sich eingefundengathered /ɡˈaðəd/entnommen"As you will have gathered …"  - Wie Sie sicherlich vermutet haben, …gathered /ɡˈaðəd/gepflücktgathered /ɡˈaðəd/gerafft, in Falten gelegtgathered /ɡˈaðəd/gesammelt
+gathered	gathered /ɡˈaðəd/sich eingefundengathered /ɡˈaðəd/entnommen"As you will have gathered …"  - Wie Sie sicherlich vermutet haben, …gathered /ɡˈaðəd/gepflücktgathered /ɡˈaðəd/gerafft, in Falten gelegtgathered /ɡˈaðəd/gesammeltgathered /ɡˈaðəd/gesammelt, versammeltgathered /ɡˈaðəd/sammelte, versammelte
 gathered dust	gathered dust /ɡˈaðəd dˈʌst/verstaubtgathered dust /ɡˈaðəd dˈʌst/verstaubte
 gathered people	gathered people /ɡˈaðəd pˈiːpəl/Leute zusammengeholt
 gathered up	gathered up /ɡˈaðəd ˈʌp/aufgehoben, aufgenommen, aufgelesen, aufgeklaubtgathered up /ɡˈaðəd ˈʌp/aufgesammelt, aufgelesen, zusammengelesen, aufgeklaubt, zusammengeklaubt
 gatherer	gatherer /ɡˈaðəɹə/Sammler <masc>, Sammlerin <fem>Beeren, Holz usw.
 gatherers	gatherers /ɡˈaðəɹəz/Sammler <pl>, Sammlerinnen <pl>
-gathering	gathering /ɡˈaðəɹɪŋ/Erfassung <fem>gathering /ɡˈaðəɹɪŋ/Lese <fem>gathering /ɡˈaðəɹɪŋ/Sammeln <neut>gathering /ɡˈaðəɹɪŋ/Treffen <neut>, Versammlung <fem>, Zusammenkunft <fem> [soc.]gathering /ɡˈaðəɹɪŋ/Zusammensein <neut>
+gathering	gathering /ɡˈaðəɹɪŋ/Erfassung <fem>gathering /ɡˈaðəɹɪŋ/Lese <fem>gathering /ɡˈaðəɹɪŋ/Sammeln <neut>gathering /ɡˈaðəɹɪŋ/Treffen <neut>, Versammlung <fem>, Zusammenkunft <fem> [soc.]gathering /ɡˈaðəɹɪŋ/Zusammensein <neut>gathering /ɡˈaðəɹɪŋ/sich einfindendgathering /ɡˈaðəɹɪŋ/entnehmendgathering /ɡˈaðəɹɪŋ/pflückendgathering /ɡˈaðəɹɪŋ/raffend, in Falten legendgathering /ɡˈaðəɹɪŋ/sammelndgathering /ɡˈaðəɹɪŋ/sammelnd, versammelnd
 gathering dust	gathering dust /ɡˈaðəɹɪŋ dˈʌst/verstaubend
 gathering hood	gathering hood /ɡˈaðəɹɪŋ hˈʊd/Abgassammlerhaube für Brennöfen
 gathering hoods	gathering hoods /ɡˈaðəɹɪŋ hˈʊdz/Abgassammlerhauben für Brennöfen
@@ -1683,7 +1683,7 @@ gaudiness	gaudiness /ɡˈɔːdinəs/Prunk <masc>
 gaudinia oatgrasses	gaudinia oat-grasses /ɡɔːdˈɪniəɹ ˈəʊt ɡɹˈasɪz/Ährenhafer <masc> [bot.]Gaudinia
 gaudy	gaudy /ɡˈɔːdi/farbenprächtig, knallig, sehr bunt, auffällig bunt <adj>gaudy /ɡˈɔːdi/grell <adj>gaudy /ɡˈɔːdi/schrill, grell, knallig, schreiendFarbe, flippig <adj>
 gaudy barbet	gaudy barbet /ɡˈɔːdi bˈɑːbɪt/Harlekinbartvogel <masc> [ornith.]
-gauge	gauge /ɡˈeɪdʒ/Dicke <fem>, Breite <fem>gauge /ɡˈeɪdʒ/Eichmaß <neut>gauge /ɡˈeɪdʒ/für etw.gauge /ɡˈeɪdʒ/Messgerät <neut>, Messinstrument <neut>, Messer <masc> [techn.]gauge /ɡˈeɪdʒ/Werkzeug zur Prüfung der Maße eines Werkstücks
+gauge	gauge /ɡˈeɪdʒ/Dicke <fem>, Breite <fem>gauge /ɡˈeɪdʒ/Eichmaß <neut>gauge /ɡˈeɪdʒ/für etw.gauge /ɡˈeɪdʒ/Messgerät <neut>, Messinstrument <neut>, Messer <masc> [techn.]gauge /ɡˈeɪdʒ/Werkzeug zur Prüfung der Maße eines Werkstücksgauge /ɡˈeɪdʒ/Pegel <masc>, Maß <neut>gauge /ɡˈeɪdʒ/Speichendicke <fem>gauge /ɡˈeɪdʒ/Spurweite <fem>, Spur <fem>Abstand zweier Schienen eines Gleisesgauge /ɡˈeɪdʒ/ <v>etw. (mit einem Messgerät) genau messen, abmessen, vermessen, genau messen <v, trans> [techn.]  [als Messgerät]
 gauge bench mark	gauge bench mark /ɡˈeɪdʒ bˈɛntʃ mˈɑːk/Pegelfestpunkt <masc>"gauge bench marks"  - Pegelfestpunkte
 gauge block	gauge block /ɡˈeɪdʒ blˈɒk/Endmaß <neut> [techn.]gauge block /ɡˈeɪdʒ blˈɒk/Maßblock <masc>gauge block /ɡˈeɪdʒ blˈɒk/Parallelendmaß <neut>
 gauge blocks	gauge blocks /ɡˈeɪdʒ blˈɒks/Endmaße <pl>
@@ -1723,7 +1723,7 @@ gault clay	gault clay /ɡˈɒlt klˈeɪ/Mergelton <masc> [min.]
 gaultheria	gaultheria /ɡɒlθˈɜːɹiə/Scheinbeeren <pl>, Rebhuhnbeeren <pl> [bot.]Gaultheria
 gaumy	gaumy /ɡˈɔːmi/gaumy /ɡˈɔːmi/Sache
 gaunt	gaunt /ɡˈɔːnt/kahl, karg, düster <adj>gaunt /ɡˈɔːnt/mager, ausgemergelt, ausgezehrt <adj>Persongaunt /ɡˈɔːnt/eingefallen <adj>z. B. Gesicht
-gauntlet	gauntlet /ɡˈɔːntlɪt/Fehdehandschuh <masc> [hist.]  [übtr.]medieval symbol of challenge"throw down the gauntlet to sb."  - jdm. den Fehdehandschuh hinwerfen/vor die Füße werfen (auch)gauntlet /ɡˈɔːntlɪt/Handschuhstulpe <fem>, Stulpe <fem> [textil.]of a glovegauntlet /ɡˈɔːntlɪt/Panzerhandschuh <masc>, Kampfhandschuh <masc> [mil.]  [hist.]gauntlet /ɡˈɔːntlɪt/Schutzhandschuh <masc>gauntlet /ɡˈɔːntlɪt/Spießrutenlaufen <neut>, Spießrutenlauf <masc> [hist.]"run the gauntlet"  - Spießruten laufen
+gauntlet	gauntlet /ɡˈɔːntlɪt/Fehdehandschuh <masc> [hist.]  [übtr.]medieval symbol of challenge"throw down the gauntlet to sb."  - jdm. den Fehdehandschuh hinwerfen/vor die Füße werfen (auch)gauntlet /ɡˈɔːntlɪt/Handschuhstulpe <fem>, Stulpe <fem> [textil.]of a glovegauntlet /ɡˈɔːntlɪt/Panzerhandschuh <masc>, Kampfhandschuh <masc> [mil.]  [hist.]gauntlet /ɡˈɔːntlɪt/Schutzhandschuh <masc>gauntlet /ɡˈɔːntlɪt/Spießrutenlaufen <neut>, Spießrutenlauf <masc> [hist.]gauntlet /ɡˈɔːntlɪt/Stulpenhandschuh <masc> [textil.]
 gauntlet flaps	gauntlet flaps /ɡˈɔːntlɪt flˈaps/Rundstiellappen <pl>
 gauntlet glove	gauntlet glove /ɡˈɔːntlɪt ɡlˈʌv/Stulpenhandschuh <masc> [textil.]
 gauntlet gloves	gauntlet gloves /ɡˈɔːntlɪt ɡlˈʌvz/Stulpenhandschuhe <pl>
@@ -1761,7 +1761,7 @@ gaußkrüger coordinates	Gauß-Krüger coordinates /ɡˈɔːs kɹˈuːdʒə kə�
 gaußkrüger projection	Gauß-Krüger projection /ɡˈɔːs kɹˈuːdʒə pɹədʒˈɛkʃən/Gauß-Krüger-Projektion <fem>
 gavage	gavage /ɡˈavɪdʒ/Stopfmast <fem> [agr.]
 gavage feeding	gavage feeding /ɡˈavɪdʒ fˈiːdɪŋ/Magensondenernährung <fem>, Sondenernährung <fem> [med.]"gavage feeding of a newborn"  - Sondenfütterung eines Neugeborenen
-gave	give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>erteilen, geben <v, trans>Genehmigunggave /ɡˈeɪv/erteilte, gabgive sth. /ɡˈɪv ˌɛstˌiːˈeɪtʃ/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>)etw. geben <v, trans> [jdm.]to sb.give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>schenken, widmen, hingeben <v, trans>"give sb. sth. as a present/gift (for sth.)"  - jdm. etw. (zu etw.) schenken
+gave	give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>erteilen, geben <v, trans>Genehmigunggave /ɡˈeɪv/erteilte, gabgive sth. /ɡˈɪv ˌɛstˌiːˈeɪtʃ/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>)etw. geben <v, trans> [jdm.]to sb.give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>schenken, widmen, hingeben <v, trans>gave /ɡˈeɪv/schenkte, widmete, gab hingave /ɡˈeɪv/spendete, stiftetegive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>verursachen, bereiten <v, trans>give sth. /ɡˈɪv ˌɛstˌiːˈeɪtʃ/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>)etw. vorgeben <v, trans> [jdm.]to sb.
 gave a wash	gave a wash /ɡˈeɪv ɐ wˈɒʃ/wusch, wusch ab
 gave away	gave away /ɡˈeɪv ɐwˈeɪ/gab preis, verriet
 gave consideration	gave consideration /ɡˈeɪv kənsˌɪdəɹˈeɪʃən/überlegte, erwog, zog in Erwägung, zog in Betracht, dachte an
@@ -1857,7 +1857,7 @@ gean	gean /dʒˈiːn/Prunus avium
 geans	geans /dʒˈiːnz/Wildkirschen <pl>, Vogelkirschen <pl>, Süßkirschen <pl>
 geanticlinal fold	geanticlinal fold /dʒˈiːntɪklˌɪnəl fˈəʊld/Geantiklinale <fem> [geol.]
 geanticline	geanticline /dʒˈiːntɪklˌaɪn/Geantiklinale <fem> [geol.]
-gear	gear /ɡˈiə/Ausrüstung <fem>, Utensilien <pl>, Zeug <neut> [ugs.]  [mil.]  [sport]einer Persongear /ɡˈiə/Gang <masc>Kfz, Fahrrad"change / shift into third gear"  - in den dritten Gang schaltengear /ɡˈiə/Kluft <fem>, Fummel <masc>, Klamotten <pl> [Dt.] , Plünnen <fem> [Norddt.] , Gewand <neut> [Bayr.]  [Ös.]  [ugs.]Kleider"She wears trendy gear."  - Sie hat/zieht topmodische Klamotten an.gear /ɡˈiə/Outfit <neut>, Kleidung <fem>für einen speziellen Zweck, Sachen <fem>, Zeug <neut> [textil.]gear /ɡˈiə/Radgetriebe <neut>, Rädergetriebe <neut>, Getriebe <neut> [techn.]"continuously variable gearbox"  - stufenloses Getriebe, Variatorgetriebe, Variator
+gear	gear /ɡˈiə/Ausrüstung <fem>, Utensilien <pl>, Zeug <neut> [ugs.]  [mil.]  [sport]einer Persongear /ɡˈiə/Gang <masc>Kfz, Fahrrad"change / shift into third gear"  - in den dritten Gang schaltengear /ɡˈiə/Kluft <fem>, Fummel <masc>, Klamotten <pl> [Dt.] , Plünnen <fem> [Norddt.] , Gewand <neut> [Bayr.]  [Ös.]  [ugs.]Kleider"She wears trendy gear."  - Sie hat/zieht topmodische Klamotten an.gear /ɡˈiə/Outfit <neut>, Kleidung <fem>für einen speziellen Zweck, Sachen <fem>, Zeug <neut> [textil.]gear /ɡˈiə/Radgetriebe <neut>, Rädergetriebe <neut>, Getriebe <neut> [techn.]
 gear backlash	gear backlash /ɡˈiə bˈaklaʃ/Getriebespiel <neut> [techn.]
 gear box	gear box /ɡˈiə bˈɒks/Räderkasten <masc>
 gear boxes	gear boxes /ɡˈiə bˈɒksɪz/Räderkästen <pl>
@@ -2172,7 +2172,7 @@ genealogist	genealogist /dʒˌiːnɪˈalədʒˌɪst/Genealoge <masc>, Genealogi
 genealogists	genealogists /dʒˌiːnɪˈalədʒˌɪsts/Genealogen <pl>, Genealoginnen <pl>
 genealogy	genealogy /dʒˌiːnɪˈalədʒi/Abstammungsverhältnis <fem> [biol.]Evolutionsbiologiegenealogy /dʒˌiːnɪˈalədʒi/Abstammungsverhältnis <neut>, Familienstammbaum <masc>, Stammbaum <masc> [soc.]genealogy /dʒˌiːnɪˈalədʒi/Ahnentafel <fem>, Abstammungstafel <fem>, Stammtafel <fem>, Familienstammbaum <masc>, Stammbaum <masc>als grafische Darstellunggenealogy /dʒˌiːnɪˈalədʒi/Genealogie <fem>, Ahnenforschung <fem>
 genera	genera /dʒˈɛnəɹə/Gattungen <pl>genera /dʒˈɛnəɹə/Geschlechter <pl>, Gattungen <pl>
-general	General /dʒˈɛnəɹəl/ (Gen. /dʒˈɛn/)Dienstgradgeneral /dʒˈɛnəɹəl/Haupt…general /dʒˈɛnəɹəl/ (gen. /dʒˈɛn/)allgemein <adj>allg.,  /ˈalɡ/"the general and the particular"  - das Allgemeine und das Besonderegeneral /dʒˈɛnəɹəl/allseitig, vielseitig <adj>general /dʒˈɛnəɹəl/durchgängig <adj>
+general	General /dʒˈɛnəɹəl/ (Gen. /dʒˈɛn/)Dienstgradgeneral /dʒˈɛnəɹəl/Haupt…general /dʒˈɛnəɹəl/ (gen. /dʒˈɛn/)allgemein <adj>allg.,  /ˈalɡ/"the general and the particular"  - das Allgemeine und das Besonderegeneral /dʒˈɛnəɹəl/allseitig, vielseitig <adj>general /dʒˈɛnəɹəl/durchgängig <adj>general /dʒˈɛnəɹəl/generell <adj>general /dʒˈɛnəɹəl/pauschal <adj>general /dʒˈɛnəɹəl/üblich, gewöhnlich, normal <adj>
 general absolution	general absolution /dʒˈɛnəɹəl ˌabsəlˈuːʃən/Generalabsolution <fem>
 general accountability office	General Accountability Office /dʒˈɛnəɹəl ɐkˌaʊntəbˈɪlɪti ˈɒfɪs/ (GAO /ɡˈaʊ/)
 general admiral	General Admiral /dʒˈɛnəɹəl ˈadmɜːɹəl/Generaladmiral <masc> [mil.]  [hist.]
@@ -2379,7 +2379,7 @@ generates	generates /dʒˈɛnəɹˌeɪts/erzeugt, entwickelt, errechnet, bildet
 generating	generating /dʒˈɛnəɹˌeɪtɪŋ/Generierung <fem>, Schöpfung <fem>in Zusammensetzungengenerating /dʒˈɛnəɹˌeɪtɪŋ/erzeugend, entwickelnd, errechnend, bildendgenerating /dʒˈɛnəɹˌeɪtɪŋ/generierend
 generating function	generating function /dʒˈɛnəɹˌeɪtɪŋ fˈʌŋkʃən/erzeugende Funktion
 generating set	generating set /dʒˈɛnəɹˌeɪtɪŋ sˈɛt/Generatoraggregat <neut>
-generation	generation /dʒˌɛnəɹˈeɪʃən/Erzeugung <fem>"generation of light"  - Lichterzeugunggeneration /dʒˌɛnəɹˈeɪʃən/Generation <fem>"the coming/next/younger generations"  - die nachkommenden/nachwachsenden/nächsten Generationengeneration /dʒˌɛnəɹˈeɪʃən/Generierung <fem>, Schöpfung <fem>in Zusammensetzungengeneration /dʒˌɛnəɹˈeɪʃən/Takterzeugung <fem>generation /dʒˌɛnəɹˈeɪʃən/Verzweigungspunkt <masc> [anat.]Atemwege
+generation	generation /dʒˌɛnəɹˈeɪʃən/Erzeugung <fem>"generation of light"  - Lichterzeugunggeneration /dʒˌɛnəɹˈeɪʃən/Generation <fem>"the coming/next/younger generations"  - die nachkommenden/nachwachsenden/nächsten Generationengeneration /dʒˌɛnəɹˈeɪʃən/Generierung <fem>, Schöpfung <fem>in Zusammensetzungengeneration /dʒˌɛnəɹˈeɪʃən/Takterzeugung <fem>generation /dʒˌɛnəɹˈeɪʃən/Verzweigungspunkt <masc> [anat.]Atemwegegeneration /dʒˌɛnəɹˈeɪʃən/Menschenalter <neut>
 generation data group	generation data group /dʒˌɛnəɹˈeɪʃən dˈeɪtə ɡɹˈuːp/Gruppe von Dateigenerationen [comp.]  [hist.]
 generation gap	generation gap /dʒˌɛnəɹˈeɪʃən ɡˈap/Generationskonflikt <masc>, Generationsunterschied <masc>, Generationenkonflikt <masc>
 generation length	generation length /dʒˌɛnəɹˈeɪʃən lˈɛŋθ/Generationsdauer <fem> [biol.]
@@ -2597,7 +2597,7 @@ gentianlike	gentian-like /dʒˈɛnʃən lˈaɪk/enzianartig, enzianähnlich <ad
 gentians	gentians /dʒˈɛnʃənz/Enziane <pl> [bot.]Gentiana
 gentile	Gentile /dʒˈɛntaɪl/Heide <masc>, Heidin <fem> [relig.]biblischGentile /dʒˈɛntaɪl/Nichtjude <masc>, Nichtjüdin <fem>Gentile /dʒˈɛntaɪl/nichtjüdisch, heidnisch <adj> [relig.]Bibel
 gentility	gentility /dʒɛntˈɪlɪti/Vornehmheit <fem>gentility /dʒɛntˈɪlɪti/vornehme Herkunft <fem>, hohe gesellschaftliche Stellung <fem>
-gentle	gentle /dʒˈɛntəl/leise, sanft, zahm <adj>"a gentle reminder"  - ein sanfter Winkgentle /dʒˈɛntəl/sacht <adj>gentle /dʒˈɛntəl/sanft, sanftmütig <adj>gentle /dʒˈɛntəl/Persongentle /dʒˈɛntəl/zahm <adj>Pferd
+gentle	gentle /dʒˈɛntəl/leise, sanft, zahm <adj>"a gentle reminder"  - ein sanfter Winkgentle /dʒˈɛntəl/sacht <adj>gentle /dʒˈɛntəl/sanft, sanftmütig <adj>gentle /dʒˈɛntəl/Persongentle /dʒˈɛntəl/zahm <adj>Pferdgentle /dʒˈɛntəl/zart <adj> [cook.]Weingeschmack
 gentle breeze	gentle breeze /dʒˈɛntəl bɹˈiːz/schwache BriseWindstärke 3
 gentle fold	gentle fold /dʒˈɛntəl fˈəʊld/geneigte Falte, schiefe Falte
 gentle wash	gentle wash /dʒˈɛntəl wˈɒʃ/Schonwaschgang <masc>
@@ -3175,7 +3175,7 @@ get laid	get laid /ɡɛt lˈeɪd/
 get life	get life /ɡɛt lˈaɪf/lebenslänglich bekommen
 get livid	get livid /ɡɛt lˈɪvɪd/
 get loose	get loose /ɡɛt lˈuːs/sich losreißen <v, refl>Hund
-get lost	get lost /ɡɛt lˈɒst/abhanden kommen <v, intr>get lost /ɡɛt lˈɒst/sich verirren, sich verlaufen, sich verfahren <v, refl>get lost /ɡɛt lˈɒst/verloren gehen, verlorengehen, sich verirren <v>"be/get lost in the shuffle"  - (in der Menge/in dem Durcheinander) untergehen, übersehen werdenGet lost! /ɡɛt lˈɒst/Rutsch mir den Buckel runter!Get lost! /ɡɛt lˈɒst/Zieh Leine!, Verzieh dich!, Hau ab!, Zisch ab!, Scher dich fort! [ugs.]
+get lost	get lost /ɡɛt lˈɒst/abhanden kommen <v, intr>get lost /ɡɛt lˈɒst/sich verirren, sich verlaufen, sich verfahren <v, refl>get lost /ɡɛt lˈɒst/verloren gehen, verlorengehen, sich verirren <v>"be/get lost in the shuffle"  - (in der Menge/in dem Durcheinander) untergehen, übersehen werdenGet lost! /ɡɛt lˈɒst/Rutsch mir den Buckel runter!Get lost! /ɡɛt lˈɒst/Zieh Leine!, Verzieh dich!, Hau ab!, Zisch ab!, Scher dich fort! [ugs.]get lost /ɡɛt lˈɒst/sich verbiestern [ugs.] , sich verirren <v, refl>
 get married	get married /ɡɛt mˈaɹid/heiraten, sich verheiraten, sich trauen lassen [geh.] , sich das Jawort geben, eine Ehe eingehen [geh.] , den Bund der Ehe schließen <v, intr> [soc.]get married /ɡɛt mˈaɹid/heiraten, sich trauen lassen [geh.] , sich das Jawort geben, eine Ehe eingehen [geh.] , den Bund der Ehe schließen <v, intr> [soc.]Ehepaar"get married in/at registry office"  - standesamtlich heiratenget married /ɡɛt mˈaɹid/Einzelperson"get married a second time"  - ein zweites Mal heiraten, sich ein zweites Mal verheiraten, eine zweite Ehe eingehen
 get mired down	get mired down /ɡɛt mˈaɪəd dˈaʊn/einsinken [im weichen Untergrund] , versinken <v, intr>stuck in soft ground
 get moldy	get moldy /ɡɛt mˈəʊldi/
@@ -3236,7 +3236,7 @@ get somewhere	get somewhere /ɡɛt sˈʌmweə/irgendwo hingeraten <v, intr>g
 get stale	get stale /ɡɛt stˈeɪl/in Routine verfallenPerson"An actor should not get stale."  - Ein Schauspieler sollte nicht in Routine verfallen.get stale /ɡɛt stˈeɪl/sich abnutzen, an Reiz verlierenSache"An actor should not get stale."  - Ein Schauspieler sollte nicht in Routine verfallen.
 get started	get started /ɡɛt stˈɑːtɪd/beginnen [in bestimmter Weise] , anfangen <v, intr>
 get steamed	get steamed /ɡɛt stˈiːmd/beschlagen, anlaufen <v, intr>Glasscheiben
-get sth	get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>)etw. bekommen, erhalten [geh.] , empfangen [poet.] , kriegen <v, trans> [ugs.]get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/sich etw. besorgen <v, refl>get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. kapieren, raffen, schnallen, behirnen <v, trans> [Ös.]  [ugs.]verstehenget sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. mitbekommen, vermittelt bekommen <v, trans>von jdm.get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. mitkriegen, bemerken <v, trans> [ugs.]"get sth. wrong"  - etw. ganz falsch verstehen
+get sth	get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>)etw. bekommen, erhalten [geh.] , empfangen [poet.] , kriegen <v, trans> [ugs.]get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/sich etw. besorgen <v, refl>get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. kapieren, raffen, schnallen, behirnen <v, trans> [Ös.]  [ugs.]verstehenget sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. mitbekommen, vermittelt bekommen <v, trans>von jdm.get sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/etw. mitkriegen, bemerken <v, trans> [ugs.]
 get sth caught	get sth. caught /ɡɛt ˌɛstˌiːˈeɪtʃ kˈɔːt/sich etw. einklemmen <v, refl>
 get sth done	get sth. done /ɡɛt ˌɛstˌiːˈeɪtʃ dˈʌn/etw. fertigbekommen, fertigkriegen <v, trans> [ugs.]get sth. done /ɡɛt ˌɛstˌiːˈeɪtʃ dˈʌn/etw. machen lassen
 get sth going	get sth. going /ɡɛt ˌɛstˌiːˈeɪtʃ ɡˈəʊɪŋ/etw. auf die Beine bringen [übtr.]get sth. going /ɡɛt ˌɛstˌiːˈeɪtʃ ɡˈəʊɪŋ/etw. in Gang setzen, in Gang bringen, etw. anleiern <v, trans> [übtr.]  [übtr.]
@@ -3313,7 +3313,7 @@ gets worse	gets worse /ɡˈɛts wˈɜːs/verschärft, verschlechtert
 getter	getter /ɡˈɛtə/Getterstoff <masc>, Getter <masc> [chem.]  [phys.]für ein Vakuumgetter /ɡˈɛtə/Hauer <masc> [min.]
 gettering	gettering /ɡˈɛtəɹɪŋ/Restgasbindung <fem>, Aufzehrung <fem>, Getterung <fem>, Gettern <neut> [chem.]  [phys.]im Vakuum
 getters	getters /ɡˈɛtəz/Hauer <pl>
-getting	getting /ɡˈɛtɪŋ/anschaffend, zulegendgetting /ɡˈɛtɪŋ/bekommend, erhaltend, empfangend, kriegendgetting /ɡˈɛtɪŋ/besorgend, sich holend, herbeischaffend, heranschaffend, bringendgetting /ɡˈɛtɪŋ/holend, schaffend, bringendgetting /ɡˈɛtɪŋ/kapierend, raffend, schnallend, behirnend
+getting	getting /ɡˈɛtɪŋ/anschaffend, zulegendgetting /ɡˈɛtɪŋ/bekommend, erhaltend, empfangend, kriegendgetting /ɡˈɛtɪŋ/besorgend, sich holend, herbeischaffend, heranschaffend, bringendgetting /ɡˈɛtɪŋ/holend, schaffend, bringendgetting /ɡˈɛtɪŋ/kapierend, raffend, schnallend, behirnendgetting /ɡˈɛtɪŋ/mitbekommendgetting /ɡˈɛtɪŋ/mitkriegend, bemerkendgetting /ɡˈɛtɪŋ/verschaffend, organisierendgetting /ɡˈɛtɪŋ/werdendgetting /ɡˈɛtɪŋ/Verhau <masc>getting … /ɡˈɛtɪŋ/erkrankend an
 getting a cold	getting a cold /ɡˌɛtɪŋ ɐ kˈəʊld/sich erkältend, sich verkühlend
 getting about	getting about /ɡˌɛtɪŋ ɐbˈaʊt/herumkommend"She uses the old delivery van for getting about."  - Sie benutzt den alten Lieferwagen, um mobil zu sein.getting about /ɡˌɛtɪŋ ɐbˈaʊt/sich herumsprechend, die Runde machend
 getting abusive	getting abusive /ɡˌɛtɪŋ ɐbjˈuːsɪv/ausfällig werdend
@@ -3364,7 +3364,7 @@ getting moldy	getting moldy /ɡˌɛtɪŋ mˈəʊldi/verschimmelnd, schimmelnd
 getting mouldy	getting mouldy /ɡˌɛtɪŋ mˈəʊldi/verschimmelnd, schimmelnd
 getting muddled	getting muddled /ɡˌɛtɪŋ mˈʌdəld/verhaspelnd
 getting off	getting off /ɡˌɛtɪŋ ˈɒf/aussteigendgetting off /ɡˌɛtɪŋ ˈɒf/endlich einschlafendgetting off /ɡˌɛtɪŋ ˈɒf/losbekommend, ablösen könnend, lösen könnend, entfernen könnendgetting off /ɡˌɛtɪŋ ˈɒf/losgehend, losfahrend
-getting on	getting on /ɡˌɛtɪŋ ˈɒn/auskommend, zurechtkommend, zurande kommend, klarkommend, sich mit verstehend, sich mit vertragendgetting on /ɡˌɛtɪŋ ˈɒn/einsteigendgetting on /ɡˌɛtɪŋ ˈɒn/ergehend, gehend, laufend"How is he getting on/doing at school?"  - Wie geht es ihm in der Schule?, Wie läuft es in der Schule?, Wie tut er sich in der Schule.getting on /ɡˌɛtɪŋ ˈɒn/vorwärts kommendgetting on /ɡˌɛtɪŋ ˈɒn/vorwärts kommend, vorwärtskommend, weiterkommend
+getting on	getting on /ɡˌɛtɪŋ ˈɒn/auskommend, zurechtkommend, zurande kommend, klarkommend, sich mit verstehend, sich mit vertragendgetting on /ɡˌɛtɪŋ ˈɒn/einsteigendgetting on /ɡˌɛtɪŋ ˈɒn/ergehend, gehend, laufend"How is he getting on/doing at school?"  - Wie geht es ihm in der Schule?, Wie läuft es in der Schule?, Wie tut er sich in der Schule.getting on /ɡˌɛtɪŋ ˈɒn/vorwärts kommendgetting on /ɡˌɛtɪŋ ˈɒn/vorwärts kommend, vorwärtskommend, weiterkommendgetting on /ɡˌɛtɪŋ ˈɒn/weiterkommend
 getting ones revenge	getting one's revenge /ɡˌɛtɪŋ wˈɒn ˈɛs ɹɪvˈɛndʒ/sich rächend
 getting oneself out	getting oneself out /ɡˌɛtɪŋ wɒnsˈɛlf ˈaʊt/sich herausrettend
 getting open	getting open /ɡˌɛtɪŋ ˈəʊpən/aufbekommend
@@ -3720,7 +3720,7 @@ gilds	gilds /ɡˈɪldz/vergoldet
 gilet	gilet /dʒˈɪlɪt/
 gilets	gilets /dʒˈɪlɪts/Freizeitwesten <pl>, Sportwesten <pl>
 gilgamesh	Gilgamesh /ɡˈɪlɡeɪməʃ/Gilgamesch <masc>Halbgott im Gilgamesh-Epos
-gill	gill /ɡˈɪl/weibliches Frettchen, weibliches Frettgill /ɡˈɪl/Gill <neut> [hist.]englisches Volumenmaßgill /ɡˈɪl/Hechelkamm <masc>, Hechelapparat <masc> [textil.]gill /ɡˈɪl/Kehllappen <masc> [zool.]gill /ɡˈɪl/Kieme <fem> [anat.]
+gill	gill /ɡˈɪl/weibliches Frettchen, weibliches Frettgill /ɡˈɪl/Gill <neut> [hist.]englisches Volumenmaßgill /ɡˈɪl/Hechelkamm <masc>, Hechelapparat <masc> [textil.]gill /ɡˈɪl/Kehllappen <masc> [zool.]gill /ɡˈɪl/Kieme <fem> [anat.]gill /ɡˈɪl/Kühlerklappe <fem> [aviat.]gill /ɡˈɪl/Kühlrippe <fem> [ringförmige]an Rohren, Kühlring <masc>, Rippenring <masc>, Ringrippe <fem>gill /ɡˈɪl/Lamelle am Pilz [bot.]gill /ɡˈɪl/Nadelstreckwerk <neut>, Nadelstabstrecke <fem> [textil.]gill /ɡˈɪl/Pilzlamelle <fem>gill /ɡˈɪl/ <v>Flachs oder Hanf hecheln, Flachs oder Hanf kämmen <v, trans> [textil.]
 gill bar	gill bar /ɡˈɪl bˈɑː/Hechelstab <masc>, Kammstab <masc>, Nadelstab <masc> [textil.]gill bar /ɡˈɪl bˈɑː/Kammstab <masc>, Nadelstab <masc> [textil.]
 gill bars	gill bars /ɡˈɪl bˈɑːz/Hechelstäbe <pl>, Kammstäbe <pl>, Nadelstäbe <pl>gill bars /ɡˈɪl bˈɑːz/Kammstäbe <pl>, Nadelstäbe <pl>
 gill box	gill box /ɡˈɪl bˈɒks/Nadelstreckwerk <neut>, Nadelstabstrecke <fem> [textil.]
@@ -3745,7 +3745,7 @@ gillie	gillie /ɡˈɪli/Jagdgehilfe <masc>
 gillies	gillies /ɡˈɪliz/Jagdgehilfen <pl>
 gilling	gilling /ɡˈɪlɪŋ/hechelnd, Flachs/Hanf kämmend
 gillnet	gillnet /ɡˈɪlnɪt/Stellnetz <neut>, Kiemennetz <neut>
-gills	gills /ɡˈɪlz/Hechelkämme <pl>, Hechelapparate <pl>gills /ɡˈɪlz/Kiemen <pl>gills /ɡˈɪlz/Kühlerklappen <pl>gills /ɡˈɪlz/Kühlrippen <pl>, Kühlringe <pl>, Rippenringe <pl>, Ringrippen <pl>gills /ɡˈɪlz/Lamellen <pl>
+gills	gills /ɡˈɪlz/Hechelkämme <pl>, Hechelapparate <pl>gills /ɡˈɪlz/Kiemen <pl>gills /ɡˈɪlz/Kühlerklappen <pl>gills /ɡˈɪlz/Kühlrippen <pl>, Kühlringe <pl>, Rippenringe <pl>, Ringrippen <pl>gills /ɡˈɪlz/Lamellen <pl>gills /ɡˈɪlz/Pilzlamellen <pl>
 gilt	gilt /ɡˈɪlt/Goldauflage <fem>, Vergoldung <fem>gilt /ɡˈɪlt/Goldfarbe <fem>gild /ɡˈɪld/ (gilded /ɡˈɪldɪd/ <>, gilt /ɡˈɪlt/ <>, gilded /ɡˈɪldɪd/ <>, gilt /ɡˈɪlt/ <>) <v>vergolden <v, trans>"gild the lily"  - des Guten zu viel tungilt /ɡˈɪlt/vergoldetgilt /ɡˈɪlt/vergoldete
 gilt bronze	gilt bronze /ɡˈɪlt bɹˈɒnz/feuervergoldete Bronze, vergoldete Bronze, Ormoulu
 gilt edge	gilt edge /ɡˈɪlt ˈɛdʒ/Goldschnitt <masc> [print]Buch"book with gilt edges"  - Buch mit Goldschnitt, Buch mit vergoldeten Schnitten
@@ -3916,7 +3916,7 @@ git	git /ɡˈɪt/Einguss <masc>git /ɡˈɪt/unfähige Persongroup inclus
 gite	gite /ɡˈaɪt/Ferienhaus <neut>
 gits	gits /ɡˈɪts/Flaschen <pl>, Pfeifen <pl>, Heinis <pl>, Knalltüten <pl>, Pfeifenheinis <pl>, Krücken <pl>, Luschen <pl>, Nulpen <pl>
 givatayim	Giv'atayim /dʒˈɪv ˈateɪɪm/Giw'atajim, Givatayim [geogr.]Stadt in IsraelGivatayim /dʒˈɪvɐtˌeɪɪm/Giw'atajim, Givatayim [geogr.]Stadt in Israel
-give	give /ɡˈɪv/ <v>eine (amtliche/gerichtliche) Entscheidung fällen, ein Urteil sprechen <v, trans> [jur.]give /ɡˈɪv/ <v>jdm. ein Darlehen / einen Kredit gewährengive /ɡˈɪv/ <v>abhalten <v, trans>Lehrstunde; Vorlesunggive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengive /ɡˈɪv/ <v>durchgeben <v, trans>
+give	give /ɡˈɪv/ <v>eine (amtliche/gerichtliche) Entscheidung fällen, ein Urteil sprechen <v, trans> [jur.]give /ɡˈɪv/ <v>jdm. ein Darlehen / einen Kredit gewährengive /ɡˈɪv/ <v>abhalten <v, trans>Lehrstunde; Vorlesunggive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengive /ɡˈɪv/ <v>durchgeben <v, trans>give /ɡˈɪv/ <v>eingeben, verabreichen <v, trans>give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>erteilen, geben <v, trans>Genehmigunggive! /ɡˈɪv/gib!give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>schenken, widmen, hingeben <v, trans>give /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>verursachen, bereiten <v, trans>give /ɡˈɪv/Elastizität <fem>Fähigkeit von Material, nachzugeben
 give a cheer	give a cheer /ɡˈɪv ɐ tʃˈiə/einen Jubelgeschrei erheben [geh.]
 give a groan	give a groan /ɡˈɪv ɐ ɡɹˈəʊn/aufstöhnen <v, intr>"give a groan of despair"  - verzweifelt aufstöhnen
 give a jerk	give a jerk /ɡˈɪv ɐ dʒˈɜːk/rucken, einen Satz machen, zusammenzucken <v, intr>
@@ -4012,7 +4012,7 @@ giveaway prices	giveaway prices /ɡˈɪvɐwˌeɪ pɹˈaɪsɪz/Dumpingpreise <pl
 giveaways	giveaways /ɡˈɪvɐwˌeɪz/Werbegeschenke <pl>, Werbeartikel <pl>, Streuartikel <pl>
 giveback	giveback /ɡˈɪvɪbˌak/Verzicht auf erworbene RechteArbeitsrecht
 givebacks	givebacks /ɡˈɪvɪbˌaks/Arbeitsrecht
-given	given /ɡˈɪvən/abgehaltengive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengiven /ɡˈɪvən/angegebengiven /ɡˈɪvən/gebracht, beschert, verschafftgiven /ɡˈɪvən/durchgegeben
+given	given /ɡˈɪvən/abgehaltengive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>angeben <v, trans>"give a reason"  - einen Grund angebengiven /ɡˈɪvən/angegebengiven /ɡˈɪvən/gebracht, beschert, verschafftgiven /ɡˈɪvən/durchgegebengiven /ɡˈɪvən/eingegeben, verabreichtgive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>erteilen, geben <v, trans>Genehmigunggiven /ɡˈɪvən/erteilt, gegebengiven /ɡˈɪvən/feststehende Tatsache <fem>give sth. /ɡˈɪv ˌɛstˌiːˈeɪtʃ/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>)etw. geben <v, trans> [jdm.]to sb.given /ɡˈɪvən/gegebengive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>schenken, widmen, hingeben <v, trans>given /ɡˈɪvən/geschenkt, gewidmet, hingegebengiven /ɡˈɪvən/gespendet, gestiftetgive /ɡˈɪv/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>) <v>verursachen, bereiten <v, trans>given /ɡˈɪvən/verursacht, bereitetgive sth. /ɡˈɪv ˌɛstˌiːˈeɪtʃ/ (gave /ɡˈeɪv/ <>, given /ɡˈɪvən/ <>)etw. vorgeben <v, trans> [jdm.]to sb.given /ɡˈɪvən/vorgegeben
 given a dressingdown	given a dressing-down /ɡˈɪvən ɐ dɹˈɛsɪŋ dˈaʊn/zurechtgewiesen, gerüffelt, zusammengestaucht, niedergemacht, abgekanzelt, heruntergemacht, heruntergeputzt, rundgemacht, zur Schnecke gemacht, Schlitten gefahren, eine Kopfwäsche verpasst, die Leviten gelesen, den Marsch geblasen
 given a groan	given a groan /ɡˈɪvən ɐ ɡɹˈəʊn/aufgestöhnt
 given a hand	given a hand /ɡˈɪvən ɐ hˈand/Beifall gespendet, applaudiert, geklatscht
@@ -4067,7 +4067,7 @@ given the heebiejeebies	given the heebie-jeebies /ɡˈɪvən ðə hˈiːbi dʒˈ
 given the title	given the title /ɡˈɪvən ðə tˈaɪtəl/übereignet, als Eigentum übertragen
 given the willies	given the willies /ɡˈɪvən ðə wˈɪliz/unheimlich gewesen, nicht ganz geheuer gewesen, gegruselt
 given to	given to /ɡˈɪvən tuː/beschenkt
-given up	given up /ɡˈɪvən ˈʌp/sich abgewöhntgiven up /ɡˈɪvən ˈʌp/aufgegebengiven up /ɡˈɪvən ˈʌp/aufgegeben, ganz verzichtet, sich getrennt, einer Sache entsagt"he/she has/had given up"  - er/sie hat/hatte aufgegebengiven up /ɡˈɪvən ˈʌp/ausgeliefert, übergebengiven up /ɡˈɪvən ˈʌp/resigniert
+given up	given up /ɡˈɪvən ˈʌp/sich abgewöhntgiven up /ɡˈɪvən ˈʌp/aufgegebengiven up /ɡˈɪvən ˈʌp/aufgegeben, ganz verzichtet, sich getrennt, einer Sache entsagt"he/she has/had given up"  - er/sie hat/hatte aufgegebengiven up /ɡˈɪvən ˈʌp/ausgeliefert, übergebengiven up /ɡˈɪvən ˈʌp/resigniertgiven up /ɡˈɪvən ˈʌp/schlappgemachtgiven up /ɡˈɪvən ˈʌp/sich gestellt, sich ergeben, kapituliert
 given up hope	given up hope /ɡˈɪvən ˌʌp hˈəʊp/verzagt, die Hoffnung aufgegeben
 given utterance	given utterance /ɡˈɪvən ˈʌtəɹəns/geäußert, ausgesprochen, in Worte gefasst, einer Sache Ausdruck verliehen
 given verbal expression	given verbal expression /ɡˈɪvən vˈɜːbəl ɛkspɹˈɛʃən/in Worte gefasst, mit Worten zum Ausdruck gebracht, ausgedrückt, ausgesprochen, geäußert, verbalisiert
@@ -4090,7 +4090,7 @@ gives up	gives up /ɡˈɪvz ˈʌp/liefert aus, übergibtgives up /ɡˈɪvz �
 gives up hope	gives up hope /ɡˈɪvz ˌʌp hˈəʊp/verzagt, gibt die Hoffnung auf
 givetian	Givetian /ɡɪvˈɛʃən/Givet <neut> [geol.]Stage
 giveway signs	give-way signs /ɡˈɪv wˈeɪ sˈaɪnz/Vorfahrtszeichen <pl>, Vorrangzeichen <pl> [Ös.] , Vortrittssignale <pl> [Schw.]  [auto]Verkehrszeichen
-giving	giving /ɡˈɪvɪŋ/Erteilung <fem>giving /ɡˈɪvɪŋ/Gewährung <fem>, Bewilligung <fem>, Zusprache <fem> [Schw.]  [adm.]  [jur.]von etw.giving /ɡˈɪvɪŋ/abhaltendgiving /ɡˈɪvɪŋ/angebendgiving /ɡˈɪvɪŋ/bringend, bescherend, verschaffend
+giving	giving /ɡˈɪvɪŋ/Erteilung <fem>giving /ɡˈɪvɪŋ/Gewährung <fem>, Bewilligung <fem>, Zusprache <fem> [Schw.]  [adm.]  [jur.]von etw.giving /ɡˈɪvɪŋ/abhaltendgiving /ɡˈɪvɪŋ/angebendgiving /ɡˈɪvɪŋ/bringend, bescherend, verschaffendgiving /ɡˈɪvɪŋ/durchgebendgiving /ɡˈɪvɪŋ/eingebend, verabreichendgiving /ɡˈɪvɪŋ/erteilend, gebendgiving /ɡˈɪvɪŋ/gebendgiving /ɡˈɪvɪŋ/schenkend, widmend, hingebendgiving /ɡˈɪvɪŋ/spendend, stiftendgiving /ɡˈɪvɪŋ/verursachend, bereitendgiving /ɡˈɪvɪŋ/vorgebend
 giving a dressingdown	giving a dressing-down /ɡˈɪvɪŋ ɐ dɹˈɛsɪŋ dˈaʊn/zurechtweisend, rüffelnd, zusammenstauchend, niedermachend, abkanzelnd, heruntermachend, herunterputzend, rundmachend, zur Schnecke machend, Schlitten fahrend, eine Kopfwäsche verpassend, die Leviten lesend, den Marsch blasend
 giving a grilling	giving a grilling /ɡˈɪvɪŋ ɐ ɡɹˈɪlɪŋ/ausführlich/hart befragend, mit Fragen löchernd, ausquetschend, ausquetschend wie eine Zitrone
 giving a groan	giving a groan /ɡˈɪvɪŋ ɐ ɡɹˈəʊn/aufstöhnend
@@ -4142,7 +4142,7 @@ giving the heebiejeebies	giving the heebie-jeebies /ɡˈɪvɪŋ ðə hˈiːbi d�
 giving the title	giving the title /ɡˈɪvɪŋ ðə tˈaɪtəl/übereignend, als Eigentum übertragend
 giving the willies	giving the willies /ɡˈɪvɪŋ ðə wˈɪliz/unheimlich seiend, nicht ganz geheuer seiend, gruselnd
 giving to	giving to /ɡˈɪvɪŋ tuː/beschenkend
-giving up	giving up /ɡˈɪvɪŋ ˈʌp/sich abgewöhnendgiving up /ɡˈɪvɪŋ ˈʌp/aufgebendgiving up /ɡˈɪvɪŋ ˈʌp/aufgebend, ganz verzichtend, sich trennend, einer Sache entsagendgiving up /ɡˈɪvɪŋ ˈʌp/resignierendgiving up /ɡˈɪvɪŋ ˈʌp/schlappmachend
+giving up	giving up /ɡˈɪvɪŋ ˈʌp/sich abgewöhnendgiving up /ɡˈɪvɪŋ ˈʌp/aufgebendgiving up /ɡˈɪvɪŋ ˈʌp/aufgebend, ganz verzichtend, sich trennend, einer Sache entsagendgiving up /ɡˈɪvɪŋ ˈʌp/resignierendgiving up /ɡˈɪvɪŋ ˈʌp/schlappmachendgiving up /ɡˈɪvɪŋ ˈʌp/sich stellend, sich ergebend, kapitulierend
 giving up hope	giving up hope /ɡˈɪvɪŋ ˌʌp hˈəʊp/verzagend, die Hoffnung aufgebend
 giving up smoking	giving up smoking /ɡˈɪvɪŋ ˌʌp smˈəʊkɪŋ/Rauchentwöhnung <fem>
 giving utterance	giving utterance /ɡˈɪvɪŋ ˈʌtəɹəns/äußernd, aussprechend, in Worte fassend, einer Sache Ausdruck verleihend
@@ -4160,7 +4160,7 @@ glabella lineswrinkles	glabella lines/wrinkles /ɡleɪbˈɛlə lˈaɪnz ɹˈɪŋ
 glabellar lineswrinkles	glabellar lines/wrinkles /ɡlˈeɪbələ lˈaɪnz ɹˈɪŋkəlz/Zornesfalten <pl>, Denkerfalten <pl> [humor.] , Glabellafalten <pl>, Glabellarfalten <pl> [med.]
 glabrification	glabrification /ɡlˌabɹɪfɪkˈeɪʃən/Glatzenbildung <fem> [med.]
 glabrous	glabrous /ɡlˈabɹəs/haarlos, unbehaart, kahl, glatt <adj> [biol.]
-glacial	glacial /ɡlˈeɪʃəl/Eiszeit <fem>, Kaltzeit <fem>, Glazial <neut> [geh.]  [meteo.]glacial /ɡlˈeɪʃəl/eisig <adj>glacial /ɡlˈeɪʃəl/eiszeitlich, glazial <adj> [geol.]glacial /ɡlˈeɪʃəl/schleppend, träge <adj>Bewegung, Fortschritt usw.glacial /ɡlˈeɪʃəl/ <adj>
+glacial	glacial /ɡlˈeɪʃəl/Eiszeit <fem>, Kaltzeit <fem>, Glazial <neut> [geh.]  [meteo.]glacial /ɡlˈeɪʃəl/eisig <adj>glacial /ɡlˈeɪʃəl/eiszeitlich, glazial <adj> [geol.]glacial /ɡlˈeɪʃəl/schleppend, träge <adj>Bewegung, Fortschritt usw.glacial /ɡlˈeɪʃəl/ <adj>glacial /ɡlˈeɪʃəl/ <adj>Gletscher-
 glacial abrasion	glacial abrasion /ɡlˈeɪʃəl ɐbɹˈeɪʒən/glaziale Abrasion
 glacial accumulation	glacial accumulation /ɡlˈeɪʃəl ɐkjˌuːmjʊlˈeɪʃən/eiszeitliche Ablagerung, glaziale Ablagerung
 glacial acetic acid	glacial acetic acid /ɡlˈeɪʃəl ɐsˈiːtɪk ˈasɪd/Eisessig <masc>, wasserfreie Essigsäure <fem> [chem.]
@@ -4350,7 +4350,7 @@ glandular fever	glandular fever /ɡlˈandjʊlə fˈiːvə/Pfeiffersches Drüsen
 glandular plague	glandular plague /ɡlˈandjʊlə plˈeɪɡ/Beulenpest <fem>, Drüsenpest <fem>, Bubonenpest <fem>Pestis bubonica
 glandularly	glandularly /ɡlˈandjʊləli/drüsig <adv>
 glans	glans /ɡlˈanz/Eichel <fem> [anat.]
-glare	glare /ɡlˈeə/Blendlicht <neut>, blendendes Lichtglare /ɡlˈeə/Blendung <fem>glare /ɡlˈeə/greller Schein <masc>, grelles Licht <neut>, blendender Glanz <masc>glare /ɡlˈeə/ <v>anblitzen <v, trans>glare /ɡlˈeə/ <v>zornig anstarren <v, trans>at
+glare	glare /ɡlˈeə/Blendlicht <neut>, blendendes Lichtglare /ɡlˈeə/Blendung <fem>glare /ɡlˈeə/greller Schein <masc>, grelles Licht <neut>, blendender Glanz <masc>glare /ɡlˈeə/ <v>anblitzen <v, trans>glare /ɡlˈeə/ <v>zornig anstarren <v, trans>atglare /ɡlˈeə/ <v>grell scheinen, grell leuchten <v, intr>glare /ɡlˈeə/wütender Blick <masc>, stechender Blick <masc>
 glare source	glare source /ɡlˈeə sˈɔːs/Blendlichtquelle <fem>, Blendquelle <fem> [photo.]Optik, Fotografie
 glared	glared /ɡlˈeəd/angeblitztglared /ɡlˈeəd/zornig angestarrtglared /ɡlˈeəd/grell geschienen, grell geleuchtet
 glarimeter	glarimeter /ɡlɑːɹˈɪmɪtə/Glanzmesser <masc>Papierherstellung
@@ -4550,7 +4550,7 @@ glaucous macaw	glaucous macaw /ɡlˈɔːkəs mˈakɔː/Türkis-Ara <masc>, meer
 glaucous tanager	glaucous tanager /ɡlˈɔːkəs tˈanɪdʒə/Blauflecktangare <fem>
 glaucouswinged gull	glaucous-winged gull /ɡlˈɔːkəs wˈɪŋd ɡˈʌl/Beringmöwe <fem> [ornith.]
 glaur	glaur /ɡlˈɔː/
-glaze	glaze /ɡlˈeɪz/Ausrüstung <fem>, Appretur <fem> [textil.]glaze /ɡlˈeɪz/Eisschicht <fem> [aviat.]  [meteo.]  [dünne, klare]auf Objektenglaze /ɡlˈeɪz/ <v>mit Gelee überziehenglaze /ɡlˈeɪz/Glasur <fem>glaze /ɡlˈeɪz/Glasur <fem>Keramik"stir a glaze"  - Glasur aufrühren
+glaze	glaze /ɡlˈeɪz/Ausrüstung <fem>, Appretur <fem> [textil.]glaze /ɡlˈeɪz/Eisschicht <fem> [aviat.]  [meteo.]  [dünne, klare]auf Objektenglaze /ɡlˈeɪz/ <v>mit Gelee überziehenglaze /ɡlˈeɪz/Glasur <fem>glaze /ɡlˈeɪz/Glasur <fem>Keramikglaze /ɡlˈeɪz/Lasur <fem>glaze /ɡlˈeɪz/ <v>Papier satinieren, glätten <v, trans>glaze /ɡlˈeɪz/Tortenguss <masc> [cook.]glaze /ɡlˈeɪz/glasiert, kandiert <adj>glaze /ɡlˈeɪz/ <v>kandieren <v, trans> [cook.]glaze /ɡlˈeɪz/ <v>lasieren <v, trans>
 glaze chemistry	glaze chemistry /ɡlˈeɪz kˈɛmɪstɹi/Glasurchemie <fem>
 glaze crusher	glaze crusher /ɡlˈeɪz kɹˈʌʃə/Glasurmühle <fem>
 glaze formula	glaze formula /ɡlˈeɪz fˈɔːmjʊlə/Glasurversatz <masc>
@@ -4560,7 +4560,7 @@ glaze over	glaze over /ɡlˈeɪz ˈəʊvə/glasig werden <v, intr>
 glaze recipe	glaze recipe /ɡlˈeɪz ɹˈɛsɪpˌiː/Glasurrezept <neut> [cook.]
 glaze sth	glaze sth. /ɡlˈeɪz ˌɛstˌiːˈeɪtʃ/etw. appretieren <v, trans> [chem.]glaze sth. /ɡlˈeɪz ˌɛstˌiːˈeɪtʃ/etw. glasieren <v, trans>Keramik"raw-glaze sth."  - etw. rohglasierenglaze sth. /ɡlˈeɪz ˌɛstˌiːˈeɪtʃ/etw. verglasen, etw. einglasen <v, trans> [constr.]
 glazebody fit	glaze-body fit /ɡlˈeɪz bˈɒdi fˈɪt/Zusammenpassen / Übereinstimmung von Glasur und ScherbenKeramik
-glazed	glazed /ɡlˈeɪzd/appretiertglazed /ɡlˈeɪzd/glasiertglazed /ɡlˈeɪzd/glasierteglazed /ɡlˈeɪzd/lasiertglazed /ɡlˈeɪzd/verglast, eingeglast
+glazed	glazed /ɡlˈeɪzd/appretiertglazed /ɡlˈeɪzd/glasiertglazed /ɡlˈeɪzd/glasierteglazed /ɡlˈeɪzd/lasiertglazed /ɡlˈeɪzd/verglast, eingeglastglazed /ɡlˈeɪzd/verglast <adj>
 glazed board	glazed board /ɡlˈeɪzd bˈɔːd/Pressspan <masc>, Glanzpappe <fem>
 glazed earthenware	glazed earthenware /ɡlˈeɪzd ˈɜːθənwˌeə/Fayence <fem>
 glazed frost	glazed frost /ɡlˈeɪzd fɹˈɒst/Eisschicht <fem> [aviat.]  [meteo.]  [dünne, klare]auf Objekten
@@ -4572,13 +4572,13 @@ glazedtrellis linen	glazed/trellis linen /ɡlˈeɪzd tɹˈɛliz lˈɪnɪn/Glanz
 glazes	glazes /ɡlˈeɪzɪz/Glasuren <pl>glazes /ɡlˈeɪzɪz/glasiert
 glazier	glazier /ɡlˈeɪziə/Glaser <masc>, Glaserin <fem>
 glaziers	glaziers /ɡlˈaziəz/Glaser <pl>, Glaserinnen <pl>
-glazing	glazing /ɡlˈeɪzɪŋ/Verglasung <fem> [constr.]von etw.glazing /ɡlˈeɪzɪŋ/Verglasung <fem> [constr.]Objektglazing /ɡlˈeɪzɪŋ/appretierendglazing /ɡlˈeɪzɪŋ/glasierendglazing /ɡlˈeɪzɪŋ/lasierend
+glazing	glazing /ɡlˈeɪzɪŋ/Verglasung <fem> [constr.]von etw.glazing /ɡlˈeɪzɪŋ/Verglasung <fem> [constr.]Objektglazing /ɡlˈeɪzɪŋ/appretierendglazing /ɡlˈeɪzɪŋ/glasierendglazing /ɡlˈeɪzɪŋ/lasierendglazing /ɡlˈeɪzɪŋ/verglasend, einglasend
 glazing agent	glazing agent /ɡlˈeɪzɪŋ ˈeɪdʒənt/Glasurmittel <neut> [cook.]
 glazing calender	glazing calender /ɡlˈeɪzɪŋ kˈaləndə/Satinierkalander <masc>
 glazing sheet	glazing sheet /ɡlˈeɪzɪŋ ʃˈiːt/Hochglanzfolie <fem>
 glazing work	glazing work /ɡlˈeɪzɪŋ wˈɜːk/Glaserarbeit <fem>
 glb	greatest lower bound /ɡɹˈeɪtɪst lˈəʊə bˈaʊnd/ (glb /dʒˌiːˌɛlbˈiː/)Infimum <neut>, größte untere Schranke <fem> [math.]Mengenlehre
-gleam	gleam /ɡlˈiːm/Schimmer <masc>gleam /ɡlˈiːm/ <v>aufleuchten, blinken <v, intr>gleam /ɡlˈiːm/ <v>durchschimmern, glänzen <v, intr>gleam /ɡlˈiːm/ <v>erglänzen <v, intr>gleam /ɡlˈiːm/ <v>gleißen <v, intr>
+gleam	gleam /ɡlˈiːm/Schimmer <masc>gleam /ɡlˈiːm/ <v>aufleuchten, blinken <v, intr>gleam /ɡlˈiːm/ <v>durchschimmern, glänzen <v, intr>gleam /ɡlˈiːm/ <v>erglänzen <v, intr>gleam /ɡlˈiːm/ <v>gleißen <v, intr>gleam /ɡlˈiːm/ <v>strahlen, leuchten, schimmern <v, intr>
 gleam of hope	gleam of hope /ɡlˈiːm ɒv hˈəʊp/Hoffnungsschimmer <masc>
 gleam of light	gleam of light /ɡlˈiːm ɒv lˈaɪt/Lichtschimmer <masc>
 gleamed	gleamed /ɡlˈiːmd/aufgeleuchtet, geblinktgleamed /ɡlˈiːmd/durchgeschimmert, geglänztgleamed /ɡlˈiːmd/schimmerte durch, glänztegleamed /ɡlˈiːmd/gestrahlt, geleuchtet, geschimmertgleamed /ɡlˈiːmd/strahlte, leuchtete, schimmerte
@@ -4840,7 +4840,7 @@ gloriosa lilies	gloriosa lilies /ɡlˌɔːɹɪˈəʊsə lˈɪliz/Gloriosa-Zeitl
 glorious	glorious /ɡlˈɔːɹiəs/glorreich, prächtig <adj>glorious /ɡlˈɔːɹiəs/herrlich <adj>glorious /ɡlˈɔːɹiəs/ruhmreich, ruhmvoll <adj>
 gloriously	gloriously /ɡlˈɔːɹiəsli/glorreich <adv>gloriously /ɡlˈɔːɹiəsli/herrlich <adv>
 gloriousness	gloriousness /ɡlˈɔːɹiəsnəs/Großartigkeit <fem>, Prächtigkeit <fem>
-glory	glory /ɡlˈɔːɹi/Großartigkeit <fem>, Prächtigkeit <fem>glory /ɡlˈɔːɹi/Heiligenschein <masc>, Glorienschein <masc>, Gloriole <fem> [geh.] , Aureole <fem> [geh.] , Nimbus <masc> [geh.]  [art]glory /ɡlˈɔːɹi/himmlische Herrlichkeit <fem> [relig.]"images of Christ in glory"  - Bilder von Christus in himmlischer Herrlichkeitglory /ɡlˈɔːɹi/Pracht <fem>, Glanz <masc>, Herrlichkeit <fem>, Glorie ([+ gen]) <fem> [geh.]"the crowning glory of her career"  - der krönende Abschluss ihrer Laufbahnglory /ɡlˈɔːɹi/Ruhm <masc>, Ehre <fem> [soc.]"bring honour and glory to your nation"  - seinem Volk Ruhm und Ehre bringen
+glory	glory /ɡlˈɔːɹi/Großartigkeit <fem>, Prächtigkeit <fem>glory /ɡlˈɔːɹi/Heiligenschein <masc>, Glorienschein <masc>, Gloriole <fem> [geh.] , Aureole <fem> [geh.] , Nimbus <masc> [geh.]  [art]glory /ɡlˈɔːɹi/himmlische Herrlichkeit <fem> [relig.]"images of Christ in glory"  - Bilder von Christus in himmlischer Herrlichkeitglory /ɡlˈɔːɹi/Pracht <fem>, Glanz <masc>, Herrlichkeit <fem>, Glorie ([+ gen]) <fem> [geh.]"the crowning glory of her career"  - der krönende Abschluss ihrer Laufbahnglory /ɡlˈɔːɹi/Ruhm <masc>, Ehre <fem> [soc.]glory /ɡlˈɔːɹi/ <v>frohlocken, triumphieren <v, intr>überglory /ɡlˈɔːɹi/ <v>stolz sein <v>
 glory lilies	glory lilies /ɡlˈɔːɹi lˈɪliz/Gloriosa-Zeitlosen <pl> [bot.]Gloriosa
 glory of heaven	glory of heaven /ɡlˈɔːɹi ɒv hˈɛvən/himmlische Herrlichkeit <fem> [relig.]
 glory vine	glory vine /ɡlˈɔːɹi vˈaɪn/Schönranke <fem> [bot.]Eccremocarpus scaber
@@ -5130,7 +5130,7 @@ gnp	gross national product /ɡɹˈəʊs nˈaʃənəl pɹˈɒdʌkt/ (GNP /dʒˌi�
 gnu	gnu /ɡənˈuː/Gnu <neut> [zool.]GNU's Not Unix /dʒˌiːˌɛnjˈuː ˈɛs nˌɒt jˈuːnɪks/ (GNU /ɡənˈuː/)GNU ist nicht Unix.
 gnus	gnus /ɡənˈuːz/Gnus <pl>
 gnus not unix	GNU's Not Unix /dʒˌiːˌɛnjˈuː ˈɛs nˌɒt jˈuːnɪks/ (GNU /ɡənˈuː/)GNU ist nicht Unix.
-go	go /ɡˈəʊ/ <v>ablaufen, laufen, vor sich gehen, vonstattengehen <v, intr> [geh.]wiederkehrendes Ereignis"If all goes according to plan, …"  - Wenn alles wie geplant abläuft, …, Wenn alles nach Plan läuft, …go /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>arbeiten, führen, funktionieren <v>go /ɡˈəʊ/ <v>fahren <v, intr>mit etw.go /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>gehen <v, intr>"he/she goes"  - er/sie gehtgo /ɡˈəʊ/ <v>hingehören, gehören <v, intr> [an einen Platz]in a place"Where do these plates belong/go?"  - Wohin gehören diese Teller?
+go	go /ɡˈəʊ/ <v>ablaufen, laufen, vor sich gehen, vonstattengehen <v, intr> [geh.]wiederkehrendes Ereignis"If all goes according to plan, …"  - Wenn alles wie geplant abläuft, …, Wenn alles nach Plan läuft, …go /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>arbeiten, führen, funktionieren <v>go /ɡˈəʊ/ <v>fahren <v, intr>mit etw.go /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>gehen <v, intr>"he/she goes"  - er/sie gehtgo /ɡˈəʊ/ <v>hingehören, gehören <v, intr> [an einen Platz]in a placego /ɡˈəʊ/ <v>verlaufen, ablaufen <v, intr>Ereignisgo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>weggehen, gehen <v, intr>
 go about sth	go about sth. /ɡˌəʊ ɐbˌaʊt ˌɛstˌiːˈeɪtʃ/an etw. herangehen, bei etw. zu Werke gehen <v, intr> [geh.]
 go abroad	go abroad /ɡˌəʊ ɐbɹˈɔːd/ins Ausland fahren [vorübergehend]
 go after sb	go after sb. /ɡˌəʊ ˈaftəɹ ˌɛsbˈiː/jdm. nachgehen <v, intr>
@@ -5143,7 +5143,7 @@ go antiquing	go antiquing /ɡˌəʊ antˈiːkɪŋ/
 go anywhere	go anywhere /ɡˌəʊ ˈɛnɪwˌeə/irgendwohin gehen
 go ashore	go ashore /ɡˌəʊ ɐʃˈɔː/an Land gehen <v, intr> [naut.]an einem Ort
 go astray	go astray /ɡˌəʊ ɐstɹˈeɪ/auf Abwege geratengo astray /ɡˌəʊ ɐstɹˈeɪ/abhanden kommen <v, intr>go astray /ɡˌəʊ ɐstɹˈeɪ/sich verirren <v, refl>go astray /ɡˌəʊ ɐstɹˈeɪ/verloren gehen, vom Weg abkommen, irregehen <v, intr>
-go away	go away /ɡˌəʊ ɐwˈeɪ/seiner Wege gehen <v, intr> [poet.]go away /ɡˌəʊ ɐwˈeɪ/fortgehen <v, intr>go away /ɡˌəʊ ɐwˈeɪ/sich geben, wieder vergehen <v, refl>"That'll go away in time."  - Das gibt sich mit der Zeit.go away /ɡˌəʊ ɐwˈeɪ/vergehen, weichen <v, intr> [poet.]Gefühl, Schmerz usw."The pain will go away on its own."  - Der Schmerz wird von selbst vergehen.go away /ɡˌəʊ ɐwˈeɪ/verreisen <v, intr>
+go away	go away /ɡˌəʊ ɐwˈeɪ/seiner Wege gehen <v, intr> [poet.]go away /ɡˌəʊ ɐwˈeɪ/fortgehen <v, intr>go away /ɡˌəʊ ɐwˈeɪ/sich geben, wieder vergehen <v, refl>"That'll go away in time."  - Das gibt sich mit der Zeit.go away /ɡˌəʊ ɐwˈeɪ/vergehen, weichen <v, intr> [poet.]Gefühl, Schmerz usw."The pain will go away on its own."  - Der Schmerz wird von selbst vergehen.go away /ɡˌəʊ ɐwˈeɪ/verreisen <v, intr>go away /ɡˌəʊ ɐwˈeɪ/wegfahren <v, intr>go away /ɡˌəʊ ɐwˈeɪ/weggehen, fortgehen, sich entfernen [geh.] , abziehen [ugs.] , weichen <v, intr> [poet.]
 go awry	go awry /ɡˌəʊ ɐɹˈaɪ/aus den Fugen geratengo awry /ɡˌəʊ ɐɹˈaɪ/schiefgehen
 go back	go back /ɡˌəʊ bˈak/sich zurückbegeben <v, refl>go back /ɡˌəʊ bˈak/zurückgehen <v, intr>"go back a level in the menue …"  - um im Menü eine Ebene zurückzugehen, …go back /ɡˌəʊ bˈak/zurückliegen <v, intr> [länger/lange]zeitlichgo back /ɡˌəʊ bˈak/bis in eine bestimmten Zeit zurückreichen <v, intr>
 go backpacking	go backpacking /ɡˌəʊ bˈakpakɪŋ/per Anhalter fahren, per Autostopp fahren, autostoppen [Ös.] , trampen <v, intr>go backpacking /ɡˌəʊ bˈakpakɪŋ/einen Rucksackausflug machen, auf Rucksacktour gehen
@@ -5187,7 +5187,7 @@ go crazy	go crazy /ɡˌəʊ kɹˈeɪzi/verrückt werden, durchdrehen
 go cuckoo	go cuckoo /ɡˌəʊ kˈʊkuː/verrückt werden, durchdrehen
 go dancing	go dancing /ɡˌəʊ dˈansɪŋ/Tanzen gehen
 go dotty	go dotty /ɡˌəʊ dˈɒti/vertrotteln <v, intr>
-go down	go down /ɡˌəʊ dˈaʊn/abbauen <v, intr>in seiner allgemeinen Leistungsfähigkeit nachlassengo down /ɡˌəʊ dˈaʊn/abklingen <v, intr>Fiebergo down /ɡˌəʊ dˈaʊn/abwärtsgehen, bergab gehen, schlechter werden <v, intr>go down /ɡˌəʊ dˈaʊn/hinunterfahrenvom Anfangspunkt aus gesehhen, herunterfahren <v, intr>go down /ɡˌəʊ dˈaʊn/hinuntergehen <v, intr>
+go down	go down /ɡˌəʊ dˈaʊn/abbauen <v, intr>in seiner allgemeinen Leistungsfähigkeit nachlassengo down /ɡˌəʊ dˈaʊn/abklingen <v, intr>Fiebergo down /ɡˌəʊ dˈaʊn/abwärtsgehen, bergab gehen, schlechter werden <v, intr>go down /ɡˌəʊ dˈaʊn/hinunterfahrenvom Anfangspunkt aus gesehhen, herunterfahren <v, intr>go down /ɡˌəʊ dˈaʊn/hinuntergehen <v, intr>go down /ɡˌəʊ dˈaʊn/
 go down sth	go down sth. /ɡˌəʊ dˌaʊn ˌɛstˌiːˈeɪtʃ/etw. hinunterfahren <v, trans>Ort
 go down well	go down well /ɡˌəʊ dˌaʊn wˈɛl/gut ankommen <v, intr> [bei jdm.]with sb.
 go downhill	go downhill /ɡˌəʊ dˈaʊnhɪl/abbauen <v, intr>in seiner allgemeinen Leistungsfähigkeit nachlassengo downhill /ɡˌəʊ dˈaʊnhɪl/abwärtsgehen, bergab gehen, schlechter werden <v, intr>go downhill /ɡˌəʊ dˈaʊnhɪl/hinuntergehen <v, intr>go downhill /ɡˌəʊ dˈaʊnhɪl/verkommen <v, intr>Mensch
@@ -5247,7 +5247,7 @@ go on talking	go on talking /ɡˌəʊ ˌɒn tˈɔːkɪŋ/in einem fort sprechen
 go on working	go on working /ɡˌəʊ ˌɒn wˈɜːkɪŋ/weiterarbeiten <v, intr>
 go one better	go one better /ɡˌəʊ wˈɒn bˈɛtə/sich noch verbessern <v, refl>
 go online	go online /ɡˌəʊ ˈɒnlaɪn/ins Internet gehen, online gehensich mit dem Internet verbinden
-go out	go out /ɡˌəʊ ˈaʊt/ins Aus gehenGo out! /ɡˌəʊ ˈaʊt/Voraus!go out /ɡˌəʊ ˈaʊt/ausgehenLicht, Feuer, Kerze; Zigarette, verlöschen <v, intr> [poet.]go out /ɡˌəʊ ˈaʊt/ausgehen <v, intr> [soc.]  [mit jdm.]with sb."Do you want to go out with me?"  - Willst du mit mir ausgehen?go out /ɡˌəʊ ˈaʊt/hinausgehen, herausgehen <v, intr>
+go out	go out /ɡˌəʊ ˈaʊt/ins Aus gehenGo out! /ɡˌəʊ ˈaʊt/Voraus!go out /ɡˌəʊ ˈaʊt/ausgehenLicht, Feuer, Kerze; Zigarette, verlöschen <v, intr> [poet.]go out /ɡˌəʊ ˈaʊt/ausgehen <v, intr> [soc.]  [mit jdm.]with sb."Do you want to go out with me?"  - Willst du mit mir ausgehen?go out /ɡˌəʊ ˈaʊt/hinausgehen, herausgehen <v, intr>go out /ɡˌəʊ ˈaʊt/hinauskommen <v, intr>go out /ɡˌəʊ ˈaʊt/weggehen, ausgehen <v, intr>
 go out together	go out together /ɡˌəʊ ˈaʊt təɡˈɛðə/miteinander ausgehen <v, intr> [soc.]
 go outside	go outside /ɡˌəʊ aʊtsˈaɪd/die Nase hinausstecken <v> [übtr.]go outside /ɡˌəʊ aʊtsˈaɪd/nach draußen gehen
 go over	go over /ɡˌəʊ ˈəʊvə/hinübergehen, übergehen <v, intr>go over /ɡˌəʊ ˈəʊvə/überarbeiten, novellieren <v, trans>again
@@ -5355,7 +5355,7 @@ goads	goads /ɡˈəʊdz/Stachelstöcke <pl>goads /ɡˈəʊdz/treibt an
 goahead	go-ahead /ɡˌəʊ ɐhˈɛd/grünes Licht [übtr.]für etw."give the go-ahead for sth."  - grünes Licht für etw. gebengo-ahead /ɡˌəʊ ɐhˈɛd/unternehmungslustig, einfallsreich, tatendurstig, rührig <adj>
 goahead for production	go-ahead for production /ɡˌəʊ ɐhˈɛd fɔː pɹədˈʌkʃən/Produktionsfreigabe <fem>
 goahead spirit	go-ahead spirit /ɡˌəʊ ɐhˈɛd spˈɪɹɪt/Unternehmungsgeist <masc>
-goal	goal /ɡˈəʊl/Tor <neut> [sport]"score a goal"  - ein Tor schießengoal /ɡˈəʊl/Torerfolg <masc> [sport]goal /ɡˈəʊl/Treffer <masc> [sport]goal /ɡˈəʊl/persönliches Ziel <neut>"reach one's goal"  - zum Ziel gelangengoal /ɡˈəʊl/Ziel <neut>, Zielstellung <fem>, Zielsetzung <fem>, Zielvorgabe <fem>, Vorgabe <fem>
+goal	goal /ɡˈəʊl/Tor <neut> [sport]"score a goal"  - ein Tor schießengoal /ɡˈəʊl/Torerfolg <masc> [sport]goal /ɡˈəʊl/Treffer <masc> [sport]goal /ɡˈəʊl/persönliches Ziel <neut>"reach one's goal"  - zum Ziel gelangengoal /ɡˈəʊl/Ziel <neut>, Zielstellung <fem>, Zielsetzung <fem>, Zielvorgabe <fem>, Vorgabe <fem>goal /ɡˈəʊl/Zielpunkt <masc>
 goal achievement	goal achievement /ɡˈəʊl ɐtʃˈiːvmənt/Zielerfüllung <fem>, Zielumsetzung <fem>
 goal against	goal against /ɡˈəʊl ɐɡˈɛnst/Gegentor <neut> [sport]goal against /ɡˈəʊl ɐɡˈɛnst/Gegentreffer <masc>
 goal area	goal area /ɡˈəʊl ˈeəɹiə/Torraum <masc> [sport]Fußball
@@ -5567,7 +5567,7 @@ goggles	goggles /ɡˈɒɡəlz/goggles /ɡˈɒɡəlz/glotzt
 goggling	goggling /ɡˈɒɡlɪŋ/glotzend, staunendgoggling /ɡˈɒɡlɪŋ/stierend, starrend
 gogo	go-go /ɡˌəʊ ɡˈəʊ/
 gogo dancer	go-go dancer /ɡˌəʊ ɡˌəʊ dˈansə/Go-go-Tänzerin <fem>
-going	going /ɡˈəʊɪŋ/Gehen <neut>going /ɡˈəʊɪŋ/ablaufend, laufend, vor sich gehend, vonstattengehend"So far things are going like clockwork."  - Bisher läuft die Sache wie geschmiert.going /ɡˈəʊɪŋ/arbeitend, führend, funktionierendgoing /ɡˈəʊɪŋ/derzeit üblich, gängig <adj> [fin.]"the going rate"  - der übliche Tarif, das derzeitige Niveau, das Marktniveaugoing /ɡˈəʊɪŋ/fahrend
+going	going /ɡˈəʊɪŋ/Gehen <neut>going /ɡˈəʊɪŋ/ablaufend, laufend, vor sich gehend, vonstattengehend"So far things are going like clockwork."  - Bisher läuft die Sache wie geschmiert.going /ɡˈəʊɪŋ/arbeitend, führend, funktionierendgoing /ɡˈəʊɪŋ/derzeit üblich, gängig <adj> [fin.]"the going rate"  - der übliche Tarif, das derzeitige Niveau, das Marktniveaugoing /ɡˈəʊɪŋ/fahrendgoing /ɡˈəʊɪŋ/funktionierend, eingeschaltet <adj>going /ɡˈəʊɪŋ/gehendgoing /ɡˈəʊɪŋ/hingehörend, gehörendgoing /ɡˈəʊɪŋ/verlaufend, ablaufendgoing /ɡˈəʊɪŋ/weggehend, gehend
 going about	going about /ɡˌəʊɪŋ ɐbˈaʊt/herangehend, zu Werke gehend
 going after	going after /ɡˌəʊɪŋ ˈaftə/nachgehend
 going ahead	going ahead /ɡˌəʊɪŋ ɐhˈɛd/vorgehend, vorausgehend
@@ -5576,7 +5576,7 @@ going along	going along /ɡˌəʊɪŋ ɐlˈɒŋ/mitgehend
 going and checking	going and checking /ɡˌəʊɪŋ and tʃˈɛkɪŋ/nachsehend, nachschauend
 going ashore	going ashore /ɡˌəʊɪŋ ɐʃˈɔː/an Land gehend
 going astray	going astray /ɡˌəʊɪŋ ɐstɹˈeɪ/abhanden kommendgoing astray /ɡˌəʊɪŋ ɐstɹˈeɪ/sich verirrendgoing astray /ɡˌəʊɪŋ ɐstɹˈeɪ/verloren gehend, vom Weg abkommend, irregehend
-going away	going away /ɡˌəʊɪŋ ɐwˈeɪ/fortgehendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/sich gebend, wieder vergehendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/vergehend, weichendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/verreisendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/wegfahrend
+going away	going away /ɡˌəʊɪŋ ɐwˈeɪ/fortgehendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/sich gebend, wieder vergehendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/vergehend, weichendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/verreisendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/wegfahrendgoing away /ɡˌəʊɪŋ ɐwˈeɪ/weggehend, fortgehend, sich entfernend, abziehend, weichend
 going away parties	going away parties /ɡˌəʊɪŋ ɐwˈeɪ pˈɑːtiz/Abschlussfeiern <pl>, Abschlusspartys <pl>
 going away party	going away party /ɡˌəʊɪŋ ɐwˈeɪ pˈɑːti/Abschlussfeier <fem>, Abschlussparty <fem>
 going back	going back /ɡˌəʊɪŋ bˈak/sich zurückbegebendgoing back /ɡˌəʊɪŋ bˈak/zurückgehendgoing back /ɡˌəʊɪŋ bˈak/zurückgreifendgoing back /ɡˌəʊɪŋ bˈak/zurückreichend
@@ -5595,7 +5595,7 @@ going by plane	going by plane /ɡˌəʊɪŋ baɪ plˈeɪn/fliegend, mit dem Flu
 going by tram	going by tram /ɡˌəʊɪŋ baɪ tɹˈam/mit der Straßenbahn fahrend
 going clipclop	going clip-clop /ɡˌəʊɪŋ klˈɪp klˈɒp/trappelnd
 going crackers	going crackers /ɡˌəʊɪŋ kɹˈakəz/überschnappend, durchdrehend, verrückt werdend
-going down	going down /ɡˌəʊɪŋ dˈaʊn/abbauendgoing down /ɡˌəʊɪŋ dˈaʊn/abklingendgoing down /ɡˌəʊɪŋ dˈaʊn/abwärtsgehendgoing down /ɡˌəʊɪŋ dˈaʊn/ankommend, Anklang findend, beliebt seiendgoing down /ɡˌəʊɪŋ dˈaʊn/hinunterfahrend
+going down	going down /ɡˌəʊɪŋ dˈaʊn/abbauendgoing down /ɡˌəʊɪŋ dˈaʊn/abklingendgoing down /ɡˌəʊɪŋ dˈaʊn/abwärtsgehendgoing down /ɡˌəʊɪŋ dˈaʊn/ankommend, Anklang findend, beliebt seiendgoing down /ɡˌəʊɪŋ dˈaʊn/hinunterfahrendgoing down /ɡˌəʊɪŋ dˈaʊn/hinunterfahrend, herunterfahrendgoing down /ɡˌəʊɪŋ dˈaʊn/hinuntergehendgoing down /ɡˌəʊɪŋ dˈaʊn/untergehend
 going downhill	going downhill /ɡˌəʊɪŋ dˈaʊnhɪl/abbauendgoing downhill /ɡˌəʊɪŋ dˈaʊnhɪl/abwärtsgehendgoing downhill /ɡˌəʊɪŋ dˈaʊnhɪl/hinuntergehendgoing downhill /ɡˌəʊɪŋ dˈaʊnhɪl/verkommend
 going dry	going dry /ɡˌəʊɪŋ dɹˈaɪ/versiegend
 going easy on	going easy on /ɡˌəʊɪŋ ˈiːzi ˈɒn/schonend behandelnd, schonend
@@ -5642,7 +5642,7 @@ going splintersing	going splintersing /ɡˌəʊɪŋ splˈɪntɜːsɪŋ/zersplit
 going stale	going stale /ɡˌəʊɪŋ stˈeɪl/verderbend
 going straightforward	going straightforward /ɡˌəʊɪŋ stɹeɪtfˈɔːwəd/geradeaus gehend
 going there	going there /ɡˌəʊɪŋ ðˈeə/hingehend, hinfahrend
-going through	going through /ɡˌəʊɪŋ θɹˈuː/durcharbeitendgoing through /ɡˌəʊɪŋ θɹˈuː/durchexerzierendgoing through /ɡˌəʊɪŋ θɹˈuː/durchfahrendgoing through /ɡˌəʊɪŋ θɹˈuː/durchgehend, durchspielendgoing through /ɡˌəʊɪŋ θɹˈuː/durchmachend, über sich ergehen lassend"I can understand what you're going through."  - Ich kann gut verstehen, was du gerade durchmachst.
+going through	going through /ɡˌəʊɪŋ θɹˈuː/durcharbeitendgoing through /ɡˌəʊɪŋ θɹˈuː/durchexerzierendgoing through /ɡˌəʊɪŋ θɹˈuː/durchfahrendgoing through /ɡˌəʊɪŋ θɹˈuː/durchgehend, durchspielendgoing through /ɡˌəʊɪŋ θɹˈuː/durchmachend, über sich ergehen lassendgoing through /ɡˌəʊɪŋ θɹˈuː/durchsehend, durchgehendgoing through /ɡˌəʊɪŋ θɹˈuː/durchziehend, zu Ende führen/bringend
 going to	going to /ɡˈəʊɪŋ tuː/in gehendgoing to /ɡˈəʊɪŋ tuː/verreisend
 going to college	going to college /ɡˌəʊɪŋ tə kˈɒlɪdʒ/studierend
 going to glory	going to glory /ɡˌəʊɪŋ tə ɡlˈɔːɹi/verscheidend, dahinscheidend, hinscheidend, entschlafend, seine letzte Ruhe findend, das Zeitliche segnend, den Weg allen Fleisches gehend, vor seinen Schöpfer tretend, über den Jordan gehend, sein Leben aushauchend
@@ -5993,7 +5993,7 @@ gondolier	gondolier /ɡˈɒndəliə/Gondoliere <fem>
 gondoliers	gondoliers /ɡˈɒndəʊlˌiəz/Gondolierie <fem>
 gondwana	Gondwana /ɡəndwˈɑːnə/Gondwanaland <neut>, Gondwana [geol.]
 gondwanaland	Gondwanaland /ɡəndwˈanəlɐnd/Gondwanaland <neut>, Gondwana [geol.]
-gone	gone /ɡˈɒn/abgelaufen, gelaufen, vor sich gegangen, vonstattengegangengo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>arbeiten, führen, funktionieren <v>gone /ɡˈɒn/gearbeitet, geführt, funktioniertgone /ɡˈɒn/gefahrengo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>gehen <v, intr>"he/she goes"  - er/sie geht
+gone	gone /ɡˈɒn/abgelaufen, gelaufen, vor sich gegangen, vonstattengegangengo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>arbeiten, führen, funktionieren <v>gone /ɡˈɒn/gearbeitet, geführt, funktioniertgone /ɡˈɒn/gefahrengo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>gehen <v, intr>gone /ɡˈɒn/gegangengone /ɡˈɒn/hingehört, gehörtgone /ɡˈɒn/nicht mehr da, verschwunden, weg, weg vom Fenster, fort, futsch [ugs.] , futschikato [ugs.]  [humor.] , perdu <adv> [ugs.]  [veraltend]gone /ɡˈɒn/verlaufen, abgelaufengo /ɡˈəʊ/ (went /wˈɛnt/ <>, gone /ɡˈɒn/ <>) <v>weggehen, gehen <v, intr>gone /ɡˈɒn/weggegangen, gegangen
 gone about	gone about /ɡɒn ɐbˈaʊt/hergegangen, zu Werke gegangen
 gone after	gone after /ɡɒn ˈaftə/nachgegangen
 gone ahead	gone ahead /ɡɒn ɐhˈɛd/vorgegangen, vorausgegangen
@@ -6002,7 +6002,7 @@ gone along	gone along /ɡɒn ɐlˈɒŋ/mitgegangen
 gone and checked	gone and checked /ɡɒn and tʃˈɛkt/nachgesehen, nachgeschaut
 gone ashore	gone ashore /ɡɒn ɐʃˈɔː/an Land gegangen
 gone astray	gone astray /ɡɒn ɐstɹˈeɪ/abhanden gekommengone astray /ɡɒn ɐstɹˈeɪ/sich verirrtgone astray /ɡɒn ɐstɹˈeɪ/verloren gegangen, vom Weg abgekommen, irregegangen
-gone away	gone away /ɡɒn ɐwˈeɪ/fortgegangengone away /ɡɒn ɐwˈeɪ/sich gegeben, wieder vergangenGone away. /ɡɒn ɐwˈeɪ/Empfänger unbekannt verzogen.Postvermerkgone away /ɡɒn ɐwˈeɪ/vergangen, gewichengone away /ɡɒn ɐwˈeɪ/verreist
+gone away	gone away /ɡɒn ɐwˈeɪ/fortgegangengone away /ɡɒn ɐwˈeɪ/sich gegeben, wieder vergangenGone away. /ɡɒn ɐwˈeɪ/Empfänger unbekannt verzogen.Postvermerkgone away /ɡɒn ɐwˈeɪ/vergangen, gewichengone away /ɡɒn ɐwˈeɪ/verreistgone away /ɡɒn ɐwˈeɪ/weggefahrengone away /ɡɒn ɐwˈeɪ/weggegangen, fortgegangen, sich entfernt, abgezogen, gewichen
 gone back	gone back /ɡɒn bˈak/sich zurückbegebengone back /ɡɒn bˈak/zurückgegangengone back /ɡɒn bˈak/zurückgegriffengone back /ɡɒn bˈak/zurückgereicht
 gone bad	gone bad /ɡɒn bˈad/schlecht gewordengone bad /ɡɒn bˈad/verkommen
 gone bananas	gone bananas /ɡɒn bɐnˈɑːnəz/ausgerastet, ausgeflippt, durchgedreht
@@ -6019,7 +6019,7 @@ gone by plane	gone by plane /ɡɒn baɪ plˈeɪn/geflogen, mit dem Flugzeug gef
 gone by tram	gone by tram /ɡɒn baɪ tɹˈam/mit der Straßenbahn gefahren
 gone clipclop	gone clip-clop /ɡɒn klˈɪp klˈɒp/getrappelt
 gone crackers	gone crackers /ɡɒn kɹˈakəz/überschnappt, durchgedreht, verrückt geworden
-gone down	gone down /ɡɒn dˈaʊn/abgebautgone down /ɡɒn dˈaʊn/abgeklungengone down /ɡɒn dˈaʊn/abwärtsgegangengone down /ɡɒn dˈaʊn/angekommen, Anklang gefunden, beliebt gewesengone down /ɡɒn dˈaʊn/hinuntergefahren
+gone down	gone down /ɡɒn dˈaʊn/abgebautgone down /ɡɒn dˈaʊn/abgeklungengone down /ɡɒn dˈaʊn/abwärtsgegangengone down /ɡɒn dˈaʊn/angekommen, Anklang gefunden, beliebt gewesengone down /ɡɒn dˈaʊn/hinuntergefahrengone down /ɡɒn dˈaʊn/hinuntergefahren, heruntergefahrengone down /ɡɒn dˈaʊn/hinuntergegangengone down /ɡɒn dˈaʊn/untergegangen
 gone downhill	gone downhill /ɡɒn dˈaʊnhɪl/abgebautgone downhill /ɡɒn dˈaʊnhɪl/abwärtsgegangengone downhill /ɡɒn dˈaʊnhɪl/hinuntergegangengone downhill /ɡɒn dˈaʊnhɪl/verkommen
 gone dry	gone dry /ɡɒn dɹˈaɪ/versiegt
 gone easy on	gone easy on /ɡɒn ˈiːzi ˈɒn/schonend behandelt, geschont
@@ -6063,7 +6063,7 @@ gone splintersed	gone splintersed /ɡɒn splˈɪntɜːst/zersplittert
 gone stale	gone stale /ɡɒn stˈeɪl/verdorben
 gone straightforward	gone straightforward /ɡɒn stɹeɪtfˈɔːwəd/geradeaus gegangen
 gone there	gone there /ɡɒn ðˈeə/hingegangen, hingefahren
-gone through	gone through /ɡɒn θɹˈuː/durchgearbeitetgone through /ɡɒn θɹˈuː/durchexerziertgone through /ɡɒn θɹˈuː/durchgefahrengone through /ɡɒn θɹˈuː/durchgegangen, durchgespieltgone through /ɡɒn θɹˈuː/durchgemacht, über sich ergehen lassen
+gone through	gone through /ɡɒn θɹˈuː/durchgearbeitetgone through /ɡɒn θɹˈuː/durchexerziertgone through /ɡɒn θɹˈuː/durchgefahrengone through /ɡɒn θɹˈuː/durchgegangen, durchgespieltgone through /ɡɒn θɹˈuː/durchgemacht, über sich ergehen lassengone through /ɡɒn θɹˈuː/durchgesehen, durchgegangengone through /ɡɒn θɹˈuː/durchgezogen, zu Ende geführt/gebracht
 gone to	gone to /ɡˈɒn tuː/in gegangengone to /ɡˈɒn tuː/verreist
 gone to college	gone to college /ɡɒn tə kˈɒlɪdʒ/studiert
 gone to glory	gone to glory /ɡɒn tə ɡlˈɔːɹi/verschieden, dahingeschieden, hingeschieden, entschlafen, seine letzte Ruhe gefunden, das Zeitliche gesegnet, den Weg allen Fleisches gegangen, vor seinen Schöpfer getreten, über den Jordan gegangen, sein Leben ausgehaucht
@@ -6117,7 +6117,7 @@ goober	goober /ɡˈuːbə/Arachis hypogaea
 goober pea	goober pea /ɡˈuːbə pˈiː/Arachis hypogaea
 goober peas	goober peas /ɡˈuːbə pˈiːz/Erdnüsse <pl>, Aschantinüsse <pl>, Aschantis <pl>, Kamerunnüsse <pl>
 goobers	goobers /ɡˈuːbəz/Erdnüsse <pl>, Aschantinüsse <pl>, Aschantis <pl>, Kamerunnüsse <pl>
-good	good /ɡˈʊd/Gut <neut> [econ.]"non-rivalrous good"  - nicht-rivales Gutgood /ɡˈʊd/Gute <neut>, Gutes"be up to no good"  - nichts Gutes im Schilde führengood /ɡˈʊd/gutNote 2; Note 5good /ɡˈʊd/Wohlergehen <neut>, Heil <neut>good /ɡˈʊd/artig, gut <adj>
+good	good /ɡˈʊd/Gut <neut> [econ.]"non-rivalrous good"  - nicht-rivales Gutgood /ɡˈʊd/Gute <neut>, Gutes"be up to no good"  - nichts Gutes im Schilde führengood /ɡˈʊd/gutNote 2; Note 5good /ɡˈʊd/Wohlergehen <neut>, Heil <neut>good /ɡˈʊd/artig, gut <adj>good /ɡˈʊd/gut <adj>good /ɡˈʊd/lieb, brav <adj>good /ɡˈʊd/triftig <adj>
 good afternoon	Good afternoon! /ɡˈʊd ˌaftənˈuːn/Guten Tag! <int>Begrüßung am Nachmittag
 good alignment	good alignment /ɡˈʊd ɐlˈaɪnmənt/gute Linienführung
 good and proper	good and proper /ɡˈʊd and pɹˈɒpə/nach Strich und Fadenthorough
@@ -6185,7 +6185,7 @@ good vision	good vision /ɡˈʊd vˈɪʒən/gutes Sehvermögen
 good will	good will /ɡˈʊd wˈɪl/Wohlwollen <neut>
 good wishes	good wishes /ɡˈʊd wˈɪʃɪz/Glückwunsch <masc>, Glückwünsche <pl>fürgood wishes /ɡˈʊd wˈɪʃɪz/Segenswünsche <pl>
 goodby	goodby /ɡˈʊdbi/Abschiedsgruß <masc>, Abschied <masc>"say goodbye to"  - jdm. auf Wiedersehen sagengoodby /ɡˈʊdbi/Abschieds…goodby /ɡˈʊdbi/lebewohl, adieu, ade <int> [BW]sonst"say goodbye to sb."  - jdm. Lebewohl/Adieu/Ade sagenGoodby! /ɡˈʊdbi/Auf Wiedersehen!, Auf Wiederschauen!
-goodbye	goodbye /ɡʊdbˈaɪ/Abschiedsgruß <masc>, Abschied <masc>"say goodbye to"  - jdm. auf Wiedersehen sagengoodbye /ɡʊdbˈaɪ/Abschieds…good-bye /ɡˈʊd bˈaɪ/Aufwiedersehen <neut>good-bye /ɡˈʊd bˈaɪ/lebewohl, adieu, ade <int> [BW]sonstgoodbye /ɡʊdbˈaɪ/lebewohl, adieu, ade <int> [BW]sonst"say goodbye to sb."  - jdm. Lebewohl/Adieu/Ade sagen
+goodbye	goodbye /ɡʊdbˈaɪ/Abschiedsgruß <masc>, Abschied <masc>"say goodbye to"  - jdm. auf Wiedersehen sagengoodbye /ɡʊdbˈaɪ/Abschieds…good-bye /ɡˈʊd bˈaɪ/Aufwiedersehen <neut>good-bye /ɡˈʊd bˈaɪ/lebewohl, adieu, ade <int> [BW]sonstgoodbye /ɡʊdbˈaɪ/lebewohl, adieu, ade <int> [BW]sonstGoodbye! /ɡʊdbˈaɪ/Auf Wiederhören!am TelefonGoodbye! /ɡʊdbˈaɪ/Auf Wiedersehen!, Auf Wiederschauen!
 goodbye for now	Goodbye for now! /ɡʊdbˈaɪ fɔː nˈaʊ/Auf Wiederhören!am Telefon
 goodbye forever	Goodbye forever! /ɡʊdbˈaɪ fəɹˈɛvə/Auf Nimmerwiedersehen [ugs.]
 goodbye to berlin	'Goodbye To Berlin' /ɡʊdbˈaɪ tə bɜːlˈɪn/'Leb wohl, Berlin' [lit.]von Isherwood / Werktitel
@@ -6443,7 +6443,7 @@ gossipmonger	gossipmonger /ɡˈɒsɪpmˌɒŋə/Klatschmaul <neut>, Klatschtante
 gossipmongers	gossipmongers /ɡˈɒsɪpmˌɒŋəz/Klatschmäuler <pl>, Klatschtanten <pl>, Klatschweiber <pl>, Klatschbasen <pl>, Tratschtanten <pl>, Tratschen <pl>
 gossips	gossips /ɡˈɒsɪps/Klatschereien <pl>, Tratschereien <pl>gossips /ɡˈɒsɪps/Klatschmäuler <pl>, Klatschtanten <pl>, Klatschweiber <pl>, Klatschbasen <pl>, Tratschtanten <pl>, Tratschen <pl>gossips /ɡˈɒsɪps/schwatzt, plaudertgossips /ɡˈɒsɪps/tratscht, klatscht, lästert, hechelt
 gossipy	gossipy /ɡˈɒsɪpi/geschwätzig, klatschhaft, klatschsüchtig <adj>
-got	got /ɡˈɒt/angeschafft, zugelegtget sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>)etw. bekommen, erhalten [geh.] , empfangen [poet.] , kriegen <v, trans> [ugs.]got /ɡˈɒt/besorgt, sich geholt, herbeigeschafft, herangeschafft, gebrachtget /ɡˈɛt/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>) <v>holen, schaffen, bringen <v, trans>got /ɡˈɒt/geholt, geschafft, gebracht
+got	got /ɡˈɒt/angeschafft, zugelegtget sth. /ɡɛt ˌɛstˌiːˈeɪtʃ/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>)etw. bekommen, erhalten [geh.] , empfangen [poet.] , kriegen <v, trans> [ugs.]got /ɡˈɒt/besorgt, sich geholt, herbeigeschafft, herangeschafft, gebrachtget /ɡˈɛt/ (got /ɡˈɒt/ <>, got /ɡˈɒt/ <>,  [Am.] gotten /ɡˈɒtən/ <>) <v>holen, schaffen, bringen <v, trans>got /ɡˈɒt/geholt, geschafft, gebrachtgot /ɡˈɒt/holte, schaffte, brachtegot /ɡˈɒt/kapiert, gerafft, geschnallt, behirntgot /ɡˈɒt/kapierte, raffte, schnalltegot /ɡˈɒt/mitbekommengot /ɡˈɒt/mitgekriegt, bemerktgot /ɡˈɒt/verschafft, organisiertgot /ɡˈɒt/gewordengot … /ɡˈɒt/erkrankt an
 got a cold	got a cold /ɡɒt ɐ kˈəʊld/sich erkältet, sich verkühlt"I/he/she got a cold"  - ich erkältete mich, er/sie erkältete sich
 got about	got about /ɡɒt ɐbˈaʊt/herumgekommengot about /ɡɒt ɐbˈaʊt/sich herumgesprochen, die Runde gemacht"got about/round/around"  - sprach sich herum, machte die Runde
 got abusive	got abusive /ɡɒt ɐbjˈuːsɪv/ausfällig geworden
@@ -6454,7 +6454,7 @@ got around	got around /ɡɒt ɐɹˈaʊnd/sich darangemacht, dazu gekommen, es g
 got astray	got astray /ɡɒt ɐstɹˈeɪ/sich verirrt
 got at	got at /ɡˈɒt at/herangekommen, drangekommen
 got away	got away /ɡɒt ɐwˈeɪ/geflüchtetgot away /ɡɒt ɐwˈeɪ/losgekommen, sich losgeeist, einer Sache ausgekommengot away /ɡɒt ɐwˈeɪ/weggekommen
-got back	got back /ɡɒt bˈak/wiederbekommen, zurückbekommen, zurückerhalten, wiedergekriegt, zurückgekriegtgot back /ɡɒt bˈak/bekam wieder, bekam zurück, erhielt zurück, kriegte wieder, kriegte zurückgot back /ɡɒt bˈak/wiedererlangtgot back /ɡɒt bˈak/zurückgewonnengot back /ɡɒt bˈak/zurückgekommen
+got back	got back /ɡɒt bˈak/wiederbekommen, zurückbekommen, zurückerhalten, wiedergekriegt, zurückgekriegtgot back /ɡɒt bˈak/bekam wieder, bekam zurück, erhielt zurück, kriegte wieder, kriegte zurückgot back /ɡɒt bˈak/wiedererlangtgot back /ɡɒt bˈak/zurückgewonnengot back /ɡɒt bˈak/zurückgekommengot back /ɡɒt bˈak/zurückgetan, zurückgebracht
 got bogged down	got bogged down /ɡɒt bˈɒɡd dˈaʊn/eingesunken, versunken"The lorry got bogged down in the mud."  - Der LKW versank im Schlamm.
 got broken	got broken /ɡɒt bɹˈəʊkən/kaputt gegangen, kaputtgegangen
 got burnt	got burnt /ɡɒt bˈɜːnt/angebrannt
@@ -6495,7 +6495,7 @@ got moldy	got moldy /ɡɒt mˈəʊldi/verschimmelt, geschimmelt
 got mouldy	got mouldy /ɡɒt mˈəʊldi/verschimmelt, geschimmelt"it got mouldy"  - es verschimmelte, es schimmelte
 got muddled	got muddled /ɡɒt mˈʌdəld/verhaspeltgot muddled /ɡɒt mˈʌdəld/verhaspelte
 got off	got off /ɡɒt ˈɒf/ausgestiegengot off /ɡɒt ˈɒf/losbekommen, ablösen gekonnt, lösen gekonnt, entfernen gekonntgot off /ɡɒt ˈɒf/losgegangen, losgefahren
-got on	got on /ɡɒt ˈɒn/ausgekommen, zurechtgekommen, zurande gekommen, klargekommen, sich verstanden, sich vertragengot on /ɡɒt ˈɒn/eingestiegengot on /ɡɒt ˈɒn/ergangen, gegangen, gelaufen"I got on/did/fared well/better/badly."  - Es ist mir gut/besser/schlecht ergangen.got on /ɡɒt ˈɒn/vorwärts gekommengot on /ɡɒt ˈɒn/vorwärts gekommen, vorwärtsgekommen, weitergekommen
+got on	got on /ɡɒt ˈɒn/ausgekommen, zurechtgekommen, zurande gekommen, klargekommen, sich verstanden, sich vertragengot on /ɡɒt ˈɒn/eingestiegengot on /ɡɒt ˈɒn/ergangen, gegangen, gelaufen"I got on/did/fared well/better/badly."  - Es ist mir gut/besser/schlecht ergangen.got on /ɡɒt ˈɒn/vorwärts gekommengot on /ɡɒt ˈɒn/vorwärts gekommen, vorwärtsgekommen, weitergekommengot on /ɡɒt ˈɒn/weitergekommen
 got ones revenge	got one's revenge /ɡɒt wˈɒn ˈɛs ɹɪvˈɛndʒ/sich gerächt
 got oneself out	got oneself out /ɡɒt wɒnsˈɛlf ˈaʊt/sich herausgerettet"got oneself out"  - rettete sich heraus
 got open	got open /ɡɒt ˈəʊpən/aufbekommen
@@ -6790,16 +6790,16 @@ grab test strength	grab test strength /ɡɹˈab tˈɛst stɹˈɛŋθ/Greifprobe
 grab trolley	grab trolley /ɡɹˈab tɹˈɒli/Greiferlaufkatze <fem>
 grab winch	grab winch /ɡɹˈab wˈɪntʃ/Greiferwinde <fem>"single-drum grab winch"  - Eintrommelwinde
 grab winches	grab winches /ɡɹˈab wˈɪntʃɪz/Greiferwinden <pl>
-grabbed	grabbed /ɡɹˈabd/gegrabscht, gegrapschtgrabbed /ɡɹˈabd/grabschte, grapschtegrabbed /ɡɹˈabd/gegriffen, gepackt, gefasstgrabbed /ɡɹˈabd/griff, packte, fasstegrabbed /ɡɹˈabd/gekapert
+grabbed	grabbed /ɡɹˈabd/gegrabscht, gegrapschtgrabbed /ɡɹˈabd/grabschte, grapschtegrabbed /ɡɹˈabd/gegriffen, gepackt, gefasstgrabbed /ɡɹˈabd/griff, packte, fasstegrabbed /ɡɹˈabd/gekapertgrabbed /ɡɹˈabd/kapertegrabbed /ɡɹˈabd/gepackt, gefesselt, für sich eingenommengrabbed /ɡɹˈabd/sich geschnappt
 grabber hand	grabber hand /ɡɹˈabə hˈand/Greifhand <fem> [comp.]Bildschirmmarke
-grabbing	grabbing /ɡɹˈabɪŋ/Aufnehmen <neut>grabbing /ɡɹˈabɪŋ/grabschend, grapschendgrabbing /ɡɹˈabɪŋ/greifend, packend, fassendgrabbing /ɡɹˈabɪŋ/kaperndgrabbing /ɡɹˈabɪŋ/packend, fesselnd, für sich einnehmend
+grabbing	grabbing /ɡɹˈabɪŋ/Aufnehmen <neut>grabbing /ɡɹˈabɪŋ/grabschend, grapschendgrabbing /ɡɹˈabɪŋ/greifend, packend, fassendgrabbing /ɡɹˈabɪŋ/kaperndgrabbing /ɡɹˈabɪŋ/packend, fesselnd, für sich einnehmendgrabbing /ɡɹˈabɪŋ/sich schnappend
 grabble dredger	grabble dredger /ɡɹˈabəl dɹˈɛdʒə/Greifbagger <masc>, Greiferbagger <masc>
 grabbling	grabbling /ɡɹˈablɪŋ/Welsfischen mit bloßen Händen
 grabby	grabby /ɡɹˈabi/Person, begehrlich, begierig <adj>
 graben	graben /ɡɹˈeɪbən/Graben <masc> [geol.]graben /ɡɹˈeɪbən/Grabenbruch <masc>, Riftzone <fem>, Rift <neut> [geol.]
 grabens	grabens /ɡɹˈeɪbənz/Grabenbrüche <pl>, Riftzonen <pl>, Rifts <pl>
 grabs	grabs /ɡɹˈabz/Klauen <pl>, Greifer <pl>grabs /ɡɹˈabz/grabscht, grapschtgrabs /ɡɹˈabz/greift, packt, fasstgrabs /ɡɹˈabz/kapert
-grace	grace /ɡɹˈeɪs/Anmut <fem>, Grazie <fem>, Liebreiz <masc> [geh.]grace /ɡɹˈeɪs/Anstand <masc>, Takt <masc>"do sth. with (a) good grace"  - gute Miene zu etw. machenGrace /ɡɹˈeɪs/Charis <fem>griechische Mythologiegrace /ɡɹˈeɪs/Gnade <fem>, Gunst <fem>"by the grace of God"  - durch die Gnade Gottesgrace /ɡɹˈeɪs/Nachfrist <fem>, letzter Aufschub <masc>, Gnadenfrist <fem>"days of grace"  - Respekttage
+grace	grace /ɡɹˈeɪs/Anmut <fem>, Grazie <fem>, Liebreiz <masc> [geh.]grace /ɡɹˈeɪs/Anstand <masc>, Takt <masc>"do sth. with (a) good grace"  - gute Miene zu etw. machenGrace /ɡɹˈeɪs/Charis <fem>griechische Mythologiegrace /ɡɹˈeɪs/Gnade <fem>, Gunst <fem>"by the grace of God"  - durch die Gnade Gottesgrace /ɡɹˈeɪs/Nachfrist <fem>, letzter Aufschub <masc>, Gnadenfrist <fem>grace /ɡɹˈeɪs/Tischgebet <neut>grace /ɡɹˈeɪs/Verzierung <fem>, Ornament <neut>
 grace day	grace day /ɡɹˈeɪs dˈeɪ/Fristtag <masc>
 grace note	grace note /ɡɹˈeɪs nˈəʊt/Vorschlagsnote <fem> [mus.]
 grace notes	grace notes /ɡɹˈeɪs nˈəʊts/Vorschlagsnoten <pl>
@@ -6835,7 +6835,7 @@ gradation	gradation /ɡɹeɪdˈeɪʃən/Abstufung <fem>, Nuancierung <fem> [geh
 gradational effect	gradational effect /ɡɹeɪdˈeɪʃənəl ɪfˈɛkt/abtragende Wirkung
 gradational zone	gradational zone /ɡɹeɪdˈeɪʃənəl zˈəʊn/Übergangszone <fem>
 gradational zones	gradational zones /ɡɹeɪdˈeɪʃənəl zˈəʊnz/Übergangszonen <pl>
-grade	grade /ɡɹˈeɪd/Anspruchsklasse <fem>eines Produktsgrade /ɡɹˈeɪd/Festigkeitsklasse <fem>grade /ɡɹˈeɪd/Grad <masc>, Stufe <fem>, Qualität <fem>, Rang <masc>, Klasse <fem>grade /ɡɹˈeɪd/Gütestufe <fem> [techn.]grade /ɡɹˈeɪd/school year group"He's in ninth grade."  - Er ist in der neunten Klasse., Er ist in der vierten Klasse Mittelschule / Gymnasium.
+grade	grade /ɡɹˈeɪd/Anspruchsklasse <fem>eines Produktsgrade /ɡɹˈeɪd/Festigkeitsklasse <fem>grade /ɡɹˈeɪd/Grad <masc>, Stufe <fem>, Qualität <fem>, Rang <masc>, Klasse <fem>grade /ɡɹˈeɪd/Gütestufe <fem> [techn.]grade /ɡɹˈeɪd/school year groupgrade /ɡɹˈeɪd/Rangstufe <fem>grade /ɡɹˈeɪd/grade /ɡɹˈeɪd/Sorte <fem>, Güteklasse <fem>grade /ɡɹˈeɪd/ <v>etw. ebnen, einebnen, planieren, nivellieren <v, trans> [constr.]grade /ɡɹˈeɪd/ <v>einstufen, einteilen, abstufen, klassifizieren <v, trans>grade /ɡɹˈeɪd/ <v>gradieren <v, trans>grade /ɡɹˈeɪd/kumulierter Anteil <masc> [statist.]grade /ɡɹˈeɪd/ <v>sortieren <v, trans>grade /ɡɹˈeɪd/ <v>Zensuren gebengrade /ɡɹˈeɪd/Einfallen <neut>grade /ɡɹˈeɪd/ <v>klassieren <v, trans> [techn.]
 grade crossing	grade crossing /ɡɹˈeɪd kɹˈɒsɪŋ/Bahn"grade crossing without gates"  - unbeschrankter Bahnübergang
 grade crossing system	grade crossing system /ɡɹˈeɪd kɹˈɒsɪŋ sˈɪstəm/Bahn
 grade crossings	grade crossings /ɡɹˈeɪd kɹˈɒsɪŋz/Bahnübergänge <pl>, Eisenbahnkreuzungen <pl>, Niveauübergänge <pl>
@@ -6861,7 +6861,7 @@ gradebuilder	grade-builder /ɡɹˈeɪd bˈɪldə/Trassenschäler <masc> [auto]
 gradecrossing attendant	grade-crossing attendant /ɡɹˈeɪd kɹˈɒsɪŋ ɐtˈɛndənt/Bahn"grade-crossing attendants"  - Schrankenwärter
 gradecrossing protection system	grade-crossing protection system /ɡɹˈeɪd kɹˈɒsɪŋ pɹətˈɛkʃən sˈɪstəm/Bahn"grade-crossing protection systems"  - Schutzanlagen am Bahnübergang
 gradecrossing signal	grade-crossing signal /ɡɹˈeɪd kɹˈɒsɪŋ sˈɪɡnəl/Bahn
-graded	graded /ɡɹˈeɪdɪd/geebnet, eingeebnet, planiert, nivelliertgraded /ɡɹˈeɪdɪd/eingestuft, eingeteilt, abgestuft, klassifiziertgraded /ɡɹˈeɪdɪd/gradiertgraded /ɡɹˈeɪdɪd/sortiertgraded /ɡɹˈeɪdɪd/zensiert, bewertet, benotet
+graded	graded /ɡɹˈeɪdɪd/geebnet, eingeebnet, planiert, nivelliertgraded /ɡɹˈeɪdɪd/eingestuft, eingeteilt, abgestuft, klassifiziertgraded /ɡɹˈeɪdɪd/gradiertgraded /ɡɹˈeɪdɪd/sortiertgraded /ɡɹˈeɪdɪd/zensiert, bewertet, benotetgraded /ɡɹˈeɪdɪd/zensierte, bewertete, benotetegraded /ɡɹˈeɪdɪd/gradiert <adj>
 graded coal	graded coal /ɡɹˈeɪdɪd kˈəʊl/klassierte Kohle <fem>
 graded reach	graded reach /ɡɹˈeɪdɪd ɹˈiːtʃ/Gleichgewichtsstrecke <fem>, Beharrungsstrecke <fem>graded reach /ɡɹˈeɪdɪd ɹˈiːtʃ/Gleichgewichtsstrecke <fem>, Beharrungsstrecke <fem>Fließgewässerabschnitt, wo ein Gleichgewicht zwischen Ablagerung und Erosion herrscht
 grader	grader /ɡɹˈeɪdə/Planiergerät <neut> [constr.]grader /ɡɹˈeɪdə/"He is a generous/easy grader"  - Er benotet sehr milde.grader /ɡɹˈeɪdə/Straßenhobel <masc>, Bodenhobel <masc>, Erdhobel <masc>Baumaschinegrader /ɡɹˈeɪdə/Scheider <masc>
@@ -6884,7 +6884,7 @@ gradient posts	gradient posts /ɡɹˈeɪdiənt pˈəʊsts/Neigungsanzeigermaste
 gradient resistence	gradient resistence /ɡɹˈeɪdiənt ɹɪsˈɪstəns/Hangabtriebskraft <fem> [phys.]
 gradients	gradients /ɡɹˈeɪdiənts/Farbverläufe <pl>gradients /ɡɹˈeɪdiənts/Gradienten <pl>
 gradients of slope	gradients of slope /ɡɹˈeɪdiənts ɒv slˈəʊp/Böschungsgrade <pl>, Böschungswinkel <pl>, Böschungsneigungen <pl>, Steigungswinkel / Neigungswinkel der Böschung
-grading	grading /ɡɹˈeɪdɪŋ/Abstufung <fem>, stufenartige Einteilung <fem>, stufenartige Teilung <fem>, Staffelung <fem>, Graduierung [geh.]von etw.grading /ɡɹˈeɪdɪŋ/grading /ɡɹˈeɪdɪŋ/Einstufung <fem>, Bewertung <fem>"tyre/tire quality grading"  - Einstufung der Reifengütegrading /ɡɹˈeɪdɪŋ/Korngrößenverteilung <fem>, Korngrößenabstufung <fem>, Kornaufbau <masc>, Körnung <fem>Keramikgrading /ɡɹˈeɪdɪŋ/ebnend, einebnend, planierend, nivellierend
+grading	grading /ɡɹˈeɪdɪŋ/Abstufung <fem>, stufenartige Einteilung <fem>, stufenartige Teilung <fem>, Staffelung <fem>, Graduierung [geh.]von etw.grading /ɡɹˈeɪdɪŋ/grading /ɡɹˈeɪdɪŋ/Einstufung <fem>, Bewertung <fem>"tyre/tire quality grading"  - Einstufung der Reifengütegrading /ɡɹˈeɪdɪŋ/Korngrößenverteilung <fem>, Korngrößenabstufung <fem>, Kornaufbau <masc>, Körnung <fem>Keramikgrading /ɡɹˈeɪdɪŋ/ebnend, einebnend, planierend, nivellierendgrading /ɡɹˈeɪdɪŋ/einstufend, einteilend, abstufend, klassifizierendgrading /ɡɹˈeɪdɪŋ/gradierendgrading /ɡɹˈeɪdɪŋ/sortierendgrading /ɡɹˈeɪdɪŋ/zensierend, bewertend, benotendgrading /ɡɹˈeɪdɪŋ/Klassierung <fem> [techn.]
 grading analysis	grading analysis /ɡɹˈeɪdɪŋ ɐnˈaləsˌɪs/Siebanalyse <fem>
 grading curve	grading curve /ɡɹˈeɪdɪŋ kˈɜːv/Sieblinie <fem>Bauwesen: Kornverteilungskurvegrading curve /ɡɹˈeɪdɪŋ kˈɜːv/
 grading scale	grading scale /ɡɹˈeɪdɪŋ skˈeɪl/
@@ -6907,7 +6907,7 @@ gradually changed	gradually changed /ɡɹˈadʒuːəli tʃˈeɪndʒd/sich gewan
 gradually changing	gradually changing /ɡɹˈadʒuːəli tʃˈeɪndʒɪŋ/sich wandelnd, im Wandel begriffen seiend
 gradualness	gradualness /ɡɹˈadʒuːəlnəs/Langsamkeit <fem>
 graduand	graduand /ɡɹˈadjuːˌand/
-graduate	graduate /ɡɹˈadjuːət/einer Bildungseinrichtung / eines Lehrgangsgraduate /ɡɹˈadjuːət/"a graduate of Yale (University)"  - ein Absolvent der Yale-Universitätgraduate /ɡɹˈadjuːət/graduate /ɡɹˈadjuːət/ <v>abstufen, staffeln <v, trans>graduate /ɡɹˈadjuːət/diplomiert, graduiert, mit Hochschulabschluss <adj> [stud.]nachgestellt"a computer science graduate"  - ein graduierter Informatiker
+graduate	graduate /ɡɹˈadjuːət/einer Bildungseinrichtung / eines Lehrgangsgraduate /ɡɹˈadjuːət/"a graduate of Yale (University)"  - ein Absolvent der Yale-Universitätgraduate /ɡɹˈadjuːət/graduate /ɡɹˈadjuːət/ <v>abstufen, staffeln <v, trans>graduate /ɡɹˈadjuːət/diplomiert, graduiert, mit Hochschulabschluss <adj> [stud.]nachgestelltgraduate /ɡɹˈadjuːət/diplomiert <adj> [stud.]mit Hochschulabschlussgraduate“ /ɡɹˈadjuːət/postgradual, Graduierten…, Aufbau…, weiterführend, nach dem ersten Studienabschluss <adj> [stud.]nachgestelltgraduate /ɡɹˈadjuːət/ <v>
 graduate advisement	graduate advisement /ɡɹˈadjuːət ɐdvˈaɪzmənt/Akademikerberatung <fem>
 graduate cap	graduate cap /ɡɹˈadjuːət kˈap/Doktorhut <masc>, Barett <neut> [stud.]
 graduate caps	graduate caps /ɡɹˈadjuːət kˈaps/Doktorhüte <pl>, Barette <pl>
@@ -6951,7 +6951,7 @@ graduates	graduates /ɡɹˈadjuːəts/Hochschulabsolventen <pl>, Hochschulabsol
 graduating	graduating /ɡɹˈadjuːˌeɪtɪŋ/abstufend, staffelndgraduating /ɡɹˈadjuːˌeɪtɪŋ/graduierend, kalibrierendgraduating /ɡɹˈadjuːˌeɪtɪŋ/allmählich/langsam übergehend, sich langsam verwandelnd
 graduating class	graduating class /ɡɹˈadjuːˌeɪtɪŋ klˈas/
 graduating year group	graduating year group /ɡɹˈadjuːˌeɪtɪŋ jˈiə ɡɹˈuːp/
-graduation	graduation /ɡɹˌadjuːˈeɪʃən/Abschluss des Studiums, Studienabschluss <masc> [stud.]graduation /ɡɹˌadjuːˈeɪʃən/graduation /ɡɹˌadjuːˈeɪʃən/Abstufung <fem>, stufenartige Einteilung <fem>, stufenartige Teilung <fem>, Staffelung <fem>, Graduierung [geh.]von etw.graduation /ɡɹˌadjuːˈeɪʃən/Graduierung <fem>graduation /ɡɹˌadjuːˈeɪʃən/Skaleneinteilung <fem>, Maßeinteilung <fem>, Einteilung / Teilung <fem>in Zusammensetzungen"graduation in degrees"  - Gradeinteilung
+graduation	graduation /ɡɹˌadjuːˈeɪʃən/Abschluss des Studiums, Studienabschluss <masc> [stud.]graduation /ɡɹˌadjuːˈeɪʃən/graduation /ɡɹˌadjuːˈeɪʃən/Abstufung <fem>, stufenartige Einteilung <fem>, stufenartige Teilung <fem>, Staffelung <fem>, Graduierung [geh.]von etw.graduation /ɡɹˌadjuːˈeɪʃən/Graduierung <fem>graduation /ɡɹˌadjuːˈeɪʃən/Skaleneinteilung <fem>, Maßeinteilung <fem>, Einteilung / Teilung <fem>in Zusammensetzungengraduation /ɡɹˌadjuːˈeɪʃən/Ausbildungsabschluss <masc>graduation /ɡɹˌadjuːˈeɪʃən/Staffelung <fem>
 graduation ball	graduation ball /ɡɹˌadjuːˈeɪʃən bˈɔːl/Abschlussball <masc>einer Schule
 graduation ceremonies	graduation ceremonies /ɡɹˌadjuːˈeɪʃən sˈɛɹɪməniz/Schulentlassungsfeiern <pl>, Abiturientenentlassungsfeiern <pl>, Abiturientenentlassungen <pl>, Abientlassungen <pl>, Maturantenentlassungsfeiern <pl>, Maturantenentlassungen <pl>
 graduation ceremony	graduation ceremony /ɡɹˌadjuːˈeɪʃən sˈɛɹɪməni/Schulentlassungsfeier <fem>, Abiturientenentlassungsfeier <fem> [Dt.] , Abiturientenentlassung <fem> [Dt.] , Abientlassung <fem> [Dt.]  [ugs.] , Maturantenentlassungsfeier <fem> [Ös.] , Maturantenentlassung <fem> [Ös.]  [school]mit Überreichung des Reifezeugnisses
@@ -6969,7 +6969,7 @@ graffiti	graffiti /ɡɹɐfˈiːti/Wandkritzelei <fem>, Wandschmiererei <fem>
 graffiti artist	graffiti artist /ɡɹɐfˈiːti ˈɑːtɪst/Graffitikünstler <masc>, Graffitikünstlerin <fem>
 graffiti artists	graffiti artists /ɡɹɐfˈiːti ˈɑːtɪsts/Graffitikünstler <pl>, Graffitikünstlerinnen <pl>
 graffiti tag	graffiti tag /ɡɹɐfˈiːti tˈaɡ/Graffiti-Schriftzug <masc>, Sprayer-Signatur <fem>
-graft	graft /ɡɹˈaft/Pfropfreis <neut>, Pfröpfling <masc> [agr.]graft /ɡɹˈaft/Pfropfstelle <fem>, Pfropfung <fem> [agr.]graft /ɡɹˈaft/graft /ɡɹˈaft/Transplantat <neut> [med.]"autogenous/autologous/autochthonous graft"  - körpereigenes/autogenes/autologes Transplantat, Autotransplantatgraft /ɡɹˈaft/"It's hard graft going shopping with children."  - Es ist ganz schön anstrengend, mit Kindern einkaufen zu gehen.
+graft	graft /ɡɹˈaft/Pfropfreis <neut>, Pfröpfling <masc> [agr.]graft /ɡɹˈaft/Pfropfstelle <fem>, Pfropfung <fem> [agr.]graft /ɡɹˈaft/graft /ɡɹˈaft/Transplantat <neut> [med.]"autogenous/autologous/autochthonous graft"  - körpereigenes/autogenes/autologes Transplantat, Autotransplantatgraft /ɡɹˈaft/ <v>etw. okulieren <v, trans> [agr.]veredelngraft /ɡɹˈaft/ <v>pfropfen, aufpfropfen, veredeln <v, trans> [agr.]
 graft copolymer	graft copolymer /ɡɹˈaft kˈəʊpˌɒlɪmə/Graftcopolymer <neut> [chem.]
 graftage	graftage /ɡɹˈaftɪdʒ/Pfropfen <neut>, Pelzen <fem> [Süddt.]  [Ös.] , Veredeln <neut> [agr.]
 grafted	grafted /ɡɹˈaftɪd/okuliertgrafted /ɡɹˈaftɪd/gepfropft, aufgepfropft, veredeltgrafted /ɡɹˈaftɪd/pfropfte, pfropfte auf, veredelte
@@ -6986,7 +6986,7 @@ graftwood	graftwood /ɡɹˈaftwʊd/Veredelungsreis <neut>, Edelreis <neut> [agr
 gragale	Gragale /ɡɹˈaɡeɪl/Gregale <masc> [meteo.]Nordostwind im Mittelmeerraum
 graham bread	graham bread /ɡɹˈeɪəm bɹˈɛd/Grahambrot <neut> [cook.]
 grail	grail /ɡɹˈeɪl/Gral <masc>"the holy grail"  - Heiliger Gral
-grain	grain /ɡɹˈeɪn/Fadenlauf <masc> [textil.]of the clothgrain /ɡɹˈeɪn/Faserabweichung <fem>Holzgrain /ɡɹˈeɪn/Faserrichtung <fem>Holz"with the grain"  - in Faserrichtunggrain /ɡɹˈeɪn/Getreide <neut> [agr.]grain /ɡɹˈeɪn/Holzfaser <fem>
+grain	grain /ɡɹˈeɪn/Fadenlauf <masc> [textil.]of the clothgrain /ɡɹˈeɪn/Faserabweichung <fem>Holzgrain /ɡɹˈeɪn/Faserrichtung <fem>Holz"with the grain"  - in Faserrichtunggrain /ɡɹˈeɪn/Getreide <neut> [agr.]grain /ɡɹˈeɪn/Holzfaser <fem>grain /ɡɹˈeɪn/Korn <neut>, Samenkorn <neut>grain /ɡɹˈeɪn/Korn <neut> [techn.]grain /ɡɹˈeɪn/ <v>Leder narben, auf der Narbenseite krispelngrain /ɡɹˈeɪn/Maserung <fem>, Maser <fem>, Zeichnung <fem>, Textur <fem>Holz, Anstrichgrain /ɡɹˈeɪn/Narbung <fem>von Ledergrain /ɡɹˈeɪn/particle <neut>, Teilchen <neut> [phys.]grain /ɡɹˈeɪn/Quäntchen <neut>, Quentchen <neut> [alt]grain /ɡɹˈeɪn/Schlempe <fem>Rückstände einer Destillationgrain /ɡɹˈeɪn/Strich <masc>, Faser <fem>
 grain binder	grain binder /ɡɹˈeɪn bˈaɪndə/Garbenbinder <masc> [agr.]des Bindemähers
 grain binders	grain binders /ɡɹˈeɪn bˈaɪndəz/Garbenbinder <pl>
 grain boundaries	grain boundaries /ɡɹˈeɪn bˈaʊndəɹiz/Korngrenzen <pl>
@@ -7107,7 +7107,7 @@ gran canaria	Gran Canaria /ɡɹˈan kanˈeəɹiə/Gran Canaria <neut> [geogr.]
 granaries	granaries /ɡɹˈanəɹiz/Getreidespeicher <pl>, Kornspeicher <pl>, Kornhäuser <pl>, Kornkammern <pl>
 granary	granary /ɡɹˈanəɹi/Getreidespeicher <masc>, Kornspeicher <masc>, Kornhaus <neut>, Kornkammer <fem> [agr.]
 granatohedron	granatohedron /ɡɹˌanɐtəʊhˈiːdɹən/Rhombendodekaeder <neut>
-grand	grand /ɡɹˈand/Flügel <masc>, Konzertflügel <masc> [mus.]grand /ɡɹˈand/berühmt, groß, bedeutend, gewaltig <adj>grand /ɡɹˈand/grand /ɡɹˈand/prächtig, prachtvoll <adj>grand /ɡɹˈand/stattlich <adj>Gebäude usw.
+grand	grand /ɡɹˈand/Flügel <masc>, Konzertflügel <masc> [mus.]grand /ɡɹˈand/berühmt, groß, bedeutend, gewaltig <adj>grand /ɡɹˈand/grand /ɡɹˈand/prächtig, prachtvoll <adj>grand /ɡɹˈand/stattlich <adj>Gebäude usw.grand /ɡɹˈand/herrschaftlich <adj>
 grand admiral	Grand Admiral /ɡɹˈand ˈadmɜːɹəl/Großadmiral <masc> [mil.]  [hist.]
 grand average	grand average /ɡɹˈand ˈavɹɪdʒ/Mittel von Mittelwerten
 grand bourgeois	grand bourgeois /ɡɹˈand bˈʊəʒwɑː/großbürgerlich <adj> [soc.]
@@ -7540,7 +7540,7 @@ graptolite	graptolite /ɡɹˈaptəlˌaɪt/Graptolith <masc>fossiles Tier
 graptolites	graptolites /ɡɹˈaptəlˌaɪts/Graptolithen <pl>
 gras	generally recognised as safe in food /dʒˈɛnəɹəli ɹˈɛkəɡnˌaɪzd az sˈeɪf ɪn fˈuːd/ (GRAS /ɡɹˈɑːz/)als für Nahrungsmittel unbedenklich eingestuftLebensmittelzusatz
 gras flavouring agent	GRAS flavouring agent /ɡɹˈɑːz flˈeɪvəɹɪŋ ˈeɪdʒənt/unbedenklicher Aromastoff
-grasp	grasp /ɡɹˈasp/"He has a quick grasp of things."  - Er hat eine schnelle Auffassungsgabe.grasp /ɡɹˈasp/Beherrschung <fem> [school]eines Lehrinhaltsgrasp /ɡɹˈasp/Fassungsgabe <fem>, Zugriff <masc>grasp /ɡɹˈasp/Fassungskraft <fem> [geistige] , Fassungsvermögen <neut>, Vorstellungskraft <fem>, Vorstellungsvermögen <neut>"forces beyond our ken/grasp"  - Kräfte jenseits unserer Vorstellungskraftgrasp /ɡɹˈasp/Griff <masc>
+grasp	grasp /ɡɹˈasp/"He has a quick grasp of things."  - Er hat eine schnelle Auffassungsgabe.grasp /ɡɹˈasp/Beherrschung <fem> [school]eines Lehrinhaltsgrasp /ɡɹˈasp/Fassungsgabe <fem>, Zugriff <masc>grasp /ɡɹˈasp/Fassungskraft <fem> [geistige] , Fassungsvermögen <neut>, Vorstellungskraft <fem>, Vorstellungsvermögen <neut>"forces beyond our ken/grasp"  - Kräfte jenseits unserer Vorstellungskraftgrasp /ɡɹˈasp/Griff <masc>grasp /ɡɹˈasp/ <v>ramschen <v, trans>grasp /ɡɹˈasp/ <v>verstehen, erfassen <v, trans>
 grasp at nothing	grasp at nothing /ɡɹˈasp at nˈʌθɪŋ/ins Leere fassen/greifen
 grasp at sth	grasp at sth. /ɡɹˈasp at ˌɛstˌiːˈeɪtʃ/
 grasp reflex	grasp reflex /ɡɹˈasp ɹˈiːflɛks/Greifreflex <masc>
@@ -7549,7 +7549,7 @@ grasp sbsth	grasp sb./sth. /ɡɹˈasp ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdn./etw.
 grasp sth	grasp sth. /ɡɹˈasp ˌɛstˌiːˈeɪtʃ/etw. ergreifen, packen, fassen <v, trans>
 graspable	graspable /ɡɹˈaspəbəl/
 grasped	grasped /ɡɹˈaspt/ergriffen und festgehalten, gepackt gehalten, umfasst, umklammertgrasped /ɡɹˈaspt/ergriffen, gepackt, gefasst"I/he/she grasped"  - ich/er/sie ergriff, ich/er/sie packtegrasped /ɡɹˈaspt/geramschtgrasped /ɡɹˈaspt/gestrebtgrasped /ɡɹˈaspt/verstanden, erfasst
-grasping	grasping /ɡɹˈaspɪŋ/Ergreifen <neut>, Packen <neut>grasping /ɡɹˈaspɪŋ/ergreifen und festhaltend, gepackt haltend, umfassend, umklammerngrasping /ɡɹˈaspɪŋ/ergreifend, packend, fassendgrasping /ɡɹˈaspɪŋ/gierig, habgierig, habsüchtig [veraltet] , raffgierig [veraltet]Person, begehrlich, begierig <adj>grasping /ɡɹˈaspɪŋ/ramschend
+grasping	grasping /ɡɹˈaspɪŋ/Ergreifen <neut>, Packen <neut>grasping /ɡɹˈaspɪŋ/ergreifen und festhaltend, gepackt haltend, umfassend, umklammerngrasping /ɡɹˈaspɪŋ/ergreifend, packend, fassendgrasping /ɡɹˈaspɪŋ/gierig, habgierig, habsüchtig [veraltet] , raffgierig [veraltet]Person, begehrlich, begierig <adj>grasping /ɡɹˈaspɪŋ/ramschendgrasping /ɡɹˈaspɪŋ/strebendgrasping /ɡɹˈaspɪŋ/verstehend, erfassend
 grasping range	grasping range /ɡɹˈaspɪŋ ɹˈeɪndʒ/Greifraum <masc>
 graspingly	graspingly /ɡɹˈaspɪŋli/begierig, gierig, begehrlich, mit großem Verlangen <adv>
 grass	grass /ɡɹˈas/grass /ɡɹˈas/Gras <neut> [bot.]grass /ɡɹˈas/Störuntergrund <masc> [phys.]Ultraschall
@@ -7676,7 +7676,7 @@ grate sth	grate sth. /ɡɹˈeɪt ˌɛstˌiːˈeɪtʃ/etw. raspeln, raffeln, rei
 grate surface area	grate surface area /ɡɹˈeɪt sˈɜːfɪs ˈeəɹiə/Rostfläche <fem> [mach.]"grate surface areas"  - Rostflächen
 grate track	grate track /ɡɹˈeɪt tɹˈak/Rostbahn <fem>, Rostband <masc> [mach.]
 grate tracks	grate tracks /ɡɹˈeɪt tɹˈaks/Rostbahnen <pl>, Rostbände <pl>
-grated	grated /ɡɹˈeɪtɪd/gerieben <adj>Käsegrated /ɡɹˈeɪtɪd/heiser gesagt, gekrächztgrated /ɡɹˈeɪtɪd/gehobelt <adj>grated /ɡɹˈeɪtɪd/geknirscht, gekratzt, gequietschtgrated /ɡɹˈeɪtɪd/geraspelt, geraffelt, gerieben
+grated	grated /ɡɹˈeɪtɪd/gerieben <adj>Käsegrated /ɡɹˈeɪtɪd/heiser gesagt, gekrächztgrated /ɡɹˈeɪtɪd/gehobelt <adj>grated /ɡɹˈeɪtɪd/geknirscht, gekratzt, gequietschtgrated /ɡɹˈeɪtɪd/geraspelt, geraffelt, geriebengrated /ɡɹˈeɪtɪd/raspelte, raffelte, riebgrated /ɡɹˈeɪtɪd/vergittert
 grated cheese	grated cheese /ɡɹˈeɪtɪd tʃˈiːz/geriebener Käse
 grateful	grateful /ɡɹˈeɪtfəl/dankbar <adj>"I'm grateful to you for …ing …"  - Ich bin dir dankbar dafür, dass …grateful /ɡɹˈeɪtfəl/wohltuend <adj>
 gratefully	gratefully /ɡɹˈeɪtfəli/dankbar <adv>
@@ -7700,7 +7700,7 @@ gratinate	gratinate /ɡɹˈatɪnˌeɪt/ <v>gratinieren, überbacken <v, trans> 
 gratinated	gratinated /ɡɹˈatɪnˌeɪtɪd/gratiniert, überbacken
 gratinated potatoes	gratinated potatoes /ɡɹˈatɪnˌeɪtɪd pətˈeɪtəʊz/Kartoffelgratin <masc, neut>, Erdäpfelgratin <masc, neut> [Bayr.]  [Ös.]  [cook.]
 gratinating	gratinating /ɡɹˈatɪnˌeɪtɪŋ/gratinierend, überbackend
-grating	grating /ɡɹˈeɪtɪŋ/Gitter <neut>, Gitterrost <neut>, Abdeckgitter <neut>, Abdeckrost <neut>"foundation pile of a grating"  - Rostpfahlgrating /ɡɹˈeɪtɪŋ/Knirschen <neut>, Kratzen <neut>, Quietschen <neut>grating /ɡɹˈeɪtɪŋ/Rasterung <fem>grating /ɡɹˈeɪtɪŋ/Rost <masc>, Gitter <neut>grating /ɡɹˈeɪtɪŋ/Schaltgeräusch <neut>, Ratschen <neut> [auto]
+grating	grating /ɡɹˈeɪtɪŋ/Gitter <neut>, Gitterrost <neut>, Abdeckgitter <neut>, Abdeckrost <neut>"foundation pile of a grating"  - Rostpfahlgrating /ɡɹˈeɪtɪŋ/Knirschen <neut>, Kratzen <neut>, Quietschen <neut>grating /ɡɹˈeɪtɪŋ/Rasterung <fem>grating /ɡɹˈeɪtɪŋ/Rost <masc>, Gitter <neut>grating /ɡɹˈeɪtɪŋ/Schaltgeräusch <neut>, Ratschen <neut> [auto]grating /ɡɹˈeɪtɪŋ/heiser sagend, krächzendgrating /ɡɹˈeɪtɪŋ/knirschend, kratzend, quietschendgrating /ɡɹˈeɪtɪŋ/quietschend <adj>grating /ɡɹˈeɪtɪŋ/raspelnd, raffelnd, reibendgrating /ɡɹˈeɪtɪŋ/schrill <adj>, auf die Nerven gehendgrating /ɡɹˈeɪtɪŋ/vergitternd
 grating cheese	grating cheese /ɡɹˈeɪtɪŋ tʃˈiːz/Reibekäse <masc> [cook.]
 grating plan	grating plan /ɡɹˈeɪtɪŋ plˈan/Gitterrostverlegeplan <masc>
 grating plans	grating plans /ɡɹˈeɪtɪŋ plˈanz/Gitterrostverlegepläne <pl>
@@ -7867,7 +7867,7 @@ gravitational wave	gravitational wave /ɡɹˌavɪtˈeɪʃənəl wˈeɪv/Gravita
 gravitational waves	gravitational waves /ɡɹˌavɪtˈeɪʃənəl wˈeɪvz/Gravitationswellen <pl>
 gravitative differentiation	gravitative differentiation /ɡɹˈavɪtˌeɪtɪv dˌɪfəɹˌɛnʃɪˈeɪʃən/gravitative Differenziation
 graviton	graviton /ɡɹˈavɪtən/Graviton <neut> [phys.]
-gravity	gravity /ɡɹˈavɪti/Erdschwere <fem>gravity /ɡɹˈavɪti/Ernst <masc>, Feierlichkeit <fem>gravity /ɡɹˈavɪti/Ernst <masc>, Bedrohlichkeit <fem>, Schwere <fem>"She has failed to understand/recognise/grasp the seriousness/gravity of the situation."  - Sie hat den Ernst der Lage nicht erkannt.gravity /ɡɹˈavɪti/Gesetztheit <fem>, Schwere <fem>, Bedenklichkeit <fem>gravity /ɡɹˈavɪti/Schwere <fem>
+gravity	gravity /ɡɹˈavɪti/Erdschwere <fem>gravity /ɡɹˈavɪti/Ernst <masc>, Feierlichkeit <fem>gravity /ɡɹˈavɪti/Ernst <masc>, Bedrohlichkeit <fem>, Schwere <fem>"She has failed to understand/recognise/grasp the seriousness/gravity of the situation."  - Sie hat den Ernst der Lage nicht erkannt.gravity /ɡɹˈavɪti/Gesetztheit <fem>, Schwere <fem>, Bedenklichkeit <fem>gravity /ɡɹˈavɪti/Schwere <fem>gravity /ɡɹˈavɪti/Schwerkraft <fem>, Gravitationskraft <fem>, Gravitation <fem>, Massenanziehungskraft <fem>, Massenanziehung <fem> [astron.]  [phys.]gravity /ɡɹˈavɪti/Tiefe <fem>eines Tons
 gravity acceleration	gravity acceleration /ɡɹˈavɪti ɐksˌɛləɹˈeɪʃən/Schwerkraftbeschleunigung <fem>, Schwerebeschleunigung <fem>, Fallbeschleunigung <fem>, Gravitationsbeschleunigung <fem>gravity acceleration /ɡɹˈavɪti ɐksˌɛləɹˈeɪʃən/Schwerebeschleunigung <fem> [phys.]
 gravity anomaly	gravity anomaly /ɡɹˈavɪti ɐnˈɒməli/Schwereanomalie <fem> [phys.]  [astron.]
 gravity bomb	gravity bomb /ɡɹˈavɪti bˈɒm/ungelenkte Bombe <fem>, Freifallbombe <fem>
@@ -7963,7 +7963,7 @@ graywacke	graywacke /ɡɹˈeɪwakɪ/Grauwacke <fem>, Wacke <fem> [min.]  [geol.
 graywacke schist	graywacke schist /ɡɹˈeɪwakɪ ʃˈɪst/Grauwackenschiefer <masc> [min.]
 graywacke slate	graywacke slate /ɡɹˈeɪwakɪ slˈeɪt/Grauwackenschiefer <masc> [min.]
 graz	Graz /ɡɹˈaz/Graz [geogr.]Landeshauptstadt der Steiermark
-graze	graze /ɡɹˈeɪz/Schürfwunde <fem>graze /ɡɹˈeɪz/Streifschuss <masc>graze /ɡɹˈeɪz/ <v>abschürfen, aufschürfen, abschrammen, zerkratzen <v, trans>"graze one's knee"  - sich das Knie aufschürfengraze /ɡɹˈeɪz/ <v>grasen, weiden, äsen <v, intr> [agr.]  [zool.]graze /ɡɹˈeɪz/ <v>zwischendurch naschen, Süßigkeiten essen <v>
+graze	graze /ɡɹˈeɪz/Schürfwunde <fem>graze /ɡɹˈeɪz/Streifschuss <masc>graze /ɡɹˈeɪz/ <v>abschürfen, aufschürfen, abschrammen, zerkratzen <v, trans>"graze one's knee"  - sich das Knie aufschürfengraze /ɡɹˈeɪz/ <v>grasen, weiden, äsen <v, intr> [agr.]  [zool.]graze /ɡɹˈeɪz/ <v>zwischendurch naschen, Süßigkeiten essen <v>graze /ɡɹˈeɪz/ <v>streifen, leicht berühren <v, trans>
 graze against sth	graze against sth. /ɡɹˈeɪz ɐɡˈɛnst ˌɛstˌiːˈeɪtʃ/an etw. entlangschrammen <v, intr>
 graze animals	graze animals /ɡɹˈeɪz ˈanɪməlz/Tiere weiden lassen <v, trans> [agr.]
 graze fuze	graze fuze /ɡɹˈeɪz fjˈuːz/indirekt wirkender Aufschlagzünder, Trägheitszünder
@@ -7971,12 +7971,12 @@ graze on sth	graze on sth. /ɡɹˈeɪz ˌɒn ˌɛstˌiːˈeɪtʃ/etw. abgrasen,
 graze ones skin	graze one's skin /ɡɹˈeɪz wˈɒn ˈɛs skˈɪn/sich die Haut schürfen
 graze oneself	graze oneself /ɡɹˈeɪz wɒnsˈɛlf/sich die Haut abschürfengraze oneself /ɡɹˈeɪz wɒnsˈɛlf/sich schürfen, sich abschürfen <v, refl>
 graze sb	graze sb. /ɡɹˈeɪz ˌɛsbˈiː/jdn. touchieren <v, trans>lightly
-grazed	grazed /ɡɹˈeɪzd/abgegrast, abgeweidetgrazed /ɡɹˈeɪzd/abgeschürft, aufgeschürft, abgeschrammt, zerkratztgrazed /ɡɹˈeɪzd/gegrast, geweidet, geästgrazed /ɡɹˈeɪzd/graste, weidete, ästegrazed /ɡɹˈeɪzd/gestreift, leicht berührt
+grazed	grazed /ɡɹˈeɪzd/abgegrast, abgeweidetgrazed /ɡɹˈeɪzd/abgeschürft, aufgeschürft, abgeschrammt, zerkratztgrazed /ɡɹˈeɪzd/gegrast, geweidet, geästgrazed /ɡɹˈeɪzd/graste, weidete, ästegrazed /ɡɹˈeɪzd/gestreift, leicht berührtgrazed /ɡɹˈeɪzd/streifte, berührte leichtgrazed /ɡɹˈeɪzd/touchiert
 grazed against	grazed against /ɡɹˈeɪzd ɐɡˈɛnst/entlanggeschrammt
 grazed oneself	grazed oneself /ɡɹˈeɪzd wɒnsˈɛlf/sich geschürft, sich abgeschürft
 grazes	grazes /ɡɹˈeɪzɪz/Streifschüsse <pl>grazes /ɡɹˈeɪzɪz/grast, weidet, ästgrazes /ɡɹˈeɪzɪz/streift, berührt leicht
 grazier	grazier /ɡɹˈeɪziə/Viehzüchter <masc>
-grazing	grazing /ɡɹˈeɪzɪŋ/Beweiden <neut>, Beweidung <fem> [agr.]von Grünland"rotational grazing system"  - Umtriebsbeweidung, Umtriebsweidewirtschaftgrazing /ɡɹˈeɪzɪŋ/Viehweide <fem>, Weide <fem> [agr.]"summer grazing ground"  - Sommerweidegrazing /ɡɹˈeɪzɪŋ/abgrasend, abweidendgrazing /ɡɹˈeɪzɪŋ/abschürfend, aufschürfend, abschrammend, zerkratzendgrazing /ɡɹˈeɪzɪŋ/grasend, weidend, äsend
+grazing	grazing /ɡɹˈeɪzɪŋ/Beweiden <neut>, Beweidung <fem> [agr.]von Grünland"rotational grazing system"  - Umtriebsbeweidung, Umtriebsweidewirtschaftgrazing /ɡɹˈeɪzɪŋ/Viehweide <fem>, Weide <fem> [agr.]"summer grazing ground"  - Sommerweidegrazing /ɡɹˈeɪzɪŋ/abgrasend, abweidendgrazing /ɡɹˈeɪzɪŋ/abschürfend, aufschürfend, abschrammend, zerkratzendgrazing /ɡɹˈeɪzɪŋ/grasend, weidend, äsendgrazing /ɡɹˈeɪzɪŋ/streifend, leicht berührendgrazing /ɡɹˈeɪzɪŋ/touchierendgrazing /ɡɹˈeɪzɪŋ/Weidegang <masc> [agr.]
 grazing against	grazing against /ɡɹˈeɪzɪŋ ɐɡˈɛnst/entlangschrammend
 grazing area	grazing area /ɡɹˈeɪzɪŋ ˈeəɹiə/Weidefläche <fem> [agr.]
 grazing areas	grazing areas /ɡɹˈeɪzɪŋ ˈeəɹiəz/Weideflächen <pl>
@@ -8298,7 +8298,7 @@ greek orthodox church	Greek Orthodox Church /ɡɹˈiːk ˈɔːθədˌɒks tʃˈ�
 greek script	Greek script /ɡɹˈiːk skɹˈɪpt/griechische Schrift
 greeks	Greeks /ɡɹˈiːks/Griechen <pl>, Griechinnen <pl>"the ancient Greeks"  - die alten Griechen
 greekturkish	Greek-Turkish /ɡɹˈiːk tˈɜːkɪʃ/griechisch-türkisch <adj> [pol.]  [geogr.]
-green	green /ɡɹˈiːn/Grasplatz <masc>mit Gras bewachsener Platzgreen /ɡɹˈiːn/Grün <neut>Farbegreen /ɡɹˈiːn/Puttfläche <fem>, Grün <neut> [sport]Golfplatzgreen /ɡɹˈiːn/öffentliche Wiese <fem>, öffentliche Grünanlage <fem>, städtische Grünanlage <fem>"a house overlooking the green"  - ein Haus mit Blick auf die städtische Grünanlagegreen /ɡɹˈiːn/grün <adj>"when the lights turn green (traffic lights)"  - wenn es grün wird (Ampel)
+green	green /ɡɹˈiːn/Grasplatz <masc>mit Gras bewachsener Platzgreen /ɡɹˈiːn/Grün <neut>Farbegreen /ɡɹˈiːn/Puttfläche <fem>, Grün <neut> [sport]Golfplatzgreen /ɡɹˈiːn/öffentliche Wiese <fem>, öffentliche Grünanlage <fem>, städtische Grünanlage <fem>"a house overlooking the green"  - ein Haus mit Blick auf die städtische Grünanlagegreen /ɡɹˈiːn/grün <adj>Green /ɡɹˈiːn/Green <masc> [geogr.]Fluss
 green acid	green acid /ɡɹˈiːn ˈasɪd/unlösliche Sulfonsäure <fem> [chem.]
 green adder	green adder /ɡɹˈiːn ˈadə/Grünbeimischer <masc> [techn.]TV
 green alder	green alder /ɡɹˈiːn ˈɔːldə/Grünerle <fem>, Alpenerle <fem>, Laublatsche <fem>Alnus viridis
@@ -8915,7 +8915,7 @@ greywinged blackbird	grey-winged blackbird /ɡɹˈeɪ wˈɪŋd blˈakbɜːd/Bü
 greywinged cotinga	grey-winged cotinga /ɡɹˈeɪ wˈɪŋd kˈəʊtɪŋɡə/Grauflügelkotinga <fem> [ornith.]
 greywinged inca finch	grey-winged inca finch /ɡɹˈeɪ wˈɪŋd ˈɪŋkə fˈɪntʃ/Grauflügelammer <fem> [ornith.]
 greywinged trumpeter	grey-winged trumpeter /ɡɹˈeɪ wˈɪŋd tɹˈʌmpɛtə/Grauflügel-Trompetervogel <masc>Psophia crepitans
-grid	grid /ɡɹˈɪd/Bratrost <masc>, Rost <masc>grid /ɡɹˈɪd/Gitter <neut>grid /ɡɹˈɪd/Raster <neut>grid /ɡɹˈɪd/Startaufstellung <fem>, Startreihe <fem>"back of the grid"  - letzte Startreihegrid /ɡɹˈɪd/Trägerrost <masc>, Kreuzwerk <neut> [techn.]Stahlbau
+grid	grid /ɡɹˈɪd/Bratrost <masc>, Rost <masc>grid /ɡɹˈɪd/Gitter <neut>grid /ɡɹˈɪd/Raster <neut>grid /ɡɹˈɪd/Startaufstellung <fem>, Startreihe <fem>"back of the grid"  - letzte Startreihegrid /ɡɹˈɪd/Trägerrost <masc>, Kreuzwerk <neut> [techn.]Stahlbaugrid /ɡɹˈɪd/Überlandleitungsnetz <neut>
 grid block	grid block /ɡɹˈɪd blˈɒk/Rasengitterstein <masc>, Rasenstein <masc>, Rasenwabe <fem> [constr.]
 grid blocks	grid blocks /ɡɹˈɪd blˈɒks/Rasengittersteine <pl>, Rasensteine <pl>, Rasenwaben <pl>
 grid cell	grid cell /ɡɹˈɪd sˈɛl/Rasterzelle <fem>
@@ -9026,14 +9026,14 @@ grind up sth	grind up sth. /ɡɹˈaɪnd ˌʌp ˌɛstˌiːˈeɪtʃ/etw. mahlen, 
 grind your teeth	grind your teeth /ɡɹˈaɪnd jɔː tˈiːθ/mit den Zähnen knirschen <v, intr> [med.]
 grindability	grindability /ɡɹˌaɪndəbˈɪlɪti/Mahlbarkeit <fem>"grindability according to Hardgrove index"  - Mahlbarkeit gemäß Hardgrove-Index
 grindability testing machine	grindability testing machine /ɡɹˌaɪndəbˈɪlɪti tˈɛstɪŋ məʃˈiːn/Mahlbarkeitsprüfgerät <neut> [techn.]"grindability testing machines"  - Mahlbarkeitsprüfgeräte
-grinder	grinder /ɡɹˈaɪndə/hinterer Backenzahn, Mahlzahn <masc>, Molar <masc>grinder /ɡɹˈaɪndə/Mahlwerk <neut>, Mühle <fem> [techn.]grinder /ɡɹˈaɪndə/Mühle <fem>, Mahlwerk <neut>, Mahler <masc>grinder /ɡɹˈaɪndə/oberer Mühlstein, Läufer <masc>grinder /ɡɹˈaɪndə/Schleifmaschine <fem>, Schleifer <masc> [mach.]"pocket of the grinder"  - Tasche der Schleifmaschine
+grinder	grinder /ɡɹˈaɪndə/hinterer Backenzahn, Mahlzahn <masc>, Molar <masc>grinder /ɡɹˈaɪndə/Mahlwerk <neut>, Mühle <fem> [techn.]grinder /ɡɹˈaɪndə/Mühle <fem>, Mahlwerk <neut>, Mahler <masc>grinder /ɡɹˈaɪndə/oberer Mühlstein, Läufer <masc>grinder /ɡɹˈaɪndə/Schleifmaschine <fem>, Schleifer <masc> [mach.]grinder /ɡɹˈaɪndə/Schleifstein <masc>grinder /ɡɹˈaɪndə/
 grinder chuck	grinder chuck /ɡɹˈaɪndə tʃˈʌk/Schärfkopf <masc>
 grinder chucks	grinder chucks /ɡɹˈaɪndə tʃˈʌks/Schärfköpfe <pl>
 grinders	grinders /ɡɹˈaɪndəz/Mahlwerke <pl>, Mühlen <pl>grinders /ɡɹˈaɪndəz/Mühlen <pl>, Mahlwerke <pl>, Mahler <pl>grinders /ɡɹˈaɪndəz/Schleifmaschinen <pl>, Schleifer <pl>grinders /ɡɹˈaɪndəz/Schleifsteine <pl>
 grindig off	grindig off /ɡɹˈaɪndɪɡ ˈɒf/abschleifend
 grindig roll	grindig roll /ɡɹˈaɪndɪɡ ɹˈəʊl/Mahlwalze <fem>
 grindig rolls	grindig rolls /ɡɹˈaɪndɪɡ ɹˈəʊlz/Mahlwalzen <pl>
-grinding	grinding /ɡɹˈaɪndɪŋ/Aufrauen <neut>, Aufrauhen <neut> [alt]grinding /ɡɹˈaɪndɪŋ/Mahlen <neut>"open-circuit grinding"  - Mahlen in einem Durchganggrinding /ɡɹˈaɪndɪŋ/Schleifen <neut> [techn.]grinding /ɡɹˈaɪndɪŋ/Schmirgeln <neut> [textil.]grinding /ɡɹˈaɪndɪŋ/mahlend, zermahlend, vermahlend
+grinding	grinding /ɡɹˈaɪndɪŋ/Aufrauen <neut>, Aufrauhen <neut> [alt]grinding /ɡɹˈaɪndɪŋ/Mahlen <neut>"open-circuit grinding"  - Mahlen in einem Durchganggrinding /ɡɹˈaɪndɪŋ/Schleifen <neut> [techn.]grinding /ɡɹˈaɪndɪŋ/Schmirgeln <neut> [textil.]grinding /ɡɹˈaɪndɪŋ/mahlend, zermahlend, vermahlendgrinding /ɡɹˈaɪndɪŋ/reibendgrinding /ɡɹˈaɪndɪŋ/schleifend, wetzend, schärfendgrinding /ɡɹˈaɪndɪŋ/ <adj>mühsam <adj>, mühselig <adj>grinding /ɡɹˈaɪndɪŋ/ <adj>zermürbend <adj>
 grinding action	grinding action /ɡɹˈaɪndɪŋ ˈakʃən/abscheuernde Wirkung <fem>
 grinding apparatus	grinding apparatus /ɡɹˈaɪndɪŋ ˌapəɹˈeɪtəs/Mahlwerk <neut>, Mühle <fem> [techn.]
 grinding apparatuses	grinding apparatuses /ɡɹˈaɪndɪŋ ˌapəɹˈeɪtəsɪz/Mahlwerke <pl>, Mühlen <pl>
@@ -9084,7 +9084,7 @@ grinning at	grinning at /ɡɹˈɪnɪŋ at/angrinsend
 grins	grins /ɡɹˈɪnz/grinst
 grins at	grins at /ɡɹˈɪnz at/grinst an
 griotte marble	griotte marble /ɡɹɪˈɒt mˈɑːbəl/rotbraun gefleckter Marmor
-grip	grip /ɡɹˈɪp/Bühnenarbeiter <masc>, Bühnenarbeiterin <fem>Theatergrip /ɡɹˈɪp/Griff <masc>, Halt <masc>, Haltegriff <masc>grip /ɡɹˈɪp/Griffigkeit <fem>Reifengrip /ɡɹˈɪp/Reisetasche <fem>grip /ɡɹˈɪp/Verständnis <neut>, Durchblick <masc>understanding"grip on reality"  - Realitätsbezug
+grip	grip /ɡɹˈɪp/Bühnenarbeiter <masc>, Bühnenarbeiterin <fem>Theatergrip /ɡɹˈɪp/Griff <masc>, Halt <masc>, Haltegriff <masc>grip /ɡɹˈɪp/Griffigkeit <fem>Reifengrip /ɡɹˈɪp/Reisetasche <fem>grip /ɡɹˈɪp/Verständnis <neut>, Durchblick <masc>understandinggrip /ɡɹˈɪp/ <v>fesseln, faszinieren <v, trans>Film usw.
 grip adapter	grip adapter /ɡɹˈɪp ɐdˈaptə/Griffstückadapter <masc> [mil.]
 grip adapters	grip adapters /ɡɹˈɪp ɐdˈaptəz/Griffstückadapter <pl>
 grip anchorage	grip anchorage /ɡɹˈɪp ˈaŋkəɹɪdʒ/Klemmverankerung <fem>
@@ -9152,7 +9152,7 @@ gristly	gristly /ɡɹˈɪstli/knorpelig <adj>Fleisch
 gristly fishes	gristly fishes /ɡɹˈɪstli fˈɪʃɪz/Knorpelfische <pl> [zool.]Chondrichthyes
 gristmill	gristmill /ɡɹˈɪstmɪl/Getreidemühle <fem>
 gristmills	gristmills /ɡɹˈɪstmɪlz/Getreidemühlen <pl>
-grit	grit /ɡɹˈɪt/Courage <fem>, Mumm <masc>, Traute <fem> [Norddt.]  [Mitteldt.] , Schneid <masc>, Schneid <fem> [Süddt.]  [Ös.]  [ugs.]  [psych.]grit /ɡɹˈɪt/Feinkies <masc>grit /ɡɹˈɪt/Kies <masc>, Schotter <masc>, Streugut <neut>, Streumittel <neut>, Streusand <masc>, Split <masc>, Splitt <masc>grit /ɡɹˈɪt/ <v>knirschen <v, intr>grit /ɡɹˈɪt/ <v>streuen <v, trans> [vereiste Straße]
+grit	grit /ɡɹˈɪt/Courage <fem>, Mumm <masc>, Traute <fem> [Norddt.]  [Mitteldt.] , Schneid <masc>, Schneid <fem> [Süddt.]  [Ös.]  [ugs.]  [psych.]grit /ɡɹˈɪt/Feinkies <masc>grit /ɡɹˈɪt/Kies <masc>, Schotter <masc>, Streugut <neut>, Streumittel <neut>, Streusand <masc>, Split <masc>, Splitt <masc>grit /ɡɹˈɪt/ <v>knirschen <v, intr>grit /ɡɹˈɪt/ <v>streuen <v, trans> [vereiste Straße]grit /ɡɹˈɪt/Grobsand <masc>
 grit chamber	grit chamber /ɡɹˈɪt tʃˈeɪmbə/Kiesfang <masc>, Sandfang <masc>Wasserbau
 grit spreader	grit spreader /ɡɹˈɪt spɹˈɛdə/Splittstreuer <masc> [auto]
 grit spreaders	grit spreaders /ɡɹˈɪt spɹˈɛdəz/Splittstreuer <pl>
@@ -9170,7 +9170,7 @@ gritting lorry	gritting lorry /ɡɹˈɪtɪŋ lˈɒɹi/Winterdienst
 gritting salt	gritting salt /ɡɹˈɪtɪŋ sˈɒlt/Winterdienst
 gritty	gritty /ɡɹˈɪti/grobkörnig, körnig, grießartig <adj>gritty /ɡɹˈɪti/mutig, tapfer <adj>gritty /ɡɹˈɪti/schonungslos, schonungslos offen <adj>
 grizzle	grizzle /ɡɹˈɪzəl/grau, angegraut <adj>grizzle /ɡɹˈɪzəl/ <v>greinen, weinerlich schimpfen <v, intr>grizzle /ɡɹˈɪzəl/ <v>
-grizzled	grizzled /ɡɹˈɪzəld/grau, angegraut <adj>grizzled /ɡɹˈɪzəld/grauhaarig <adj>grizzled /ɡɹˈɪzəld/gegreint, weinerlich geschimpftgrizzled /ɡɹˈɪzəld/gemeckert, sich beklagtgrizzled /ɡɹˈɪzəld/gequengelt
+grizzled	grizzled /ɡɹˈɪzəld/grau, angegraut <adj>grizzled /ɡɹˈɪzəld/grauhaarig <adj>grizzled /ɡɹˈɪzəld/gegreint, weinerlich geschimpftgrizzled /ɡɹˈɪzəld/gemeckert, sich beklagtgrizzled /ɡɹˈɪzəld/gequengeltgrizzled /ɡɹˈɪzəld/quengeltegrizzled /ɡɹˈɪzəld/ <adj>ergraut <adj>
 grizzled hair	grizzled hair /ɡɹˈɪzəld hˈeə/grau melierte Haare
 grizzled skippers	grizzled skippers /ɡɹˈɪzəld skˈɪpəz/Pyrgus-Dickkopffalter <pl> [zool.]Pyrgus
 grizzles	grizzles /ɡɹˈɪzəlz/quengelt
@@ -9219,7 +9219,7 @@ grok sth	grok sth. /ɡɹˈɒk ˌɛstˌiːˈeɪtʃ/etw. (intuitiv) erfassen <v, 
 groked	groked /ɡɹˈəʊkt/erfassen
 groking	groking /ɡɹˈəʊkɪŋ/erfassend
 grolar bear	grolar bear /ɡɹˈəʊlə bˈeə/Grizzly-Eisbären-Kreuzung <fem>, Grolar-Bär <masc>
-grommet	grommet /ɡɹˈɒmɪt/Dichtkörper <masc>grommet /ɡɹˈɒmɪt/Dichtungshülse <fem>grommet /ɡɹˈɒmɪt/Durchziehtülle <fem>grommet /ɡɹˈɒmɪt/Kabeldurchführung <fem>grommet /ɡɹˈɒmɪt/Seilschlinge <fem>
+grommet	grommet /ɡɹˈɒmɪt/Dichtkörper <masc>grommet /ɡɹˈɒmɪt/Dichtungshülse <fem>grommet /ɡɹˈɒmɪt/Durchziehtülle <fem>grommet /ɡɹˈɒmɪt/Kabeldurchführung <fem>grommet /ɡɹˈɒmɪt/Seilschlinge <fem>grommet /ɡɹˈɒmɪt/Taukranz <masc>grommet /ɡɹˈɒmɪt/Tülle <fem>
 grommet cavities	grommet cavities /ɡɹˈɒmɪt kˈavɪtiz/Dichtkörperöffnungen <pl>
 grommet cavity	grommet cavity /ɡɹˈɒmɪt kˈavɪti/Dichtkörperöffnung <fem>
 grommet ferrule	grommet ferrule /ɡɹˈɒmɪt fˈɛɹuːl/Dichtungsdruckhülse <fem>
@@ -9240,7 +9240,7 @@ grooming oneself	grooming oneself /ɡɹˈuːmɪŋ wɒnsˈɛlf/sich pflegend, si
 grooming product	grooming product /ɡɹˈuːmɪŋ pɹˈɒdʌkt/Pflegeprodukt <neut>
 grooms	grooms /ɡɹˈuːmz/Pferdepfleger <pl>, Stallburschen <pl>, Reitknechte <pl>grooms /ɡɹˈuːmz/pflegt, macht zurecht
 groomsman	groomsman /ɡɹˈuːmzmən/Trauzeuge des Bräutigams
-groove	groove /ɡɹˈuːv/"be (stuck) in a rut/groove"  - sich in/auf ausgefahrenen Gleisen bewegengroove /ɡɹˈuːv/Einstich <masc> [techn.]groove /ɡɹˈuːv/Nut <fem>bei einem Bodenbrettgroove /ɡɹˈuːv/Quetschung <fem>Kabelgroove /ɡɹˈuːv/ausgeprägter Rhythmus, mitreißender RhythmusPopmusik
+groove	groove /ɡɹˈuːv/"be (stuck) in a rut/groove"  - sich in/auf ausgefahrenen Gleisen bewegengroove /ɡɹˈuːv/Einstich <masc> [techn.]groove /ɡɹˈuːv/Nut <fem>bei einem Bodenbrettgroove /ɡɹˈuːv/Quetschung <fem>Kabelgroove /ɡɹˈuːv/ausgeprägter Rhythmus, mitreißender RhythmusPopmusikgroove /ɡɹˈuːv/Riefe <fem>, Riffel <fem>, Schramme <fem>Materialfehlergroove /ɡɹˈuːv/Rillennut <fem>, Rille <fem>, Nut <fem>, Nute <fem> [techn.]groove /ɡɹˈuːv/Rinne <fem>, Furche <fem>groove /ɡɹˈuːv/Walzspalt <masc>, Kaliber <neut> [techn.]Profilierung im Walzenballengroove /ɡɹˈuːv/Zarge <fem>Nutgroove /ɡɹˈuːv/ <v>einen Lauf mit Zügen versehengroove /ɡɹˈuːv/ <v>einstechen, einkerben, nuten, kehlen <v, trans>groove /ɡɹˈuːv/ <v>falzen <v, trans>groove /ɡɹˈuːv/ <v>
 groove and tongue	groove and tongue /ɡɹˈuːv and tˈʌŋ/Nut und Feder [techn.]
 groove cast	groove cast /ɡɹˈuːv kˈast/Schleifmarke <fem>
 groove casts	groove casts /ɡɹˈuːv kˈasts/Schleifmarken <pl>
@@ -9285,7 +9285,7 @@ grooved tortoise	grooved tortoise /ɡɹˈuːvd tˈɔːtəs/Spornschildkröte <f
 grooved tyre	grooved tyre /ɡɹˈuːvd tˈaɪə/Profilreifen <masc>
 grooved tyres	grooved tyres /ɡɹˈuːvd tˈaɪəz/Profilreifen <pl>
 groovejointslipjoint pliers	groove-joint/slip-joint pliers /ɡɹˈuːv dʒˈɔɪnt slˈɪp dʒˈɔɪnt plˈaɪəz/Wasserpumpenzange <fem>, Greifzange mit Gleitgelenk [techn.]
-grooves	grooves /ɡɹˈuːvz/Einstiche <pl>grooves /ɡɹˈuːvz/Nuten <pl>grooves /ɡɹˈuːvz/Riefen <pl>, Riffel <pl>, Schrammen <pl>grooves /ɡɹˈuːvz/Rillennuten <pl>, Rillen <pl>, Nuten <pl>grooves /ɡɹˈuːvz/Rinnen <pl>, Furchen <pl>
+grooves	grooves /ɡɹˈuːvz/Einstiche <pl>grooves /ɡɹˈuːvz/Nuten <pl>grooves /ɡɹˈuːvz/Riefen <pl>, Riffel <pl>, Schrammen <pl>grooves /ɡɹˈuːvz/Rillennuten <pl>, Rillen <pl>, Nuten <pl>grooves /ɡɹˈuːvz/Rinnen <pl>, Furchen <pl>grooves /ɡɹˈuːvz/Verführungen <pl> [mus.]für die Windkanälegrooves /ɡɹˈuːvz/Zargen <pl>grooves /ɡɹˈuːvz/Züge <pl>grooves /ɡɹˈuːvz/falzt
 groovier	groovier /ɡɹˈuːviə/toller
 grooviest	grooviest /ɡɹˈuːviɪst/am tollsten
 grooving	grooving /ɡɹˈuːvɪŋ/Auskehlen <neut>, Auskehlung <fem> [constr.]Vorganggrooving /ɡɹˈuːvɪŋ/einstechend, einkerbend, nutend, kehlendgrooving /ɡɹˈuːvɪŋ/falzendgrooving /ɡɹˈuːvɪŋ/rillend, furchend, auskehlend, kannelierend
@@ -9313,7 +9313,7 @@ grosbeaks	grosbeaks /ɡɹˈɒsbiːks/Kernbeißer <pl>
 groschen	groschen /ɡɹˈɒʃən/Groschen <masc> [fin.]  [hist.]Bezeichnung für historische deutsche Münzen mit unterschiedlichem Nennwertgroschen /ɡɹˈɒʃən/Groschen <masc> [Dt.]  [ugs.]  [fin.]  [hist.]bis 2002 Name für ein 10-Pfennig-Stückgroschen /ɡɹˈɒʃən/Groschen <masc> [fin.]  [hist.]frühere Währungsuntereinheit in Österreich
 groses samples	groses samples /ɡɹˈəʊzɪz sˈampəlz/Sammelproben <pl>
 grosgrain	grosgrain /ɡɹˈɒsɡɹeɪn/grob gerippter Stoff <masc>, grob geripptes Seidentuch <neut> [textil.]
-gross	gross /ɡɹˈəʊs/Brutto… <adj>gross /ɡɹˈəʊs/Gros <neut>12 Dutzend, 144 Stück"by the gross"  - en grosgross /ɡɹˈəʊs/abstoßend, ordinär, vulgär <adj>gross /ɡɹˈəʊs/ (gr. /dʒˌiːˈɑː/)brutto <adv>br.,  /bˌiːˈɑː/"gross for net"  - brutto für nettogross /ɡɹˈəʊs/Sache
+gross	gross /ɡɹˈəʊs/Brutto… <adj>gross /ɡɹˈəʊs/Gros <neut>12 Dutzend, 144 Stück"by the gross"  - en grosgross /ɡɹˈəʊs/abstoßend, ordinär, vulgär <adj>gross /ɡɹˈəʊs/ (gr. /dʒˌiːˈɑː/)brutto <adv>br.,  /bˌiːˈɑː/"gross for net"  - brutto für nettogross /ɡɹˈəʊs/Sachegross /ɡɹˈəʊs/fett, dick, korpulent <adj>gross /ɡɹˈəʊs/grob, rau, unfein, roh <adj>gross /ɡɹˈəʊs/krass, schreiend <adj>
 gross a sum	gross a sum /ɡɹˈəʊs ɐ sˈʌm/eine Summe einspielen <v, trans> [fin.]  [art]
 gross amount	gross amount /ɡɹˈəʊs ɐmˈaʊnt/Bruttobetrag <masc>
 gross amounts	gross amounts /ɡɹˈəʊs ɐmˈaʊnts/Bruttobeträge <pl>
@@ -9406,7 +9406,7 @@ grouchily	grouchily /ɡɹˈaʊtʃili/griesgrämig, mürrisch <adv>
 grouchiness	grouchiness /ɡɹˈaʊtʃinəs/Nörglerei <fem>
 grouching	grouching /ɡɹˈaʊtʃɪŋ/meckernd, maulend, mäkelnd, motzend, nörgelnd, mosernd, matschkernd, schnorrend
 grouchy	grouchy /ɡɹˈaʊtʃi/mürrisch, brummig, knurrig, unleidlich, gereizt, griesgrämig, grämlich, gnatzig, bärbeißig, motzig [Dt.] , grantig [Süddt.]  [Ös.] , hässig <adj> [Schw.]
-ground	ground /ɡɹˈaʊnd/Grundlage"hold/stand your ground"  - standhalten, keinen Schritt zurückweichenground /ɡɹˈaʊnd/Erdboden <masc>, Boden <masc>feste Erdoberfläche"on firm ground"  - auf festem Bodenground /ɡɹˈaʊnd/Erde <fem> [electr.]grind sth. /ɡɹˈaɪnd ˌɛstˌiːˈeɪtʃ/ (ground /ɡɹˈaʊnd/ <>, ground /ɡɹˈaʊnd/ <>)using a mincer/meat grinderground /ɡɹˈaʊnd/Gebirge <neut>, Gebirgsart <fem> [geol.]  [min.]
+ground	ground /ɡɹˈaʊnd/Grundlage"hold/stand your ground"  - standhalten, keinen Schritt zurückweichenground /ɡɹˈaʊnd/Erdboden <masc>, Boden <masc>feste Erdoberfläche"on firm ground"  - auf festem Bodenground /ɡɹˈaʊnd/Erde <fem> [electr.]grind sth. /ɡɹˈaɪnd ˌɛstˌiːˈeɪtʃ/ (ground /ɡɹˈaʊnd/ <>, ground /ɡɹˈaʊnd/ <>)using a mincer/meat grinderground /ɡɹˈaʊnd/Gebirge <neut>, Gebirgsart <fem> [geol.]  [min.]ground /ɡɹˈaʊnd/Grund <masc>ground /ɡɹˈaʊnd/ <v>auf Grund setzen <v, trans>ground /ɡɹˈaʊnd/ <v>auf Grund laufen <v, intr>ground /ɡɹˈaʊnd/Hintergrund <masc> [farblicher] , Untergrund <masc>, Grund <masc>Malen, Zeichnenground /ɡɹˈaʊnd/ground /ɡɹˈaʊnd/Platz <masc> [einem bestimmten Zweck dienender] , Stätte <fem>area of land used for a particular purposeground /ɡɹˈaʊnd/Spielstätte <fem> [sport]ground /ɡɹˈaʊnd/Untergrund <neut> [constr.]  [techn.]für Anstrich/Lackierung/Beschichtungground /ɡɹˈaʊnd/gerieben <adj>Käseground /ɡɹˈaʊnd/ <v>gründen <v, trans>aufground /ɡɹˈaʊnd/ <v>grundieren <v, trans>Ölmalereigrind /ɡɹˈaɪnd/ (ground /ɡɹˈaʊnd/ <>, ground /ɡɹˈaʊnd/ <>) <v>etw. mahlen, zermahlen, vermahlen <v, trans>ground /ɡɹˈaʊnd/gemahlen, zermahlen, vermahlenground /ɡɹˈaʊnd/ <v>niederlegen <v, trans> [mil.]grind sth. /ɡɹˈaɪnd ˌɛstˌiːˈeɪtʃ/ (ground /ɡɹˈaʊnd/ <>, ground /ɡɹˈaʊnd/ <>)etw. reiben <v, trans>ground /ɡɹˈaʊnd/geriebenground /ɡɹˈaʊnd/riebgrind /ɡɹˈaɪnd/ (ground /ɡɹˈaʊnd/ <>, ground /ɡɹˈaʊnd/ <>) <v>schleifen, wetzen, schärfen <v, trans>ground /ɡɹˈaʊnd/geschliffen, gewetzt, geschärft
 ground a child	ground a child /ɡɹˈaʊnd ɐ tʃˈaɪld/einem Kind Hausarrest geben / verpassen / aufbrummen
 ground acceleration	ground acceleration /ɡɹˈaʊnd ɐksˌɛləɹˈeɪʃən/Bodenbeschleunigung <fem> [phys.]bei einem Erdbeben
 ground aerial	ground aerial /ɡɹˈaʊnd ˈeəɹɪəl/Erdantenne <fem>
@@ -9585,7 +9585,7 @@ groundcover plant	groundcover plant /ɡɹˈaʊndkʌvə plˈant/bodendeckende Pf
 groundcreepers	ground-creepers /ɡɹˈaʊnd kɹˈiːpəz/Kriechpflanzen <pl>, Kriechgewächse <pl>, Kriecher <pl> [bot.]
 groundcreeping plants	ground-creeping plants /ɡɹˈaʊnd kɹˈiːpɪŋ plˈants/Kriechpflanzen <pl>, Kriechgewächse <pl>, Kriecher <pl> [bot.]
 grounddwelling squirrels	ground-dwelling squirrels /ɡɹˈaʊnd dwˈɛlɪŋ skwˈɪɹəlz/Erdhörnchen <pl> [zool.]
-grounded	grounded /ɡɹˈaʊndɪd/auf Grund gesetztgrounded /ɡɹˈaʊndɪd/auf Grund gelaufengrounded /ɡɹˈaʊndɪd/geerdetgrounded /ɡɹˈaʊndɪd/gegründetgrounded /ɡɹˈaʊndɪd/gründete
+grounded	grounded /ɡɹˈaʊndɪd/auf Grund gesetztgrounded /ɡɹˈaʊndɪd/auf Grund gelaufengrounded /ɡɹˈaʊndɪd/geerdetgrounded /ɡɹˈaʊndɪd/gegründetgrounded /ɡɹˈaʊndɪd/gründetegrounded /ɡɹˈaʊndɪd/grundiertgrounded /ɡɹˈaʊndɪd/niedergelegt
 grounded guiding	grounded guiding /ɡɹˈaʊndɪd ɡˈaɪdɪŋ/geerdeter Führungsstift
 groundedness	groundedness /ɡɹˈaʊndɪdnəs/Bodenhaftung <fem>groundedness /ɡɹˈaʊndɪdnəs/Erdverbundenheit <fem>
 groundeffect craft	ground-effect craft /ɡɹˈaʊnd ɪfˈɛkt kɹˈaft/Bodeneffektfahrzeug <neut>, Ekranoplan <neut> [aviat.]
@@ -9596,7 +9596,7 @@ groundhog day	Groundhog Day /ɡɹˈaʊndhɒɡ dˈeɪ/das den weiteren Winterve
 groundhopper	groundhopper /ɡɹˈaʊndhɒpə/
 groundhopping	groundhopping /ɡɹˈaʊndhɒpɪŋ/
 groundin stopper	ground-in stopper /ɡɹˈaʊnd ɪn stˈɒpə/Schliffstopfen <masc>, eingeschliffener Stöpsel <masc>"ground-in stoppers"  - Schliffstopfen, eingeschliffene Stöpsel
-grounding	grounding /ɡɹˈaʊndɪŋ/grounding /ɡɹˈaʊndɪŋ/auf Grund setzendgrounding /ɡɹˈaʊndɪŋ/auf Grund laufendgrounding /ɡɹˈaʊndɪŋ/Grundstock (an Wissen/Fertigkeiten), grundlegende Kenntnisse/Fertigkeiten <pl>, Vorkenntnisse <pl>in einem Fachgebiet, Grundverständnis <neut>"without a basic grounding in biochemistry"  - ohne grundlegende Kenntnisse in Biochemiegrounding /ɡɹˈaʊndɪŋ/Hausarrest / Stubenarrest / Ausgehverbot in der Kindererziehung
+grounding	grounding /ɡɹˈaʊndɪŋ/grounding /ɡɹˈaʊndɪŋ/auf Grund setzendgrounding /ɡɹˈaʊndɪŋ/auf Grund laufendgrounding /ɡɹˈaʊndɪŋ/Grundstock (an Wissen/Fertigkeiten), grundlegende Kenntnisse/Fertigkeiten <pl>, Vorkenntnisse <pl>in einem Fachgebiet, Grundverständnis <neut>"without a basic grounding in biochemistry"  - ohne grundlegende Kenntnisse in Biochemiegrounding /ɡɹˈaʊndɪŋ/Hausarrest / Stubenarrest / Ausgehverbot in der Kindererziehunggrounding /ɡɹˈaʊndɪŋ/erdendgrounding /ɡɹˈaʊndɪŋ/gründendgrounding /ɡɹˈaʊndɪŋ/grundierendgrounding /ɡɹˈaʊndɪŋ/niederlegend
 grounding bracket	grounding bracket /ɡɹˈaʊndɪŋ bɹˈakɪt/Erdungswinkel <masc>
 grounding conductor	grounding conductor /ɡɹˈaʊndɪŋ kəndˈʌktə/
 grounding connector	grounding connector /ɡɹˈaʊndɪŋ kənˈɛktə/Erdungssteckverbinder <masc> [electr.]
@@ -9618,7 +9618,7 @@ groundnuts	groundnuts /ɡɹˈaʊndnʌts/Erdbirnen <pl> [bot.]Apiosgroundnuts
 groundpenetrating radar	ground-penetrating radar /ɡɹˈaʊnd pˈɛnɪtɹˌeɪtɪŋ ɹˈeɪdɑː/ (GPR /dʒˌiːpˌiːˈɑː/)Bodenradar <neut>
 groundpine	ground-pine /ɡɹˈaʊnd pˈaɪn/Gelber Günsel <masc>, Ackergünsel <masc>Ajuga chamaepitysgroundpine /ɡɹˈaʊndpaɪn/Wolfsklaue <fem>, Keulenbärlapp <masc> [bot.]Lycopodium clavatum
 groundproximate	ground-proximate /ɡɹˈaʊnd pɹˈɒksɪmˌeɪt/bodennah <adj> [envir.]
-grounds	grounds /ɡɹˈaʊndz/Anhaltspunkt <masc>, Anhalt <masc>für eine Vermutunggrounds /ɡɹˈaʊndz/Bodensatz <masc>, Satz <masc>grounds /ɡɹˈaʊndz/Gelände <neut>Grundstück"in/on the fairgrounds"  - auf dem Messegeländegrounds /ɡɹˈaʊndz/Grund <masc> [vorgebrachter] , Begründung <fem>"on legal grounds"  - aus rechtlichen Gründengrounds /ɡɹˈaʊndz/Spielstätten <pl>
+grounds	grounds /ɡɹˈaʊndz/Anhaltspunkt <masc>, Anhalt <masc>für eine Vermutunggrounds /ɡɹˈaʊndz/Bodensatz <masc>, Satz <masc>grounds /ɡɹˈaʊndz/Gelände <neut>Grundstück"in/on the fairgrounds"  - auf dem Messegeländegrounds /ɡɹˈaʊndz/Grund <masc> [vorgebrachter] , Begründung <fem>"on legal grounds"  - aus rechtlichen Gründengrounds /ɡɹˈaʊndz/Spielstätten <pl>grounds /ɡɹˈaʊndz/gründet
 grounds for asylum	grounds for asylum /ɡɹˈaʊndz fɔːɹ ɐsˈaɪləm/Asylgrund <masc>
 grounds for claim	grounds for claim /ɡɹˈaʊndz fɔː klˈeɪm/Klagegründe <pl>, Klagsgründe <pl>
 grounds for detention	grounds for detention /ɡɹˈaʊndz fɔː dɪtˈɛnʃən/Haftgründe <pl>
@@ -9686,7 +9686,7 @@ groundwater velocity	groundwater velocity /ɡɹˈaʊndwɔːtə vəlˈɒsɪti/Fl
 groundwater withdrawal	groundwater withdrawal /ɡɹˈaʊndwɔːtə wɪθdɹˈɔːl/Entnahme des Grundwassers, Grundwasserentnahme <fem>, Grundwasserförderung <fem>
 groundwater yield	groundwater yield /ɡɹˈaʊndwɔːtə jˈiːld/Ergiebigkeit des Grundwassers, Grundwasserergiebigkeit <fem>
 groundwork	groundwork /ɡɹˈaʊndwɜːk/Bodenarbeit <fem>Pferdedressurgroundwork /ɡɹˈaʊndwɜːk/Erdbau <masc>, Erdarbeiten <pl>, Grabarbeiten <pl> [constr.]groundwork /ɡɹˈaʊndwɜːk/Grundlegung <fem>, Gründung <fem> [constr.]groundwork /ɡɹˈaʊndwɜːk/Vorarbeit <fem>, Grundlagenarbeit <fem>"do the groundwork for sth."  - die Vorarbeit für etw. leisten
-group	group /ɡɹˈuːp/Freundeskreis <masc>, Clique <fem>group /ɡɹˈuːp/Gruppe <fem>"a group of people"  - eine Gruppe Menschengroup /ɡɹˈuːp/Gruppe <fem> [math.]group /ɡɹˈuːp/Gruppe <fem>, Herde <fem> [zool.]Walegroup /ɡɹˈuːp/Gruppe <fem>, Schule <fem> [zool.]Delfine; Schweinswale
+group	group /ɡɹˈuːp/Freundeskreis <masc>, Clique <fem>group /ɡɹˈuːp/Gruppe <fem>"a group of people"  - eine Gruppe Menschengroup /ɡɹˈuːp/Gruppe <fem> [math.]group /ɡɹˈuːp/Gruppe <fem>, Herde <fem> [zool.]Walegroup /ɡɹˈuːp/Gruppe <fem>, Schule <fem> [zool.]Delfine; Schweinswalegroup /ɡɹˈuːp/Gruppierung <fem>Personengruppegroup /ɡɹˈuːp/Konzern <masc>, Unternehmensgruppe <fem> [econ.]group /ɡɹˈuːp/group /ɡɹˈuːp/Runde <fem>Gesellschaft
 group action	group action /ɡɹˈuːp ˈakʃən/Gruppenoperation <fem> [math.]
 group affiliation	group affiliation /ɡɹˈuːp ɐfˌɪlɪˈeɪʃən/Gruppenzugehörigkeit <fem>
 group allocation	group allocation /ɡɹˈuːp ˌaləkˈeɪʃən/Gruppenverteilung <fem>
@@ -9822,7 +9822,7 @@ groupie	groupie /ɡɹˈuːpi/Groupie <neut>meist weiblicher Fan, der ständig 
 groupies	groupies /ɡɹˈuːpiz/Groupies <pl>
 grouping	grouping /ɡɹˈuːpɪŋ/Bündelung <fem>, Gruppierung <fem>grouping /ɡɹˈuːpɪŋ/gruppierend, in Gruppen einteilendgrouping /ɡɹˈuːpɪŋ/Gruppenbildung <fem>, Gruppeneinteilung <fem>
 grouping together	grouping together /ɡɹˈuːpɪŋ təɡˈɛðə/sich zusammentuend, sich zusammenschließend
-groups	groups /ɡɹˈuːps/Gruppen <pl>groups /ɡɹˈuːps/Gruppen <pl>, Herden <pl>groups /ɡɹˈuːps/Gruppen <pl>, Schulen <pl>groups /ɡɹˈuːps/Gruppierungen <pl>groups /ɡɹˈuːps/Konzerne <pl>, Unternehmensgruppen <pl>
+groups	groups /ɡɹˈuːps/Gruppen <pl>groups /ɡɹˈuːps/Gruppen <pl>, Herden <pl>groups /ɡɹˈuːps/Gruppen <pl>, Schulen <pl>groups /ɡɹˈuːps/Gruppierungen <pl>groups /ɡɹˈuːps/Konzerne <pl>, Unternehmensgruppen <pl>groups /ɡɹˈuːps/Luftgeschwader <pl>, Geschwader <pl>groups /ɡɹˈuːps/gruppiert
 groups of advisors	groups of advisors /ɡɹˈuːps ɒv ɐdvˈaɪzəz/Beraterstäbe <pl>
 groups of animals	groups of animals /ɡɹˈuːps ɒv ˈanɪməlz/Tierhorden <pl>
 groups of buyers	groups of buyers /ɡɹˈuːps ɒv bˈaɪəz/Käuferschichten <pl>
@@ -9889,7 +9889,7 @@ grovellers	grovellers /ɡɹˈɒvɛləz/Einschleimer <pl>, Schleimer <pl>, Kriec
 grovelling	grovelling /ɡɹˈɒvəlɪŋ/
 grovellingly	grovellingly /ɡɹˈɒvəlɪŋli/
 groves	groves /ɡɹˈəʊvz/Haine <pl>, Wäldchen <neut>
-grow	grow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>Pflanzen anbauen, züchten, kultivieren <v, trans> [geh.]  [agr.]grow /ɡɹˈəʊ/ <v>anwachsen, wachsen, zunehmen <v, intr>grow /ɡɹˈəʊ/ <v>sich ausweiten <v, refl>zugrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>wachsen <v, intr>"he/she grows"  - er/sie wächstgrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>werden <v, intr>"grow in popularity"  - immer beliebter werden
+grow	grow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>Pflanzen anbauen, züchten, kultivieren <v, trans> [geh.]  [agr.]grow /ɡɹˈəʊ/ <v>anwachsen, wachsen, zunehmen <v, intr>grow /ɡɹˈəʊ/ <v>sich ausweiten <v, refl>zugrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>wachsen <v, intr>"he/she grows"  - er/sie wächstgrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>werden <v, intr>
 grow again	grow again /ɡɹˈəʊ ɐɡˈɛn/nachwachsen <v, intr> [wieder]
 grow box	grow box /ɡɹˈəʊ bˈɒks/Anzuchtschrank <masc> [agr.]
 grow boxes	grow boxes /ɡɹˈəʊ bˈɒksɪz/Anzuchtschränke <pl>
@@ -9964,7 +9964,7 @@ growlers	growlers /ɡɹˈaʊləz/Ankerprüfgeräte <pl>, Prüfspulen <pl>gro
 growlery	growlery /ɡɹˈaʊləɹi/
 growling	growling /ɡɹˈaʊlɪŋ/anknurrendgrowling /ɡɹˈaʊlɪŋ/knurrend
 growls	growls /ɡɹˈaʊlz/knurrt
-grown	grow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>Pflanzen anbauen, züchten, kultivieren <v, trans> [geh.]  [agr.]grown /ɡɹˈəʊn/Pflanzen angebaut, gezüchtet, kultiviertgrown /ɡɹˈəʊn/angewachsen, gewachsen, zugenommengrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>wachsen <v, intr>"he/she grows"  - er/sie wächstgrown /ɡɹˈəʊn/gewachsen"he/she has/had grown"  - er/sie ist/war gewachsen
+grown	grow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>Pflanzen anbauen, züchten, kultivieren <v, trans> [geh.]  [agr.]grown /ɡɹˈəʊn/Pflanzen angebaut, gezüchtet, kultiviertgrown /ɡɹˈəʊn/angewachsen, gewachsen, zugenommengrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>wachsen <v, intr>"he/she grows"  - er/sie wächstgrown /ɡɹˈəʊn/gewachsengrow /ɡɹˈəʊ/ (grew /ɡɹˈuː/ <>, grown /ɡɹˈəʊn/ <>) <v>werden <v, intr>
 grown again	grown again /ɡɹˈəʊn ɐɡˈɛn/nachgewachsen <adj>grown again /ɡɹˈəʊn ɐɡˈɛn/nachgewachsen
 grown dark	grown dark /ɡɹˈəʊn dˈɑːk/gedämmert, eingedämmert, gedunkelt
 grown exuberantly	grown exuberantly /ɡɹˈəʊn ɛɡzjˈuːbəɹəntli/gewuchert
@@ -9995,7 +9995,7 @@ grows out	grows out /ɡɹˈəʊz ˈaʊt/wächst heraus
 grows quickly	grows quickly /ɡɹˈəʊz kwˈɪkli/wuchert
 grows stiff	grows stiff /ɡɹˈəʊz stˈɪf/erstarrt
 grows together	grows together /ɡɹˈəʊz təɡˈɛðə/verwächst
-growth	growth /ɡɹˈəʊθ/Auswuchs <masc> [med.]growth /ɡɹˈəʊθ/Geschwulst <fem>, Gewächs <neut>, Wucherung <fem>, Tumor <masc>, Neoplasma <neut> [med.]growth /ɡɹˈəʊθ/Heranwachsen <neut>growth /ɡɹˈəʊθ/Mehr <neut>angrowth /ɡɹˈəʊθ/Wachstum <neut> [biol.] , Wuchs <masc> [bot.]"exponential/geometric growth"  - exponentielles Wachstum (von Populationen)
+growth	growth /ɡɹˈəʊθ/Auswuchs <masc> [med.]growth /ɡɹˈəʊθ/Geschwulst <fem>, Gewächs <neut>, Wucherung <fem>, Tumor <masc>, Neoplasma <neut> [med.]growth /ɡɹˈəʊθ/Heranwachsen <neut>growth /ɡɹˈəʊθ/Mehr <neut>angrowth /ɡɹˈəʊθ/Wachstum <neut> [biol.] , Wuchs <masc> [bot.]growth /ɡɹˈəʊθ/Wachstum <neut>, Zuwachs <masc> [soc.]  [econ.]growth /ɡɹˈəʊθ/Wachstum <neut>Reifengrowth /ɡɹˈəʊθ/Züchtung <fem>, Erzeugung <fem>growth /ɡɹˈəʊθ/Wachstum <neut> [min.]
 growth allowance	growth allowance /ɡɹˈəʊθ ɐlˈaʊəns/Dehnungstoleranz <fem>
 growth area	growth area /ɡɹˈəʊθ ˈeəɹiə/Wachstumsbereich <masc>growth area /ɡɹˈəʊθ ˈeəɹiə/Wachstumsfeld <neut>
 growth areas	growth areas /ɡɹˈəʊθ ˈeəɹiəz/Wachstumsbereiche <pl>growth areas /ɡɹˈəʊθ ˈeəɹiəz/Wachstumsfelder <pl>
@@ -10216,7 +10216,7 @@ guarana	guarana /ɡaɹˈɑːnə/Guaranafrucht <fem>, Guarana <fem> [cook.]
 guarana fruit	guarana fruit /ɡaɹˈɑːnə fɹˈuːt/Guaranafrucht <fem>, Guarana <fem> [cook.]guarana fruit /ɡaɹˈɑːnə fɹˈuːt/Guaranafrüchte <pl>, Guaranen <pl>
 guarana shrub	guarana shrub /ɡaɹˈɑːnə ʃɹˈʌb/Guaranastrauch <masc>Paullinia cupana
 guaranas	guaranas /ɡaɹˈɑːnəz/Guaranafrüchte <pl>, Guaranen <pl>
-guarantee	guarantee /ɡˌaɹəntˈiː/Garant <masc>guarantee /ɡˌaɹəntˈiː/Garantie <fem>, Gewähr <fem> [geh.]"if it can be guaranteed that …"  - wenn die Gewähr besteht, dass …guarantee /ɡˌaɹəntˈiː/Garantie <fem> [jur.]Schuldrechtguarantee /ɡˌaɹəntˈiː/Garantieschein <masc>guarantee /ɡˌaɹəntˈiː/Garantiezeit <fem>
+guarantee	guarantee /ɡˌaɹəntˈiː/Garant <masc>guarantee /ɡˌaɹəntˈiː/Garantie <fem>, Gewähr <fem> [geh.]"if it can be guaranteed that …"  - wenn die Gewähr besteht, dass …guarantee /ɡˌaɹəntˈiː/Garantie <fem> [jur.]Schuldrechtguarantee /ɡˌaɹəntˈiː/Garantieschein <masc>guarantee /ɡˌaɹəntˈiː/Garantiezeit <fem>guarantee /ɡˌaɹəntˈiː/Sicherheitsleistung <fem>, Sicherheit <fem> [fin.]Zivilrechtguarantee /ɡˌaɹəntˈiː/Sicherheitspfand <neut>guarantee /ɡˌaɹəntˈiː/Vollgarantie <fem>, Garantie <fem> [econ.]  [jur.]guarantee /ɡˌaɹəntˈiː/ <v>bürgen <v, trans>
 guarantee accommodation	guarantee accommodation /ɡˌaɹəntˈiː ɐkˌɒmədˈeɪʃən/Avalübernahme <fem>, Avalausreichung <fem>, Avalhinauslegung <fem> [fin.]
 guarantee account	guarantee account /ɡˌaɹəntˈiː ɐkˈaʊnt/Avalkonto <neut> [fin.]
 guarantee accounts	guarantee accounts /ɡˌaɹəntˈiː ɐkˈaʊnts/Avalkonten <pl>
@@ -10251,7 +10251,7 @@ guarantee request	guarantee request /ɡˌaɹəntˈiː ɹɪkwˈɛst/Avalauftrag 
 guarantee sb sth	guarantee sb. sth. /ɡˌaɹəntˈiː ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdm. etw. garantieren <v, trans>, Garantie leistenguarantee sb. sth. /ɡˌaɹəntˈiː ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/jdm. etw. garantieren <v, trans>jdm. versichern
 guarantee sth	guarantee sth. /ɡˌaɹəntˈiː ˌɛstˌiːˈeɪtʃ/für etw. garantierenguarantee sth. /ɡˌaɹəntˈiː ˌɛstˌiːˈeɪtʃ/etw. gewährleisten, sicherstellen, sichern, für etw. sorgen <v>
 guarantee that	guarantee that /ɡˌaɹəntˈiː ðˈat/jdm. die Gewähr bieten/geben, dass …"I cannot guarantee that."  - Dafür übernehme ich keine Gewähr/Garantie.
-guaranteed	guaranteed /ɡˌaɹəntˈiːd/gebürgtguaranteed /ɡˌaɹəntˈiːd/ (gtd. /dʒˌiːtˌiːdˈiː/, ) (guar. /ɡwˈɑːɹə/)garantiert"guaranteed free from / of sth."  - garantiert frei von etw.guaranteed /ɡˌaɹəntˈiːd/garantierte"guaranteed free from / of sth."  - garantiert frei von etw.guaranteed /ɡˌaɹəntˈiːd/gewährleistet, sichergestellt, gesichert, gesorgtguaranteed /ɡˌaɹəntˈiːd/gewährleistete, stellte sicher, sicherte, sorgte
+guaranteed	guaranteed /ɡˌaɹəntˈiːd/gebürgtguaranteed /ɡˌaɹəntˈiːd/ (gtd. /dʒˌiːtˌiːdˈiː/, ) (guar. /ɡwˈɑːɹə/)garantiert"guaranteed free from / of sth."  - garantiert frei von etw.guaranteed /ɡˌaɹəntˈiːd/garantierte"guaranteed free from / of sth."  - garantiert frei von etw.guaranteed /ɡˌaɹəntˈiːd/gewährleistet, sichergestellt, gesichert, gesorgtguaranteed /ɡˌaɹəntˈiːd/gewährleistete, stellte sicher, sicherte, sorgteguaranteed /ɡˌaɹəntˈiːd/sichergestellt <adj>durchguaranteed /ɡˌaɹəntˈiːd/zugesichert <adj>
 guaranteed amount	guaranteed amount /ɡˌaɹəntˈiːd ɐmˈaʊnt/avalierter Betrag
 guaranteed by	guaranteed by /ɡˌaɹəntˈiːd bˈaɪ/per Aval, als BürgeVermerk bei der Unterschrift
 guaranteed price	guaranteed price /ɡˌaɹəntˈiːd pɹˈaɪs/garantierter Mindestpreis
@@ -10270,7 +10270,7 @@ guarantors liability	guarantor's liability /ɡˈaɹantˌɔːɹ ˈɛs lˌaɪəbˈ
 guaranty	guaranty /ɡˈaɹənti/guaranty /ɡˈaɹənti/Schuldrechtguaranty /ɡˈaɹənti/Zivilrecht
 guaranty agreement	guaranty agreement /ɡˈaɹənti ɐɡɹˈiːmənt/Garantievereinbarung <fem> [jur.]Schuldrecht
 guaranty agreements	guaranty agreements /ɡˈaɹənti ɐɡɹˈiːmənts/Garantievereinbarungen <pl>
-guard	guard /ɡˈɑːd/Abzugsbügel <masc> [mil.]Schusswaffe"hunting-type trigger guard"  - Jagdabzugsbügel, Drückerbügelguard /ɡˈɑːd/Bewacher <masc>, Bewacherin <fem>guard /ɡˈɑːd/Deckung <fem> [sport]Boxen, KampfsportGuard! /ɡˈɑːd/Pass auf!guard /ɡˈɑːd/Schutzvorrichtung <fem>, Schutz <masc>, Sicherungsvorrichtung <fem>, Sicherungseinrichtung <fem>"safeguard against burglary"  - Einbruchssicherung
+guard	guard /ɡˈɑːd/Abzugsbügel <masc> [mil.]Schusswaffe"hunting-type trigger guard"  - Jagdabzugsbügel, Drückerbügelguard /ɡˈɑːd/Bewacher <masc>, Bewacherin <fem>guard /ɡˈɑːd/Deckung <fem> [sport]Boxen, KampfsportGuard! /ɡˈɑːd/Pass auf!guard /ɡˈɑːd/Schutzvorrichtung <fem>, Schutz <masc>, Sicherungsvorrichtung <fem>, Sicherungseinrichtung <fem>guard /ɡˈɑːd/Wache <fem>guard /ɡˈɑːd/Wächter <masc>, Wachmann <neut>guard /ɡˈɑːd/Wachmannschaft <fem>, Bewachung <fem>guard /ɡˈɑːd/Wächter <masc>guard /ɡˈɑːd/Bahnguard /ɡˈɑːd/ <v>bewachen <v, trans>vorguard /ɡˈɑːd/ <v>einen Spieler decken, bewachen <v, trans> [sport]Mannschaftssportguard /ɡˈɑːd/ <v>hüten <v, trans>guard /ɡˈɑːd/ <v>schützen, beschützen, bewachen, behüten <v, trans>
 guard band	guard band /ɡˈɑːd bˈand/Sicherheitsband <neut> [electr.]
 guard bar	guard bar /ɡˈɑːd bˈɑː/Schutzstreifen <masc>
 guard booth	guard booth /ɡˈɑːd bˈuːθ/Schilderhaus <neut> [mil.]
@@ -10299,7 +10299,7 @@ guard rooms	guard rooms /ɡˈɑːd ɹˈuːmz/Wachlokale <pl>
 guard ship	guard ship /ɡˈɑːd ʃˈɪp/Wachschiff <neut>
 guard ships	guard ships /ɡˈɑːd ʃˈɪps/Wachschiffe <pl>
 guard sth jealously	guard sth. jealously /ɡˈɑːd ˌɛstˌiːˈeɪtʃ dʒˈɛləsli/etw. wie seinen Augapfel hüten, etw. sorgsam hüten <v, trans>
-guarded	guarded /ɡˈɑːdɪd/bewachtguarded /ɡˈɑːdɪd/bewachteguarded /ɡˈɑːdɪd/einen Spieler gedeckt, bewachtguarded /ɡˈɑːdɪd/gehütetguarded /ɡˈɑːdɪd/geschützt, beschützt, bewacht, behütet
+guarded	guarded /ɡˈɑːdɪd/bewachtguarded /ɡˈɑːdɪd/bewachteguarded /ɡˈɑːdɪd/einen Spieler gedeckt, bewachtguarded /ɡˈɑːdɪd/gehütetguarded /ɡˈɑːdɪd/geschützt, beschützt, bewacht, behütetguarded /ɡˈɑːdɪd/ <adj>vorsichtig, zurückhaltend <adj>
 guarded campground	guarded campground /ɡˈɑːdɪd kˈampɡɹaʊnd/
 guarded campsite	guarded campsite /ɡˈɑːdɪd kˈampsaɪt/
 guarded output	guarded output /ɡˈɑːdɪd ˈaʊtpʊt/abgeschirmter Ausgang
@@ -10316,12 +10316,12 @@ guardians	guardians /ɡˈɑːdiənz/Vormunde <pl>, Vormundinnen <pl>guardian
 guardianship	guardianship /ɡˈɑːdiənʃˌɪp/Vormundschaft <fem>
 guardianship court	guardianship court /ɡˈɑːdiənʃˌɪp kˈɔːt/Vormundschaftsgericht <neut>, Pflegschaftsgericht <neut> [Ös.]
 guardianship courts	guardianship courts /ɡˈɑːdiənʃˌɪp kˈɔːts/Vormundschaftsgerichte <pl>, Pflegschaftsgerichte <pl>
-guarding	guarding /ɡˈɑːdɪŋ/Bewachung <fem>, Bewachen <neut>guarding /ɡˈɑːdɪŋ/Decken <neut>, Deckung <fem> [sport]Mannschaftssportguarding /ɡˈɑːdɪŋ/bewachendguarding /ɡˈɑːdɪŋ/einen Spieler deckend, bewachendguarding /ɡˈɑːdɪŋ/hütend
+guarding	guarding /ɡˈɑːdɪŋ/Bewachung <fem>, Bewachen <neut>guarding /ɡˈɑːdɪŋ/Decken <neut>, Deckung <fem> [sport]Mannschaftssportguarding /ɡˈɑːdɪŋ/bewachendguarding /ɡˈɑːdɪŋ/einen Spieler deckend, bewachendguarding /ɡˈɑːdɪŋ/hütendguarding /ɡˈɑːdɪŋ/schützend, beschützend, bewachend, behütend
 guarding reflex	guarding reflex /ɡˈɑːdɪŋ ɹˈiːflɛks/Schutzreflex <masc>
 guardrail	guardrail /ɡˈɑːdɹeɪl/Geländer <neut>Brücke, Plattform, Schiff usw.
 guardroom	guardroom /ɡˈɑːdɹuːm/Wachlokal <neut> [mil.]
 guardrooms	guardrooms /ɡˈɑːdɹuːmz/Wachlokale <pl>
-guards	guards /ɡˈɑːdz/Abzugsbügel <pl>guards /ɡˈɑːdz/Bewacher <pl>, Bewacherinnen <pl>guards /ɡˈɑːdz/ <pl>Garde <fem>guards /ɡˈɑːdz/Wächter <pl>, Wachmänner <pl>guards /ɡˈɑːdz/Wächter <pl>
+guards	guards /ɡˈɑːdz/Abzugsbügel <pl>guards /ɡˈɑːdz/Bewacher <pl>, Bewacherinnen <pl>guards /ɡˈɑːdz/ <pl>Garde <fem>guards /ɡˈɑːdz/Wächter <pl>, Wachmänner <pl>guards /ɡˈɑːdz/Wächter <pl>guards /ɡˈɑːdz/Zugbegleiter <pl>, Zugsbegleiter <pl>, Schaffner <pl>, Kondukteure <pl>guards /ɡˈɑːdz/bewacht
 guards journal	guard's journal /ɡˈɑːd ˈɛs dʒˈɜːnəl/Wagenliste <fem>, Zugführerwagenrapport <masc> [Schw.]Bahn
 guards of honour	guards of honour /ɡˈɑːdz ɒv ˈɒnə/Ehrengarden <pl>, Ehrenformationen <pl>
 guards van	guard's van /ɡˈɑːd ˈɛs vˈan/
@@ -10453,7 +10453,7 @@ guianan toucanet	guianan toucanet /ɡiˈɑːnən tˈuːkɐnˌɛt/Pfefferfresser
 guianian red cotinga	guianian red cotinga /ɡɪˈeɪniən ɹˈɛd kˈəʊtɪŋɡə/Blutkotinga <fem> [ornith.]
 guichenots giant gecko	Guichenot's giant gecko /ɡˈɪtʃənˌɒt ˈɛs dʒˈaɪənt ɡˈɛkəʊ/Neukaledonischer Kronengecko <masc> [zool.]Rhacodactylus ciliatus
 guidable	guidable /ɡˈaɪdəbəl/lenkbar <adj>
-guidance	guidance /ɡˈaɪdəns/Anleitung <fem>, Leitfaden <fem>"under the guidance of an experience instructor"  - unter der Anleitung eines erfahrenen Lehrersguidance /ɡˈaɪdəns/Beratung <fem>institutionalisiertes Hilfsangebot für einen bestimmten Lebensbereichguidance /ɡˈaɪdəns/Lenkung <fem>guidance /ɡˈaɪdəns/Lenkung <fem> [techn.]eines Geräts/Flugkörpers usw. zur Navigation"in-flight guidance"  - Marschphasenlenkung (eines Flugkörpers)guidance /ɡˈaɪdəns/Orientierungshilfe <fem>bei etw., Vorgaben <pl>"strategic guidance for sb."  - strategische Vorgaben für jdn.
+guidance	guidance /ɡˈaɪdəns/Anleitung <fem>, Leitfaden <fem>"under the guidance of an experience instructor"  - unter der Anleitung eines erfahrenen Lehrersguidance /ɡˈaɪdəns/Beratung <fem>institutionalisiertes Hilfsangebot für einen bestimmten Lebensbereichguidance /ɡˈaɪdəns/Lenkung <fem>guidance /ɡˈaɪdəns/Lenkung <fem> [techn.]eines Geräts/Flugkörpers usw. zur Navigation"in-flight guidance"  - Marschphasenlenkung (eines Flugkörpers)guidance /ɡˈaɪdəns/Orientierungshilfe <fem>bei etw., Vorgaben <pl>guidance /ɡˈaɪdəns/Vorhalt <masc> [mil.]
 guidance center	guidance center /ɡˈaɪdəns sˈɛntə/
 guidance centers	guidance centers /ɡˈaɪdəns sˈɛntəz/Beratungsstellen <pl>, Beratungsstätten <pl>
 guidance centre	guidance centre /ɡˈaɪdəns sˈɛntə/
@@ -10464,7 +10464,7 @@ guidance rail	guidance rail /ɡˈaɪdəns ɹˈeɪl/Führungsschiene <fem>, Füh
 guidance system	guidance system /ɡˈaɪdəns sˈɪstəm/Leitsystem <neut> [transp.]"traffic guidance system"  - Verkehrsleitsystemguidance system /ɡˈaɪdəns sˈɪstəm/Lenksystem <neut> [mil.]Militär; Raumfahrt"inertial guidance system"  - Trägheitslenksystem
 guidance systems	guidance systems /ɡˈaɪdəns sˈɪstəmz/Leitsysteme <pl>guidance systems /ɡˈaɪdəns sˈɪstəmz/Lenksysteme <pl>
 guidances	guidances /ɡˈaɪdənsɪz/Anleitungen <pl>, Leitfäden <pl>
-guide	guide /ɡˈaɪd/Anhaltspunkt <masc>, Richtschnur <fem>für etw."if it is any guide"  - wenn das (überhaupt) etwas zu sagen hat/aussagtguide /ɡˈaɪd/Anhaltspunkt <masc>guide /ɡˈaɪd/Anleitung <fem>guide /ɡˈaɪd/Fremdenführer <masc>, Führer <masc>guide /ɡˈaɪd/Führer <masc>Handbuch
+guide	guide /ɡˈaɪd/Anhaltspunkt <masc>, Richtschnur <fem>für etw."if it is any guide"  - wenn das (überhaupt) etwas zu sagen hat/aussagtguide /ɡˈaɪd/Anhaltspunkt <masc>guide /ɡˈaɪd/Anleitung <fem>guide /ɡˈaɪd/Fremdenführer <masc>, Führer <masc>guide /ɡˈaɪd/Führer <masc>Handbuchguide /ɡˈaɪd/Führung <fem>, Leitvorrichtung <fem> [techn.]guide /ɡˈaɪd/Führung <fem>guide /ɡˈaɪd/guide /ɡˈaɪd/Ratgeberbuch <neut>, Ratgeber <masc>guide /ɡˈaɪd/ <v>anleiten <v, trans>guide /ɡˈaɪd/ <v>beraten <v, trans>guide /ɡˈaɪd/ <v>führen, leiten, lenken <v, trans>guide /ɡˈaɪd/ <v>lenken, führen <v, trans>guide /ɡˈaɪd/ <v>jdn. geleiten <v, trans>
 guide arm	guide arm /ɡˈaɪd ˈɑːm/Führungsarm <masc>
 guide arms	guide arms /ɡˈaɪd ˈɑːmz/Führungsarme <pl>
 guide back	guide back /ɡˈaɪd bˈak/zurückleiten <v, trans>Verkehr
@@ -10499,7 +10499,7 @@ guide mineral	guide mineral /ɡˈaɪd mˈɪnəɹəl/Leitmineral <neut> [min.]  
 guide number	guide number /ɡˈaɪd nˈʌmbə/ (GN /dʒˌiːˈɛn/)Leitzahl <fem> [photo.]
 guide pin	guide pin /ɡˈaɪd pˈɪn/Führungsstift <masc>
 guide pins	guide pins /ɡˈaɪd pˈɪnz/Führungsstifte <pl>
-guide rail	guide rail /ɡˈaɪd ɹˈeɪl/Anlegeschiene <fem> [print]guide rail /ɡˈaɪd ɹˈeɪl/Führungsleiste <fem>, Leiste <fem> [techn.]guide rail /ɡˈaɪd ɹˈeɪl/Führungsschiene <fem> [techn.]Aufzugguide rail /ɡˈaɪd ɹˈeɪl/Laufschiene <fem>guide rail /ɡˈaɪd ɹˈeɪl/Spurlatte <fem>, Schachtleitung <fem>, Förderkorbführungsschiene <fem> [min.]
+guide rail	guide rail /ɡˈaɪd ɹˈeɪl/Anlegeschiene <fem> [print]guide rail /ɡˈaɪd ɹˈeɪl/Führungsleiste <fem>, Leiste <fem> [techn.]guide rail /ɡˈaɪd ɹˈeɪl/Führungsschiene <fem> [techn.]Aufzugguide rail /ɡˈaɪd ɹˈeɪl/Laufschiene <fem>guide rail /ɡˈaɪd ɹˈeɪl/Spurlatte <fem>, Schachtleitung <fem>, Förderkorbführungsschiene <fem> [min.]guide rail /ɡˈaɪd ɹˈeɪl/Unterriemchenbrücke <fem> [textil.]
 guide rails	guide rails /ɡˈaɪd ɹˈeɪlz/Anlegeschienen <pl>guide rails /ɡˈaɪd ɹˈeɪlz/Führungsleisten <pl>, Leisten <pl>guide rails /ɡˈaɪd ɹˈeɪlz/Führungsschienen <pl>guide rails /ɡˈaɪd ɹˈeɪlz/Laufschienen <pl>guide rails /ɡˈaɪd ɹˈeɪlz/Spurlatten <pl>, Schachtleitungen <pl>, Förderkorbführungsschienen <pl>
 guide ring	guide ring /ɡˈaɪd ɹˈɪŋ/Fadenführerring <masc>, Fadenführer <masc> [textil.]guide ring /ɡˈaɪd ɹˈɪŋ/Führungsring <masc> [techn.]
 guide rings	guide rings /ɡˈaɪd ɹˈɪŋz/Fadenführerringe <pl>, Fadenführer <pl>guide rings /ɡˈaɪd ɹˈɪŋz/Führungsringe <pl>
@@ -10545,10 +10545,10 @@ guidelines	guidelines /ɡˈaɪdlaɪnz/Ausfüllhinweise <pl>, Ausfüllhilfe für
 guidelines competence	guidelines competence /ɡˈaɪdlaɪnz kˈɒmpɪtəns/Richtlinienkompetenz <fem> [pol.]Zuständigkeit
 guidepost	guidepost /ɡˈaɪdpəʊst/an einem Pfosten
 guideposts	guideposts /ɡˈaɪdpəʊsts/Wegweiserpfosten <pl>, Wegweiser <pl>
-guides	guides /ɡˈaɪdz/Anhaltspunkte <pl>guides /ɡˈaɪdz/Anleitungen <pl>guides /ɡˈaɪdz/Fremdenführer <pl>, Führer <pl>guides /ɡˈaɪdz/Führer <pl>guides /ɡˈaɪdz/Führungen <pl>, Leitvorrichtungen <pl>
+guides	guides /ɡˈaɪdz/Anhaltspunkte <pl>guides /ɡˈaɪdz/Anleitungen <pl>guides /ɡˈaɪdz/Fremdenführer <pl>, Führer <pl>guides /ɡˈaɪdz/Führer <pl>guides /ɡˈaɪdz/Führungen <pl>, Leitvorrichtungen <pl>guides /ɡˈaɪdz/Ratgeberbücher <pl>, Ratgeber <pl>guides /ɡˈaɪdz/führt, leitet, lenkt
 guideway	guideway /ɡˈaɪdweɪ/Führungsnut <fem>
 guideways	guideways /ɡˈaɪdweɪz/Führungsnuten <pl>
-guiding	guiding /ɡˈaɪdɪŋ/Führungsstift <masc>guiding /ɡˈaɪdɪŋ/Heranführung <fem>an etw.guiding /ɡˈaɪdɪŋ/Leit…guiding /ɡˈaɪdɪŋ/Nachführung <fem>von Antenne/Teleskop zur Zielerfassungguiding /ɡˈaɪdɪŋ/anleitend
+guiding	guiding /ɡˈaɪdɪŋ/Führungsstift <masc>guiding /ɡˈaɪdɪŋ/Heranführung <fem>an etw.guiding /ɡˈaɪdɪŋ/Leit…guiding /ɡˈaɪdɪŋ/Nachführung <fem>von Antenne/Teleskop zur Zielerfassungguiding /ɡˈaɪdɪŋ/anleitendguiding /ɡˈaɪdɪŋ/beratendguiding /ɡˈaɪdɪŋ/führend, leitend, lenkendguiding /ɡˈaɪdɪŋ/lenkend, führendguiding /ɡˈaɪdɪŋ/richtunggebend, richtungsgebend, richtungsweisend, zukunftsweisend <adj>guiding /ɡˈaɪdɪŋ/richtungsweisend <adj>
 guiding concept	guiding concept /ɡˈaɪdɪŋ kˈɒnsɛpt/Leitbegriff <masc>
 guiding device	guiding device /ɡˈaɪdɪŋ dɪvˈaɪs/Lenkvorrichtung <fem> [techn.]  [mil.]
 guiding deviceappliancemechanism	guiding device/appliance/mechanism /ɡˈaɪdɪŋ dɪvˈaɪs ɐplˈaɪəns mˈɛkənˌɪzəm/Führung <fem>, Leitvorrichtung <fem> [techn.]
@@ -10781,7 +10781,7 @@ gumshields	gumshields /ɡˈʌmʃiːldz/Mundschutze <pl>
 gumshoe	gumshoe /ɡˈʌmʃuː/gumshoe /ɡˈʌmʃuː/Gummiüberschuh <masc>
 gumshoes	gumshoes /ɡˈʌmʃuːz/Detektive <pl>, Schnüffler <pl>gumshoes /ɡˈʌmʃuːz/Gummiüberschuhe <pl>
 gumtrees	gum-trees /ɡˈʌm tɹˈiːz/Blaugummibäume <pl>, Eukalypten <pl> [bot.]Eucalyptus
-gun	gun /ɡˈʌn/Geschütz <neut>, großkalibrige Rohrwaffe <fem> [mil.]"smooth-bore gun"  - Glattrohrgeschütz, Glattrohrkanonegun /ɡˈʌn/Gewehr <neut>, Schießgewehr <neut> [Kindersprache]  [mil.]"lever-action gun"  - Bügelspannergewehr, Bügelspanner, Gewehr mit beweglichem Abzugsbügel / Abzugshebelgun /ɡˈʌn/ <v>gun /ɡˈʌn/Schusswaffe <fem>, Schießwaffe <fem> [Schw.] , Waffe <fem> [ugs.] , Schießgerät <neut> [mil.]"hold sb. at gunpoint"  - jdn. mit einer Waffe bedrohengun /ɡˈʌn/"gunman behind/responsible for the fatal shooting"  - Todesschütze
+gun	gun /ɡˈʌn/Geschütz <neut>, großkalibrige Rohrwaffe <fem> [mil.]"smooth-bore gun"  - Glattrohrgeschütz, Glattrohrkanonegun /ɡˈʌn/Gewehr <neut>, Schießgewehr <neut> [Kindersprache]  [mil.]"lever-action gun"  - Bügelspannergewehr, Bügelspanner, Gewehr mit beweglichem Abzugsbügel / Abzugshebelgun /ɡˈʌn/ <v>gun /ɡˈʌn/Schusswaffe <fem>, Schießwaffe <fem> [Schw.] , Waffe <fem> [ugs.] , Schießgerät <neut> [mil.]"hold sb. at gunpoint"  - jdn. mit einer Waffe bedrohengun /ɡˈʌn/
 gun barrel	gun barrel /ɡˈʌn bˈaɹəl/Geschützrohr <neut> [mil.]gun barrel /ɡˈʌn bˈaɹəl/Gewehrlauf <masc>, Lauf eines Gewehrs [mil.]
 gun barrels	gun barrels /ɡˈʌn bˈaɹəlz/Geschützrohre <pl>gun barrels /ɡˈʌn bˈaɹəlz/Gewehrläufe <pl>, Läufe <pl>
 gun battle	gun battle /ɡˈʌn bˈatəl/Schusswechsel <masc>, Schußwechsel <masc> [alt]  [mil.]
@@ -10947,15 +10947,15 @@ guruism	guruism /ɡjˈʊəɹuːˌɪzəm/Guruismus <masc> [relig.]
 guruistic	guruistic /ɡjˌʊəɹuːˈɪstɪk/guruistisch <adj> [relig.]
 gus goose	Gus Goose /ɡˈʌs ɡˈuːs/Franz Gans [lit.]Walt Disney-Figur
 gusen	Gusen /ɡjˈuːsən/Gusen <fem> [geogr.]Fluss
-gush	gush /ɡˈʌʃ/Guss <masc>, Erguss <masc>gush /ɡˈʌʃ/Strom <masc>gush /ɡˈʌʃ/ <v>sich ergießen <v, refl>ausgush /ɡˈʌʃ/ <v>heraussprudeln, herausspritzen, ausströmen, quellen <v, intr>gush /ɡˈʌʃ/ <v>schwärmen [übertrieben] , schmeicheln, lobhudeln <v, intr> [ugs.]
-gushed	gushed /ɡˈʌʃt/sich ergossengushed /ɡˈʌʃt/ergoss sichgushed /ɡˈʌʃt/herausgesprudelt, herausgespritzt, ausgeströmt, gequelltgushed /ɡˈʌʃt/sprudelte heraus, spritzte heraus, strömte hervor, quollgushed /ɡˈʌʃt/geschwärmt, geschmeichelt, gelobhudelt
+gush	gush /ɡˈʌʃ/Guss <masc>, Erguss <masc>gush /ɡˈʌʃ/Strom <masc>gush /ɡˈʌʃ/ <v>sich ergießen <v, refl>ausgush /ɡˈʌʃ/ <v>heraussprudeln, herausspritzen, ausströmen, quellen <v, intr>gush /ɡˈʌʃ/ <v>schwärmen [übertrieben] , schmeicheln, lobhudeln <v, intr> [ugs.]gush /ɡˈʌʃ/ <v>überfließen <v, intr>vongush /ɡˈʌʃ/ <v>eruptiv ausfließengush /ɡˈʌʃ/ <v>heftig ausströmen
+gushed	gushed /ɡˈʌʃt/sich ergossengushed /ɡˈʌʃt/ergoss sichgushed /ɡˈʌʃt/herausgesprudelt, herausgespritzt, ausgeströmt, gequelltgushed /ɡˈʌʃt/sprudelte heraus, spritzte heraus, strömte hervor, quollgushed /ɡˈʌʃt/geschwärmt, geschmeichelt, gelobhudeltgushed /ɡˈʌʃt/überflossen
 gusher	gusher /ɡˈʌʃə/Schwärmer <masc>gusher /ɡˈʌʃə/Springquelle <fem>
 gushers	gushers /ɡˈʌʃəz/Schwärmer <pl>gushers /ɡˈʌʃəz/Springquellen <pl>
 gushes	gushes /ɡˈʌʃɪz/Güsse <pl>, Ergüsse <pl>gushes /ɡˈʌʃɪz/ergießt sichgushes /ɡˈʌʃɪz/sprudelt heraus, spritzt heraus, strömt hervor, quillt
 gushier	gushier /ɡˈʌʃiə/überschwänglicher, überspannter
 gushiest	gushiest /ɡˈʌʃiɪst/am überschwänglichsten, am überspanntesten
 gushily	gushily /ɡˈʌʃili/überschwänglich, überschwenglich <adv> [alt]
-gushing	gushing /ɡˈʌʃɪŋ/sich ergießendgushing /ɡˈʌʃɪŋ/heraussprudelnd, herausspritzend, ausströmend, quellendgushing /ɡˈʌʃɪŋ/schwärmerisch <adj>gushing /ɡˈʌʃɪŋ/schwärmend, schmeichelnd, lobhudelndgushing /ɡˈʌʃɪŋ/überfließend
+gushing	gushing /ɡˈʌʃɪŋ/sich ergießendgushing /ɡˈʌʃɪŋ/heraussprudelnd, herausspritzend, ausströmend, quellendgushing /ɡˈʌʃɪŋ/schwärmerisch <adj>gushing /ɡˈʌʃɪŋ/schwärmend, schmeichelnd, lobhudelndgushing /ɡˈʌʃɪŋ/überfließendgushing /ɡˈʌʃɪŋ/überschwänglich, überschwenglich <adj> [alt]
 gushy	gushy /ɡˈʌʃi/schwärmerisch <adj>gushy /ɡˈʌʃi/überschwänglich, überschwenglich [alt] , überspannt <adj>
 gusset	gusset /ɡˈʌsɛt/Knotenblech <neut> [techn.]gusset /ɡˈʌsɛt/Zwickel <masc> [textil.]bei einer Strumpfhosegusset /ɡˈʌsɛt/Zwickel <masc> [textil.]eingesetztes Stück
 gusset plate	gusset plate /ɡˈʌsɛt plˈeɪt/Knotenblech <neut> [techn.]gusset plate /ɡˈʌsɛt plˈeɪt/Lasche <fem>
@@ -11008,7 +11008,7 @@ guttapercha trees	gutta-percha trees /ɡˈʌtə pətʃˈa tɹˈiːz/Guttapercha
 guttation	guttation /ɡʌtˈeɪʃən/Guttation <fem>, Abgabe von Wasser an Blattspritzen [bot.]
 gutted	gutted /ɡˈʌtɪd/ausgeweidet, ausgenommen, ausgeschlachtetgutted /ɡˈʌtɪd/zerstört <adj>das Innere eines Raums, Gebäudes
 gutted by fire	gutted by fire /ɡˈʌtɪd baɪ fˈaɪə/völlig ausgebrannt
-gutter	gutter /ɡˈʌtə/Abflussgraben <masc>gutter /ɡˈʌtə/Abzugsgraben <masc>, Wasserrinne <fem> [constr.]gutter /ɡˈʌtə/"closed valley gutter"  - (in die Traufe) eingebaute Dachrinnegutter /ɡˈʌtə/ <v>Dachrinnen/Regenrinnen anbringen <v, intr>gutter /ɡˈʌtə/Gosse <fem>, Abflussrinne <fem>, Rinne <fem>, Rinnstein <masc> [constr.]Straßenbau
+gutter	gutter /ɡˈʌtə/Abflussgraben <masc>gutter /ɡˈʌtə/Abzugsgraben <masc>, Wasserrinne <fem> [constr.]gutter /ɡˈʌtə/"closed valley gutter"  - (in die Traufe) eingebaute Dachrinnegutter /ɡˈʌtə/ <v>Dachrinnen/Regenrinnen anbringen <v, intr>gutter /ɡˈʌtə/Gosse <fem>, Abflussrinne <fem>, Rinne <fem>, Rinnstein <masc> [constr.]Straßenbaugutter /ɡˈʌtə/Nut <fem>
 gutter board	gutter board /ɡˈʌtə bˈɔːd/Schneefanggitter <neut>, Schneeschutzgitter <neut>, Schneegitter <neut>auf dem Dach
 gutter boards	gutter boards /ɡˈʌtə bˈɔːdz/Schneefanggitter <pl>, Schneeschutzgitter <pl>, Schneegitter <pl>
 gutter bracket	gutter bracket /ɡˈʌtə bɹˈakɪt/Dachrinnenhalter <masc> [constr.]

@@ -2,7 +2,7 @@
 'use strict';
 
 const Dict = (() => {
-  const CACHE = 'lf-dict-v1';
+  const CACHE = 'lf-dict-v2';
   const SHARDS = '0abcdefghijklmnopqrstuvwxyz'.split('');   // "0" = Stichwörter, die nicht mit a–z beginnen
   const mem = new Map();          // Buchstabe -> Text (max. 4 im Speicher)
   const loading = new Map();
@@ -85,15 +85,37 @@ const Dict = (() => {
         if (p.length > 2) { const s = p.slice(0, -1).join(' '); if (!cands.includes(s)) cands.push(s); }
       });
     }
+    let found = null;
     for (const c of cands) {
       try {
         const entries = await exact(c);
-        if (entries && entries.length) return { key: c, entries };
+        if (entries && entries.length) { found = { key: c, entries }; break; }
       } catch (e) {
         return { key: w, entries: [], error: 'Wörterbuch nicht verfügbar (offline und noch nicht gespeichert).' };
       }
     }
-    return { key: w, entries: [] };
+    if (!found) return { key: w, entries: [] };
+
+    // Bei Einzelwörtern auch die Grundform dazunehmen ("runs" → "run", "given" → "give"),
+    // damit alle Bedeutungen zur Auswahl stehen.
+    if (!w.includes(' ')) {
+      const more = cands.slice(cands.indexOf(found.key) + 1);
+      found.entries.forEach(e => {
+        const base = (e.head.match(/^([a-z'-]+) \(/i) || [])[1];
+        if (base && base.toLowerCase() !== found.key && !more.includes(base.toLowerCase())) more.unshift(base.toLowerCase());
+      });
+      const seen = new Set(found.entries.map(e => e.head + '|' + e.trans));
+      for (const c of more.slice(0, 3)) {
+        let es = null;
+        try { es = await exact(c); } catch (e) { es = null; }
+        if (!es) continue;
+        es.forEach(e => {
+          const k = e.head + '|' + e.trans;
+          if (!seen.has(k) && found.entries.length < 70) { seen.add(k); found.entries.push(e); }
+        });
+      }
+    }
+    return found;
   }
 
   /** Lädt alle Teile in den Offline-Speicher. */

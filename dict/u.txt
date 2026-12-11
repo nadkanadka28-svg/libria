@@ -589,7 +589,7 @@ unbend itself	unbend itself /ʌnbˈɛnd ɪtsˈɛlf/schnappen <v, intr> [techn.]
 unbend sth	unbend sth. /ʌnbˈɛnd ˌɛstˌiːˈeɪtʃ/etw. geradebiegen, geraderichten, gerade ausrichten, begradigen <v, trans> [techn.]
 unbending	unbending /ʌnbˈɛndɪŋ/sich aufrichtendunbending /ʌnbˈɛndɪŋ/unbending /ʌnbˈɛndɪŋ/entspannend, ausspannend, abschaltend, die Seele baumeln lassend, abspannendunbending /ʌnbˈɛndɪŋ/geradebiegend, geraderichtend, gerade ausrichtend, begradigendunbending /ʌnbˈɛndɪŋ/locker werdend, sich entkrampfend
 unbending itself	unbending itself /ʌnbˈɛndɪŋ ɪtsˈɛlf/schnappend
-unbent	unbend /ʌnbˈɛnd/ (unbent /ʌnbˈɛnt/ <>, unbent /ʌnbˈɛnt/ <>) <v, v, intr>sich aufrichten <v, refl>unbent /ʌnbˈɛnt/sich aufgerichtetunbend /ʌnbˈɛnd/ (unbent /ʌnbˈɛnt/ <>, unbent /ʌnbˈɛnt/ <>) <v>entspannen [sich] , ausspannen, abschalten, die Seele baumeln lassen, abspannen <v, intr> [selten]unbent /ʌnbˈɛnt/entspannt, ausgespannt, abgeschaltet, die Seele baumeln lassen, abgespanntunbent /ʌnbˈɛnt/geradegebogen, geradegerichtet, gerade ausgerichtet, begradigt
+unbent	unbend /ʌnbˈɛnd/ (unbent /ʌnbˈɛnt/ <>, unbent /ʌnbˈɛnt/ <>) <v, v, intr>sich aufrichten <v, refl>unbent /ʌnbˈɛnt/sich aufgerichtetunbend /ʌnbˈɛnd/ (unbent /ʌnbˈɛnt/ <>, unbent /ʌnbˈɛnt/ <>) <v>entspannen [sich] , ausspannen, abschalten, die Seele baumeln lassen, abspannen <v, intr> [selten]unbent /ʌnbˈɛnt/entspannt, ausgespannt, abgeschaltet, die Seele baumeln lassen, abgespanntunbent /ʌnbˈɛnt/geradegebogen, geradegerichtet, gerade ausgerichtet, begradigtunbent /ʌnbˈɛnt/locker geworden, sich entkrampft
 unbent itself	unbent itself /ʌnbˈɛnt ɪtsˈɛlf/geschnappt
 unbiased	unbiased /ʌnbˈaɪəst/unverfälscht, unverzerrtTest, Stichprobennahme, erwartungstreu <adj> [statist.]"best unbiased estimator"  - beste erwartungstreue Schätzung
 unbiased estimation	unbiased estimation /ʌnbˈaɪəst ˌɛstɪmˈeɪʃən/unverzerrte Schätzung
@@ -1037,11 +1037,11 @@ uncouthly	uncouthly /ʌŋkˈuːθli/grob <adv>
 uncouthness	uncouthness /ʌŋkˈuːθnəs/Nivaulosigkeit <fem>, Provinzialität <fem>, Primitivität <fem>, Proletenhaftigkeit <fem>"the uncouthness of the town"  - die Provinzialität der Stadtuncouthness /ʌŋkˈuːθnəs/Ungehobeltheit <fem>, Grobschlächtigkeit <fem>eines Mannes
 uncover sb	uncover sb. /ʌŋkˈʌvəɹ ˌɛsbˈiː/jdn. entlarven, jdn. enttarnen <v, trans>als jd.
 uncover sth	uncover sth. /ʌŋkˈʌvəɹ ˌɛstˌiːˈeɪtʃ/uncover sth. /ʌŋkˈʌvəɹ ˌɛstˌiːˈeɪtʃ/etw. enthüllen, den Blick auf etw. freigeben <v, trans>uncover sth. /ʌŋkˈʌvəɹ ˌɛstˌiːˈeɪtʃ/etw. freilegen, bloßlegen, entblößen, abdecken <v, trans>
-uncovered	uncovered /ʌŋkˈʌvəd/aufgedeckt, zum Vorschein gebrachtuncovered /ʌŋkˈʌvəd/enthüllt, den Blick auf freigegebenuncovered /ʌŋkˈʌvəd/entlarvt, enttarntuncovered /ʌŋkˈʌvəd/freigelegt, bloßgelegt, entblößt, abgedecktuncovered /ʌŋkˈʌvəd/unbedeckt <adj>
+uncovered	uncovered /ʌŋkˈʌvəd/aufgedeckt, zum Vorschein gebrachtuncovered /ʌŋkˈʌvəd/enthüllt, den Blick auf freigegebenuncovered /ʌŋkˈʌvəd/entlarvt, enttarntuncovered /ʌŋkˈʌvəd/freigelegt, bloßgelegt, entblößt, abgedecktuncovered /ʌŋkˈʌvəd/unbedeckt <adj>uncovered /ʌŋkˈʌvəd/ungedeckt <adj>Scheck
 uncovered a stream	uncovered a stream /ʌŋkˈʌvəd ɐ stɹˈiːm/einen Wasserlauf ausgedolt, freigelegt
 uncovered bear	uncovered bear /ʌŋkˈʌvəd bˈeə/
 uncovered sale	uncovered sale /ʌŋkˈʌvəd sˈeɪl/Leerverkauf <masc>, Blankoverkauf <masc> [fin.]Börse"undertake an uncovered sale"  - blanko verkaufen, einen Leerverkauf tätigen
-uncovering	uncovering /ʌŋkˈʌvəɹɪŋ/Enthüllung <fem>, Enthüllen <neut>, Aufdecken <neut>, Aufdeckung ([+ gen]) <fem>of sth.uncovering /ʌŋkˈʌvəɹɪŋ/Freilegung <fem>uncovering /ʌŋkˈʌvəɹɪŋ/aufdeckend, zum Vorschein bringenduncovering /ʌŋkˈʌvəɹɪŋ/enthüllend, den Blick auf freigebenduncovering /ʌŋkˈʌvəɹɪŋ/entlarvend, enttarnend
+uncovering	uncovering /ʌŋkˈʌvəɹɪŋ/Enthüllung <fem>, Enthüllen <neut>, Aufdecken <neut>, Aufdeckung ([+ gen]) <fem>of sth.uncovering /ʌŋkˈʌvəɹɪŋ/Freilegung <fem>uncovering /ʌŋkˈʌvəɹɪŋ/aufdeckend, zum Vorschein bringenduncovering /ʌŋkˈʌvəɹɪŋ/enthüllend, den Blick auf freigebenduncovering /ʌŋkˈʌvəɹɪŋ/entlarvend, enttarnenduncovering /ʌŋkˈʌvəɹɪŋ/freilegend, bloßlegend, entblößend, abdeckend
 uncovering a stream	uncovering a stream /ʌŋkˈʌvəɹɪŋ ɐ stɹˈiːm/einen Wasserlauf ausdolend, freilegend
 uncoverings	uncoverings /ʌŋkˈʌvəɹɪŋz/Enthüllungen <pl>
 uncrc	United Nations Convention on the Rights of the Child,, /juːnˈaɪtɪd nˈeɪʃənz kənvˈɛnʃən ɒnðə ɹˈaɪts ɒvðə tʃˈaɪld/ (UNCRC /ˌʌŋkɑːsˈiː/)UNO-Übereinkommen über die Rechte des Kindes, Kinderrechtskonvention <fem>
@@ -1265,7 +1265,7 @@ undercrofts	undercrofts /ˌʌndəkɹˈɒfts/Unterkirchen <pl>, Krypten <pl>
 undercure	undercure /ˌʌndəkjˈʊə/Untervulkanisation <fem>Reifen
 undercurrent	undercurrent /ˌʌndəkˈʌɹənt/Unterströmung <fem>
 undercurrents	undercurrents /ˌʌndəkˈʌɹənts/Unterströmungen <pl>
-undercut	undercut /ˌʌndəkˈʌt/Einbrandkerbe <fem> [techn.]Schweißenundercut /ˌʌndəkˈʌt/Einstich <masc> [techn.]Druckgussundercut /ˌʌndəkˈʌt/Freistich <masc>, Freiarbeiten <neut> [techn.]Werkzeugmaschinenundercut /ˌʌndəkˈʌt/Fußfreischnitt <masc>, Fußfreiheit <fem>, gewollter Unterschnitt <masc> [techn.]Zahnradundercut /ˌʌndəkˈʌt/Hinterschnitt <masc>, Hinterschneidung <fem>, Unterschnitt <masc>, Unterschneidung <fem> [techn.]
+undercut	undercut /ˌʌndəkˈʌt/Einbrandkerbe <fem> [techn.]Schweißenundercut /ˌʌndəkˈʌt/Einstich <masc> [techn.]Druckgussundercut /ˌʌndəkˈʌt/Freistich <masc>, Freiarbeiten <neut> [techn.]Werkzeugmaschinenundercut /ˌʌndəkˈʌt/Fußfreischnitt <masc>, Fußfreiheit <fem>, gewollter Unterschnitt <masc> [techn.]Zahnradundercut /ˌʌndəkˈʌt/Hinterschnitt <masc>, Hinterschneidung <fem>, Unterschnitt <masc>, Unterschneidung <fem> [techn.]undercut /ˌʌndəkˈʌt/Unterätzung <fem> [techn.]etching occurring sideways under the maskantundercut /ˌʌndəkˈʌt/Unterfahrung <fem> [min.]undercut /ˌʌndəkˈʌt/hinterschnitten, unterschnitten, freigearbeitetundercut /ˌʌndəkˈʌt/unterbotenundercut /ˌʌndəkˈʌt/unterbotundercut /ˌʌndəkˈʌt/unterhöhlt, den unteren Teil von weggeschnitten/weggehauenundercut /ˌʌndəkˈʌt/ <v>etw. unterschrämen <v, trans> [min.]undercut /ˌʌndəkˈʌt/unterschrämt
 undercut anchor	undercut anchor /ˌʌndəkˈʌt ˈaŋkə/Hinterschnitt-Schlaganker <masc>
 undercut bank	undercut bank /ˌʌndəkˈʌt bˈaŋk/Prallhang <masc>undercut bank /ˌʌndəkˈʌt bˈaŋk/Prallufer <neut>, Prallhang <masc>Gewässerkunde
 undercut banks	undercut banks /ˌʌndəkˈʌt bˈaŋks/Prallufer <pl>, Prallhänge <pl>
@@ -1275,7 +1275,7 @@ undercut slopes	undercut slopes /ˌʌndəkˈʌt slˈəʊps/Prallufer <pl>, Pral
 undercut sth	undercut sth. /ˌʌndəkˈʌt ˌɛstˌiːˈeɪtʃ/etw. hinterschneiden, unterschneiden, freiarbeiten <v, trans> [techn.]undercut sth. /ˌʌndəkˈʌt ˌɛstˌiːˈeɪtʃ/etw. unterhöhlen, den unteren Teil von etw. wegschneiden/weghauen <v, trans> [techn.]
 undercuts	undercuts /ˌʌndəkˈʌts/Einbrandkerben <pl>undercuts /ˌʌndəkˈʌts/Einstiche <pl>undercuts /ˌʌndəkˈʌts/unterbietet
 undercutslope bank	undercut-slope bank /ˌʌndəkˈʌt slˈəʊp bˈaŋk/Prallufer <neut>
-undercutting	undercutting /ˌʌndəkˈʌtɪŋ/Schleuderverkauf <masc> [econ.]undercutting /ˌʌndəkˈʌtɪŋ/Unterätzung <fem> [techn.]undercutting /ˌʌndəkˈʌtɪŋ/Unterbietung <fem> [econ.]undercutting /ˌʌndəkˈʌtɪŋ/Unterfahrung <fem> [min.]undercutting /ˌʌndəkˈʌtɪŋ/Unterschneiden <neut>, Unterschneidung <fem>
+undercutting	undercutting /ˌʌndəkˈʌtɪŋ/Schleuderverkauf <masc> [econ.]undercutting /ˌʌndəkˈʌtɪŋ/Unterätzung <fem> [techn.]undercutting /ˌʌndəkˈʌtɪŋ/Unterbietung <fem> [econ.]undercutting /ˌʌndəkˈʌtɪŋ/Unterfahrung <fem> [min.]undercutting /ˌʌndəkˈʌtɪŋ/Unterschneiden <neut>, Unterschneidung <fem>undercutting /ˌʌndəkˈʌtɪŋ/Unterspülung <fem>, Unterhöhlung <fem> [envir.]eines Bauwerks/eines steilen Ufersundercutting /ˌʌndəkˈʌtɪŋ/hinterschneidend, unterschneidend, freiarbeitendundercutting /ˌʌndəkˈʌtɪŋ/unterbietendundercutting /ˌʌndəkˈʌtɪŋ/unterhöhlend, den unteren Teil wegschneidend/weghauendundercutting /ˌʌndəkˈʌtɪŋ/unterschrämendundercutting /ˌʌndəkˈʌtɪŋ/Preisunterbietung <fem>
 undercutting saw	undercutting saw /ˌʌndəkˈʌtɪŋ sˈɔː/Kollektorsäge <fem> [techn.]
 undercutting saws	undercutting saws /ˌʌndəkˈʌtɪŋ sˈɔːz/Kollektorsägen <pl>
 undercuttings	undercuttings /ˌʌndəkˈʌtɪŋz/Unterspülungen <pl>, Unterhöhlungen <pl>
@@ -1446,7 +1446,7 @@ underlining	underlining /ˌʌndəlˈaɪnɪŋ/Unterstreichung <fem>, Unterstreic
 underload	underload /ˌʌndəlˈəʊd/
 underloaded	underloaded /ˌʌndəlˈəʊdɪd/unterbelastet <adj>
 underluminous	underluminous /ˌʌndəlˈuːmɪnəs/nur schwach leuchtend, mit geringer Leuchtkraft <adj> [astron.]
-underlying	underlying /ˌʌndəlˈaɪɪŋ/Basispapier <neut>, Basiswert <masc>, Basisobjekt <neut>, Bezugswert <masc>, Bezugsobjekt <neut> [fin.]eines Wertpapiersunderlying /ˌʌndəlˈaɪɪŋ/darunter liegend, tiefer liegend, tiefer <adj>underlying /ˌʌndəlˈaɪɪŋ/grundlegend, eigentlich <adj>"the underlying cause of sth."  - die eigentliche Ursache für etw.underlying /ˌʌndəlˈaɪɪŋ/unterliegendunderlying /ˌʌndəlˈaɪɪŋ/unterschwellig <adj>
+underlying	underlying /ˌʌndəlˈaɪɪŋ/Basispapier <neut>, Basiswert <masc>, Basisobjekt <neut>, Bezugswert <masc>, Bezugsobjekt <neut> [fin.]eines Wertpapiersunderlying /ˌʌndəlˈaɪɪŋ/darunter liegend, tiefer liegend, tiefer <adj>underlying /ˌʌndəlˈaɪɪŋ/grundlegend, eigentlich <adj>"the underlying cause of sth."  - die eigentliche Ursache für etw.underlying /ˌʌndəlˈaɪɪŋ/unterliegendunderlying /ˌʌndəlˈaɪɪŋ/unterschwellig <adj>underlying /ˌʌndəlˈaɪɪŋ/zugrundeliegend, zugrunde liegend, zu Grunde liegendunderlying /ˌʌndəlˈaɪɪŋ/ <adj>untergründig <adj>
 underlying asset	underlying asset /ˌʌndəlˈaɪɪŋ ˈasɛt/Basispapier <neut>, Basiswert <masc>, Basisobjekt <neut>, Bezugswert <masc>, Bezugsobjekt <neut> [fin.]eines Wertpapiers
 underlying assets	underlying assets /ˌʌndəlˈaɪɪŋ ˈasɛts/Basispapiere <pl>, Basiswerte <pl>, Basisobjekte <pl>, Bezugswerte <pl>, Bezugsobjekte <pl>
 underlying bed	underlying bed /ˌʌndəlˈaɪɪŋ bˈɛd/Liegendes <neut> [geol.]
@@ -1466,12 +1466,12 @@ undermanned	undermanned /ˌʌndəmˈand/ <adj>unterbesetzt <adj>
 undermentioned	undermentioned /ˌʌndəmˈɛnʃənd/
 undermine	undermine /ˌʌndəmˈaɪn/ <v>unterminieren, auswaschen <v, trans>undermine /ˌʌndəmˈaɪn/ <v>etw. unterschrämen <v, trans> [min.]undermine /ˌʌndəmˈaɪn/ <v>zersetzen, untergraben, unterwandern <v, trans>
 undermine sth	undermine sth. /ˌʌndəmˈaɪn ˌɛstˌiːˈeɪtʃ/undermine sth. /ˌʌndəmˈaɪn ˌɛstˌiːˈeɪtʃ/etw. unterspülen, unterwaschen, auswaschen, unterhöhlen <v, trans>Wasserbauundermine sth. /ˌʌndəmˈaɪn ˌɛstˌiːˈeɪtʃ/etw. unterlaufen, etw. schwächen <v, trans>
-undermined	undermined /ˌʌndəmˈaɪnd/untergraben, aufgeweicht, zersetztundermined /ˌʌndəmˈaɪnd/untergrub, weichte auf, zersetzteundermined /ˌʌndəmˈaɪnd/unterminiert, ausgewaschenundermined /ˌʌndəmˈaɪnd/unterschrämtundermined /ˌʌndəmˈaɪnd/unterspült, unterwaschen, ausgewaschen, unterhöhlt
+undermined	undermined /ˌʌndəmˈaɪnd/untergraben, aufgeweicht, zersetztundermined /ˌʌndəmˈaɪnd/untergrub, weichte auf, zersetzteundermined /ˌʌndəmˈaɪnd/unterminiert, ausgewaschenundermined /ˌʌndəmˈaɪnd/unterschrämtundermined /ˌʌndəmˈaɪnd/unterspült, unterwaschen, ausgewaschen, unterhöhltundermined /ˌʌndəmˈaɪnd/zersetzt, untergraben, unterwandert
 undermines	undermines /ˌʌndəmˈaɪnz/untergräbt, weicht auf, zersetzt
-undermining	undermining /ˌʌndəmˈaɪnɪŋ/Unterspülung <fem>, Unterhöhlung <fem> [envir.]eines Bauwerks/eines steilen Ufersundermining /ˌʌndəmˈaɪnɪŋ/untergrabend, aufweichend, zersetzendundermining /ˌʌndəmˈaɪnɪŋ/unterminierend, auswaschendundermining /ˌʌndəmˈaɪnɪŋ/unterschrämendundermining /ˌʌndəmˈaɪnɪŋ/unterspülend, unterwaschend, auswaschend, unterhöhlend
+undermining	undermining /ˌʌndəmˈaɪnɪŋ/Unterspülung <fem>, Unterhöhlung <fem> [envir.]eines Bauwerks/eines steilen Ufersundermining /ˌʌndəmˈaɪnɪŋ/untergrabend, aufweichend, zersetzendundermining /ˌʌndəmˈaɪnɪŋ/unterminierend, auswaschendundermining /ˌʌndəmˈaɪnɪŋ/unterschrämendundermining /ˌʌndəmˈaɪnɪŋ/unterspülend, unterwaschend, auswaschend, unterhöhlendundermining /ˌʌndəmˈaɪnɪŋ/zersetzend, untergrabend, unterwanderndundermining /ˌʌndəmˈaɪnɪŋ/Untergrabung <fem>
 underminings	underminings /ˌʌndəmˈaɪnɪŋz/Unterspülungen <pl>, Unterhöhlungen <pl>
 undermost	undermost /ˌʌndˈeəməʊst/unterste, unterster, unterstes <adj>
-underneath	underneath /ˌʌndənˈiːθ/Unterseite <fem>underneath /ˌʌndənˈiːθ/unter ([wo?+ dat]) <prep>underneath /ˌʌndənˈiːθ/unter, unterhalb ([wo?+ dat]) <prep>vonunderneath /ˌʌndənˈiːθ/unterhalb, unten, darunter <adv>"The tunnel goes right underneath the city."  - Der Tunnel verläuft direkt unterhalb der Stadt.underneath /ˌʌndənˈiːθ/unterwärts <adv>
+underneath	underneath /ˌʌndənˈiːθ/Unterseite <fem>underneath /ˌʌndənˈiːθ/unter ([wo?+ dat]) <prep>underneath /ˌʌndənˈiːθ/unter, unterhalb ([wo?+ dat]) <prep>vonunderneath /ˌʌndənˈiːθ/unterhalb, unten, darunter <adv>"The tunnel goes right underneath the city."  - Der Tunnel verläuft direkt unterhalb der Stadt.underneath /ˌʌndənˈiːθ/unterwärts <adv>underneath /ˌʌndənˈiːθ/ <adv>untendrunter <adv> [ugs.]
 underneath this	underneath this /ˌʌndənˈiːθ ðˈɪs/hierunter <adv>räumlich
 undernines	under-nines /ˌʌndə nˈaɪnz/ <pl>Kinder unter neun <pl>Jahren
 undernourished	undernourished /ˌʌndənˈʌɹɪʃt/unterernährt, schlecht ernährt <adj>
@@ -1585,7 +1585,7 @@ understandable	understandable /ˌʌndəstˈandəbəl/begreiflich, verständlich
 understandable to all	understandable to all /ˌʌndəstˈandəbəl tʊ ˈɔːl/allgemeinverständlich, gemeinverständlich <adj>
 understandableness	understandableness /ˌʌndəstˈandəbəlnəs/Verständlichkeit <fem>
 understandably	understandably /ˌʌndəstˈandəbli/verständlich, verständlicherweise, begreiflicherweise, einleuchtenderweise <adv>
-understanding	understanding /ˌʌndəstˈandɪŋ/Übereinkommen <neut>, Übereinkunft <fem>understanding /ˌʌndəstˈandɪŋ/Verständigkeit <fem>understanding /ˌʌndəstˈandɪŋ/Verständigung <fem>, Abrede <fem>"have a secret understanding with sb."  - eine geheime Vereinbarung mit jdm. habenunderstanding /ˌʌndəstˈandɪŋ/Verständnis <neut>für etw."understanding of the Bible"  - Bibelverständnisunderstanding /ˌʌndəstˈandɪŋ/Verständnis <neut>von etw."understanding of the Koran / Quran"  - Koranverständnis
+understanding	understanding /ˌʌndəstˈandɪŋ/Übereinkommen <neut>, Übereinkunft <fem>understanding /ˌʌndəstˈandɪŋ/Verständigkeit <fem>understanding /ˌʌndəstˈandɪŋ/Verständigung <fem>, Abrede <fem>"have a secret understanding with sb."  - eine geheime Vereinbarung mit jdm. habenunderstanding /ˌʌndəstˈandɪŋ/Verständnis <neut>für etw."understanding of the Bible"  - Bibelverständnisunderstanding /ˌʌndəstˈandɪŋ/Verständnis <neut>von etw.understanding /ˌʌndəstˈandɪŋ/Verstehen <neut> [phil.]understanding /ˌʌndəstˈandɪŋ/einsehend, begreifend, verstehend, nachvollziehend, klar werdend, sich erschließendunderstanding /ˌʌndəstˈandɪŋ/nachvollziehendunderstanding /ˌʌndəstˈandɪŋ/verständnisvoll <adj>understanding /ˌʌndəstˈandɪŋ/verstehend, begreifend
 understanding between nations	understanding between nations /ˌʌndəstˈandɪŋ bɪtwˌiːn nˈeɪʃənz/Völkerverständigung <fem> [pol.]
 understanding meaning	understanding meaning /ˌʌndəstˈandɪŋ mˈiːnɪŋ/Sinnverstehen <neut>
 understandingly	understandingly /ˌʌndəstˈandɪŋli/verständlich <adv>
@@ -1605,7 +1605,7 @@ understating things	understating things /ˌʌndəstˈeɪtɪŋ θˈɪŋz/tiefsta
 understeer	understeer /ˌʌndəstˈiə/Untersteuern <neut> [auto]understeer /ˌʌndəstˈiə/ <v>untersteuern <v, intr> [auto]
 understeered	understeered /ˌʌndəstˈiəd/untersteuert
 understeering	understeering /ˌʌndəstˈiəɹɪŋ/untersteuernd
-understood	understood /ˌʌndəstˈʊd/eingesehen, begriffen, verstanden, nachvollzogen, klar geworden, sich erschlossenunderstood /ˌʌndəstˈʊd/sah ein, begriff, verstand, vollzog nach, wurde klar, erschloss sichunderstood /ˌʌndəstˈʊd/nachvollzogenunderstood /ˌʌndəstˈʊd/vollzog nachunderstand /ˌʌndəstˈand/ (understood /ˌʌndəstˈʊd/ <>, understood /ˌʌndəstˈʊd/ <>) <v>verstehen, begreifen <v, trans>"I/he/she would understand"  - ich/er/sie verstünde, ich/er/sie begriffe
+understood	understood /ˌʌndəstˈʊd/eingesehen, begriffen, verstanden, nachvollzogen, klar geworden, sich erschlossenunderstood /ˌʌndəstˈʊd/sah ein, begriff, verstand, vollzog nach, wurde klar, erschloss sichunderstood /ˌʌndəstˈʊd/nachvollzogenunderstood /ˌʌndəstˈʊd/vollzog nachunderstand /ˌʌndəstˈand/ (understood /ˌʌndəstˈʊd/ <>, understood /ˌʌndəstˈʊd/ <>) <v>verstehen, begreifen <v, trans>understood /ˌʌndəstˈʊd/verstanden, begriffen
 understorey	understorey /ˌʌndəstˈɔːɹi/Unterschicht <fem>, Unterstand <masc> [bot.]Br.
 understory	understory /ˌʌndəstˈɔːɹi/Unterschicht <fem>, Unterstand <masc> [bot.]Am.
 understrapper	understrapper /ˌʌndəstɹˈapə/Untergebene <masc, fem>, Untergebener, Untergeordnete <masc, fem>, Untergeordneter, Befehlsempfänger <masc>, Befehlsempfängerin <fem>, Kuli <masc>
@@ -1631,7 +1631,7 @@ undertake sth	undertake sth. /ˌʌndətˈeɪk ˌɛstˌiːˈeɪtʃ/ (undertook /�
 undertaken	undertake /ˌʌndətˈeɪk/ (undertook /ˌʌndətˈʊk/ <>, undertaken /ˌʌndətˈeɪkən/ <>) <v>eingehen [eine Verpflichtung] , übernehmen, besorgen <v, trans>a commitment"he/she undertakes"  - er/sie geht ein, er/sie übernimmtundertaken /ˌʌndətˈeɪkən/eingegangen, übernommen, besorgt"he/she has/had undertaken"  - er/sie ist/war eingegangen, er/sie hat/hatte übernommenundertake sth. /ˌʌndətˈeɪk ˌɛstˌiːˈeɪtʃ/ (undertook /ˌʌndətˈʊk/ <>, undertaken /ˌʌndətˈeɪkən/ <>)etw. vornehmen, etw. in Angriff nehmen, etw. unternehmen <v, trans>begin to deal with sth.undertaken /ˌʌndətˈeɪkən/vorgenommen, in Angriff genommen, unternommen
 undertaker	undertaker /ˌʌndətˈeɪkə/
 undertakers	undertakers /ˌʌndətˈeɪkəz/Bestattungsinstitut <neut>, Bestattungsunternehmen <neut>, Beerdigungsinstitut <neut>, Pietät <fem>in Eigennamenundertakers /ˌʌndətˈeɪkəz/Bestattungsinstitute <pl>, Bestattungsunternehmen <pl>, Beerdigungsinstitute <pl>undertakers /ˌʌndətˈeɪkəz/Leichenbestatter <pl>, Bestatter <pl>, Bestattungsunternehmer <pl>, Beerdigungsunternehmer <pl>
-undertaking	undertaking /ˌʌndətˈeɪkɪŋ/Bestattungsgewerbe <neut>undertaking /ˌʌndətˈeɪkɪŋ/Unternehmen <neut>, Betrieb <masc>undertaking /ˌʌndətˈeɪkɪŋ/Unternehmung <fem>, Unternehmen <neut> [riskantes] , Unterfangen <neut>, Vorhaben <neut>undertaking /ˌʌndətˈeɪkɪŋ/Verpflichtungserklärung <fem> [jur.]seitens jdm. / gegenüber jdm."give an undertaking"  - eine Verpflichtungserklärung abgebenundertaking /ˌʌndətˈeɪkɪŋ/"on the undertaking that …"  - gegen die Zusicherung, dass …
+undertaking	undertaking /ˌʌndətˈeɪkɪŋ/Bestattungsgewerbe <neut>undertaking /ˌʌndətˈeɪkɪŋ/Unternehmen <neut>, Betrieb <masc>undertaking /ˌʌndətˈeɪkɪŋ/Unternehmung <fem>, Unternehmen <neut> [riskantes] , Unterfangen <neut>, Vorhaben <neut>undertaking /ˌʌndətˈeɪkɪŋ/Verpflichtungserklärung <fem> [jur.]seitens jdm. / gegenüber jdm."give an undertaking"  - eine Verpflichtungserklärung abgebenundertaking /ˌʌndətˈeɪkɪŋ/undertaking /ˌʌndətˈeɪkɪŋ/eingehend, übernehmend, besorgendundertaking /ˌʌndətˈeɪkɪŋ/vornehmend, in Angriff nehmend, unternehmend
 undertakings	undertakings /ˌʌndətˈeɪkɪŋz/Unternehmen <pl>, Betriebe <pl>undertakings /ˌʌndətˈeɪkɪŋz/Unternehmungen <pl>, Unternehmen <pl>, Unterfangen <pl>, Vorhaben <pl>
 undertens	under-tens /ˌʌndə tˈɛnz/ <pl>Kinder unter zehn <pl>Jahren
 undertheorized	undertheorized /ˌʌndəθˈiəɹaɪzd/theoretisch noch nicht gut erforscht <adj>
@@ -1816,10 +1816,10 @@ undocumented	undocumented /ʌndˈɒkjuːməntɪd/undokumentiert <adj> [comp.]B
 undocumented migrant	undocumented migrant /ʌndˈɒkjuːməntɪd mˈaɪɡɹənt/
 undoes	undoes /ʌndˈʌz/bindet auf, schnürt auf, bindet los, bindet ab, knotet aufundoes /ʌndˈʌz/stellt den vorherigen Zustand wieder her, macht rückgängig
 undogmatic	undogmatic /ʌndɒɡmˈatɪk/undogmatisch <adj>
-undoing	undoing /ʌndˈuːɪŋ/Annullieren <neut>undoing /ʌndˈuːɪŋ/Verhängnis <neut>, Verderben <neut> [poet.]"be sb.'s undoing"  - jdm. zum Verhängnis werden, jds. Verderben seinundoing /ʌndˈuːɪŋ/annullierendundoing /ʌndˈuːɪŋ/aufbindend, aufschnürend, losbindend, abbindend, aufknotendundoing /ʌndˈuːɪŋ/aufknöpfend
+undoing	undoing /ʌndˈuːɪŋ/Annullieren <neut>undoing /ʌndˈuːɪŋ/Verhängnis <neut>, Verderben <neut> [poet.]"be sb.'s undoing"  - jdm. zum Verhängnis werden, jds. Verderben seinundoing /ʌndˈuːɪŋ/annullierendundoing /ʌndˈuːɪŋ/aufbindend, aufschnürend, losbindend, abbindend, aufknotendundoing /ʌndˈuːɪŋ/aufknöpfendundoing /ʌndˈuːɪŋ/aufmachend, öffnendundoing /ʌndˈuːɪŋ/ungeschehen machendundoing /ʌndˈuːɪŋ/den vorherigen Zustand wiederherstellend, rückgängig machendundoing /ʌndˈuːɪŋ/zunichte machend, vernichtend, zerstörend
 undoing woven fabric	undoing woven fabric /ʌndˈuːɪŋ wˈəʊvən fˈabɹɪk/Gewebtes auftrennend, aufdrieselnd, abzettelnd, zurückwebend
 undomesticated	undomesticated /ʌndəmˈɛstɪkˌeɪtɪd/nicht häuslichundomesticated /ʌndəmˈɛstɪkˌeɪtɪd/wild, ungezähmt <adj>
-undone	undone /ʌndˈʌn/annulliertundone /ʌndˈʌn/aufgebunden, aufgeschnürt, losgebunden, abgebunden, aufgeknotetundone /ʌndˈʌn/aufgeknöpftundone /ʌndˈʌn/aufgemacht, geöffnetundone /ʌndˈʌn/offen <adj>Haar; Knopf
+undone	undone /ʌndˈʌn/annulliertundone /ʌndˈʌn/aufgebunden, aufgeschnürt, losgebunden, abgebunden, aufgeknotetundone /ʌndˈʌn/aufgeknöpftundone /ʌndˈʌn/aufgemacht, geöffnetundone /ʌndˈʌn/offen <adj>Haar; Knopfundone /ʌndˈʌn/unerledigt <adj>undone /ʌndˈʌn/ungeschehen gemachtundone /ʌndˈʌn/den vorherigen Zustand wiederhergestellt, rückgängig gemachtundone /ʌndˈʌn/zunichte gemacht, vernichtet, zerstört
 undone woven fabric	undone woven fabric /ʌndˈʌn wˈəʊvən fˈabɹɪk/Gewebtes aufgetrennt, aufgedrieselt, abgezettelt, zurückgewebt
 undoped	undoped /ʌndˈəʊpt/undotiert, ohne Fremdatome <adj> [electr.]  [phys.]
 undoubtable	undoubtable /ʌndˈaʊtəbəl/eindeutig, gesichert, zweifelsfrei, unzweifelhaft <adj>
@@ -2586,7 +2586,7 @@ uninviting	uninviting /ˌʌnɪnvˈaɪtɪŋ/wenig verlockend <adj>
 uninvitingly	uninvitingly /ˌʌnɪnvˈaɪtɪŋli/wenig anziehend <adv>
 uninvolved	uninvolved /ˌʌnɪnvˈɒlvd/unbetroffen, unbeteiligt <adj>"be uninvolved in sth."  - an etw. unbeteiligt sein
 uninvolved people	uninvolved people /ˌʌnɪnvˈɒlvd pˈiːpəl/Unbeteiligten <pl>, Unbeteiligte, unbeteiligte Personen
-union	union /jˈuːniən/Gewerkschaft <fem>"civil servants' union"  - Beamtengewerkschaftunion /jˈuːniən/Union <fem>union /jˈuːniən/Vereinigung <fem>, Verbindung <fem>, Union <fem>, Verein <masc>union /jˈuːniən/Vereinigung <fem> [math.]union /jˈuːniən/Vereinigungsmenge <fem>, Vereinigung <fem> [math.]Mengenlehre"unions of sets"  - Vereinigungsmengen, Vereinigungen
+union	union /jˈuːniən/Gewerkschaft <fem>"civil servants' union"  - Beamtengewerkschaftunion /jˈuːniən/Union <fem>union /jˈuːniən/Vereinigung <fem>, Verbindung <fem>, Union <fem>, Verein <masc>union /jˈuːniən/Vereinigung <fem> [math.]union /jˈuːniən/Vereinigungsmenge <fem>, Vereinigung <fem> [math.]Mengenlehreunion /jˈuːniən/gewerkschaftlich <adj>
 union affiliation	union affiliation /jˈuːniən ɐfˌɪlɪˈeɪʃən/Zugehörigkeit zu einer Gewerkschaft
 union bow	union bow /jˈuːniən bˈəʊ/Verschraubungsbügel <masc>Rohrleitungen
 union bows	union bows /jˈuːniən bˈəʊz/Verschraubungsbügel <pl>
@@ -2650,7 +2650,7 @@ unisonous	unisonous /jˈuːnɪsənəs/übereinstimmend, unison <adj>
 unisons	unisons /jˈuːnɪsənz/Einklänge <pl>
 unissued	unissued /jˈuːnɪʃˌuːd/nicht ausgegeben
 unistrut spaceframe structure	unistrut spaceframe structure /jˈuːnɪstɹˌʌt spˈeɪsfɹeɪm stɹˈʌktʃə/räumliche Tragwerke <pl> [arch.]  [techn.]
-unit	unit /jˈuːnɪt/Aggregat <neut> [techn.]unit /jˈuːnɪt/Einer <masc>, Einerstelle <fem> [math.]unit /jˈuːnɪt/Einheit <fem>, Maßeinheit <fem>, Stück <neut>unit /jˈuːnɪt/Einheit <fem>, Dienststelle <fem> [mil.]unit /jˈuːnɪt/Einzelteil <neut>, Anbauteil <neut>, Element <neut> [techn.]
+unit	unit /jˈuːnɪt/Aggregat <neut> [techn.]unit /jˈuːnɪt/Einer <masc>, Einerstelle <fem> [math.]unit /jˈuːnɪt/Einheit <fem>, Maßeinheit <fem>, Stück <neut>unit /jˈuːnɪt/Einheit <fem>, Dienststelle <fem> [mil.]unit /jˈuːnɪt/Einzelteil <neut>, Anbauteil <neut>, Element <neut> [techn.]unit /jˈuːnɪt/Gebühreneinheit <fem>unit /jˈuːnɪt/Gerät <neut>unit /jˈuːnɪt/Kraftwerksblock <masc>, Block eines Kraftwerkesunit /jˈuːnɪt/Lehrveranstaltung <fem> [stud.]unit /jˈuːnɪt/unit /jˈuːnɪt/Referat <neut> [adm.]kleinste Organisationseinheitunit /jˈuːnɪt/Truppenteil <masc> [mil.]of troopsunit /jˈuːnɪt/Verkaufsabteil <neut>, Verkaufsabteilung <fem> [econ.]offene Verkaufsfläche im Einkaufszentrum / Bahnhofsgebäude
 unit ball	unit ball /jˈuːnɪt bˈɔːl/Einheitskugel <fem> [math.]
 unit balls	unit balls /jˈuːnɪt bˈɔːlz/Einheitskugeln <pl>
 unit cell	unit cell /jˈuːnɪt sˈɛl/Elementarzelle <fem>, Gitterzelle <fem> [min.]  [chem.]
@@ -2724,7 +2724,7 @@ unitdose	unitdose /jˈuːnɪtdˌəʊs/Einheitsdosis <fem>
 unite	unite /juːnˈaɪt/ <v>vereinen <v, trans>unite /juːnˈaɪt/ <v>vereinigen <v, trans>, sich vereinigen <v, refl>
 unite different interest	unite different interest /juːnˈaɪt dˈɪfɹənt ˈɪntɹɛst/unter einen Hut bringen
 unite sth	unite sth. /juːnˈaɪt ˌɛstˌiːˈeɪtʃ/etw. einen, vereinigen, zusammenführen <v, trans>
-united	united /juːnˈaɪtɪd/geeint, vereinigt, zusammengeführtunited /juːnˈaɪtɪd/geschlossen, gemeinsam, gemeinschaftlich <adj> [soc.]"present a united front against sth."  - eine geschlossene Front gegen etw. bildenunited /juːnˈaɪtɪd/vereintunited /juːnˈaɪtɪd/vereinigtunited /juːnˈaɪtɪd/vereinigte
+united	united /juːnˈaɪtɪd/geeint, vereinigt, zusammengeführtunited /juːnˈaɪtɪd/geschlossen, gemeinsam, gemeinschaftlich <adj> [soc.]"present a united front against sth."  - eine geschlossene Front gegen etw. bildenunited /juːnˈaɪtɪd/vereintunited /juːnˈaɪtɪd/vereinigtunited /juːnˈaɪtɪd/vereinigteunited /juːnˈaɪtɪd/vereinigt, vereint, einig, verbunden <adj>
 united arab emirates	United Arab Emirates /juːnˈaɪtɪd ˈaɹəb ˈɛmɪɹˌeɪts/Vereinigte Arabische Emirate <pl> [geogr.] AE,  /ˌeɪˈiː/Kfz:"in the United Arab Emirates"  - in den Vereinigten Arabischen Emiraten
 united germany	united Germany /juːnˈaɪtɪd dʒˈɜːməni/vereintes Deutschland, vereinigtes Deutschland
 united nations university	United Nations University /juːnˈaɪtɪd nˈeɪʃənz jˌuːnɪvˈɜːsɪti/ (UNU /jˈuːnuː/)Universität der Vereinten NationenUNU,  /jˈuːnuː/
@@ -2746,7 +2746,7 @@ unitized machines	unitized machines /jˈuːnɪtˌaɪzd məʃˈiːnz/Aufbaumasch
 unitized package	unitized package /jˈuːnɪtˌaɪzd pˈakɪdʒ/unitisiertes Packstück [naut.]
 unitized train	unitized train /jˈuːnɪtˌaɪzd tɹˈeɪn/
 unitizing	unitizing /jˈuːnɪtˌaɪzɪŋ/modularisierend, vereinheitlichend
-units	units /jˈuːnɪts/Aggregate <pl>units /jˈuːnɪts/Einheiten <pl>, Maßeinheiten <pl>units /jˈuːnɪts/Einheiten <pl>, Dienststellen <pl>units /jˈuːnɪts/Einzelteile <pl>, Anbauteile <pl>, Elemente <pl>units /jˈuːnɪts/Gebühreneinheiten <pl>
+units	units /jˈuːnɪts/Aggregate <pl>units /jˈuːnɪts/Einheiten <pl>, Maßeinheiten <pl>units /jˈuːnɪts/Einheiten <pl>, Dienststellen <pl>units /jˈuːnɪts/Einzelteile <pl>, Anbauteile <pl>, Elemente <pl>units /jˈuːnɪts/Gebühreneinheiten <pl>units /jˈuːnɪts/Geräte <pl>units /jˈuːnɪts/Kraftwerksblöcke <pl>, Blöcke eines Kraftwerkesunits /jˈuːnɪts/Lehrveranstaltungen <pl>units /jˈuːnɪts/Polizeiwagen <pl>, Polizeiautos <pl>units /jˈuːnɪts/Referate <pl>units /jˈuːnɪts/Verkaufsabteile <pl>, Verkaufsabteilungen <pl>
 units booked	units booked /jˈuːnɪts bˈʊkt/gebuchte Einheiten
 units of account	units of account /jˈuːnɪts ɒv ɐkˈaʊnt/Rechnungseinheiten <pl>, Recheneinheiten <pl>units of account /jˈuːnɪts ɒv ɐkˈaʊnt/Verrechnungseinheiten <pl>
 units of currency	units of currency /jˈuːnɪts ɒv kˈʌɹənsi/Währungseinheiten <pl>
@@ -3013,7 +3013,7 @@ unlighted	unlighted /ʌnlˈaɪtɪd/unbeleuchtet, nicht angezündet <adj>
 unlike	unlike /ʌnlˈaɪk/im Unterschied zuunlike /ʌnlˈaɪk/ungleich, ungleichartig <adj>
 unlikelihood	unlikelihood /ʌnlˈaɪklihˌʊd/Unwahrscheinlichkeit <fem>
 unlikeliness	unlikeliness /ʌnlˈaɪklinəs/Unwahrscheinlichkeiten <pl>
-unlikely	unlikely /ʌnlˈaɪkli/unerwartet, merkwürdig, seltsam <adv>only before noun"an unlikely ally"  - ein Verbündeter von unerwarteter Seiteunlikely /ʌnlˈaɪkli/ungeeignet, unpassend, unmöglich [ugs.] , nicht der/die/das richtige <adj>only before noun"an unlikely candidate for the position"  - ein ungeeigneter Kandidat für die Stelleunlikely /ʌnlˈaɪkli/unglaubwürdig, wenig glaubhaft <adj>"an unlikely explanation"  - eine unglaubwürdige Erklärungunlikely /ʌnlˈaɪkli/unwahrscheinlich <adj>"It is/seems unlikely to …"  - Es dürfte nicht …, Es wird (wohl) kaum …, Es sieht nicht so aus, als würde …unlikely /ʌnlˈaɪkli/wahrscheinlich nicht"She's hardly likely / rather unlikely to have the time."  - Sie wird (wohl) kaum Zeit haben.
+unlikely	unlikely /ʌnlˈaɪkli/unerwartet, merkwürdig, seltsam <adv>only before noun"an unlikely ally"  - ein Verbündeter von unerwarteter Seiteunlikely /ʌnlˈaɪkli/ungeeignet, unpassend, unmöglich [ugs.] , nicht der/die/das richtige <adj>only before noun"an unlikely candidate for the position"  - ein ungeeigneter Kandidat für die Stelleunlikely /ʌnlˈaɪkli/unglaubwürdig, wenig glaubhaft <adj>"an unlikely explanation"  - eine unglaubwürdige Erklärungunlikely /ʌnlˈaɪkli/unwahrscheinlich <adj>"It is/seems unlikely to …"  - Es dürfte nicht …, Es wird (wohl) kaum …, Es sieht nicht so aus, als würde …unlikely /ʌnlˈaɪkli/wahrscheinlich nicht
 unlimber	unlimber /ʌnlˈɪmbə/ <v>abprotzen <v, trans> [mil.]  [hist.]
 unlimbered	unlimbered /ʌnlˈɪmbəd/abgeprotztunlimbered /ʌnlˈɪmbəd/protzte ab
 unlimbering	unlimbering /ʌnlˈɪmbəɹɪŋ/abprotzend
@@ -3042,7 +3042,7 @@ unliveable	unliveable /ʌnlˈɪvəbəl/unbewohnbar <adj>
 unlivedin	unlived-in /ʌnlˈɪvd ˈɪn/unbewohnt <adj>Immobilie
 unlively	unlively /ʌnlˈaɪvlɪ/nicht lebendig <adj>
 unload	unload /ʌnlˈəʊd/ <v>etw. abladen, entladen, ausladen <v, trans>unload /ʌnlˈəʊd/ <v>etw. entladen, ausladen, löschen [naut.] , ableichtern, leichtern <v, trans> [transp.]"discharge/unload a cargo"  - eine Ladung löschen/ausschiffen
-unloaded	unloaded /ʌnlˈəʊdɪd/abgeladen, entladen, ausgeladenunloaded /ʌnlˈəʊdɪd/lud aus, entlud, lud ausunloaded /ʌnlˈəʊdɪd/entladen, ausgeladen, gelöscht, abgeleichtert, geleichtertunloaded /ʌnlˈəʊdɪd/entlud, lud aus, löschte, leichterte ab, leichterteunloaded /ʌnlˈəʊdɪd/unbelastet <adj>
+unloaded	unloaded /ʌnlˈəʊdɪd/abgeladen, entladen, ausgeladenunloaded /ʌnlˈəʊdɪd/lud aus, entlud, lud ausunloaded /ʌnlˈəʊdɪd/entladen, ausgeladen, gelöscht, abgeleichtert, geleichtertunloaded /ʌnlˈəʊdɪd/entlud, lud aus, löschte, leichterte ab, leichterteunloaded /ʌnlˈəʊdɪd/unbelastet <adj>unloaded /ʌnlˈəʊdɪd/unbestückt <adj>unloaded /ʌnlˈəʊdɪd/ungeladen <adj>
 unloader	unloader /ʌnlˈəʊdə/Ablader <masc>
 unloaders	unloaders /ʌnlˈəʊdəz/Ablader <pl>
 unloading	unloading /ʌnlˈəʊdɪŋ/Entladen <neut>unloading /ʌnlˈəʊdɪŋ/abladend, entladend, ausladendunloading /ʌnlˈəʊdɪŋ/entladend, ausladend, löschend, ableichternd, leichternd
@@ -3070,9 +3070,9 @@ unlock reserves	unlock reserves /ʌnlˈɒk ɹɪzˈɜːvz/Reserven freisetzen
 unlock sth	unlock sth. /ʌnlˈɒk ˌɛstˌiːˈeɪtʃ/etw. enthüllen, aufdecken, zutage bringen/fördern, ans Licht bringen <v, trans>Personunlock sth. /ʌnlˈɒk ˌɛstˌiːˈeɪtʃ/etw. entsperren <v, trans>unlock sth. /ʌnlˈɒk ˌɛstˌiːˈeɪtʃ/
 unlock value	unlock value /ʌnlˈɒk vˈaljuː/den Unternehmenswert steigern
 unlock your creativity	unlock your creativity /ʌnlˈɒk jɔː kɹiːˌeɪtˈɪvɪti/die eigene Kreativität entfesseln
-unlocked	unlocked /ʌnlˈɒkt/unversperrt <adj>unlocked /ʌnlˈɒkt/aufgeschlossen, aufgesperrt"I/he/she unlocked"  - ich/er/sie schloss aufunlocked /ʌnlˈɒkt/enthüllt, aufgedeckt, zutage gebracht/gefördert, ans Licht gebrachtunlocked /ʌnlˈɒkt/enthüllte, deckte auf, brachte/förderte zutage, brachte ans Lichtunlocked /ʌnlˈɒkt/entriegelt, gelöst, die Arretierung gelöst
+unlocked	unlocked /ʌnlˈɒkt/unversperrt <adj>unlocked /ʌnlˈɒkt/aufgeschlossen, aufgesperrt"I/he/she unlocked"  - ich/er/sie schloss aufunlocked /ʌnlˈɒkt/enthüllt, aufgedeckt, zutage gebracht/gefördert, ans Licht gebrachtunlocked /ʌnlˈɒkt/enthüllte, deckte auf, brachte/förderte zutage, brachte ans Lichtunlocked /ʌnlˈɒkt/entriegelt, gelöst, die Arretierung gelöstunlocked /ʌnlˈɒkt/entsperrtunlocked /ʌnlˈɒkt/freigesetzt, entfesselt, entfacht
 unlocked breech	unlocked breech /ʌnlˈɒkt bɹˈiːtʃ/unverriegelter Verschluss
-unlocking	unlocking /ʌnlˈɒkɪŋ/Entriegelung <fem>unlocking /ʌnlˈɒkɪŋ/aufschließend, aufsperrendunlocking /ʌnlˈɒkɪŋ/enthüllend, aufdeckend, zutage bringend/fördernd, ans Licht bringendunlocking /ʌnlˈɒkɪŋ/entriegelnd, lösend, die Arretierung lösendunlocking /ʌnlˈɒkɪŋ/entsperrend
+unlocking	unlocking /ʌnlˈɒkɪŋ/Entriegelung <fem>unlocking /ʌnlˈɒkɪŋ/aufschließend, aufsperrendunlocking /ʌnlˈɒkɪŋ/enthüllend, aufdeckend, zutage bringend/fördernd, ans Licht bringendunlocking /ʌnlˈɒkɪŋ/entriegelnd, lösend, die Arretierung lösendunlocking /ʌnlˈɒkɪŋ/entsperrendunlocking /ʌnlˈɒkɪŋ/freisetzend, entfesselnd, entfachend
 unlocking device	unlocking device /ʌnlˈɒkɪŋ dɪvˈaɪs/Entriegelung <fem>
 unlocking resistance	unlocking resistance /ʌnlˈɒkɪŋ ɹɪsˈɪstəns/Auslösewiderstand <masc>Uhr
 unlocking rod	unlocking rod /ʌnlˈɒkɪŋ ɹˈɒd/Entriegelungsstange <fem>
@@ -3519,7 +3519,7 @@ unravel paper	unravel paper /ʌnɹˈavəl pˈeɪpə/Papier zerfasern, mahlen
 unravel sth	unravel sth. /ʌnɹˈavəl ˌɛstˌiːˈeɪtʃ/etw. ausfransen, etw. zerfransen <v, trans> [textil.]at the edge/endunravel sth. /ʌnɹˈavəl ˌɛstˌiːˈeɪtʃ/etw. aufklären, klären, aufdecken, enträtseln, entschlüsseln <v, trans>unravel sth. /ʌnɹˈavəl ˌɛstˌiːˈeɪtʃ/etw. entwirren, aufdröseln, entfitzen <v, trans> [Dt.]Fäden usw.
 unravel stitches	unravel stitches /ʌnɹˈavəl stˈɪtʃɪz/Maschen auflösen/aufziehen
 unravel wovenknitted fabric	unravel woven/knitted fabric /ʌnɹˈavəl wˈəʊvən nˈɪtɪd fˈabɹɪk/Gewebtes/Gestricktes auftrennen, auflösen <v, trans> [textil.]
-unraveled	unraveled /ʌnɹˈavəld/sich aufgelöst, aus den Fugen geraten, den Bach runtergegangen"Their plans unraveled when he lost his job."  - Ihre Pläne gingen den Bach runter, als er arbeitslos wurde.unraveled /ʌnɹˈavəld/Gewebtes aufgetrennt, aufgedrieselt, abgezettelt, zurückgewebtunraveled /ʌnɹˈavəld/ausgefranst, zerfranstunraveled /ʌnɹˈavəld/aufgeklärt, geklärt, aufgedeckt, enträtselt, entschlüsseltunraveled /ʌnɹˈavəld/klärte auf, klärte, deckte auf, enträtselte, entschlüsselte
+unraveled	unraveled /ʌnɹˈavəld/sich aufgelöst, aus den Fugen geraten, den Bach runtergegangen"Their plans unraveled when he lost his job."  - Ihre Pläne gingen den Bach runter, als er arbeitslos wurde.unraveled /ʌnɹˈavəld/Gewebtes aufgetrennt, aufgedrieselt, abgezettelt, zurückgewebtunraveled /ʌnɹˈavəld/ausgefranst, zerfranstunraveled /ʌnɹˈavəld/aufgeklärt, geklärt, aufgedeckt, enträtselt, entschlüsseltunraveled /ʌnɹˈavəld/klärte auf, klärte, deckte auf, enträtselte, entschlüsselteunraveled /ʌnɹˈavəld/entwirrt, aufgedröselt, entfitzt
 unraveling	unraveling /ʌnɹˈavəlɪŋ/sich auflösend, aus den Fugen geratend, den Bach runtergehend"I feel like my life is unraveling."  - Ich habe das Gefühl, dass mein Leben aus den Fugen gerät.unraveling /ʌnɹˈavəlɪŋ/Gewebtes auftrennend, aufdrieselnd, abzettelnd, zurückwebendunraveling /ʌnɹˈavəlɪŋ/ausfransend, zerfransendunraveling /ʌnɹˈavəlɪŋ/aufklärend, klärend, aufdeckend, enträtselnd, entschlüsselndunraveling /ʌnɹˈavəlɪŋ/entwirrend, aufdröselnd, entfitzend
 unravelled worsted	unravelled worsted /ʌnɹˈavəld wˈɜːstɪd/Zupfwolle <fem> [textil.]
 unravelling machine	unravelling machine /ʌnɹˈavəlɪŋ məʃˈiːn/Zerfaserer <masc>Papierherstellung
@@ -3852,7 +3852,7 @@ unsettle	unsettle /ʌnsˈɛtəl/ <v>erschüttern <v, trans> [Vertrauen]faith
 unsettle sb	unsettle sb. /ʌnsˈɛtəl ˌɛsbˈiː/jdn. verunsichern, unsicher machen <v, trans>
 unsettle sth	unsettle sth. /ʌnsˈɛtəl ˌɛstˌiːˈeɪtʃ/etw. durcheinander bringen, aus dem Gleichgewicht bringen, verwirren <v, trans>
 unsettle the market	unsettle the market /ʌnsˈɛtəl ðə mˈɑːkɪt/das Marktgleichgewicht stören
-unsettled	unsettled /ʌnsˈɛtəld/durcheinander gebracht, aus dem Gleichgewicht gebracht, verwirrtunsettled /ʌnsˈɛtəld/erschüttertunsettled /ʌnsˈɛtəld/gestört, instabil <adj>unsettled /ʌnsˈɛtəld/unbeständig, wechselhaft, unstet, ruhelos, unsicher <adj>"The weather is unsettled."  - Das Wetter ist wechselhaft.unsettled /ʌnsˈɛtəld/ungeklärt <adj>
+unsettled	unsettled /ʌnsˈɛtəld/durcheinander gebracht, aus dem Gleichgewicht gebracht, verwirrtunsettled /ʌnsˈɛtəld/erschüttertunsettled /ʌnsˈɛtəld/gestört, instabil <adj>unsettled /ʌnsˈɛtəld/unbeständig, wechselhaft, unstet, ruhelos, unsicher <adj>"The weather is unsettled."  - Das Wetter ist wechselhaft.unsettled /ʌnsˈɛtəld/ungeklärt <adj>unsettled /ʌnsˈɛtəld/verunsichert, unsicher gemachtunsettled /ʌnsˈɛtəld/verunsicherte, imachte unsicherunsettled /ʌnsˈɛtəld/ <adj>unruhig <adj>
 unsettled consumers	unsettled consumers /ʌnsˈɛtəld kənsˈuːməz/verunsicherte Konsumenten
 unsettlement	unsettlement /ʌnsˈɛtəlmənt/Verunsicherung <fem>
 unsettles	unsettles /ʌnsˈɛtəlz/verunsichert, macht unsicher
@@ -4374,7 +4374,7 @@ unworthiness	unworthiness /ʌnwˈɜːðinəs/Unwürdigkeit <fem>
 unworthy	unworthy /ʌnwˈɜːði/unwürdig <adj>
 unworthy of credit	unworthy of credit /ʌnwˈɜːði ɒv kɹˈɛdɪt/kreditunwürdig <adj> [fin.]
 unworthy of discussion	unworthy of discussion /ʌnwˈɜːði ɒv dɪskˈʌʃən/indiskutabel, nicht diskutabel <adj>
-unwound	unwound /ʌnwˈaʊnd/abgewickelt, abgespult, abgezogenunwind sth. /ʌnwˈaɪnd ˌɛstˌiːˈeɪtʃ/ (unwound /ʌnwˈaʊnd/ <>, unwound /ʌnwˈaʊnd/ <>)etw. abwickeln, abspulen, abrollen, entrollen, ausrollen, abhaspeln, abnehmen <v, trans>unwound /ʌnwˈaʊnd/abgewickelt, abgespult, abgerollt, entrollt, ausgerollt, abgehaspelt, abgenommenunwound /ʌnwˈaʊnd/wickelte ab, spulte ab, rollte ab, entrollte, rollte aus, haspelte ab, nahm abunwind /ʌnwˈaɪnd/ (unwound /ʌnwˈaʊnd/ <>, unwound /ʌnwˈaʊnd/ <>) <v>sich abwickeln <v, refl>Bandage usw.
+unwound	unwound /ʌnwˈaʊnd/abgewickelt, abgespult, abgezogenunwind sth. /ʌnwˈaɪnd ˌɛstˌiːˈeɪtʃ/ (unwound /ʌnwˈaʊnd/ <>, unwound /ʌnwˈaʊnd/ <>)etw. abwickeln, abspulen, abrollen, entrollen, ausrollen, abhaspeln, abnehmen <v, trans>unwound /ʌnwˈaʊnd/abgewickelt, abgespult, abgerollt, entrollt, ausgerollt, abgehaspelt, abgenommenunwound /ʌnwˈaʊnd/wickelte ab, spulte ab, rollte ab, entrollte, rollte aus, haspelte ab, nahm abunwind /ʌnwˈaɪnd/ (unwound /ʌnwˈaʊnd/ <>, unwound /ʌnwˈaʊnd/ <>) <v>sich abwickeln <v, refl>Bandage usw.unwind /ʌnwˈaɪnd/ (unwound /ʌnwˈaʊnd/ <>, unwound /ʌnwˈaʊnd/ <>) <v>entspannen [sich] , ausspannen, abschalten, die Seele baumeln lassen, abspannen <v, intr> [selten]unwound /ʌnwˈaʊnd/entspannt, ausgespannt, abgeschaltet, die Seele baumeln lassen, abgespannt
 unwounded	unwounded /ʌnwˈuːndɪd/unverletzt <adj>
 unwoven	unwoven /ʌnwˈəʊvən/ <adj>ungewebt <adj>
 unwrap	unwrap /ʌnɹˈap/ <v>auspacken <v, trans>"he/she unwraps"  - er/sie packt ausunwrap /ʌnɹˈap/ <v>auswickeln <v, trans>
@@ -4396,7 +4396,7 @@ unzipped	unzipped /ʌnzˈɪpt/per Reißverschluss aufgemachtunzipped /ʌnzˈ
 unzipping	unzipping /ʌnzˈɪpɪŋ/per Reißverschluss aufmachend
 unzips	unzips /ʌnzˈɪps/macht per Reißverschluss auf
 uok	Are you okay? /ɑː juː əʊkˈeɪ/ (UOK /jˈuːɒk/)Geht's dir gut?
-up	up /ˈʌp/Höhepunkt <masc>"the ups and downs"  - die Höhen und Tiefenup /ˈʌp/auf, aufwärts <adv>"up and down"  - auf und abup /ˈʌp/ <v>up /ˈʌp/aufwärts, empor <adv>up /ˈʌp/oben, hoch, nach oben, hinauf <adv>, nach oben"on the way up"  - auf dem Weg hinauf
+up	up /ˈʌp/Höhepunkt <masc>"the ups and downs"  - die Höhen und Tiefenup /ˈʌp/auf, aufwärts <adv>"up and down"  - auf und abup /ˈʌp/ <v>up /ˈʌp/aufwärts, empor <adv>up /ˈʌp/oben, hoch, nach oben, hinauf <adv>, nach oben
 up a price	up a price /ˌʌp ɐ pɹˈaɪs/einen Preis anheben
 up and running	up and running /ˌʌp and ɹˈʌnɪŋ/in Gang, in Betrieb
 up converter	up converter /ˌʌp kənvˈɜːtə/Aufwärtswandler <masc> [electr.]
@@ -4486,21 +4486,21 @@ upfront payment	upfront payment /ˈʌpfɹʌnt pˈeɪmənt/Anzahlung <fem>, Akon
 upfront payments	upfront payments /ˈʌpfɹʌnt pˈeɪmənts/Vorschusszahlungen <pl>, Vorschüsse <pl>, Vorleistungen <pl>, Kreditzahlungen <pl>
 upgradability	upgradability /ʌpɡɹˌeɪdəbˈɪlɪti/Ausbaufähigkeit <fem>
 upgradable	upgradable /ʌpɡɹˈeɪdəbəl/ausbaufähig <adj>
-upgrade	upgrade /ˈʌpɡɹeɪd/von etw."a slight upgrade in the roadway"  - ein leichtes Ansteigen der Fahrbahnupgrade /ˈʌpɡɹeɪd/Aufrüstung <fem> [comp.]von Hardwareupgrade /ˈʌpɡɹeɪd/Verbesserung <fem>, Modernisierung <fem>von etw."be on the upgrade"  - immer besser werden, auf dem aufsteigenden Ast seinupgrade /ˈʌpɡɹeɪd/Veredelung <fem>Papierherstellungupgrade /ˈʌpɡɹeɪd/besseres Modell <neut>Hardware, verbesserte Version <fem>
+upgrade	upgrade /ˈʌpɡɹeɪd/von etw."a slight upgrade in the roadway"  - ein leichtes Ansteigen der Fahrbahnupgrade /ˈʌpɡɹeɪd/Aufrüstung <fem> [comp.]von Hardwareupgrade /ˈʌpɡɹeɪd/Verbesserung <fem>, Modernisierung <fem>von etw."be on the upgrade"  - immer besser werden, auf dem aufsteigenden Ast seinupgrade /ˈʌpɡɹeɪd/Veredelung <fem>Papierherstellungupgrade /ˈʌpɡɹeɪd/besseres Modell <neut>Hardware, verbesserte Version <fem>upgrade /ˈʌpɡɹeɪd/ <v>anreichern <v, trans>upgrade /ˈʌpɡɹeɪd/ <v>konzentrieren <v, trans> [min.]Erzaufbereitung
 upgrade sb	upgrade sb. /ˈʌpɡɹeɪd ˌɛsbˈiː/jdn. (im Beruf) aufrücken lassen, befördern <v, trans>
 upgrade sth	upgrade sth. /ˈʌpɡɹeɪd ˌɛstˌiːˈeɪtʃ/etw. erweitern, ausbauen, aufwerten <v, trans>upgrade sth. /ˈʌpɡɹeɪd ˌɛstˌiːˈeɪtʃ/etw. hochstufen, aufwerten <v, trans>upgrade sth. /ˈʌpɡɹeɪd ˌɛstˌiːˈeɪtʃ/etw. verbessern, modernisieren, auf den neuesten Stand bringen <v, trans>upgrade sth. /ˈʌpɡɹeɪd ˌɛstˌiːˈeɪtʃ/etw. veredeln <v, trans>Papierherstellung
 upgrade teacher qualifications	upgrade teacher qualifications /ˈʌpɡɹeɪd tˈiːtʃə kwˌɒlɪfɪkˈeɪʃənz/die Lehrerkompetenzen erweitern
 upgrade to sth	upgrade to sth. /ˈʌpɡɹeɪd tʊ ˌɛstˌiːˈeɪtʃ/auf etw. (Besseres) umsteigen <v, intr>
 upgradeability	upgradeability /ʌpɡɹˌeɪdəbˈɪlɪti/Erweiterungsfähigkeit <fem>
 upgradeable	upgradeable /ʌpɡɹˈeɪdəbəl/aufrüstbar, erweiterungsfähig <adj>
-upgraded	upgraded /ʌpɡɹˈeɪdɪd/aufrücken lassen, befördertupgraded /ʌpɡɹˈeɪdɪd/erweitert, ausgebaut, aufgewertetupgraded /ʌpɡɹˈeɪdɪd/hochgestuft, aufgewertet"The shares were / stock was upgraded to "hold"."  - Die Aktien wurden auf „Halten“ hochgestuft.upgraded /ʌpɡɹˈeɪdɪd/umgestiegenupgraded /ʌpɡɹˈeɪdɪd/verbessert, modernisiert, auf den neuesten Stand gebracht"The students hostel has recently been refurbished and upgraded."  - Das Studentenheim wurde vor Kurzem renoviert und modernisiert.
+upgraded	upgraded /ʌpɡɹˈeɪdɪd/aufrücken lassen, befördertupgraded /ʌpɡɹˈeɪdɪd/erweitert, ausgebaut, aufgewertetupgraded /ʌpɡɹˈeɪdɪd/hochgestuft, aufgewertet"The shares were / stock was upgraded to "hold"."  - Die Aktien wurden auf „Halten“ hochgestuft.upgraded /ʌpɡɹˈeɪdɪd/umgestiegenupgraded /ʌpɡɹˈeɪdɪd/verbessert, modernisiert, auf den neuesten Stand gebrachtupgraded /ʌpɡɹˈeɪdɪd/veredelt
 upgraded line	upgraded line /ʌpɡɹˈeɪdɪd lˈaɪn/Ausbaustrecke <fem>ABS,  /ˈabz/
 upgraded the status	upgraded the status /ʌpɡɹˈeɪdɪd ðə stˈeɪtəs/aufgewertet
-upgrading	upgrading /ʌpɡɹˈeɪdɪŋ/Aufwertung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Ausbau <masc>, Erweiterung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Qualitätsverbesserung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Umbau <masc> [techn.]Austausch veralteter Anlagenteileupgrading /ʌpɡɹˈeɪdɪŋ/Veredelung <fem>
+upgrading	upgrading /ʌpɡɹˈeɪdɪŋ/Aufwertung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Ausbau <masc>, Erweiterung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Qualitätsverbesserung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/Umbau <masc> [techn.]Austausch veralteter Anlagenteileupgrading /ʌpɡɹˈeɪdɪŋ/Veredelung <fem>upgrading /ʌpɡɹˈeɪdɪŋ/aufrücken lassend, beförderndupgrading /ʌpɡɹˈeɪdɪŋ/erweiternd, ausbauend, aufwertendupgrading /ʌpɡɹˈeɪdɪŋ/hochstufend, aufwertendupgrading /ʌpɡɹˈeɪdɪŋ/umsteigendupgrading /ʌpɡɹˈeɪdɪŋ/verbessernd, modernisierend, auf den neuesten Stand bringendupgrading /ʌpɡɹˈeɪdɪŋ/veredelndupgrading /ʌpɡɹˈeɪdɪŋ/Aufbereitung <fem>
 upgrading plant	upgrading plant /ʌpɡɹˈeɪdɪŋ plˈant/Aufbereitungsanlage <fem>
 upgrading plants	upgrading plants /ʌpɡɹˈeɪdɪŋ plˈants/Aufbereitungsanlagen <pl>
 upgrading the status	upgrading the status /ʌpɡɹˈeɪdɪŋ ðə stˈeɪtəs/aufwertend
-upheaval	upheaval /ʌphˈiːvəl/Erhebung <fem>upheaval /ʌphˈiːvəl/Umbruch <masc>, Umwälzung <fem>, Verwerfung <fem>"social/economic upheaval"  - gesellschaftliche/ökonomische Verwerfungenupheaval /ʌphˈiːvəl/Umbruchsituation <fem>upheaval /ʌphˈiːvəl/ <v>hochheben <v, trans>upheaval /ʌphˈiːvəl/Hebung <fem>of the bottom
+upheaval	upheaval /ʌphˈiːvəl/Erhebung <fem>upheaval /ʌphˈiːvəl/Umbruch <masc>, Umwälzung <fem>, Verwerfung <fem>"social/economic upheaval"  - gesellschaftliche/ökonomische Verwerfungenupheaval /ʌphˈiːvəl/Umbruchsituation <fem>upheaval /ʌphˈiːvəl/ <v>hochheben <v, trans>upheaval /ʌphˈiːvəl/Hebung <fem>of the bottomupheaval /ʌphˈiːvəl/Quellung <fem>
 upheavaled	upheavaled /ʌphˈiːveɪld/hochgehoben
 upheavaling	upheavaling /ʌphˈiːveɪlɪŋ/hochhebend
 upheavals	upheavals /ʌphˈiːvəlz/Umbrüche <pl>
@@ -4684,7 +4684,7 @@ upraised	upraised /ʌpɹˈeɪzd/erhobenupraised /ʌpɹˈeɪzd/erhob
 upraises	upraises /ʌpɹˈeɪzɪz/erhebt
 upraising	upraising /ʌpɹˈeɪzɪŋ/erhebend
 uprating	uprating /ˈʌpɹeɪtɪŋ/Umbau <masc> [techn.]Leistungssteigerung
-upright	upright /ˈʌpɹaɪt/Bohrständer <masc>, Säulenständer <masc> [techn.]Werkzeugmaschineupright /ˈʌpɹaɪt/Holm <masc>, Leiterholm <masc>upright /ˈʌpɹaɪt/Klavier <neut>, Pianino <neut> [mus.]upright /ˈʌpɹaɪt/Pfosten <masc>, Ständer <masc> [constr.]upright /ˈʌpɹaɪt/Runge <fem>Bahn
+upright	upright /ˈʌpɹaɪt/Bohrständer <masc>, Säulenständer <masc> [techn.]Werkzeugmaschineupright /ˈʌpɹaɪt/Holm <masc>, Leiterholm <masc>upright /ˈʌpɹaɪt/Klavier <neut>, Pianino <neut> [mus.]upright /ˈʌpɹaɪt/Pfosten <masc>, Ständer <masc> [constr.]upright /ˈʌpɹaɪt/Runge <fem>Bahnupright /ˈʌpɹaɪt/Walzenständer <masc> [techn.]Walzwerkupright /ˈʌpɹaɪt/aufrecht, aufrechtstehend, senkrecht <adj>upright /ˈʌpɹaɪt/aufrecht, rechtschaffen <adj>upright /ˈʌpɹaɪt/seiger <adj> [min.]
 upright chair	upright chair /ˈʌpɹaɪt tʃˈeə/Stuhl <masc>, Sessel <masc> [Ös.]
 upright conveyor	upright conveyor /ˈʌpɹaɪt kənvˈeɪə/Hochkantförderer <masc>
 upright course	upright course /ˈʌpɹaɪt kˈɔːs/Scheinbinderschicht <fem> [constr.]Mauerarbeiten
@@ -4697,7 +4697,7 @@ upright vacuum cleaner	upright vacuum cleaner /ˈʌpɹaɪt vˈakjuːm klˈiːnə
 uprighting	uprighting /ˈʌpɹaɪtɪŋ/Plantieren <neut>Uhr
 uprightly	uprightly /ˈʌpɹaɪtli/aufrecht <adv>
 uprightness	uprightness /ˈʌpɹaɪtnəs/Anständigkeit <fem>, Redlichkeit <fem>, Rechtschaffenheit <fem>, Integrität <fem>
-uprights	uprights /ˈʌpɹaɪts/Bohrständer <pl>, Säulenständer <pl>uprights /ˈʌpɹaɪts/Holme <pl>, Leiterholme <pl>uprights /ˈʌpɹaɪts/Klaviere <pl>, Pianinos <pl>uprights /ˈʌpɹaɪts/Pfosten <pl>, Ständer <pl>uprights /ˈʌpɹaɪts/Rungen <pl>
+uprights	uprights /ˈʌpɹaɪts/Bohrständer <pl>, Säulenständer <pl>uprights /ˈʌpɹaɪts/Holme <pl>, Leiterholme <pl>uprights /ˈʌpɹaɪts/Klaviere <pl>, Pianinos <pl>uprights /ˈʌpɹaɪts/Pfosten <pl>, Ständer <pl>uprights /ˈʌpɹaɪts/Rungen <pl>uprights /ˈʌpɹaɪts/Walzenständer <pl>
 uprise	uprise /ˈʌpɹaɪz/ (uprose /ˈʌpɹəʊz/ <>, uprisen /ˈʌpɹaɪsən/ <>) <v>aufstehen <v, intr>uprise /ˈʌpɹaɪz/ (uprose /ˈʌpɹəʊz/ <>, uprisen /ˈʌpɹaɪsən/ <>) <v>entstehen, entspringen <v, intr>
 uprisen	uprise /ˈʌpɹaɪz/ (uprose /ˈʌpɹəʊz/ <>, uprisen /ˈʌpɹaɪsən/ <>) <v>aufstehen <v, intr>uprisen /ˈʌpɹaɪsən/aufgestandenuprise /ˈʌpɹaɪz/ (uprose /ˈʌpɹəʊz/ <>, uprisen /ˈʌpɹaɪsən/ <>) <v>entstehen, entspringen <v, intr>uprisen /ˈʌpɹaɪsən/entstanden, entsprungen
 uprising	uprising /ˈʌpɹaɪzɪŋ/Aufstand <masc>, Erhebung <fem>"workers' uprising"  - Arbeiteraufstanduprising /ˈʌpɹaɪzɪŋ/Aufstands…uprising /ˈʌpɹaɪzɪŋ/aufstehenduprising /ˈʌpɹaɪzɪŋ/entstehend, entspringend
@@ -4722,7 +4722,7 @@ upscale consumers	upscale consumers /ˈʌpskeɪl kənsˈuːməz/anspruchsvolle 
 upscale location	upscale location /ˈʌpskeɪl ləʊkˈeɪʃən/Niveaulage <fem>
 upscale market	upscale market /ˈʌpskeɪl mˈɑːkɪt/Markt für obere Einkommensschichten [econ.]
 upscale products	upscale products /ˈʌpskeɪl pɹˈɒdʌkts/Produkte der gehobenen Preisklasse
-upset	upset /ʌpsˈɛt/Aufregung <fem>, Ärger <masc>upset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aus der Fassung bringen, aus dem Gleichgewicht bringen <v, trans>Sacheupset /ʌpsˈɛt/aus der Fassung gebracht, aus dem Gleichgewicht gebrachtupset /ʌpsˈɛt/Schränkeisen <neut>upset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aufregen <v, trans>Sache
+upset	upset /ʌpsˈɛt/Aufregung <fem>, Ärger <masc>upset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aus der Fassung bringen, aus dem Gleichgewicht bringen <v, trans>Sacheupset /ʌpsˈɛt/aus der Fassung gebracht, aus dem Gleichgewicht gebrachtupset /ʌpsˈɛt/Schränkeisen <neut>upset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aufregen <v, trans>Sacheupset /ʌpsˈɛt/aufgeregtupset /ʌpsˈɛt/bestürzt, geknickt, mitgenommen, gekränkt, unangenehm überrascht <adj>upset /ʌpsˈɛt/ <v>stauchen <v, trans>Metallupset /ʌpsˈɛt/gestauchtupset /ʌpsˈɛt/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>) <v>umkippen <v, intr>upset /ʌpsˈɛt/umgekipptupset sb./sth. /ʌpsˈɛt ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn./etw. umwerfen, umstoßen, umkippen <v, trans>upset /ʌpsˈɛt/umgeworfen, umgestoßen, umgekipptupset /ʌpsˈɛt/warf umupset /ʌpsˈɛt/verstimmt, verdorben <adj>Magen
 upset forging	upset forging /ʌpsˈɛt fˈɔːdʒɪŋ/Stauchverfahren <neut>, Anstauchen <neut>, Stauchen <neut> [techn.]Schmiede
 upset sb	upset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aus der Fassung bringen, aus dem Gleichgewicht bringen <v, trans>Sacheupset sb. /ʌpsˈɛt ˌɛsbˈiː/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn. aufregen <v, trans>Sache
 upset sbsth	upset sb./sth. /ʌpsˈɛt ˌɛsbˈiː ˌɛstˌiːˈeɪtʃ/ (upset /ʌpsˈɛt/ <>, upset /ʌpsˈɛt/ <>)jdn./etw. umwerfen, umstoßen, umkippen <v, trans>
@@ -4783,7 +4783,7 @@ upswell	upswell /ˈʌpswɛl/ <v>
 upswept hairstyle	upswept hairstyle /ˈʌpswɛpt hˈeəstaɪl/Hochfrisur <fem>, Entwarnungsfrisur <fem> [humor.]  [hist.]
 upswing	upswing /ˈʌpswɪŋ/Aufschwung <masc>, Anstieg <masc>, Ansteigen <neut>upswing /ˈʌpswɪŋ/Konjunkturaufschwung <masc> [econ.]
 upswings	upswings /ˈʌpswɪŋz/Aufschwünge <pl>
-uptake	uptake /ˈʌpteɪk/Auffassungsgabe <fem>, Auffassungsvermögen <neut> [psych.]"be quick on the uptake"  - schnell begreifen, schnell schaltenuptake /ˈʌpteɪk/Verwerfung aufwärtsuptake /ˈʌpteɪk/Inanspruchnahme <fem>, Nutzung <fem>einer Sache"the uptake of health services"  - die Inanspruchnahme von Gesundheitsdiensten / Gesundheitseinrichtungenuptake /ˈʌpteɪk/Steigrohr <neut>, Steigleitung <fem>uptake /ˈʌpteɪk/ausziehender Wetterschacht
+uptake	uptake /ˈʌpteɪk/Auffassungsgabe <fem>, Auffassungsvermögen <neut> [psych.]"be quick on the uptake"  - schnell begreifen, schnell schaltenuptake /ˈʌpteɪk/Verwerfung aufwärtsuptake /ˈʌpteɪk/Inanspruchnahme <fem>, Nutzung <fem>einer Sache"the uptake of health services"  - die Inanspruchnahme von Gesundheitsdiensten / Gesundheitseinrichtungenuptake /ˈʌpteɪk/Steigrohr <neut>, Steigleitung <fem>uptake /ˈʌpteɪk/ausziehender Wetterschachtuptake /ˈʌpteɪk/Verständnis <neut>, Begreifen <neut>
 uptake rate	uptake rate /ˈʌpteɪk ɹˈeɪt/Aufnahmerate <fem> [biol.]  [envir.]
 uptakes	uptakes /ˈʌpteɪks/Steigrohre <pl>, Steigleitungen <pl>
 upthrow	upthrow /ˈʌpθɹəʊ/Überschiebung <fem>, Aufschiebung <fem> [geol.]Verwerfungsform
@@ -5073,7 +5073,7 @@ urge sth	urge sth. /ˈɜːdʒ ˌɛstˌiːˈeɪtʃ/auf etw. drängen, auf etw. d
 urge to explore	urge to explore /ˈɜːdʒ tʊ ɛksplˈɔː/Entdeckerdrang <masc>, Drang, Dinge zu erforschen [psych.]urge to explore /ˈɜːdʒ tʊ ɛksplˈɔː/Forscherdrang <masc>
 urge to move	urge to move /ˈɜːdʒ tə mˈuːv/Bewegungsdrang <masc>, Bewegungsbedürfnis <neut>
 urge to urinate	urge to urinate /ˈɜːdʒ tə jˈʊəɹɪnˌeɪt/Harndrang <masc> [akuter] , Harnzwang <masc> [med.]
-urged	urged /ˈɜːdʒd/angedrungenurged /ˈɜːdʒd/appelliert, aufgerufenurged /ˈɜːdʒd/gedrängt, dringend gebeten"She urged us to leave."  - Sie drängte zum Aufbruch.urged /ˈɜːdʒd/drängte"She urged us to leave."  - Sie drängte zum Aufbruch.urged /ˈɜːdʒd/gedrängt, gedrungen
+urged	urged /ˈɜːdʒd/angedrungenurged /ˈɜːdʒd/appelliert, aufgerufenurged /ˈɜːdʒd/gedrängt, dringend gebeten"She urged us to leave."  - Sie drängte zum Aufbruch.urged /ˈɜːdʒd/drängte"She urged us to leave."  - Sie drängte zum Aufbruch.urged /ˈɜːdʒd/gedrängt, gedrungenurged /ˈɜːdʒd/ermahnt, aufgeforderturged /ˈɜːdʒd/gemahnt, dringend aufgeforderturged /ˈɜːdʒd/gemahnt, dringend empfohlen
 urgency	urgency /ˈɜːdʒənsi/Dringlichkeit <fem>, Vordringlichkeit, Eilbedürftigkeit <fem> [Dt.]  [adm.]urgency /ˈɜːdʒənsi/Eindringlichkeit <fem>
 urgent	urgent /ˈɜːdʒənt/dringend, dringlich, eilig, eilbedürftig [Dt.] , vordringlich <adj> [adm.]"Your urgent attention to the matter would be appreciated."  - Wir bitten um vordringliche Erledigung.Urgent! /ˈɜːdʒənt/Eilt!, Dringend!Aufschrifturgent /ˈɜːdʒənt/eindringlich <adj>"in an urgent tone"  - in eindringlichem Tonfall
 urgent actionmeasure	urgent action/measure /ˈɜːdʒənt ˈakʃən mˈɛʒə/Sofortmaßnahme <fem> [adm.]"urgent action/measures"  - Sofortmaßnahmen
@@ -5085,7 +5085,7 @@ urgent reminder	urgent reminder /ˈɜːdʒənt ɹɪmˈaɪndə/Brandbrief <masc>
 urgent toilet break	Urgent toilet break. /ˈɜːdʒənt tˈɔɪlɪt bɹˈeɪk/ (UTB /ˈʌtb/)Dringende Pause, muss auf's Klo.Chat-Jargon
 urgently	urgently /ˈɜːdʒəntli/eindringlich, nachdrücklich <adv>"urgently ask sb. to do sth."  - jdn. eindringlich bitten, etw. zu tunurgently /ˈɜːdʒəntli/vordringlich <adv>
 urges	urges /ˈɜːdʒɪz/drängt
-urging	urging /ˈɜːdʒɪŋ/Andringen <neut>urging /ˈɜːdʒɪŋ/andringendurging /ˈɜːdʒɪŋ/appellierend, aufrufendurging /ˈɜːdʒɪŋ/drängend, dringend bittendurging /ˈɜːdʒɪŋ/auf drängend, dringend"The opposition is urging a ban on the chemical."  - Die Opposition drängt auf ein Verbot der Chemikalie.
+urging	urging /ˈɜːdʒɪŋ/Andringen <neut>urging /ˈɜːdʒɪŋ/andringendurging /ˈɜːdʒɪŋ/appellierend, aufrufendurging /ˈɜːdʒɪŋ/drängend, dringend bittendurging /ˈɜːdʒɪŋ/auf drängend, dringendurging /ˈɜːdʒɪŋ/ermahnen, aufforderndurging /ˈɜːdʒɪŋ/mahnend, dringend aufforderndurging /ˈɜːdʒɪŋ/mahnend, dringend empfehlend
 uri	Uri /jˈʊəɹi/Uri [geogr.] UR,  /ˈɜː/Schweizer Kanton; Hauptort: Altdorf
 uri maple	uri maple /jˈʊəɹi mˈeɪpəl/Weißdornblättriger Ahorn <masc>Acer crataegifolium
 urial	urial /jˈʊəɹɪəl/Urial <masc>, Steppenschaf <neut>Ovis orientalis vignei-Gruppe
@@ -5240,7 +5240,7 @@ usbek	Usbek /ˈʌsbɛk/Usbekisch <neut>usbek /ˈʌsbɛk/usbekisch <adj>
 usc	upper semi-continuous /ˌʌpə sˈɛmi kəntˈɪnjuːəs/ (usc /ˈʌsk/)oberhalbstetig <adj> [math.] ohs,  /ˈəʊz/
 usd	US dollar /jˌuːˈɛs dˈɒlə/ (USD /jˌuːˌɛsdˈiː/)US-DollarUSD,  /jˌuːˌɛsdˈiː/
 usda	United States Department of Agriculture /juːnˈaɪtɪd stˈeɪts dɪpˈɑːtmənt ɒv ˈaɡɹɪkˌʌltʃə/ (USDA /jˌuːˌɛsdˌiːˈeɪ/)US-Landwirtschaftsministerium <neut>
-use	use /jˈuːs/Anwendung <fem>use /jˈuːs/Behandlung <fem>, Bedienung <fem>, Handhabung <fem>use /jˈuːs/Einnehmen <neut>, Einnahme <fem> [pharm.]von Medikamenten"for internal use"  - zum Einnehmen, zur Einnahmeuse /jˈuːs/Gebrauch <masc>, Benutzung <fem>, Anwendung <fem>, Verwendung <fem>, Einsatz <masc>"for your own use"  - zu Ihrer persönlichen Verwendunguse /jˈuːs/Inanspruchnahme <fem>, Nutzung <fem>einer Sache"use of services"  - Inanspruchnahme von Dienstleistungen
+use	use /jˈuːs/Anwendung <fem>use /jˈuːs/Behandlung <fem>, Bedienung <fem>, Handhabung <fem>use /jˈuːs/Einnehmen <neut>, Einnahme <fem> [pharm.]von Medikamenten"for internal use"  - zum Einnehmen, zur Einnahmeuse /jˈuːs/Gebrauch <masc>, Benutzung <fem>, Anwendung <fem>, Verwendung <fem>, Einsatz <masc>"for your own use"  - zu Ihrer persönlichen Verwendunguse /jˈuːs/Inanspruchnahme <fem>, Nutzung <fem>einer Sacheuse /jˈuːs/Nutzung <fem>von etw.use /jˈuːs/Verwendungsmöglichkeit <fem>use /jˈuːs/Verwendungszweck <masc>, Einsatzzweck <masc>, vorgesehener Zweckuse /jˈuːs/ <v>wahrnehmen <v, trans> [Vorteil; Gelegenheit]
 use a flash	use a flash /jˈuːs ɐ flˈaʃ/blitzen, mit Blitzlicht fotografieren <v, intr> [photo.]
 use a road	use a road /jˈuːs ɐ ɹˈəʊd/eine Straße befahren <v, trans> [auto]
 use as cannonfodder	use as cannon-fodder /jˈuːs az kˈanən fˈɒdə/verheizen <v, trans> [ugs.]  [übtr.]Soldaten
@@ -5281,7 +5281,7 @@ use up sth	use up sth. /jˈuːs ˌʌp ˌɛstˌiːˈeɪtʃ/etw. aufbrauchen, etw
 use value	use value /jˈuːs vˈaljuː/Gebrauchswert <masc> [econ.]  [envir.]
 use violence	use violence /jˈuːs vˈaɪələns/Gewalt anwenden/ausüben
 useby date	use-by date /jˈuːs baɪ dˈeɪt/Verbrauchsdatum <neut> [cook.]Lebensmittelkennzeichnunguse-by date /jˈuːs baɪ dˈeɪt/Verbrauchsdatum <neut>, Verfallsdatum <neut>, empfohlene Aufbrauchfrist [Ös.]  [cook.]
-used	used /jˈuːzd/angewendet, verwendet, eingesetzt"the method used/employed"  - die angewandte Methodeused /jˈuːzd/aufgebraucht, verbraucht"be used up"  - aufgebraucht werden, verbraucht werdenused /jˈuːzd/benutzt, ausgenutzt, ausgenützt"I feel used."  - Ich komme mir ausgenutzt vor.used /jˈuːzd/benutzte, nutzte aus, nützte aus"I feel used."  - Ich komme mir ausgenutzt vor.used /jˈuːzd/benutzt, genutzt <adj>
+used	used /jˈuːzd/angewendet, verwendet, eingesetzt"the method used/employed"  - die angewandte Methodeused /jˈuːzd/aufgebraucht, verbraucht"be used up"  - aufgebraucht werden, verbraucht werdenused /jˈuːzd/benutzt, ausgenutzt, ausgenützt"I feel used."  - Ich komme mir ausgenutzt vor.used /jˈuːzd/benutzte, nutzte aus, nützte aus"I feel used."  - Ich komme mir ausgenutzt vor.used /jˈuːzd/benutzt, genutzt <adj>used /jˈuːzd/gewohnt <adj>anused /jˈuːzd/verwendet, gebraucht, benutzt, benützt, angewendetused /jˈuːzd/verwendete, gebrauchte, benutzte, benützte, wendete anused /jˈuːzd/verwertetused /jˈuːzd/wahrgenommen
 used as fuel	used as fuel /jˈuːzd az fjˈuːəl/verheizt
 used batteries	used batteries /jˈuːzd bˈatəɹiz/Altbatterien <pl>
 used battery	used battery /jˈuːzd bˈatəɹi/Altbatterie <fem>
@@ -5423,7 +5423,7 @@ usherette	usherette /ˌʌʃəɹˈɛt/Platzanweiserin <fem>
 ushering	ushering /ˈʌʃəɹɪŋ/einführend
 ushering in	ushering in /ˈʌʃəɹɪŋ ˈɪn/einleitendushering in /ˈʌʃəɹɪŋ ˈɪn/hineinführend, hineinbringend
 ushers	ushers /ˈʌʃəz/Gerichtsdiener <pl>ushers /ˈʌʃəz/Platzanweiser <pl>ushers /ˈʌʃəz/führt ein
-using	using /jˈuːzɪŋ/unter Einsatz vonusing /jˈuːzɪŋ/anwendend, verwendend, einsetzendusing /jˈuːzɪŋ/aufbrauchend, verbrauchendusing /jˈuːzɪŋ/benutzend, ausnutzend, ausnützend"Can't you see she's just using you for her own ends?"  - Siehst du nicht, dass sie dich für ihre eigenen Zwecke benutzt?using /jˈuːzɪŋ/verwendend, gebrauchend, benutzend, benützend, anwendend
+using	using /jˈuːzɪŋ/unter Einsatz vonusing /jˈuːzɪŋ/anwendend, verwendend, einsetzendusing /jˈuːzɪŋ/aufbrauchend, verbrauchendusing /jˈuːzɪŋ/benutzend, ausnutzend, ausnützend"Can't you see she's just using you for her own ends?"  - Siehst du nicht, dass sie dich für ihre eigenen Zwecke benutzt?using /jˈuːzɪŋ/verwendend, gebrauchend, benutzend, benützend, anwendendusing /jˈuːzɪŋ/verwertendusing /jˈuːzɪŋ/wahrnehmend
 using as fuel	using as fuel /jˈuːzɪŋ az fjˈuːəl/verheizend
 using firefoxlinuxwindows etc	Using Firefox/Linux/Windows etc. /jˈuːzɪŋ fˈaɪəfɒks lˈɪnʌks wˈɪndəʊz ɛtsˈɛtɹə/Arbeiten mit Firefox/Linux/Windows usw. [comp.]
 using reasoned argument	using reasoned argument /jˈuːzɪŋ ɹˈiːzənd ˈɑːɡjuːmənt/argumentativ <adj>
@@ -5566,7 +5566,7 @@ utilization ratio	utilization ratio /jˌuːtɪlaɪzˈeɪʃən ɹˈeɪʃɪˌəʊ/
 utilizations	utilizations /jˌuːtɪlaɪzˈeɪʃənz/Nutzbarmachungen <pl>, Nutzmachungen <pl>, Nutzanwendungen <pl>
 utilize	utilize /jˈuːtɪlˌaɪz/ <v>"re-utilize sth."  - etw. wiederverwendenutilize /jˈuːtɪlˌaɪz/ <v>etw. benutzen, nutzen, benützen [Süddt.]  [Ös.] , nützen <v, trans> [Süddt.]  [Ös.]
 utilize sth	utilize sth. /jˈuːtɪlˌaɪz ˌɛstˌiːˈeɪtʃ/etw. verwerten <v, trans>
-utilized	utilized /jˈuːtɪlˌaɪzd/angewendet, verwendet, nutzbar gemacht, verwertetutilized /jˈuːtɪlˌaɪzd/wendete an, verwendete, machte nutzbar, verwerteteutilized /jˈuːtɪlˌaɪzd/ausgenützt, ausgenutzt <adj>utilized /jˈuːtɪlˌaɪzd/benutzt, genutzt, benützt, genütztutilized /jˈuːtɪlˌaɪzd/nutzte, nutzte, benützte, nützte
+utilized	utilized /jˈuːtɪlˌaɪzd/angewendet, verwendet, nutzbar gemacht, verwertetutilized /jˈuːtɪlˌaɪzd/wendete an, verwendete, machte nutzbar, verwerteteutilized /jˈuːtɪlˌaɪzd/ausgenützt, ausgenutzt <adj>utilized /jˈuːtɪlˌaɪzd/benutzt, genutzt, benützt, genütztutilized /jˈuːtɪlˌaɪzd/nutzte, nutzte, benützte, nützteutilized /jˈuːtɪlˌaɪzd/verwertet
 utilizes	utilizes /jˈuːtɪlˌaɪzɪz/wendet an, verwendet, macht nutzbar, verwertetutilizes /jˈuːtɪlˌaɪzɪz/nutzt, nutzt, benützt, nützt
 utilizing	utilizing /jˈuːtɪlˌaɪzɪŋ/anwendend, verwendend, nutzbar machend, verwertendutilizing /jˈuːtɪlˌaɪzɪŋ/benutzend, nutzend, benützend, nützendutilizing /jˈuːtɪlˌaɪzɪŋ/verwertend
 utlization of capacity	utlization of capacity /ˌʌtlaɪzˈeɪʃən ɒv kəpˈasɪti/Ausnutzung der Kapazität
