@@ -119,10 +119,20 @@ const Sync = (() => {
     return res;
   }
 
+  /** Verständliche Fehlermeldung aus der Dropbox-Antwort. */
+  async function failure(what, res) {
+    let detail = '';
+    try { detail = (await res.text()).replace(/\s+/g, ' ').slice(0, 300); } catch (e) { /* egal */ }
+    if (/scope|permission|not permitted/i.test(detail)) {
+      return new Error('Der Dropbox-App fehlen Berechtigungen. Bitte in der Dropbox-Entwicklerkonsole unter „Permissions“ files.content.read und files.content.write anhaken, „Submit“ klicken und danach hier „Trennen“ und neu verbinden.');
+    }
+    return new Error(what + ' fehlgeschlagen (' + res.status + ')' + (detail ? ': ' + detail : ''));
+  }
+
   async function download(path) {
     const res = await call(CONTENT + 'files/download', { method: 'POST', headers: { 'Dropbox-API-Arg': JSON.stringify({ path }) } });
     if (res.status === 409) return null;   // gibt es (noch) nicht
-    if (!res.ok) throw new Error('Download fehlgeschlagen (' + res.status + ')');
+    if (!res.ok) throw await failure('Download', res);
     return res;
   }
 
@@ -133,7 +143,7 @@ const Sync = (() => {
       body: data
     });
     if (res.status === 507) throw new Error('Dropbox ist voll.');
-    if (!res.ok) throw new Error('Upload fehlgeschlagen (' + res.status + ')');
+    if (!res.ok) throw await failure('Upload', res);
   }
 
   async function remove(path) {
