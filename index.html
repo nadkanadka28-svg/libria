@@ -40,6 +40,7 @@
     <nav class="tabbar">
       <button data-nav="library" class="on">Bücher</button>
       <button data-nav="words">Wörter</button>
+      <button data-nav="cards">Karten</button>
       <button data-nav="glossary">Glossar</button>
       <button data-nav="settings">Einstellungen</button>
     </nav>
@@ -95,6 +96,53 @@
     <nav class="tabbar">
       <button data-nav="library">Bücher</button>
       <button data-nav="words" class="on">Wörter</button>
+      <button data-nav="cards">Karten</button>
+      <button data-nav="glossary">Glossar</button>
+      <button data-nav="settings">Einstellungen</button>
+    </nav>
+  </section>
+
+  <!-- ============ KARTEN ============ -->
+  <section id="view-cards" class="view">
+    <header class="topbar"><h1>Karten</h1><div class="goal" id="goal-cards"></div></header>
+    <div class="content cards-content">
+      <div id="cards-info" class="muted small"></div>
+      <div id="card" class="card" hidden>
+        <div class="card-top"><span id="card-progress" class="muted small"></span><span id="card-new" class="badge s1">neu</span></div>
+        <div id="card-word" class="card-word"></div>
+        <div class="card-say">
+          <button id="card-say" class="chip">🔊 Anhören</button>
+          <button id="card-say-slow" class="chip">🐢 Langsam</button>
+        </div>
+        <button id="card-hint" class="chip card-hint">Satz zeigen</button>
+        <div id="card-ctx" class="card-ctx" hidden></div>
+        <div id="card-back" class="card-back" hidden>
+          <div id="card-ipa" class="card-ipa"></div>
+          <div id="card-tr" class="card-tr"></div>
+          <button id="card-rec" class="chip" hidden>🎧 Echte Aufnahme</button>
+          <div id="card-ctx2" class="card-ctx"></div>
+          <div id="card-tip" class="card-tip" hidden>Sie wussten dieses Wort mehrmals hintereinander. Wenn es sitzt: „Kann ich“ tippen.</div>
+        </div>
+      </div>
+      <button id="card-show" class="btn primary card-big" hidden>Antwort zeigen</button>
+      <div id="card-grade" class="grade-row" hidden>
+        <button id="cg-again" class="btn grade">Nochmal<small></small></button>
+        <button id="cg-hard" class="btn grade">Schwer<small></small></button>
+        <button id="cg-good" class="btn primary grade">Gewusst<small></small></button>
+      </div>
+      <div id="card-more" class="actions-row card-more" hidden>
+        <button id="card-known" class="btn">✓ Kann ich</button>
+        <button id="card-del" class="btn">Löschen</button>
+      </div>
+      <div id="cards-done" class="cards-done" hidden>
+        <p id="cards-done-text"></p>
+        <button id="cards-again" class="btn primary" hidden>Weiter lernen</button>
+      </div>
+    </div>
+    <nav class="tabbar">
+      <button data-nav="library">Bücher</button>
+      <button data-nav="words">Wörter</button>
+      <button data-nav="cards" class="on">Karten</button>
       <button data-nav="glossary">Glossar</button>
       <button data-nav="settings">Einstellungen</button>
     </nav>
@@ -116,6 +164,7 @@
     <nav class="tabbar">
       <button data-nav="library">Bücher</button>
       <button data-nav="words">Wörter</button>
+      <button data-nav="cards">Karten</button>
       <button data-nav="glossary" class="on">Glossar</button>
       <button data-nav="settings">Einstellungen</button>
     </nav>
@@ -146,6 +195,11 @@
       <h2>Tagesziel</h2>
       <label class="row"><span>Minuten pro Tag</span><input type="number" id="set-goal" min="5" max="120" step="5"></label>
       <div id="stats-box" class="muted small"></div>
+
+      <h2>Karten</h2>
+      <label class="row"><span>Neue Karten pro Tag</span><input type="number" id="set-cards-new" min="0" max="50" step="1"></label>
+      <label class="row"><span>Wort automatisch vorlesen</span><input type="checkbox" id="set-cards-say"></label>
+      <p class="muted small">Gewusste Karten kommen nach wachsenden Abständen wieder (1 Tag, 3 Tage, 1 Woche …). „Kann ich“ nimmt ein Wort ganz aus den Karten.</p>
 
       <h2>Offline-Wörterbuch</h2>
       <p class="muted small">FreeDict Englisch–Deutsch (ca. 330.000 Stichwörter, mit Lautschrift). Wörter werden beim Nachschlagen automatisch geladen. Für die Nutzung ohne Internet einmal komplett herunterladen (ca. 37&nbsp;MB).</p>
@@ -196,6 +250,7 @@
     <nav class="tabbar">
       <button data-nav="library">Bücher</button>
       <button data-nav="words">Wörter</button>
+      <button data-nav="cards">Karten</button>
       <button data-nav="glossary">Glossar</button>
       <button data-nav="settings" class="on">Einstellungen</button>
     </nav>
@@ -263,5 +318,6 @@
 <script src="js/reader.js"></script>
 <script src="js/pdfview.js"></script>
 <script src="js/app.js"></script>
+<script src="js/cards.js"></script>
 </body>
 </html>

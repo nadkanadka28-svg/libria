@@ -90,6 +90,8 @@ const App = (() => {
   function show(view) {
     document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + view));
     if (view !== 'reader' && currentBook) closeBook();
+    if (view !== 'cards') Cards.close();
+    if (view === 'cards') Cards.open();
     if (view === 'library') renderLibrary();
     if (view === 'words') renderWords();
     if (view === 'glossary') renderGlossary();
@@ -591,10 +593,11 @@ const App = (() => {
   }
 
   function exportAnki() {
-    // Tab-getrennt: Vorderseite (Wort + Satz), Rückseite (Übersetzung + Lautschrift)
+    // Tab-getrennt: Vorderseite nur das Wort, Rückseite Übersetzung, Lautschrift und gekürzter Satz
     const lines = Words.all().filter(r => r.st < 3).map(r => {
-      const front = esc(r.w) + (r.ctx ? '<br><small>' + highlightIn(r.ctx, r.w) + '</small>' : '');
-      const back = esc(r.tr || '') + (r.ipa ? '<br>' + esc(r.ipa) : '');
+      const front = esc(r.w);
+      const back = esc(r.tr || '') + (r.ipa ? '<br>' + esc(r.ipa) : '') +
+        (r.ctx ? '<br><br><small>' + highlightIn(Cards.shortCtx(r.ctx, r.w), r.w) + '</small>' : '');
       return (front + '\t' + back).replace(/[\r\n]+/g, ' ');
     });
     download('libria-anki.txt', '#separator:tab\n#html:true\n' + lines.join('\n'));
@@ -620,6 +623,8 @@ const App = (() => {
     $('rate-val').textContent = Number(Settings.get('rate')).toFixed(2) + '×';
     $('set-skipcite').checked = Settings.get('skipCite');
     $('set-goal').value = Settings.get('goal');
+    $('set-cards-new').value = Settings.get('cardsNew');
+    $('set-cards-say').checked = Settings.get('cardsAutoSay');
     $('set-online-default').checked = Settings.get('onlineDefault');
     $('set-provider').value = Settings.get('provider');
     $('set-mm-email').value = Settings.get('mmEmail');
@@ -830,6 +835,9 @@ const App = (() => {
     bindSet('set-skipcite', 'skipCite', Boolean, 'checked');
     bindSet('set-goal', 'goal', v => Math.max(5, Math.min(120, Number(v) || 15)), 'value', () => Goal.render());
     bindSet('set-online-default', 'onlineDefault', Boolean, 'checked');
+    bindSet('set-cards-new', 'cardsNew', v => Math.max(0, Math.min(50, Math.round(Number(v)) || 0)));
+    bindSet('set-cards-say', 'cardsAutoSay', Boolean, 'checked');
+    Cards.bind();
     bindSet('set-provider', 'provider', String, 'value', providerBoxes);
     bindSet('set-mm-email', 'mmEmail', v => v.trim());
     bindSet('set-deepl-url', 'deeplUrl', v => v.trim());
@@ -936,7 +944,7 @@ const Goal = (() => {
     const goal = Settings.get('goal');
     const done = mins >= goal;
     const html = '<span class="goal-ring' + (done ? ' done' : '') + '">' + (done ? '✓ ' : '') + mins + '/' + goal + ' Min</span>';
-    ['goal-lib', 'goal-reader', 'goal-words', 'goal-glossary', 'goal-settings'].forEach(id => { const el = $(id); if (el) el.innerHTML = html; });
+    ['goal-lib', 'goal-reader', 'goal-words', 'goal-cards', 'goal-glossary', 'goal-settings'].forEach(id => { const el = $(id); if (el) el.innerHTML = html; });
   }
 
   async function statsText() {

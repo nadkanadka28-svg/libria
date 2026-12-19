@@ -1,10 +1,10 @@
 /* LIBRIA – Service Worker: macht die App offline nutzbar */
-const SHELL = 'lf-shell-v4';
+const SHELL = 'lf-shell-v5';
 const LIBS = 'lf-libs-v1';
 
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/storage.js', 'js/text.js', 'js/importers.js', 'js/dict.js', 'js/translate.js', 'js/sense.js', 'js/sync.js',
+  'js/storage.js', 'js/text.js', 'js/importers.js', 'js/dict.js', 'js/translate.js', 'js/sense.js', 'js/sync.js', 'js/cards.js',
   'js/tts.js', 'js/reader.js', 'js/pdfview.js', 'js/app.js',
   'icons/icon-192.png', 'icons/icon-512.png'
 ];

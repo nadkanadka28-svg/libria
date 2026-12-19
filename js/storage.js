@@ -81,6 +81,8 @@ const Settings = (() => {
     rate: 0.9,
     skipCite: true,
     goal: 15,
+    cardsNew: 10,
+    cardsAutoSay: true,
     onlineDefault: false,
     provider: 'mymemory',
     mmEmail: '',
